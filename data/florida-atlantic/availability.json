@@ -7,24 +7,17 @@
  "sourceLabel": "TheAmerican.org",
  "pdf": null,
  "parser": 1,
- "fetchedAt": "2026-11-22T11:38:34.252592+00:00",
+ "fetchedAt": "2026-11-28T16:08:35.034739+00:00",
  "reported": true,
- "effectiveAt": "2026-11-21",
+ "effectiveAt": "2026-11-28",
  "heading": "Game Day",
- "kickoffDate": "2026-11-21",
- "game": "vs. South Florida",
+ "kickoffDate": "2026-11-28",
+ "game": "East Carolina",
  "players": [
   {
-   "pos": "DB",
-   "no": "0",
-   "name": "Damon Allen",
-   "status": "out-game",
-   "detail": ""
-  },
-  {
-   "pos": "WR",
-   "no": "0",
-   "name": "Branden Hoch",
+   "pos": "TE",
+   "no": "1",
+   "name": "AJ Johnson",
    "status": "questionable",
    "detail": ""
   },
@@ -36,9 +29,9 @@
    "detail": ""
   },
   {
-   "pos": "DB",
-   "no": "4",
-   "name": "Damarius McGhee",
+   "pos": "EDG",
+   "no": "5",
+   "name": "Deshaun Batiste",
    "status": "questionable",
    "detail": ""
   },
@@ -64,17 +57,10 @@
    "detail": ""
   },
   {
-   "pos": "EDG",
-   "no": "11",
-   "name": "Gavench Marcelin",
-   "status": "questionable",
-   "detail": ""
-  },
-  {
    "pos": "LB",
    "no": "17",
    "name": "Char'Quez Lee",
-   "status": "out-game",
+   "status": "questionable",
    "detail": ""
   },
   {
@@ -88,6 +74,13 @@
    "pos": "RB",
    "no": "28",
    "name": "Kaden Shields-Dutton",
+   "status": "questionable",
+   "detail": ""
+  },
+  {
+   "pos": "DB",
+   "no": "34",
+   "name": "Brenden Guidroz",
    "status": "questionable",
    "detail": ""
   },
@@ -124,13 +117,6 @@
    "no": "87",
    "name": "Peter Cannon",
    "status": "out-game",
-   "detail": ""
-  },
-  {
-   "pos": "TE",
-   "no": "88",
-   "name": "Marcus Vinson",
-   "status": "questionable",
    "detail": ""
   },
   {

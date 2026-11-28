@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "team": "east-carolina",
- "updated": "2026-11-22T11:38:33.878023+00:00",
+ "updated": "2026-11-28T16:08:34.707128+00:00",
  "reports": [
   {
    "schema": 1,
@@ -586,6 +586,67 @@
      "no": "73",
      "name": "Karson Jones",
      "status": "questionable",
+     "detail": ""
+    }
+   ],
+   "current": true
+  },
+  {
+   "schema": 1,
+   "team": "east-carolina",
+   "capability": "availability",
+   "tier": "official",
+   "sourceUrl": "https://theamerican.org/sports/football",
+   "sourceLabel": "TheAmerican.org",
+   "pdf": null,
+   "parser": 1,
+   "fetchedAt": "2026-11-28T16:08:34.707128+00:00",
+   "reported": true,
+   "effectiveAt": "2026-11-28",
+   "heading": "Game Day",
+   "kickoffDate": "2026-11-28",
+   "game": "Florida Atlantic",
+   "players": [
+    {
+     "pos": "DB",
+     "no": "6",
+     "name": "DeMarius Hines",
+     "status": "out-game",
+     "detail": ""
+    },
+    {
+     "pos": "WR",
+     "no": "10",
+     "name": "Brock Spalding",
+     "status": "questionable",
+     "detail": ""
+    },
+    {
+     "pos": "WR",
+     "no": "11",
+     "name": "Jeremiah Melvin",
+     "status": "out-game",
+     "detail": ""
+    },
+    {
+     "pos": "DB",
+     "no": "13",
+     "name": "Ayden Duncanson",
+     "status": "out-game",
+     "detail": ""
+    },
+    {
+     "pos": "DB",
+     "no": "28",
+     "name": "David Coleman Jr.",
+     "status": "out-game",
+     "detail": ""
+    },
+    {
+     "pos": "DB",
+     "no": "34",
+     "name": "Adam Cole",
+     "status": "out-game",
      "detail": ""
     }
    ],

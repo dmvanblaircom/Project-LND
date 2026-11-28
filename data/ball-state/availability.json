@@ -7,17 +7,24 @@
  "sourceLabel": "GetSomeMACtion.com",
  "pdf": null,
  "parser": 1,
- "fetchedAt": "2026-11-18T11:08:52.360375+00:00",
+ "fetchedAt": "2026-11-28T16:08:32.350592+00:00",
  "reported": true,
- "effectiveAt": "2026-11-17",
+ "effectiveAt": "2026-11-28",
  "heading": "Game Day",
- "kickoffDate": "2026-11-17",
- "game": "at Ohio",
+ "kickoffDate": "2026-11-28",
+ "game": "Central Michigan",
  "players": [
   {
    "pos": "DB",
    "no": "2",
    "name": "Tobi Adewoyin",
+   "status": "out-game",
+   "detail": ""
+  },
+  {
+   "pos": "RB",
+   "no": "2",
+   "name": "Jalen Bonds",
    "status": "out-game",
    "detail": ""
   },
@@ -29,10 +36,10 @@
    "detail": ""
   },
   {
-   "pos": "WR",
-   "no": "11",
-   "name": "Isaiah Thacker",
-   "status": "questionable",
+   "pos": "DE",
+   "no": "10",
+   "name": "Austin Stief",
+   "status": "out-game",
    "detail": ""
   },
   {
@@ -46,6 +53,13 @@
    "pos": "OL",
    "no": "60",
    "name": "Blake Scriber",
+   "status": "out-game",
+   "detail": ""
+  },
+  {
+   "pos": "OL",
+   "no": "65",
+   "name": "Ryan Eldridge",
    "status": "out-game",
    "detail": ""
   },
@@ -102,13 +116,6 @@
    "pos": "DT",
    "no": "93",
    "name": "Mason Holbrook",
-   "status": "out-game",
-   "detail": ""
-  },
-  {
-   "pos": "DT",
-   "no": "96",
-   "name": "Joshua Coleman",
    "status": "out-game",
    "detail": ""
   }
