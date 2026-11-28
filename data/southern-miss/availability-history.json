@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "team": "southern-miss",
- "updated": "2026-11-26T01:38:35.587431+00:00",
+ "updated": "2026-11-28T15:38:42.111545+00:00",
  "reports": [
   {
    "schema": 1,
@@ -326,10 +326,10 @@
    "sourceLabel": "SunBeltSports.org",
    "pdf": null,
    "parser": 1,
-   "fetchedAt": "2026-11-26T01:38:35.587431+00:00",
+   "fetchedAt": "2026-11-28T15:38:42.111545+00:00",
    "reported": true,
-   "effectiveAt": "2026-11-26",
-   "heading": "Initial",
+   "effectiveAt": "2026-11-28",
+   "heading": "Game Day",
    "kickoffDate": "2026-11-28",
    "game": "at Old Dominion",
    "players": [
@@ -351,28 +351,21 @@
      "pos": "TE",
      "no": "",
      "name": "Preston Kilgore",
-     "status": "questionable",
+     "status": "gtd",
      "detail": ""
     },
     {
      "pos": "DB",
      "no": "",
      "name": "Michael Robinson III",
-     "status": "questionable",
+     "status": "out-game",
      "detail": ""
     },
     {
      "pos": "DB",
      "no": "",
-     "name": "Malakai Murphy",
-     "status": "questionable",
-     "detail": ""
-    },
-    {
-     "pos": "OL",
-     "no": "",
-     "name": "Joe Rounds",
-     "status": "probable",
+     "name": "Malakai Murhpy",
+     "status": "gtd",
      "detail": ""
     },
     {

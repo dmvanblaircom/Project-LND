@@ -7,10 +7,10 @@
  "sourceLabel": "SunBeltSports.org",
  "pdf": null,
  "parser": 1,
- "fetchedAt": "2026-11-26T01:38:31.630434+00:00",
+ "fetchedAt": "2026-11-28T15:38:38.361613+00:00",
  "reported": true,
- "effectiveAt": "2026-11-26",
- "heading": "Initial",
+ "effectiveAt": "2026-11-28",
+ "heading": "Game Day",
  "kickoffDate": "2026-11-28",
  "game": "at Georgia Southern",
  "players": [
@@ -26,13 +26,6 @@
    "no": "",
    "name": "Za'Qwaun Nunn",
    "status": "out-season",
-   "detail": ""
-  },
-  {
-   "pos": "DB",
-   "no": "",
-   "name": "Taeden Rogers",
-   "status": "questionable",
    "detail": ""
   }
  ],

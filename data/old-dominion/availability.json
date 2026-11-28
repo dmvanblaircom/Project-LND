@@ -7,53 +7,32 @@
  "sourceLabel": "SunBeltSports.org",
  "pdf": null,
  "parser": 1,
- "fetchedAt": "2026-11-26T01:38:34.091755+00:00",
+ "fetchedAt": "2026-11-28T15:38:40.697652+00:00",
  "reported": true,
- "effectiveAt": "2026-11-26",
- "heading": "Initial",
+ "effectiveAt": "2026-11-28",
+ "heading": "Game Day",
  "kickoffDate": "2026-11-28",
  "game": "vs. Southern Miss",
  "players": [
   {
-   "pos": "QB",
-   "no": "",
-   "name": "Quinn Henicle",
-   "status": "probable",
-   "detail": ""
-  },
-  {
-   "pos": "RB",
-   "no": "",
-   "name": "Trey Hall",
-   "status": "questionable",
-   "detail": ""
-  },
-  {
    "pos": "OL",
    "no": "",
    "name": "DeMorrsion Brown",
-   "status": "doubtful",
+   "status": "out-game",
    "detail": ""
   },
   {
    "pos": "OL",
    "no": "",
    "name": "Connor Drake",
-   "status": "questionable",
-   "detail": ""
-  },
-  {
-   "pos": "ILB",
-   "no": "",
-   "name": "Jamez Drummer",
-   "status": "probable",
+   "status": "gtd",
    "detail": ""
   },
   {
    "pos": "DB",
    "no": "",
    "name": "JoJo Haynes",
-   "status": "questionable",
+   "status": "out-game",
    "detail": ""
   },
   {

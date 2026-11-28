@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "team": "louisiana",
- "updated": "2026-11-26T01:38:31.539476+00:00",
+ "updated": "2026-11-28T15:38:38.274364+00:00",
  "reports": [
   {
    "schema": 1,
@@ -237,81 +237,32 @@
    "sourceLabel": "SunBeltSports.org",
    "pdf": null,
    "parser": 1,
-   "fetchedAt": "2026-11-26T01:38:31.539476+00:00",
+   "fetchedAt": "2026-11-28T15:38:38.274364+00:00",
    "reported": true,
-   "effectiveAt": "2026-11-26",
-   "heading": "Initial",
+   "effectiveAt": "2026-11-28",
+   "heading": "Game Day",
    "kickoffDate": "2026-11-28",
    "game": "at Georgia State",
    "players": [
     {
-     "pos": "ILB",
-     "no": "",
-     "name": "Ethan Veal",
-     "status": "probable",
-     "detail": ""
-    },
-    {
-     "pos": "OLB",
-     "no": "",
-     "name": "Ashley Williams",
-     "status": "probable",
-     "detail": ""
-    },
-    {
-     "pos": "WR",
-     "no": "",
-     "name": "Kedarius Wade",
-     "status": "probable",
-     "detail": ""
-    },
-    {
-     "pos": "DB",
-     "no": "",
-     "name": "Jake  St. Andre",
-     "status": "probable",
-     "detail": ""
-    },
-    {
      "pos": "DB",
      "no": "",
      "name": "Cameron Riley",
-     "status": "questionable",
+     "status": "gtd",
      "detail": ""
     },
     {
-     "pos": "ILB",
+     "pos": "DB",
      "no": "",
      "name": "Lake Bates",
-     "status": "questionable",
-     "detail": ""
-    },
-    {
-     "pos": "OLB",
-     "no": "",
-     "name": "Na'Tori Brown",
-     "status": "out-game",
-     "detail": ""
-    },
-    {
-     "pos": "OL",
-     "no": "",
-     "name": "J'Marion Gooch",
-     "status": "out-game",
+     "status": "gtd",
      "detail": ""
     },
     {
      "pos": "WR",
      "no": "",
-     "name": "Landon Strother",
-     "status": "out-game",
-     "detail": ""
-    },
-    {
-     "pos": "OLB",
-     "no": "",
-     "name": "Lester Jones",
-     "status": "out-season",
+     "name": "Trenton Chaney",
+     "status": "gtd",
      "detail": ""
     },
     {
@@ -353,6 +304,13 @@
      "pos": "RB",
      "no": "",
      "name": "Anthony Reagan",
+     "status": "out-season",
+     "detail": ""
+    },
+    {
+     "pos": "OLB",
+     "no": "",
+     "name": "Lester Jones",
      "status": "out-season",
      "detail": ""
     }

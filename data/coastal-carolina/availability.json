@@ -7,10 +7,10 @@
  "sourceLabel": "SunBeltSports.org",
  "pdf": null,
  "parser": 1,
- "fetchedAt": "2026-11-26T01:38:29.006402+00:00",
+ "fetchedAt": "2026-11-28T15:38:35.630975+00:00",
  "reported": true,
- "effectiveAt": "2026-11-26",
- "heading": "Initial",
+ "effectiveAt": "2026-11-28",
+ "heading": "Game Day",
  "kickoffDate": "2026-11-28",
  "game": "at James Madison",
  "players": [
@@ -36,52 +36,31 @@
    "detail": ""
   },
   {
-   "pos": "DB",
-   "no": "",
-   "name": "Travis Roman",
-   "status": "questionable",
-   "detail": ""
-  },
-  {
-   "pos": "OLB",
-   "no": "",
-   "name": "Azarel Juste",
-   "status": "questionable",
-   "detail": ""
-  },
-  {
-   "pos": "DL",
-   "no": "",
-   "name": "Mitch Toney",
-   "status": "questionable",
-   "detail": ""
-  },
-  {
    "pos": "DL",
    "no": "",
    "name": "Ibe Diawara",
-   "status": "questionable",
+   "status": "out-game",
    "detail": ""
   },
   {
    "pos": "QB",
    "no": "",
    "name": "Tre Guerra",
-   "status": "questionable",
+   "status": "out-game",
    "detail": ""
   },
   {
-   "pos": "OL",
+   "pos": "OLB",
    "no": "",
    "name": "Jesse Powell",
-   "status": "questionable",
+   "status": "out-game",
    "detail": ""
   },
   {
    "pos": "QB",
    "no": "",
    "name": "Deuce Bailey",
-   "status": "probable",
+   "status": "gtd",
    "detail": ""
   }
  ],

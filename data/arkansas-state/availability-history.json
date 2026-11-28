@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "team": "arkansas-state",
- "updated": "2026-11-26T01:38:26.719401+00:00",
+ "updated": "2026-11-28T15:38:32.568836+00:00",
  "reports": [
   {
    "schema": 1,
@@ -139,10 +139,10 @@
    "sourceLabel": "SunBeltSports.org",
    "pdf": null,
    "parser": 1,
-   "fetchedAt": "2026-11-26T01:38:26.719401+00:00",
+   "fetchedAt": "2026-11-28T15:38:32.568836+00:00",
    "reported": true,
-   "effectiveAt": "2026-11-26",
-   "heading": "Initial",
+   "effectiveAt": "2026-11-28",
+   "heading": "Game Day",
    "kickoffDate": "2026-11-28",
    "game": "vs. Troy",
    "players": [
@@ -168,10 +168,24 @@
      "detail": ""
     },
     {
+     "pos": "WR",
+     "no": "",
+     "name": "Hunter Summers",
+     "status": "out-game",
+     "detail": ""
+    },
+    {
      "pos": "DL",
      "no": "",
      "name": "Terrance Grant",
-     "status": "questionable",
+     "status": "gtd",
+     "detail": ""
+    },
+    {
+     "pos": "OL",
+     "no": "",
+     "name": "Sterling Wiggins",
+     "status": "out-season",
      "detail": ""
     }
    ],

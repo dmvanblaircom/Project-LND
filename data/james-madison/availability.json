@@ -7,10 +7,10 @@
  "sourceLabel": "SunBeltSports.org",
  "pdf": null,
  "parser": 1,
- "fetchedAt": "2026-11-26T01:38:31.050333+00:00",
+ "fetchedAt": "2026-11-28T15:38:37.821238+00:00",
  "reported": true,
- "effectiveAt": "2026-11-26",
- "heading": "Initial",
+ "effectiveAt": "2026-11-28",
+ "heading": "Game Day",
  "kickoffDate": "2026-11-28",
  "game": "vs. Coastal Carolina",
  "players": [
@@ -26,13 +26,6 @@
    "no": "",
    "name": "Jack Harris",
    "status": "out-game",
-   "detail": ""
-  },
-  {
-   "pos": "DB",
-   "no": "",
-   "name": "DJ Kelly",
-   "status": "questionable",
    "detail": ""
   },
   {
@@ -53,7 +46,14 @@
    "pos": "OL",
    "no": "",
    "name": "Frankie Tinilau",
-   "status": "questionable",
+   "status": "out-game",
+   "detail": ""
+  },
+  {
+   "pos": "WR",
+   "no": "",
+   "name": "Braeden Wisloski",
+   "status": "out-game",
    "detail": ""
   }
  ],

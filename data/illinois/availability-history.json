@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "team": "illinois",
- "updated": "2026-11-28T01:08:44.992942+00:00",
+ "updated": "2026-11-28T15:38:37.448465+00:00",
  "reports": [
   {
    "schema": 1,
@@ -822,10 +822,10 @@
    "sourceLabel": "BigTen.org",
    "pdf": null,
    "parser": 1,
-   "fetchedAt": "2026-11-28T01:08:44.992942+00:00",
+   "fetchedAt": "2026-11-28T15:38:37.448465+00:00",
    "reported": true,
-   "effectiveAt": "2026-11-27",
-   "heading": "Update 2",
+   "effectiveAt": "2026-11-28",
+   "heading": "Game Day",
    "kickoffDate": "2026-11-28",
    "game": "at Northwestern",
    "players": [
@@ -900,13 +900,6 @@
      "detail": ""
     },
     {
-     "pos": "LB",
-     "no": "45",
-     "name": "Robert Edmonson",
-     "status": "probable",
-     "detail": ""
-    },
-    {
      "pos": "DL",
      "no": "48",
      "name": "Carter Smith",
@@ -931,7 +924,7 @@
      "pos": "OL",
      "no": "59",
      "name": "Jake Renfro",
-     "status": "probable",
+     "status": "gtd",
      "detail": ""
     },
     {

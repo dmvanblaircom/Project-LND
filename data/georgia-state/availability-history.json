@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "team": "georgia-state",
- "updated": "2026-11-26T01:38:30.199461+00:00",
+ "updated": "2026-11-28T15:38:36.776171+00:00",
  "reports": [
   {
    "schema": 1,
@@ -354,92 +354,92 @@
    "sourceLabel": "SunBeltSports.org",
    "pdf": null,
    "parser": 1,
-   "fetchedAt": "2026-11-26T01:38:30.199461+00:00",
+   "fetchedAt": "2026-11-28T15:38:36.776171+00:00",
    "reported": true,
-   "effectiveAt": "2026-11-26",
-   "heading": "Initial",
+   "effectiveAt": "2026-11-28",
+   "heading": "Game Day",
    "kickoffDate": "2026-11-28",
    "game": "vs. Louisiana",
    "players": [
     {
-     "pos": "",
+     "pos": "RB",
      "no": "",
      "name": "Dennis Murray Jr",
-     "status": "questionable",
+     "status": "gtd",
      "detail": ""
     },
     {
-     "pos": "",
+     "pos": "TE",
      "no": "",
      "name": "Grant Hollier",
-     "status": "questionable",
+     "status": "gtd",
      "detail": ""
     },
     {
-     "pos": "",
-     "no": "",
-     "name": "Avion McBride",
-     "status": "questionable",
-     "detail": ""
-    },
-    {
-     "pos": "",
-     "no": "",
-     "name": "Marcus Mascoll",
-     "status": "questionable",
-     "detail": ""
-    },
-    {
-     "pos": "",
-     "no": "",
-     "name": "Cameran Brown",
-     "status": "questionable",
-     "detail": ""
-    },
-    {
-     "pos": "",
+     "pos": "DB",
      "no": "",
      "name": "Malique Harrell",
-     "status": "questionable",
+     "status": "gtd",
      "detail": ""
     },
     {
-     "pos": "",
+     "pos": "TE",
+     "no": "",
+     "name": "Avion McBride",
+     "status": "gtd",
+     "detail": ""
+    },
+    {
+     "pos": "OL",
+     "no": "",
+     "name": "Marcus Mascoll",
+     "status": "gtd",
+     "detail": ""
+    },
+    {
+     "pos": "QB",
+     "no": "",
+     "name": "Cameran Brown",
+     "status": "gtd",
+     "detail": ""
+    },
+    {
+     "pos": "WR",
      "no": "",
      "name": "Owen Dupree",
      "status": "out-game",
      "detail": ""
     },
     {
-     "pos": "",
+     "pos": "RB",
      "no": "",
      "name": "Lanear McCrary",
-     "status": "doubtful",
+     "status": "out-game",
      "detail": ""
     },
     {
-     "pos": "",
+     "pos": "TE",
      "no": "",
      "name": "Matt Buron",
      "status": "out-game",
      "detail": ""
     },
     {
-     "pos": "",
+     "pos": "DB",
      "no": "",
      "name": "Curtis Walker",
      "status": "out-game",
      "detail": ""
     },
     {
-     "pos": "",
+     "pos": "ILB",
      "no": "",
      "name": "Ryan Green",
      "status": "out-game",
      "detail": ""
     },
     {
-     "pos": "",
+     "pos": "OL",
      "no": "",
      "name": "Jordan Brown",
      "status": "out-season",

@@ -7,10 +7,10 @@
  "sourceLabel": "BigTen.org",
  "pdf": null,
  "parser": 1,
- "fetchedAt": "2026-11-28T01:08:48.270246+00:00",
+ "fetchedAt": "2026-11-28T15:38:40.222012+00:00",
  "reported": true,
- "effectiveAt": "2026-11-27",
- "heading": "Update 2",
+ "effectiveAt": "2026-11-28",
+ "heading": "Game Day",
  "kickoffDate": "2026-11-28",
  "game": "vs. Illinois",
  "players": [
@@ -25,14 +25,14 @@
    "pos": "DB",
    "no": "6",
    "name": "Robert Fitzgerald",
-   "status": "doubtful",
+   "status": "out-game",
    "detail": ""
   },
   {
    "pos": "DB",
    "no": "13",
    "name": "Josh Fussell",
-   "status": "doubtful",
+   "status": "out-game",
    "detail": ""
   },
   {
