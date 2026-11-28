@@ -1,7 +1,16 @@
 {
  "team": "tulsa",
- "updated": "2026-11-27T22:08:08.570298+00:00",
+ "updated": "2026-11-28T13:08:19.461723+00:00",
  "items": [
+  {
+   "title": "Tulsa's late rally comes up short at UTSA",
+   "link": "https://on3.com/sites/inside-tulsa-sports/news/tulsa-utsa-football-recap-2026/",
+   "source": "Inside Tulsa Sports",
+   "summary": "A strong fourth-quarter surge wasn't enough for Tulsa to overcome an early deficit in a 28-22 loss at UTSA on Friday.",
+   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/11/27194716/Damari-Alston-Tulsa.jpeg",
+   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
+   "published": "2026-11-28T13:05:50+00:00"
+  },
   {
    "title": "Fourth Quarter Comeback Comes Up Short at UTSA",
    "link": "https://tulsahurricane.com/news/2026/11/27/football-fourth-quarter-comeback-comes-up-short-at-utsa",
@@ -208,15 +217,6 @@
    "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/11/08073927/Baylor-Hayes-Tulsa-gold-helmet.png",
    "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
    "published": "2026-11-08T13:21:22+00:00"
-  },
-  {
-   "title": "Tulsa's bowl hopes still alive as Golden Hurricane visit Tulane",
-   "link": "https://on3.com/sites/inside-tulsa-sports/news/tulsa-vs-tulane-football-preview-prediction-2026/",
-   "source": "Inside Tulsa Sports",
-   "summary": "Tulsa visits Tulane as the Hurricane look to turn close losses into wins and keep bowl eligibility hopes alive. Get the full matchup preview.",
-   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/11/04112700/Tulsa-game-preview-hookly-1200-AFI.png",
-   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
-   "published": "2026-11-06T18:26:18+00:00"
   }
  ]
 }
