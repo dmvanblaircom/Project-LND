@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "team": "uab",
- "updated": "2026-11-22T11:38:43.272193+00:00",
+ "updated": "2026-11-28T23:38:43.038275+00:00",
  "reports": [
   {
    "schema": 1,
@@ -473,6 +473,95 @@
      "pos": "LB",
      "no": "32",
      "name": "Colby Archie",
+     "status": "out-game",
+     "detail": ""
+    },
+    {
+     "pos": "TE",
+     "no": "85",
+     "name": "Antonio Ferguson",
+     "status": "out-game",
+     "detail": ""
+    }
+   ],
+   "current": true
+  },
+  {
+   "schema": 1,
+   "team": "uab",
+   "capability": "availability",
+   "tier": "official",
+   "sourceUrl": "https://theamerican.org/sports/football",
+   "sourceLabel": "TheAmerican.org",
+   "pdf": null,
+   "parser": 1,
+   "fetchedAt": "2026-11-28T23:38:43.038275+00:00",
+   "reported": true,
+   "effectiveAt": "2026-11-28",
+   "heading": "Game Day",
+   "kickoffDate": "2026-11-28",
+   "game": "North Texas",
+   "players": [
+    {
+     "pos": "WR",
+     "no": "1",
+     "name": "CJ Smith",
+     "status": "questionable",
+     "detail": ""
+    },
+    {
+     "pos": "DB",
+     "no": "6",
+     "name": "Que Billingsley",
+     "status": "out-game",
+     "detail": ""
+    },
+    {
+     "pos": "DT",
+     "no": "8",
+     "name": "Nigel Tate",
+     "status": "out-game",
+     "detail": ""
+    },
+    {
+     "pos": "WR",
+     "no": "12",
+     "name": "Jaylen Elder",
+     "status": "out-game",
+     "detail": ""
+    },
+    {
+     "pos": "DB",
+     "no": "23",
+     "name": "Mykale Hrabowski",
+     "status": "out-game",
+     "detail": ""
+    },
+    {
+     "pos": "LB",
+     "no": "31",
+     "name": "Rhett Cofer",
+     "status": "out-game",
+     "detail": ""
+    },
+    {
+     "pos": "LB",
+     "no": "32",
+     "name": "Colby Archie",
+     "status": "out-game",
+     "detail": ""
+    },
+    {
+     "pos": "LB",
+     "no": "35",
+     "name": "Muaaz Byard",
+     "status": "out-half",
+     "detail": ""
+    },
+    {
+     "pos": "OL",
+     "no": "77",
+     "name": "Keyon Cox",
      "status": "out-game",
      "detail": ""
     },

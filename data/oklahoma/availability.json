@@ -7,10 +7,10 @@
  "sourceLabel": "SECsports.com",
  "pdf": null,
  "parser": 1,
- "fetchedAt": "2026-11-28T01:38:34.367876+00:00",
+ "fetchedAt": "2026-11-28T23:38:38.981749+00:00",
  "reported": true,
- "effectiveAt": "2026-11-27",
- "heading": "Update 2",
+ "effectiveAt": "2026-11-28",
+ "heading": "Game Day",
  "kickoffDate": "2026-11-28",
  "game": "at Missouri",
  "players": [
@@ -19,13 +19,6 @@
    "no": "3",
    "name": "Reggie Powers III",
    "status": "out-game",
-   "detail": ""
-  },
-  {
-   "pos": "WR",
-   "no": "3",
-   "name": "Parker Livingstone",
-   "status": "probable",
    "detail": ""
   },
   {
@@ -67,7 +60,7 @@
    "pos": "OL",
    "no": "76",
    "name": "E'Marion Harris",
-   "status": "doubtful",
+   "status": "out-game",
    "detail": ""
   },
   {
@@ -75,13 +68,6 @@
    "no": "82",
    "name": "Ivan Carreon",
    "status": "out-game",
-   "detail": ""
-  },
-  {
-   "pos": "DL",
-   "no": "94",
-   "name": "Kenny Ozowalu",
-   "status": "probable",
    "detail": ""
   }
  ],

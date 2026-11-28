@@ -7,27 +7,13 @@
  "sourceLabel": "TheAmerican.org",
  "pdf": null,
  "parser": 1,
- "fetchedAt": "2026-11-22T11:38:30.163095+00:00",
+ "fetchedAt": "2026-11-28T23:38:30.193321+00:00",
  "reported": true,
- "effectiveAt": "2026-11-21",
+ "effectiveAt": "2026-11-28",
  "heading": "Game Day",
- "kickoffDate": "2026-11-21",
- "game": "vs. East Carolina",
+ "kickoffDate": "2026-11-28",
+ "game": "Rice",
  "players": [
-  {
-   "pos": "SB",
-   "no": "1",
-   "name": "Riley Reed",
-   "status": "out-game",
-   "detail": ""
-  },
-  {
-   "pos": "CB",
-   "no": "7",
-   "name": "Jaydan Mayes",
-   "status": "questionable",
-   "detail": ""
-  },
   {
    "pos": "S",
    "no": "11",
@@ -39,13 +25,6 @@
    "pos": "WR",
    "no": "14",
    "name": "Josh Milhollin",
-   "status": "out-game",
-   "detail": ""
-  },
-  {
-   "pos": "CB",
-   "no": "14",
-   "name": "Wanye Chukes",
    "status": "out-game",
    "detail": ""
   },
@@ -71,30 +50,16 @@
    "detail": ""
   },
   {
-   "pos": "OLB",
-   "no": "32",
-   "name": "Cameron Binkowski",
-   "status": "out-game",
-   "detail": ""
-  },
-  {
-   "pos": "RB",
-   "no": "34",
-   "name": "Carson Smith",
-   "status": "out-game",
-   "detail": ""
-  },
-  {
    "pos": "ILB",
-   "no": "42",
-   "name": "Elijah Walton",
+   "no": "29",
+   "name": "Kai Woolfolk",
    "status": "questionable",
    "detail": ""
   },
   {
    "pos": "OLB",
-   "no": "43",
-   "name": "Samuel Hayward",
+   "no": "32",
+   "name": "Cameron Binkowski",
    "status": "out-game",
    "detail": ""
   },
@@ -106,31 +71,10 @@
    "detail": ""
   },
   {
-   "pos": "DL",
-   "no": "52",
-   "name": "Kody Harris-Miller",
-   "status": "questionable",
-   "detail": ""
-  },
-  {
-   "pos": "OL",
-   "no": "58",
-   "name": "Henry Appleton",
-   "status": "questionable",
-   "detail": ""
-  },
-  {
    "pos": "OL",
    "no": "58",
    "name": "Rhett VanBoening",
    "status": "out-game",
-   "detail": ""
-  },
-  {
-   "pos": "OL",
-   "no": "64",
-   "name": "Brandon Wraalstad",
-   "status": "questionable",
    "detail": ""
   },
   {
@@ -142,16 +86,23 @@
   },
   {
    "pos": "OL",
+   "no": "71",
+   "name": "Paolo Gennarelli",
+   "status": "out-game",
+   "detail": ""
+  },
+  {
+   "pos": "OL",
    "no": "75",
    "name": "Kyle Kloska",
    "status": "out-game",
    "detail": ""
   },
   {
-   "pos": "DL",
-   "no": "85",
-   "name": "Xander Walker",
-   "status": "out-game",
+   "pos": "WR",
+   "no": "89",
+   "name": "Kavon Pointer",
+   "status": "questionable",
    "detail": ""
   },
   {
@@ -159,6 +110,13 @@
    "no": "91",
    "name": "Sean Donovan",
    "status": "out-game",
+   "detail": ""
+  },
+  {
+   "pos": "DL",
+   "no": "95",
+   "name": "Matt Gemma",
+   "status": "questionable",
    "detail": ""
   }
  ],

@@ -7,10 +7,10 @@
  "sourceLabel": "Big12Sports.com",
  "pdf": null,
  "parser": 1,
- "fetchedAt": "2026-11-28T03:08:43.846582+00:00",
+ "fetchedAt": "2026-11-28T23:38:32.374879+00:00",
  "reported": true,
- "effectiveAt": "2026-11-27",
- "heading": "Update 2",
+ "effectiveAt": "2026-11-28",
+ "heading": "Game Day",
  "kickoffDate": "2026-11-28",
  "game": "at BYU",
  "players": [
@@ -25,7 +25,7 @@
    "pos": "OLB",
    "no": "5",
    "name": "Marqavious Saboor",
-   "status": "probable",
+   "status": "out-game",
    "detail": ""
   },
   {
@@ -33,13 +33,6 @@
    "no": "6",
    "name": "Gi'Bran Payne",
    "status": "out-game",
-   "detail": ""
-  },
-  {
-   "pos": "ILB",
-   "no": "12",
-   "name": "Filip Maciorowski",
-   "status": "probable",
    "detail": ""
   },
   {

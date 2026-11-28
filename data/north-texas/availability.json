@@ -7,17 +7,24 @@
  "sourceLabel": "TheAmerican.org",
  "pdf": null,
  "parser": 1,
- "fetchedAt": "2026-11-22T11:38:38.991972+00:00",
+ "fetchedAt": "2026-11-28T23:38:38.453218+00:00",
  "reported": true,
- "effectiveAt": "2026-11-21",
+ "effectiveAt": "2026-11-28",
  "heading": "Game Day",
- "kickoffDate": "2026-11-21",
- "game": "at Tulane",
+ "kickoffDate": "2026-11-28",
+ "game": "UAB",
  "players": [
   {
    "pos": "WR",
    "no": "0",
    "name": "Corri Milliner",
+   "status": "out-game",
+   "detail": ""
+  },
+  {
+   "pos": "RB",
+   "no": "1",
+   "name": "Jahiem White",
    "status": "questionable",
    "detail": ""
   },
@@ -25,7 +32,7 @@
    "pos": "QB",
    "no": "2",
    "name": "Tayven Jackson",
-   "status": "out-game",
+   "status": "questionable",
    "detail": ""
   },
   {
@@ -57,6 +64,13 @@
    "detail": ""
   },
   {
+   "pos": "QB",
+   "no": "12",
+   "name": "Chris Jimerson Jr.",
+   "status": "out-game",
+   "detail": ""
+  },
+  {
    "pos": "TE",
    "no": "17",
    "name": "Brec Long",
@@ -78,9 +92,23 @@
    "detail": ""
   },
   {
+   "pos": "S",
+   "no": "31",
+   "name": "Aaden Little",
+   "status": "out-game",
+   "detail": ""
+  },
+  {
    "pos": "LB",
    "no": "40",
    "name": "Kailer Pettijohn",
+   "status": "out-game",
+   "detail": ""
+  },
+  {
+   "pos": "OL",
+   "no": "72",
+   "name": "Neto Umeozulu",
    "status": "out-game",
    "detail": ""
   },
@@ -89,13 +117,6 @@
    "no": "85",
    "name": "Drew Clemens",
    "status": "out-game",
-   "detail": ""
-  },
-  {
-   "pos": "OL",
-   "no": "97",
-   "name": "Roberto Rodriguez",
-   "status": "questionable",
    "detail": ""
   },
   {

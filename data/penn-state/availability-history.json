@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "team": "penn-state",
- "updated": "2026-11-28T01:08:49.259808+00:00",
+ "updated": "2026-11-28T23:38:39.746801+00:00",
  "reports": [
   {
    "schema": 1,
@@ -899,10 +899,10 @@
    "sourceLabel": "BigTen.org",
    "pdf": null,
    "parser": 1,
-   "fetchedAt": "2026-11-28T01:08:49.259808+00:00",
+   "fetchedAt": "2026-11-28T23:38:39.746801+00:00",
    "reported": true,
-   "effectiveAt": "2026-11-27",
-   "heading": "Update 2",
+   "effectiveAt": "2026-11-28",
+   "heading": "Game Day",
    "kickoffDate": "2026-11-28",
    "game": "at Maryland",
    "players": [
@@ -938,7 +938,7 @@
      "pos": "DE",
      "no": "10",
      "name": "Caleb Bacon",
-     "status": "questionable",
+     "status": "out-game",
      "detail": ""
     },
     {
@@ -952,7 +952,7 @@
      "pos": "RB",
      "no": "21",
      "name": "Carson Hansen",
-     "status": "questionable",
+     "status": "gtd",
      "detail": ""
     },
     {
@@ -966,7 +966,7 @@
      "pos": "RB",
      "no": "26",
      "name": "Cam Wallace",
-     "status": "questionable",
+     "status": "out-game",
      "detail": ""
     },
     {
@@ -980,21 +980,21 @@
      "pos": "DT",
      "no": "39",
      "name": "Ty Blanding",
-     "status": "questionable",
+     "status": "gtd",
      "detail": ""
     },
     {
      "pos": "OL",
      "no": "51",
      "name": "Brock Riker",
-     "status": "questionable",
+     "status": "out-game",
      "detail": ""
     },
     {
      "pos": "OL",
      "no": "70",
      "name": "Trevor Buhr",
-     "status": "questionable",
+     "status": "gtd",
      "detail": ""
     },
     {
@@ -1008,14 +1008,14 @@
      "pos": "TE",
      "no": "87",
      "name": "Andrew Rappleyea",
-     "status": "questionable",
+     "status": "gtd",
      "detail": ""
     },
     {
      "pos": "P",
      "no": "96",
      "name": "Lucas Tenbrock",
-     "status": "questionable",
+     "status": "out-game",
      "detail": ""
     }
    ],

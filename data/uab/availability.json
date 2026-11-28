@@ -7,12 +7,12 @@
  "sourceLabel": "TheAmerican.org",
  "pdf": null,
  "parser": 1,
- "fetchedAt": "2026-11-22T11:38:43.272193+00:00",
+ "fetchedAt": "2026-11-28T23:38:43.038275+00:00",
  "reported": true,
- "effectiveAt": "2026-11-21",
+ "effectiveAt": "2026-11-28",
  "heading": "Game Day",
- "kickoffDate": "2026-11-21",
- "game": "vs. UTSA",
+ "kickoffDate": "2026-11-28",
+ "game": "North Texas",
  "players": [
   {
    "pos": "WR",
@@ -22,24 +22,10 @@
    "detail": ""
   },
   {
-   "pos": "RB",
-   "no": "3",
-   "name": "Bam McReynolds",
-   "status": "questionable",
-   "detail": ""
-  },
-  {
-   "pos": "OLB",
-   "no": "4",
-   "name": "Marlin Dean",
-   "status": "questionable",
-   "detail": ""
-  },
-  {
-   "pos": "RB",
-   "no": "7",
-   "name": "Ja'Vin Simpkins",
-   "status": "questionable",
+   "pos": "DB",
+   "no": "6",
+   "name": "Que Billingsley",
+   "status": "out-game",
    "detail": ""
   },
   {
@@ -74,6 +60,20 @@
    "pos": "LB",
    "no": "32",
    "name": "Colby Archie",
+   "status": "out-game",
+   "detail": ""
+  },
+  {
+   "pos": "LB",
+   "no": "35",
+   "name": "Muaaz Byard",
+   "status": "out-half",
+   "detail": ""
+  },
+  {
+   "pos": "OL",
+   "no": "77",
+   "name": "Keyon Cox",
    "status": "out-game",
    "detail": ""
   },

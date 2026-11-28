@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "team": "smu",
- "updated": "2026-11-28T04:08:44.107374+00:00",
+ "updated": "2026-11-28T23:38:40.668626+00:00",
  "reports": [
   {
    "schema": 1,
@@ -745,10 +745,10 @@
    "sourceLabel": "TheACC.com",
    "pdf": null,
    "parser": 1,
-   "fetchedAt": "2026-11-28T04:08:44.107374+00:00",
+   "fetchedAt": "2026-11-28T23:38:40.668626+00:00",
    "reported": true,
-   "effectiveAt": "2026-11-27",
-   "heading": "Update 2",
+   "effectiveAt": "2026-11-28",
+   "heading": "Game Day",
    "kickoffDate": "2026-11-28",
    "game": "at Stanford",
    "players": [
@@ -819,7 +819,7 @@
      "pos": "LB",
      "no": "29",
      "name": "Brandon Miyazono",
-     "status": "questionable",
+     "status": "gtd",
      "detail": ""
     },
     {
@@ -833,7 +833,7 @@
      "pos": "OL",
      "no": "63",
      "name": "Addison Nichols",
-     "status": "questionable",
+     "status": "gtd",
      "detail": ""
     }
    ],

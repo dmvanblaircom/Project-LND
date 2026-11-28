@@ -7,25 +7,18 @@
  "sourceLabel": "Pac-12.com",
  "pdf": null,
  "parser": 1,
- "fetchedAt": "2026-11-28T03:38:39.944950+00:00",
+ "fetchedAt": "2026-11-28T23:38:40.524820+00:00",
  "reported": true,
  "effectiveAt": "2026-11-28",
- "heading": "Update 2",
+ "heading": "Game Day",
  "kickoffDate": "2026-11-28",
  "game": "at Washington State",
  "players": [
   {
-   "pos": "OLB",
-   "no": "",
-   "name": "Coelho, Dominic",
-   "status": "probable",
-   "detail": ""
-  },
-  {
    "pos": "DL",
    "no": "",
    "name": "Gavriel Lightfoot",
-   "status": "questionable",
+   "status": "gtd",
    "detail": ""
   },
   {
@@ -46,7 +39,7 @@
    "pos": "ILB",
    "no": "",
    "name": "Tano Letuli",
-   "status": "questionable",
+   "status": "gtd",
    "detail": ""
   },
   {
@@ -60,21 +53,14 @@
    "pos": "WR",
    "no": "",
    "name": "Bert Emanuel Jr",
-   "status": "doubtful",
+   "status": "out-game",
    "detail": ""
   },
   {
    "pos": "WR",
    "no": "",
    "name": "Jaylon Hawkins",
-   "status": "questionable",
-   "detail": ""
-  },
-  {
-   "pos": "RB",
-   "no": "",
-   "name": "Javion Kinnard",
-   "status": "questionable",
+   "status": "gtd",
    "detail": ""
   },
   {
@@ -87,22 +73,15 @@
   {
    "pos": "TE",
    "no": "",
-   "name": "Kime Fangupo",
-   "status": "questionable",
-   "detail": ""
-  },
-  {
-   "pos": "TE",
-   "no": "",
    "name": "Jackson Ford",
-   "status": "questionable",
+   "status": "gtd",
    "detail": ""
   },
   {
    "pos": "OL",
    "no": "",
    "name": "Dennis Jones",
-   "status": "doubtful",
+   "status": "gtd",
    "detail": ""
   },
   {

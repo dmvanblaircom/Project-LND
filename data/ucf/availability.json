@@ -7,10 +7,10 @@
  "sourceLabel": "Big12Sports.com",
  "pdf": null,
  "parser": 1,
- "fetchedAt": "2026-11-28T03:08:52.486696+00:00",
+ "fetchedAt": "2026-11-28T23:38:43.166476+00:00",
  "reported": true,
- "effectiveAt": "2026-11-27",
- "heading": "Update 2",
+ "effectiveAt": "2026-11-28",
+ "heading": "Game Day",
  "kickoffDate": "2026-11-28",
  "game": "at Colorado",
  "players": [
@@ -46,14 +46,14 @@
    "pos": "LB",
    "no": "38",
    "name": "Jayden Jennings",
-   "status": "questionable",
+   "status": "gtd",
    "detail": ""
   },
   {
    "pos": "OL",
    "no": "73",
    "name": "Henry Tabansi",
-   "status": "questionable",
+   "status": "gtd",
    "detail": ""
   },
   {

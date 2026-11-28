@@ -18,15 +18,6 @@
      "overall": "10-2"
     },
     {
-     "espnId": "151",
-     "name": "East Carolina",
-     "conf": {
-      "wins": 5,
-      "losses": 2
-     },
-     "overall": "7-4"
-    },
-    {
      "espnId": "249",
      "name": "North Texas",
      "conf": {
@@ -36,8 +27,26 @@
      "overall": "7-4"
     },
     {
-     "espnId": "235",
-     "name": "Memphis",
+     "espnId": "349",
+     "name": "Army",
+     "conf": {
+      "wins": 5,
+      "losses": 3
+     },
+     "overall": "6-5"
+    },
+    {
+     "espnId": "151",
+     "name": "East Carolina",
+     "conf": {
+      "wins": 5,
+      "losses": 3
+     },
+     "overall": "7-5"
+    },
+    {
+     "espnId": "2226",
+     "name": "FAU",
      "conf": {
       "wins": 5,
       "losses": 3
@@ -45,22 +54,13 @@
      "overall": "8-4"
     },
     {
-     "espnId": "349",
-     "name": "Army",
+     "espnId": "235",
+     "name": "Memphis",
      "conf": {
-      "wins": 4,
+      "wins": 5,
       "losses": 3
      },
-     "overall": "5-5"
-    },
-    {
-     "espnId": "2226",
-     "name": "FAU",
-     "conf": {
-      "wins": 4,
-      "losses": 3
-     },
-     "overall": "7-4"
+     "overall": "8-4"
     },
     {
      "espnId": "2655",
@@ -81,6 +81,15 @@
      "overall": "6-5"
     },
     {
+     "espnId": "2426",
+     "name": "Navy",
+     "conf": {
+      "wins": 4,
+      "losses": 4
+     },
+     "overall": "5-6"
+    },
+    {
      "espnId": "202",
      "name": "Tulsa",
      "conf": {
@@ -88,15 +97,6 @@
       "losses": 4
      },
      "overall": "7-5"
-    },
-    {
-     "espnId": "2426",
-     "name": "Navy",
-     "conf": {
-      "wins": 3,
-      "losses": 4
-     },
-     "overall": "4-6"
     },
     {
      "espnId": "58",
@@ -121,18 +121,18 @@
      "name": "Charlotte",
      "conf": {
       "wins": 1,
-      "losses": 6
+      "losses": 7
      },
-     "overall": "1-10"
+     "overall": "1-11"
     },
     {
      "espnId": "242",
      "name": "Rice",
      "conf": {
       "wins": 1,
-      "losses": 6
+      "losses": 7
      },
-     "overall": "2-9"
+     "overall": "2-10"
     }
    ]
   },
@@ -144,10 +144,10 @@
      "espnId": "2390",
      "name": "Miami",
      "conf": {
-      "wins": 8,
+      "wins": 9,
       "losses": 0
      },
-     "overall": "10-1"
+     "overall": "11-1"
     },
     {
      "espnId": "154",
@@ -165,7 +165,7 @@
       "wins": 7,
       "losses": 2
      },
-     "overall": "8-3"
+     "overall": "8-4"
     },
     {
      "espnId": "228",
@@ -217,9 +217,9 @@
      "name": "Boston College",
      "conf": {
       "wins": 3,
-      "losses": 4
+      "losses": 5
      },
-     "overall": "5-6"
+     "overall": "5-7"
     },
     {
      "espnId": "52",
@@ -231,13 +231,13 @@
      "overall": "5-7"
     },
     {
-     "espnId": "152",
-     "name": "NC State",
+     "espnId": "153",
+     "name": "North Carolina",
      "conf": {
       "wins": 3,
       "losses": 5
      },
-     "overall": "5-6"
+     "overall": "6-6"
     },
     {
      "espnId": "221",
@@ -258,13 +258,13 @@
      "overall": "6-5"
     },
     {
-     "espnId": "153",
-     "name": "North Carolina",
+     "espnId": "152",
+     "name": "NC State",
      "conf": {
-      "wins": 2,
-      "losses": 5
+      "wins": 3,
+      "losses": 6
      },
-     "overall": "5-6"
+     "overall": "5-7"
     },
     {
      "espnId": "183",
@@ -273,7 +273,7 @@
       "wins": 3,
       "losses": 6
      },
-     "overall": "5-6"
+     "overall": "5-7"
     },
     {
      "espnId": "25",
@@ -303,10 +303,10 @@
      "espnId": "254",
      "name": "Utah",
      "conf": {
-      "wins": 8,
+      "wins": 9,
       "losses": 0
      },
-     "overall": "11-0"
+     "overall": "12-0"
     },
     {
      "espnId": "2641",
@@ -372,13 +372,22 @@
      "overall": "6-5"
     },
     {
+     "espnId": "66",
+     "name": "Iowa State",
+     "conf": {
+      "wins": 4,
+      "losses": 5
+     },
+     "overall": "6-6"
+    },
+    {
      "espnId": "2116",
      "name": "UCF",
      "conf": {
       "wins": 4,
-      "losses": 4
+      "losses": 5
      },
-     "overall": "6-5"
+     "overall": "6-6"
     },
     {
      "espnId": "2132",
@@ -390,13 +399,13 @@
      "overall": "6-5"
     },
     {
-     "espnId": "66",
-     "name": "Iowa State",
+     "espnId": "38",
+     "name": "Colorado",
      "conf": {
       "wins": 3,
-      "losses": 5
+      "losses": 6
      },
-     "overall": "5-6"
+     "overall": "5-7"
     },
     {
      "espnId": "2628",
@@ -406,15 +415,6 @@
       "losses": 6
      },
      "overall": "5-7"
-    },
-    {
-     "espnId": "38",
-     "name": "Colorado",
-     "conf": {
-      "wins": 2,
-      "losses": 6
-     },
-     "overall": "4-7"
     },
     {
      "espnId": "2305",
@@ -430,18 +430,18 @@
      "name": "West Virginia",
      "conf": {
       "wins": 2,
-      "losses": 6
+      "losses": 7
      },
-     "overall": "5-6"
+     "overall": "5-7"
     },
     {
      "espnId": "2306",
      "name": "Kansas St",
      "conf": {
       "wins": 1,
-      "losses": 7
+      "losses": 8
      },
-     "overall": "4-7"
+     "overall": "4-8"
     }
    ]
   },
@@ -489,10 +489,19 @@
      "espnId": "194",
      "name": "Ohio State",
      "conf": {
-      "wins": 5,
+      "wins": 6,
       "losses": 3
      },
-     "overall": "7-4"
+     "overall": "8-4"
+    },
+    {
+     "espnId": "275",
+     "name": "Wisconsin",
+     "conf": {
+      "wins": 6,
+      "losses": 3
+     },
+     "overall": "8-4"
     },
     {
      "espnId": "30",
@@ -504,11 +513,11 @@
      "overall": "8-3"
     },
     {
-     "espnId": "275",
-     "name": "Wisconsin",
+     "espnId": "264",
+     "name": "Washington",
      "conf": {
-      "wins": 5,
-      "losses": 3
+      "wins": 4,
+      "losses": 4
      },
      "overall": "7-4"
     },
@@ -517,27 +526,18 @@
      "name": "Illinois",
      "conf": {
       "wins": 4,
-      "losses": 4
+      "losses": 5
      },
-     "overall": "6-5"
+     "overall": "6-6"
     },
     {
      "espnId": "135",
      "name": "Minnesota",
      "conf": {
       "wins": 4,
-      "losses": 4
+      "losses": 5
      },
-     "overall": "6-5"
-    },
-    {
-     "espnId": "264",
-     "name": "Washington",
-     "conf": {
-      "wins": 4,
-      "losses": 4
-     },
-     "overall": "7-4"
+     "overall": "6-6"
     },
     {
      "espnId": "158",
@@ -549,22 +549,13 @@
      "overall": "7-5"
     },
     {
-     "espnId": "130",
-     "name": "Michigan",
-     "conf": {
-      "wins": 3,
-      "losses": 5
-     },
-     "overall": "6-5"
-    },
-    {
      "espnId": "77",
      "name": "Northwestern",
      "conf": {
-      "wins": 3,
+      "wins": 4,
       "losses": 5
      },
-     "overall": "6-5"
+     "overall": "7-5"
     },
     {
      "espnId": "213",
@@ -574,6 +565,15 @@
       "losses": 5
      },
      "overall": "6-5"
+    },
+    {
+     "espnId": "130",
+     "name": "Michigan",
+     "conf": {
+      "wins": 3,
+      "losses": 6
+     },
+     "overall": "6-6"
     },
     {
      "espnId": "120",
@@ -621,10 +621,10 @@
      "espnId": "2335",
      "name": "Liberty",
      "conf": {
-      "wins": 7,
+      "wins": 8,
       "losses": 0
      },
-     "overall": "10-1"
+     "overall": "11-1"
     },
     {
      "espnId": "55",
@@ -636,6 +636,24 @@
      "overall": "8-3"
     },
     {
+     "espnId": "338",
+     "name": "Kennesaw St",
+     "conf": {
+      "wins": 5,
+      "losses": 3
+     },
+     "overall": "6-6"
+    },
+    {
+     "espnId": "2393",
+     "name": "MTSU",
+     "conf": {
+      "wins": 5,
+      "losses": 3
+     },
+     "overall": "7-5"
+    },
+    {
      "espnId": "48",
      "name": "Delaware",
      "conf": {
@@ -645,67 +663,49 @@
      "overall": "6-5"
     },
     {
-     "espnId": "338",
-     "name": "Kennesaw St",
+     "espnId": "2229",
+     "name": "FIU",
      "conf": {
-      "wins": 4,
-      "losses": 3
+      "wins": 3,
+      "losses": 5
      },
-     "overall": "5-6"
-    },
-    {
-     "espnId": "2393",
-     "name": "MTSU",
-     "conf": {
-      "wins": 4,
-      "losses": 3
-     },
-     "overall": "6-5"
+     "overall": "5-7"
     },
     {
      "espnId": "2623",
      "name": "Missouri St",
      "conf": {
       "wins": 3,
-      "losses": 4
+      "losses": 5
      },
-     "overall": "4-7"
+     "overall": "4-8"
     },
     {
      "espnId": "98",
      "name": "Western KY",
      "conf": {
       "wins": 3,
-      "losses": 4
-     },
-     "overall": "4-7"
-    },
-    {
-     "espnId": "2229",
-     "name": "FIU",
-     "conf": {
-      "wins": 2,
       "losses": 5
      },
-     "overall": "4-7"
+     "overall": "4-8"
     },
     {
      "espnId": "166",
      "name": "New Mexico St",
      "conf": {
       "wins": 2,
-      "losses": 5
+      "losses": 6
      },
-     "overall": "3-8"
+     "overall": "3-9"
     },
     {
      "espnId": "2534",
      "name": "Sam Houston",
      "conf": {
       "wins": 0,
-      "losses": 7
+      "losses": 8
      },
-     "overall": "1-10"
+     "overall": "1-11"
     }
    ]
   },
@@ -759,6 +759,15 @@
      "overall": "8-4"
     },
     {
+     "espnId": "2117",
+     "name": "C Michigan",
+     "conf": {
+      "wins": 4,
+      "losses": 4
+     },
+     "overall": "6-6"
+    },
+    {
      "espnId": "2199",
      "name": "E Michigan",
      "conf": {
@@ -777,11 +786,11 @@
      "overall": "3-8"
     },
     {
-     "espnId": "2117",
-     "name": "C Michigan",
+     "espnId": "113",
+     "name": "UMass",
      "conf": {
-      "wins": 3,
-      "losses": 4
+      "wins": 2,
+      "losses": 5
      },
      "overall": "5-6"
     },
@@ -790,18 +799,9 @@
      "name": "Ball State",
      "conf": {
       "wins": 2,
-      "losses": 5
+      "losses": 6
      },
-     "overall": "3-8"
-    },
-    {
-     "espnId": "113",
-     "name": "UMass",
-     "conf": {
-      "wins": 2,
-      "losses": 5
-     },
-     "overall": "5-6"
+     "overall": "3-9"
     },
     {
      "espnId": "2309",
@@ -861,7 +861,7 @@
       "wins": 6,
       "losses": 2
      },
-     "overall": "7-4"
+     "overall": "7-5"
     },
     {
      "espnId": "2439",
@@ -1020,6 +1020,15 @@
      "overall": "10-1"
     },
     {
+     "espnId": "251",
+     "name": "Texas",
+     "conf": {
+      "wins": 7,
+      "losses": 2
+     },
+     "overall": "10-2"
+    },
+    {
      "espnId": "333",
      "name": "Alabama",
      "conf": {
@@ -1031,15 +1040,6 @@
     {
      "espnId": "2633",
      "name": "Tennessee",
-     "conf": {
-      "wins": 6,
-      "losses": 2
-     },
-     "overall": "9-2"
-    },
-    {
-     "espnId": "251",
-     "name": "Texas",
      "conf": {
       "wins": 6,
       "losses": 2
@@ -1071,7 +1071,7 @@
       "wins": 5,
       "losses": 4
      },
-     "overall": "7-4"
+     "overall": "8-4"
     },
     {
      "espnId": "145",
@@ -1101,6 +1101,15 @@
      "overall": "7-4"
     },
     {
+     "espnId": "99",
+     "name": "LSU",
+     "conf": {
+      "wins": 4,
+      "losses": 5
+     },
+     "overall": "7-5"
+    },
+    {
      "espnId": "2579",
      "name": "South Carolina",
      "conf": {
@@ -1110,22 +1119,13 @@
      "overall": "6-5"
     },
     {
-     "espnId": "99",
-     "name": "LSU",
-     "conf": {
-      "wins": 3,
-      "losses": 5
-     },
-     "overall": "6-5"
-    },
-    {
      "espnId": "8",
      "name": "Arkansas",
      "conf": {
       "wins": 2,
-      "losses": 6
+      "losses": 7
      },
-     "overall": "4-7"
+     "overall": "4-8"
     },
     {
      "espnId": "344",
@@ -1137,15 +1137,6 @@
      "overall": "5-7"
     },
     {
-     "espnId": "245",
-     "name": "Texas A&M",
-     "conf": {
-      "wins": 1,
-      "losses": 7
-     },
-     "overall": "4-7"
-    },
-    {
      "espnId": "238",
      "name": "Vanderbilt",
      "conf": {
@@ -1153,6 +1144,15 @@
       "losses": 7
      },
      "overall": "4-7"
+    },
+    {
+     "espnId": "245",
+     "name": "Texas A&M",
+     "conf": {
+      "wins": 1,
+      "losses": 8
+     },
+     "overall": "4-8"
     }
    ]
   },
@@ -1161,43 +1161,43 @@
    "abbr": "belt",
    "teams": [
     {
+     "espnId": "290",
+     "name": "GA Southern",
+     "conf": {
+      "wins": 7,
+      "losses": 1
+     },
+     "overall": "8-4",
+     "division": "Sun Belt - East"
+    },
+    {
      "espnId": "2348",
      "name": "Louisiana Tech",
      "conf": {
       "wins": 7,
-      "losses": 0
-     },
-     "overall": "9-2",
-     "division": "Sun Belt - West"
-    },
-    {
-     "espnId": "290",
-     "name": "GA Southern",
-     "conf": {
-      "wins": 6,
       "losses": 1
      },
-     "overall": "7-4",
-     "division": "Sun Belt - East"
+     "overall": "9-3",
+     "division": "Sun Belt - West"
     },
     {
      "espnId": "256",
      "name": "James Madison",
      "conf": {
-      "wins": 5,
+      "wins": 6,
       "losses": 2
      },
-     "overall": "8-3",
+     "overall": "9-3",
      "division": "Sun Belt - East"
     },
     {
      "espnId": "309",
      "name": "Louisiana",
      "conf": {
-      "wins": 5,
+      "wins": 6,
       "losses": 2
      },
-     "overall": "8-3",
+     "overall": "9-3",
      "division": "Sun Belt - West"
     },
     {
@@ -1221,33 +1221,43 @@
      "division": "Sun Belt - East"
     },
     {
-     "espnId": "324",
-     "name": "Coastal",
-     "conf": {
-      "wins": 3,
-      "losses": 4
-     },
-     "overall": "4-7",
-     "division": "Sun Belt - East"
-    },
-    {
      "espnId": "276",
      "name": "Marshall",
      "conf": {
-      "wins": 3,
+      "wins": 4,
       "losses": 4
      },
-     "overall": "6-5",
+     "overall": "7-5",
      "division": "Sun Belt - East"
     },
     {
      "espnId": "2032",
      "name": "Arkansas St",
      "conf": {
-      "wins": 2,
+      "wins": 3,
       "losses": 5
      },
-     "overall": "4-7",
+     "overall": "5-7",
+     "division": "Sun Belt - West"
+    },
+    {
+     "espnId": "324",
+     "name": "Coastal",
+     "conf": {
+      "wins": 3,
+      "losses": 5
+     },
+     "overall": "4-8",
+     "division": "Sun Belt - East"
+    },
+    {
+     "espnId": "2572",
+     "name": "Southern Miss",
+     "conf": {
+      "wins": 3,
+      "losses": 5
+     },
+     "overall": "4-8",
      "division": "Sun Belt - West"
     },
     {
@@ -1255,9 +1265,9 @@
      "name": "Georgia St",
      "conf": {
       "wins": 2,
-      "losses": 5
+      "losses": 6
      },
-     "overall": "5-6",
+     "overall": "5-7",
      "division": "Sun Belt - East"
     },
     {
@@ -1265,29 +1275,19 @@
      "name": "Old Dominion",
      "conf": {
       "wins": 2,
-      "losses": 5
+      "losses": 6
      },
-     "overall": "3-8",
+     "overall": "3-9",
      "division": "Sun Belt - East"
-    },
-    {
-     "espnId": "2572",
-     "name": "Southern Miss",
-     "conf": {
-      "wins": 2,
-      "losses": 5
-     },
-     "overall": "3-8",
-     "division": "Sun Belt - West"
     },
     {
      "espnId": "2653",
      "name": "Troy",
      "conf": {
       "wins": 2,
-      "losses": 5
+      "losses": 6
      },
-     "overall": "4-7",
+     "overall": "4-8",
      "division": "Sun Belt - West"
     },
     {
@@ -1295,13 +1295,13 @@
      "name": "UL Monroe",
      "conf": {
       "wins": 2,
-      "losses": 5
+      "losses": 6
      },
-     "overall": "2-9",
+     "overall": "2-10",
      "division": "Sun Belt - West"
     }
    ]
   }
  ],
- "fetchedAt": "2026-11-28T03:13Z"
+ "fetchedAt": "2026-11-28T23:41Z"
 }

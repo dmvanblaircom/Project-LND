@@ -7,10 +7,10 @@
  "sourceLabel": "Big12Sports.com",
  "pdf": null,
  "parser": 1,
- "fetchedAt": "2026-11-28T03:08:44.151299+00:00",
+ "fetchedAt": "2026-11-28T23:38:32.763715+00:00",
  "reported": true,
- "effectiveAt": "2026-11-27",
- "heading": "Update 2",
+ "effectiveAt": "2026-11-28",
+ "heading": "Game Day",
  "kickoffDate": "2026-11-28",
  "game": "vs. UCF",
  "players": [
@@ -19,13 +19,6 @@
    "no": "4",
    "name": "Naeten Mitchell",
    "status": "out-game",
-   "detail": ""
-  },
-  {
-   "pos": "LB",
-   "no": "17",
-   "name": "Liona Lefau",
-   "status": "probable",
    "detail": ""
   },
   {

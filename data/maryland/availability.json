@@ -7,27 +7,13 @@
  "sourceLabel": "BigTen.org",
  "pdf": null,
  "parser": 1,
- "fetchedAt": "2026-11-28T01:08:46.530650+00:00",
+ "fetchedAt": "2026-11-28T23:38:36.555270+00:00",
  "reported": true,
- "effectiveAt": "2026-11-27",
- "heading": "Update 2",
+ "effectiveAt": "2026-11-28",
+ "heading": "Game Day",
  "kickoffDate": "2026-11-28",
  "game": "vs. Penn State",
  "players": [
-  {
-   "pos": "LB",
-   "no": "1",
-   "name": "Daniel Wingate",
-   "status": "probable",
-   "detail": ""
-  },
-  {
-   "pos": "DB",
-   "no": "2",
-   "name": "Lavain Scruggs",
-   "status": "probable",
-   "detail": ""
-  },
   {
    "pos": "DB",
    "no": "5",
@@ -39,14 +25,7 @@
    "pos": "QB",
    "no": "6",
    "name": "Cardell Williams",
-   "status": "questionable",
-   "detail": ""
-  },
-  {
-   "pos": "DB",
-   "no": "6",
-   "name": "Jordan Scruggs",
-   "status": "probable",
+   "status": "gtd",
    "detail": ""
   },
   {
@@ -60,7 +39,7 @@
    "pos": "WR",
    "no": "13",
    "name": "Chris Durr Jr.",
-   "status": "doubtful",
+   "status": "out-game",
    "detail": ""
   },
   {
@@ -85,13 +64,6 @@
    "detail": ""
   },
   {
-   "pos": "RB",
-   "no": "26",
-   "name": "Terrez Worthy",
-   "status": "probable",
-   "detail": ""
-  },
-  {
    "pos": "DB",
    "no": "29",
    "name": "Dontay Joyner",
@@ -99,24 +71,10 @@
    "detail": ""
   },
   {
-   "pos": "LB",
-   "no": "40",
-   "name": "Nahsir Taylor",
-   "status": "probable",
-   "detail": ""
-  },
-  {
    "pos": "OL",
    "no": "50",
    "name": "Trevor Szymanski",
    "status": "out-game",
-   "detail": ""
-  },
-  {
-   "pos": "OL",
-   "no": "77",
-   "name": "Amory Hills",
-   "status": "probable",
    "detail": ""
   }
  ],
