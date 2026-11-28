@@ -7,20 +7,13 @@
  "sourceLabel": "TheAmerican.org",
  "pdf": null,
  "parser": 1,
- "fetchedAt": "2026-11-22T11:38:38.465772+00:00",
+ "fetchedAt": "2026-11-28T15:08:42.955075+00:00",
  "reported": true,
- "effectiveAt": "2026-11-21",
+ "effectiveAt": "2026-11-28",
  "heading": "Game Day",
- "kickoffDate": "2026-11-21",
- "game": "vs. Memphis",
+ "kickoffDate": "2026-11-28",
+ "game": "Charlotte",
  "players": [
-  {
-   "pos": "S",
-   "no": "5",
-   "name": "Matthew Seliga",
-   "status": "out-game",
-   "detail": ""
-  },
   {
    "pos": "S",
    "no": "6",
@@ -29,17 +22,10 @@
    "detail": ""
   },
   {
-   "pos": "S",
-   "no": "8",
-   "name": "Aaron Rose",
-   "status": "questionable",
-   "detail": ""
-  },
-  {
-   "pos": "TE",
-   "no": "43",
-   "name": "Gavin Noe",
-   "status": "questionable",
+   "pos": "QB",
+   "no": "15",
+   "name": "Evan Blouir",
+   "status": "out-game",
    "detail": ""
   },
   {
@@ -50,9 +36,37 @@
    "detail": ""
   },
   {
-   "pos": "WR",
-   "no": "82",
-   "name": "Akeem Clark",
+   "pos": "LB",
+   "no": "51",
+   "name": "Jacob Asbeck",
+   "status": "out-game",
+   "detail": ""
+  },
+  {
+   "pos": "LB",
+   "no": "52",
+   "name": "Nolan McCamy",
+   "status": "out-game",
+   "detail": ""
+  },
+  {
+   "pos": "LB",
+   "no": "56",
+   "name": "MarcAnthony Parker",
+   "status": "questionable",
+   "detail": ""
+  },
+  {
+   "pos": "OG",
+   "no": "68",
+   "name": "Hoke Smith II",
+   "status": "out-game",
+   "detail": ""
+  },
+  {
+   "pos": "C",
+   "no": "69",
+   "name": "Cam Nichols",
    "status": "questionable",
    "detail": ""
   },
@@ -64,6 +78,13 @@
    "detail": ""
   },
   {
+   "pos": "TE",
+   "no": "85",
+   "name": "Jake Norris",
+   "status": "questionable",
+   "detail": ""
+  },
+  {
    "pos": "WR",
    "no": "86",
    "name": "Joshua Guerin",
@@ -71,30 +92,9 @@
    "detail": ""
   },
   {
-   "pos": "DT",
-   "no": "92",
-   "name": "Alex McCalop",
-   "status": "out-game",
-   "detail": ""
-  },
-  {
    "pos": "NG",
    "no": "94",
    "name": "Xavyer Arrington",
-   "status": "out-game",
-   "detail": ""
-  },
-  {
-   "pos": "DT",
-   "no": "95",
-   "name": "Griffen Willis",
-   "status": "questionable",
-   "detail": ""
-  },
-  {
-   "pos": "NG",
-   "no": "96",
-   "name": "Connor Young",
    "status": "questionable",
    "detail": ""
   }

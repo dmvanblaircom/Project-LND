@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "team": "navy",
- "updated": "2026-11-22T11:38:38.465772+00:00",
+ "updated": "2026-11-28T15:08:42.955075+00:00",
  "reports": [
   {
    "schema": 1,
@@ -564,6 +564,109 @@
      "pos": "NG",
      "no": "96",
      "name": "Connor Young",
+     "status": "questionable",
+     "detail": ""
+    }
+   ],
+   "current": true
+  },
+  {
+   "schema": 1,
+   "team": "navy",
+   "capability": "availability",
+   "tier": "official",
+   "sourceUrl": "https://theamerican.org/sports/football",
+   "sourceLabel": "TheAmerican.org",
+   "pdf": null,
+   "parser": 1,
+   "fetchedAt": "2026-11-28T15:08:42.955075+00:00",
+   "reported": true,
+   "effectiveAt": "2026-11-28",
+   "heading": "Game Day",
+   "kickoffDate": "2026-11-28",
+   "game": "Charlotte",
+   "players": [
+    {
+     "pos": "S",
+     "no": "6",
+     "name": "Phillip Hamilton",
+     "status": "out-game",
+     "detail": ""
+    },
+    {
+     "pos": "QB",
+     "no": "15",
+     "name": "Evan Blouir",
+     "status": "out-game",
+     "detail": ""
+    },
+    {
+     "pos": "LB",
+     "no": "47",
+     "name": "Harry Beacham III",
+     "status": "questionable",
+     "detail": ""
+    },
+    {
+     "pos": "LB",
+     "no": "51",
+     "name": "Jacob Asbeck",
+     "status": "out-game",
+     "detail": ""
+    },
+    {
+     "pos": "LB",
+     "no": "52",
+     "name": "Nolan McCamy",
+     "status": "out-game",
+     "detail": ""
+    },
+    {
+     "pos": "LB",
+     "no": "56",
+     "name": "MarcAnthony Parker",
+     "status": "questionable",
+     "detail": ""
+    },
+    {
+     "pos": "OG",
+     "no": "68",
+     "name": "Hoke Smith II",
+     "status": "out-game",
+     "detail": ""
+    },
+    {
+     "pos": "C",
+     "no": "69",
+     "name": "Cam Nichols",
+     "status": "questionable",
+     "detail": ""
+    },
+    {
+     "pos": "WR",
+     "no": "83",
+     "name": "Truman Brasfield",
+     "status": "out-game",
+     "detail": ""
+    },
+    {
+     "pos": "TE",
+     "no": "85",
+     "name": "Jake Norris",
+     "status": "questionable",
+     "detail": ""
+    },
+    {
+     "pos": "WR",
+     "no": "86",
+     "name": "Joshua Guerin",
+     "status": "out-game",
+     "detail": ""
+    },
+    {
+     "pos": "NG",
+     "no": "94",
+     "name": "Xavyer Arrington",
      "status": "questionable",
      "detail": ""
     }

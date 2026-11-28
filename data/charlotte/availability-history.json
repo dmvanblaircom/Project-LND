@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "team": "charlotte",
- "updated": "2026-11-22T11:38:33.012030+00:00",
+ "updated": "2026-11-28T15:08:38.061307+00:00",
  "reports": [
   {
    "schema": 1,
@@ -656,6 +656,109 @@
      "no": "51",
      "name": "Jamarrion Solomon",
      "status": "questionable",
+     "detail": ""
+    },
+    {
+     "pos": "OL",
+     "no": "55",
+     "name": "Mathias Nielsen",
+     "status": "out-game",
+     "detail": ""
+    },
+    {
+     "pos": "WR",
+     "no": "82",
+     "name": "Shelden Golliday",
+     "status": "out-game",
+     "detail": ""
+    },
+    {
+     "pos": "DL",
+     "no": "99",
+     "name": "Jaylen Doss",
+     "status": "out-game",
+     "detail": ""
+    }
+   ],
+   "current": true
+  },
+  {
+   "schema": 1,
+   "team": "charlotte",
+   "capability": "availability",
+   "tier": "official",
+   "sourceUrl": "https://theamerican.org/sports/football",
+   "sourceLabel": "TheAmerican.org",
+   "pdf": null,
+   "parser": 1,
+   "fetchedAt": "2026-11-28T15:08:38.061307+00:00",
+   "reported": true,
+   "effectiveAt": "2026-11-28",
+   "heading": "Game Day",
+   "kickoffDate": "2026-11-28",
+   "game": "Navy",
+   "players": [
+    {
+     "pos": "DB",
+     "no": "1",
+     "name": "Jameel Croft, Jr.",
+     "status": "out-game",
+     "detail": ""
+    },
+    {
+     "pos": "WR",
+     "no": "2",
+     "name": "Jaylen Hampton",
+     "status": "out-game",
+     "detail": ""
+    },
+    {
+     "pos": "DB",
+     "no": "5",
+     "name": "Jonathan Patterson",
+     "status": "questionable",
+     "detail": ""
+    },
+    {
+     "pos": "RB",
+     "no": "7",
+     "name": "Chance Williams",
+     "status": "out-game",
+     "detail": ""
+    },
+    {
+     "pos": "DL",
+     "no": "14",
+     "name": "Kendal Brown",
+     "status": "out-game",
+     "detail": ""
+    },
+    {
+     "pos": "DL",
+     "no": "15",
+     "name": "Ayo Tifase",
+     "status": "out-game",
+     "detail": ""
+    },
+    {
+     "pos": "DB",
+     "no": "20",
+     "name": "Zayden Laing-Taylor",
+     "status": "out-game",
+     "detail": ""
+    },
+    {
+     "pos": "RB",
+     "no": "21",
+     "name": "Henry Rutledge",
+     "status": "out-game",
+     "detail": ""
+    },
+    {
+     "pos": "LB",
+     "no": "32",
+     "name": "Latrell Sellers",
+     "status": "out-game",
      "detail": ""
     },
     {

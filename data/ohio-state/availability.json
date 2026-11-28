@@ -7,10 +7,10 @@
  "sourceLabel": "BigTen.org",
  "pdf": null,
  "parser": 1,
- "fetchedAt": "2026-11-28T01:08:48.487976+00:00",
+ "fetchedAt": "2026-11-28T15:08:43.724748+00:00",
  "reported": true,
- "effectiveAt": "2026-11-27",
- "heading": "Update 2",
+ "effectiveAt": "2026-11-28",
+ "heading": "Game Day",
  "kickoffDate": "2026-11-28",
  "game": "vs. Michigan",
  "players": [
@@ -18,7 +18,7 @@
    "pos": "CB",
    "no": "7",
    "name": "Jermaine Mathews Jr.",
-   "status": "questionable",
+   "status": "gtd",
    "detail": ""
   },
   {
@@ -32,7 +32,7 @@
    "pos": "S",
    "no": "11",
    "name": "Terry Moore",
-   "status": "doubtful",
+   "status": "out-game",
    "detail": ""
   },
   {
@@ -53,7 +53,7 @@
    "pos": "CB",
    "no": "25",
    "name": "Jay Timmons",
-   "status": "questionable",
+   "status": "gtd",
    "detail": ""
   },
   {
@@ -81,7 +81,7 @@
    "pos": "OL",
    "no": "70",
    "name": "Phillip Daniels",
-   "status": "doubtful",
+   "status": "out-game",
    "detail": ""
   },
   {

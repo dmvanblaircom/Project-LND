@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "team": "boston-college",
- "updated": "2026-11-28T01:08:41.001959+00:00",
+ "updated": "2026-11-28T15:08:37.420114+00:00",
  "reports": [
   {
    "schema": 1,
@@ -635,10 +635,10 @@
    "sourceLabel": "TheACC.com",
    "pdf": null,
    "parser": 1,
-   "fetchedAt": "2026-11-28T01:08:41.001959+00:00",
+   "fetchedAt": "2026-11-28T15:08:37.420114+00:00",
    "reported": true,
-   "effectiveAt": "2026-11-27",
-   "heading": "Update 2",
+   "effectiveAt": "2026-11-28",
+   "heading": "Game Day",
    "kickoffDate": "2026-11-28",
    "game": "at Miami",
    "players": [
@@ -668,13 +668,6 @@
      "no": "23",
      "name": "Evan Dickens",
      "status": "out-game",
-     "detail": ""
-    },
-    {
-     "pos": "K",
-     "no": "25",
-     "name": "Andy Quinn",
-     "status": "questionable",
      "detail": ""
     },
     {

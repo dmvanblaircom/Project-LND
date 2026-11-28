@@ -7,13 +7,34 @@
  "sourceLabel": "TheAmerican.org",
  "pdf": null,
  "parser": 1,
- "fetchedAt": "2026-11-22T11:38:33.012030+00:00",
+ "fetchedAt": "2026-11-28T15:08:38.061307+00:00",
  "reported": true,
- "effectiveAt": "2026-11-21",
+ "effectiveAt": "2026-11-28",
  "heading": "Game Day",
- "kickoffDate": "2026-11-21",
- "game": "at Tulsa",
+ "kickoffDate": "2026-11-28",
+ "game": "Navy",
  "players": [
+  {
+   "pos": "DB",
+   "no": "1",
+   "name": "Jameel Croft, Jr.",
+   "status": "out-game",
+   "detail": ""
+  },
+  {
+   "pos": "WR",
+   "no": "2",
+   "name": "Jaylen Hampton",
+   "status": "out-game",
+   "detail": ""
+  },
+  {
+   "pos": "DB",
+   "no": "5",
+   "name": "Jonathan Patterson",
+   "status": "questionable",
+   "detail": ""
+  },
   {
    "pos": "RB",
    "no": "7",
@@ -29,9 +50,9 @@
    "detail": ""
   },
   {
-   "pos": "WR",
-   "no": "18",
-   "name": "Seth Franklin",
+   "pos": "DL",
+   "no": "15",
+   "name": "Ayo Tifase",
    "status": "out-game",
    "detail": ""
   },
@@ -43,9 +64,9 @@
    "detail": ""
   },
   {
-   "pos": "DB",
-   "no": "26",
-   "name": "Devon St. Clair",
+   "pos": "RB",
+   "no": "21",
+   "name": "Henry Rutledge",
    "status": "out-game",
    "detail": ""
   },
@@ -54,13 +75,6 @@
    "no": "32",
    "name": "Latrell Sellers",
    "status": "out-game",
-   "detail": ""
-  },
-  {
-   "pos": "DL",
-   "no": "51",
-   "name": "Jamarrion Solomon",
-   "status": "questionable",
    "detail": ""
   },
   {

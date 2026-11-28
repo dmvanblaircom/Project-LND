@@ -1,7 +1,16 @@
 {
  "team": "oregon",
- "updated": "2026-11-28T14:07:59.487948+00:00",
+ "updated": "2026-11-28T15:08:07.139013+00:00",
  "items": [
+  {
+   "title": "5 Things to Watch: Washington",
+   "link": "https://goducks.com/news/2026/11/28/football-5-things-to-watch-washington",
+   "source": "Oregon Athletics",
+   "summary": "<img alt=\"Game 12 Uni Combo\" src=\"https://goducks.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/25/UOFB_WashingtonUniforms_3.jpg\" /><br /><br />The Ducks host the Huskies and celebrate their Senior Day on Saturday (4:30 p.m., NBC).",
+   "image": "https://goducks.com/images/2026/11/25/UOFB_WashingtonUniforms_3.jpg?width=800",
+   "sourceLogo": "https://goducks.com/favicon.ico",
+   "published": "2026-11-28T15:00:00+00:00"
+  },
   {
    "title": "Three Bold Predictions for Oregon Ducks vs. Washington Huskies",
    "link": "https://www.si.com/college/oregon/football/three-bold-predictions-oregon-ducks-washington-huskies?utm_source=RSS",
@@ -406,15 +415,6 @@
    "image": "https://goducks.com/images/2026/11/3/DakorienMoore_PSU_EE.JPG?width=800",
    "sourceLogo": "https://goducks.com/favicon.ico",
    "published": "2026-11-20T22:01:00+00:00"
-  },
-  {
-   "title": "5 Things to Watch: Michigan State",
-   "link": "https://goducks.com/news/2026/11/20/football-5-things-to-watch-michigan-state",
-   "source": "Oregon Athletics",
-   "summary": "<img alt=\"Game 11 Uni\" src=\"https://goducks.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/18/UOFB_MSUUniform_2.jpg\" /><br /><br />The Ducks go on the road to face the Spartans on Friday (5 p.m., FOX).",
-   "image": "https://goducks.com/images/2026/11/18/UOFB_MSUUniform_2.jpg?width=800",
-   "sourceLogo": "https://goducks.com/favicon.ico",
-   "published": "2026-11-20T16:00:00+00:00"
   }
  ]
 }
