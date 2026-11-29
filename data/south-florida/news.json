@@ -1,7 +1,16 @@
 {
  "team": "south-florida",
- "updated": "2026-11-29T11:38:03.789859+00:00",
+ "updated": "2026-11-29T19:38:09.570813+00:00",
  "items": [
+  {
+   "title": "PFF Grades: USF Bulls vs Tulane",
+   "link": "https://on3.com/sites/bulls-insider/news/pff-grades-usf-bulls-vs-tulane/",
+   "source": "Bulls Insider",
+   "summary": "USF football closed out the Raymond James Stadium era with a 34-24 win over Tulane, snapping a three-game skid in conference play and against the Green Wave. Bulls first-year head coach Brian Hartline ends his first season at 7-5.",
+   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/11/29133000/Screenshot-2026-11-29-142947.png",
+   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
+   "published": "2026-11-29T19:30:55+00:00"
+  },
   {
    "title": "Bulls down Tulane thanks to a late pick-six by Hamilton",
    "link": "https://on3.com/sites/bulls-insider/news/bulls-down-tulane-thanks-to-a-late-pick-six-by-hamilton/",
@@ -307,15 +316,6 @@
    "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/10/06130420/Screenshot-2026-10-06-140145.png",
    "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
    "published": "2026-11-08T15:21:29+00:00"
-  },
-  {
-   "title": "Bulls fall on 55-yard field goal at ECU",
-   "link": "https://on3.com/sites/bulls-insider/news/bulls-fall-on-55-yard-field-goal-at-ecu/",
-   "source": "Bulls Insider",
-   "summary": "With starting quarterback Michael Van Buren sidelined after a big hit in the UAB win last week, the Bulls turned to Luke Kromenhoek. It wasn\u2019t enough as the Bulls fell 20-17 on a game-winning 55-yard field goal by Andrew Conrad of the Pirates.",
-   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/11/06222923/USF-ECU.jpg",
-   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
-   "published": "2026-11-07T04:33:23+00:00"
   }
  ]
 }
