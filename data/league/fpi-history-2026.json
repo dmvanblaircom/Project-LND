@@ -15988,7 +15988,7 @@
       "odds": {
        "playoff": 100.0,
        "title": 30.0,
-       "titleGame": 47.2,
+       "titleGame": 47.1,
        "conference": 64.4,
        "winOut": 64.4
       },
@@ -16011,8 +16011,8 @@
       "record": "11-1",
       "odds": {
        "playoff": 100.0,
-       "title": 23.1,
-       "titleGame": 39.6,
+       "title": 23.0,
+       "titleGame": 39.4,
        "conference": 0.0,
        "winOut": 0.0
       },
@@ -16035,8 +16035,8 @@
       "record": "10-2",
       "odds": {
        "playoff": 100.0,
-       "title": 15.2,
-       "titleGame": 31.6,
+       "title": 15.3,
+       "titleGame": 32.0,
        "conference": 35.6,
        "winOut": 35.6
       },
@@ -16082,9 +16082,9 @@
       "rankChange": -1,
       "record": "11-1",
       "odds": {
-       "playoff": 99.6,
-       "title": 9.5,
-       "titleGame": 19.9,
+       "playoff": 99.7,
+       "title": 9.2,
+       "titleGame": 19.6,
        "conference": 60.0,
        "winOut": 60.0
       },
@@ -16106,9 +16106,9 @@
       "rankChange": -1,
       "record": "9-3",
       "odds": {
-       "playoff": 24.9,
-       "title": 1.1,
-       "titleGame": 2.5,
+       "playoff": 24.8,
+       "title": 1.2,
+       "titleGame": 2.6,
        "conference": 0.0,
        "winOut": 0.0
       },
@@ -16130,11 +16130,11 @@
       "rankChange": 1,
       "record": "10-2",
       "odds": {
-       "playoff": 81.3,
+       "playoff": 82.0,
        "title": 2.8,
        "titleGame": 7.1,
-       "conference": 79.1,
-       "winOut": 79.1
+       "conference": 79.6,
+       "winOut": 79.6
       },
       "projected": {
        "wins": 10.8,
@@ -16154,9 +16154,9 @@
       "rankChange": 2,
       "record": "11-1",
       "odds": {
-       "playoff": 99.5,
-       "title": 4.8,
-       "titleGame": 12.4,
+       "playoff": 99.6,
+       "title": 5.0,
+       "titleGame": 12.7,
        "conference": 40.0,
        "winOut": 40.0
       },
@@ -16203,10 +16203,10 @@
       "record": "12-0",
       "odds": {
        "playoff": 100.0,
-       "title": 6.3,
-       "titleGame": 17.4,
-       "conference": 56.4,
-       "winOut": 56.4
+       "title": 6.1,
+       "titleGame": 17.2,
+       "conference": 57.0,
+       "winOut": 57.0
       },
       "projected": {
        "wins": 12.6,
@@ -16251,8 +16251,8 @@
       "record": "10-2",
       "odds": {
        "playoff": 100.0,
-       "title": 3.2,
-       "titleGame": 9.0,
+       "title": 3.3,
+       "titleGame": 9.2,
        "conference": 0.0,
        "winOut": 0.0
       },
@@ -16298,11 +16298,11 @@
       "rankChange": 0,
       "record": "11-1",
       "odds": {
-       "playoff": 76.5,
+       "playoff": 75.9,
        "title": 1.2,
-       "titleGame": 3.8,
-       "conference": 43.6,
-       "winOut": 43.6
+       "titleGame": 3.6,
+       "conference": 43.0,
+       "winOut": 43.0
       },
       "projected": {
        "wins": 11.4,
@@ -16322,8 +16322,8 @@
       "rankChange": 1,
       "record": "10-2",
       "odds": {
-       "playoff": 89.7,
-       "title": 1.3,
+       "playoff": 90.2,
+       "title": 1.4,
        "titleGame": 4.2,
        "conference": 0.0,
        "winOut": 0.0
@@ -16348,7 +16348,7 @@
       "odds": {
        "playoff": 98.9,
        "title": 1.4,
-       "titleGame": 4.4,
+       "titleGame": 4.5,
        "conference": 0.0,
        "winOut": 0.0
       },
@@ -16370,7 +16370,7 @@
       "rankChange": 3,
       "record": "9-3",
       "odds": {
-       "playoff": 7.1,
+       "playoff": 7.0,
        "title": 0.1,
        "titleGame": 0.2,
        "conference": 0.0,
@@ -16754,11 +16754,11 @@
       "rankChange": -11,
       "record": "10-2",
       "odds": {
-       "playoff": 22.4,
+       "playoff": 21.9,
        "title": 0.0,
        "titleGame": 0.2,
-       "conference": 20.9,
-       "winOut": 20.9
+       "conference": 20.4,
+       "winOut": 20.4
       },
       "projected": {
        "wins": 10.2,
@@ -16802,9 +16802,9 @@
       "rankChange": -2,
       "record": "10-2",
       "odds": {
-       "playoff": 47.8,
+       "playoff": 48.4,
        "title": 0.1,
-       "titleGame": 0.3,
+       "titleGame": 0.4,
        "conference": 87.3,
        "winOut": 87.3
       },
@@ -16949,8 +16949,8 @@
        "playoff": 0.8,
        "title": 0.0,
        "titleGame": 0.0,
-       "conference": 71.0,
-       "winOut": 71.0
+       "conference": 70.8,
+       "winOut": 70.8
       },
       "projected": {
        "wins": 10.7,
@@ -17114,7 +17114,7 @@
       "rankChange": 3,
       "record": "11-1",
       "odds": {
-       "playoff": 25.1,
+       "playoff": 24.6,
        "title": 0.0,
        "titleGame": 0.1,
        "conference": 76.3,
@@ -17429,8 +17429,8 @@
        "playoff": 0.0,
        "title": 0.0,
        "titleGame": 0.0,
-       "conference": 59.0,
-       "winOut": 59.0
+       "conference": 58.9,
+       "winOut": 58.9
       },
       "projected": {
        "wins": 8.6,
@@ -17714,11 +17714,11 @@
       "rankChange": 2,
       "record": "10-2",
       "odds": {
-       "playoff": 0.0,
+       "playoff": 0.1,
        "title": 0.0,
        "titleGame": 0.0,
-       "conference": 29.0,
-       "winOut": 29.0
+       "conference": 29.2,
+       "winOut": 29.2
       },
       "projected": {
        "wins": 10.3,
@@ -17786,7 +17786,7 @@
       "rankChange": 1,
       "record": "10-2",
       "odds": {
-       "playoff": 26.3,
+       "playoff": 26.2,
        "title": 0.0,
        "titleGame": 0.0,
        "conference": 41.1,
@@ -17862,7 +17862,7 @@
        "title": 0.0,
        "titleGame": 0.0,
        "conference": 0.0,
-       "winOut": 54.7
+       "winOut": 54.9
       },
       "projected": {
        "wins": 6.5,
@@ -17885,8 +17885,8 @@
        "playoff": 0.0,
        "title": 0.0,
        "titleGame": 0.0,
-       "conference": 71.4,
-       "winOut": 71.4
+       "conference": 71.0,
+       "winOut": 71.0
       },
       "projected": {
        "wins": 10.7,
@@ -17982,7 +17982,7 @@
        "title": 0.0,
        "titleGame": 0.0,
        "conference": 0.0,
-       "winOut": 45.3
+       "winOut": 45.1
       },
       "projected": {
        "wins": 5.5,
@@ -18509,8 +18509,8 @@
        "playoff": 0.0,
        "title": 0.0,
        "titleGame": 0.0,
-       "conference": 28.6,
-       "winOut": 28.6
+       "conference": 29.0,
+       "winOut": 29.0
       },
       "projected": {
        "wins": 9.3,
@@ -19290,7 +19290,7 @@
       }
      }
     ],
-    "fetchedAt": "2026-11-29T22:07Z"
+    "fetchedAt": "2026-11-29T23:07Z"
    }
   }
  ]
