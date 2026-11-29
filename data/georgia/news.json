@@ -1,7 +1,16 @@
 {
  "team": "georgia",
- "updated": "2026-11-29T10:37:57.880021+00:00",
+ "updated": "2026-11-29T11:07:50.420739+00:00",
  "items": [
+  {
+   "title": "PFF Player Grades: Georgia vs. Georgia Tech",
+   "link": "https://on3.com/teams/georgia-bulldogs/news/pff-player-grades-georgia-vs-georgia-tech/",
+   "source": "On3",
+   "summary": "UGASports breaks down the PFF grades from Georgia's win over Georgia Tech on Saturday afternoon in Athens.",
+   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/11/22110146/PFF-Grades-25.png",
+   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
+   "published": "2026-11-29T10:50:00+00:00"
+  },
   {
    "title": "Five stats that mattered from Georgia's win over Georgia Tech",
    "link": "https://on3.com/teams/georgia-bulldogs/news/five-stats-that-mattered-from-georgias-win-over-georgia-tech/",
@@ -173,15 +182,6 @@
    "image": "https://georgiadogs.com/images/2026/11/28/26FB_Score_GT.jpg?width=800",
    "sourceLogo": "https://georgiadogs.com/favicon.ico",
    "published": "2026-11-28T23:59:00+00:00"
-  },
-  {
-   "title": "Georgia Postgame 3-2-1 Report: Bulldogs swat Jackets",
-   "link": "https://on3.com/teams/georgia-bulldogs/news/georgia-postgame-3-2-1-report-bulldogs-swat-jackets/",
-   "source": "On3",
-   "summary": "UGASports breaks down three key moments, two MVPs, and one remaining question after Georgia's win over Georgia Tech on Saturday.",
-   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/11/28164718/KM1_9449.jpg",
-   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
-   "published": "2026-11-28T23:54:56+00:00"
   },
   {
    "title": "Postgame Notes - Georgia vs. Georgia Tech",
