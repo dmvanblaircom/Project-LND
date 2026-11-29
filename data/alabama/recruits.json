@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "333",
  "classYear": 2027,
- "listed": 18,
+ "listed": 19,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -152,6 +152,19 @@
    "status": "Verbal"
   },
   {
+   "id": "261575",
+   "name": "James Branch",
+   "position": "ATH",
+   "highSchool": "St. Frances Academy",
+   "city": "Baltimore",
+   "state": "MD",
+   "grade": 77,
+   "rank": null,
+   "positionRank": 42,
+   "stateRank": 21,
+   "status": "Verbal"
+  },
+  {
    "id": "262020",
    "name": "Jyden German",
    "position": "ATH",
@@ -243,5 +256,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-27T08:09Z"
+ "fetchedAt": "2026-11-29T01:08Z"
 }

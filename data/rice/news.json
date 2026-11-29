@@ -1,7 +1,16 @@
 {
  "team": "rice",
- "updated": "2026-11-28T01:08:10.203390+00:00",
+ "updated": "2026-11-29T01:08:07.244912+00:00",
  "items": [
+  {
+   "title": "Second Quarter Surge Lifts Army Past Rice",
+   "link": "https://riceowls.com/news/2026/11/28/football-second-quarter-surge-lifts-army-past-rice",
+   "source": "Rice Athletics",
+   "summary": "<img alt=\"Colin Leahey\" src=\"https://riceowls.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/28/LEAHEY_COLIN_thumb.png\" /><br /><br />Owls fall on Senior Day",
+   "image": "https://riceowls.com/images/2026/11/28/LEAHEY_COLIN_thumb.png?width=800",
+   "sourceLogo": "https://riceowls.com/favicon.ico",
+   "published": "2026-11-29T01:02:00+00:00"
+  },
   {
    "title": "Senior Day Meeting with Army Closes '26 Campaign",
    "link": "https://riceowls.com/news/2026/11/27/football-senior-day-meeting-with-army-closes-26-campaign",
@@ -82,15 +91,6 @@
    "image": "https://riceowls.com/images/2026/11/7/11.07.26_Rice_at_UNT-21.jpg?width=800",
    "sourceLogo": "https://riceowls.com/favicon.ico",
    "published": "2026-11-08T01:18:00+00:00"
-  },
-  {
-   "title": "Rice Remembers Ray Alborn",
-   "link": "https://riceowls.com/news/2026/11/6/football-rice-remembers-ray-alborn",
-   "source": "Rice Athletics",
-   "summary": "<img alt=\"Ray Alborn\" src=\"https://riceowls.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/6/20261106_In_Memoriam_Ray_Alborn.png\" /><br /><br />Star defensive tackle and team captain became the first former Owl to return as head coach",
-   "image": "https://riceowls.com/images/2026/11/6/20261106_In_Memoriam_Ray_Alborn.png?width=800",
-   "sourceLogo": "https://riceowls.com/favicon.ico",
-   "published": "2026-11-06T23:42:00+00:00"
   }
  ]
 }

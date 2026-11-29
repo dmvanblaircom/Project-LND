@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2",
  "classYear": 2027,
- "listed": 25,
+ "listed": 24,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -243,19 +243,6 @@
    "status": "Verbal"
   },
   {
-   "id": "261575",
-   "name": "James Branch",
-   "position": "ATH",
-   "highSchool": "St. Frances Academy",
-   "city": "Baltimore",
-   "state": "MD",
-   "grade": 77,
-   "rank": null,
-   "positionRank": 42,
-   "stateRank": 21,
-   "status": "Verbal"
-  },
-  {
    "id": "271554",
    "name": "Gary Chatman",
    "position": "QB-DT",
@@ -334,5 +321,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-25T15:09Z"
+ "fetchedAt": "2026-11-29T01:09Z"
 }

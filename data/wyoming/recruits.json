@@ -9,6 +9,19 @@
  "committedElsewhere": 0,
  "recruits": [
   {
+   "id": "274998",
+   "name": "Tavaris Deans",
+   "position": "WR",
+   "highSchool": null,
+   "city": "Lawton",
+   "state": "OK",
+   "grade": 74,
+   "rank": 208,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Verbal"
+  },
+  {
    "id": "266482",
    "name": "Alijah Landrum-Hamilton",
    "position": "WR",
@@ -254,20 +267,7 @@
    "positionRank": null,
    "stateRank": null,
    "status": "Verbal"
-  },
-  {
-   "id": "274998",
-   "name": "Tavaris Deans",
-   "position": "WR",
-   "highSchool": null,
-   "city": "Lawton",
-   "state": "OK",
-   "grade": 4,
-   "rank": 208,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-27T08:13Z"
+ "fetchedAt": "2026-11-29T01:16Z"
 }

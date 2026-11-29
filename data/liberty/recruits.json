@@ -74,6 +74,19 @@
    "status": "Verbal"
   },
   {
+   "id": "274993",
+   "name": "Izear Dampier",
+   "position": "OG",
+   "highSchool": null,
+   "city": "Seattle",
+   "state": "WA",
+   "grade": 73,
+   "rank": 208,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Verbal"
+  },
+  {
    "id": "271348",
    "name": "Levi Champion",
    "position": "OLB",
@@ -202,20 +215,7 @@
    "positionRank": null,
    "stateRank": null,
    "status": "Verbal"
-  },
-  {
-   "id": "274993",
-   "name": "Izear Dampier",
-   "position": "OG",
-   "highSchool": null,
-   "city": "Seattle",
-   "state": "WA",
-   "grade": 4,
-   "rank": 208,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-26T11:39Z"
+ "fetchedAt": "2026-11-29T01:11Z"
 }
