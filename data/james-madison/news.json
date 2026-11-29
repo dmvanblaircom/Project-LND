@@ -1,7 +1,16 @@
 {
  "team": "james-madison",
- "updated": "2026-11-24T20:07:57.187039+00:00",
+ "updated": "2026-11-29T00:38:00.239768+00:00",
  "items": [
+  {
+   "title": "Football: JMU Buries Coastal in Senior Day Victory",
+   "link": "https://jmusports.com/news/2026/11/28/football-jmu-buries-coastal-in-senior-day-victory",
+   "source": "JMU Athletics",
+   "summary": "<img alt=\"Amar Thomas celebrates after JMU's 66-10 win over Coastal Carolina.\" src=\"https://jmusports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/28/6K8A3239.jpg\" /><br /><br />HARRISONBURG, Va. \u2013 James Madison was simply dominant in a 66-10 win over Coastal Carolina on Saturday afternoon at Bridgeforth Stadium.",
+   "image": "https://jmusports.com/images/2026/11/28/6K8A3239.jpg?width=800",
+   "sourceLogo": "https://jmusports.com/favicon.ico",
+   "published": "2026-11-29T00:01:00+00:00"
+  },
   {
    "title": "Football: Dukes Cap Regular Season with Senior Day",
    "link": "https://jmusports.com/news/2026/11/24/football-dukes-cap-regular-season-with-senior-day",
@@ -82,15 +91,6 @@
    "image": "https://jmusports.com/images/2026/11/5/102226_App_State_580.JPG?width=800",
    "sourceLogo": "https://jmusports.com/favicon.ico",
    "published": "2026-11-05T20:02:00+00:00"
-  },
-  {
-   "title": "Football: Third Straight Thursday Game Takes JMU to Southern Miss",
-   "link": "https://jmusports.com/news/2026/11/3/football-third-straight-thursday-game-takes-jmu-to-southern-miss",
-   "source": "JMU Athletics",
-   "summary": "<img alt=\"usm game preview\" src=\"https://jmusports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/3/2526_Game_Preview_usm.jpg\" /><br /><br />HARRISONBURG, Va. \u2013 James Madison plays its third straight midweek game by traveling to Southern Miss on Thursday, Nov. 5. Kickoff at Renasant Stadium in Hattiesburg, Mississippi, is set for 8 p.m. ET, and the game will air live on ESPN2.",
-   "image": "https://jmusports.com/images/2026/11/3/2526_Game_Preview_usm.jpg?width=800",
-   "sourceLogo": "https://jmusports.com/favicon.ico",
-   "published": "2026-11-03T16:05:00+00:00"
   }
  ]
 }
