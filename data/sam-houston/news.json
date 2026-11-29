@@ -1,7 +1,16 @@
 {
  "team": "sam-houston",
- "updated": "2026-11-26T01:38:04.444444+00:00",
+ "updated": "2026-11-29T00:08:05.882354+00:00",
  "items": [
+  {
+   "title": "Kats fall at FIU to close 2026",
+   "link": "https://gobearkats.com/news/2026/11/28/football-kats-fall-at-fiu-to-close-2026",
+   "source": "Sam Houston Athletics",
+   "summary": "<img alt=\"Tim Burns at FIU 2026\" src=\"https://gobearkats.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/28/shared_image.jpeg\" /><br /><br />MIAMI - Freshman quarterback Brett Holloway threw two second-half touchdown passes and brought Sam Houston within four in the third quarter before FIU pulled away for a 28-16 win Saturday at Pitbull Stadium.",
+   "image": "https://gobearkats.com/images/2026/11/28/shared_image.jpeg?width=800",
+   "sourceLogo": "https://gobearkats.com/favicon.ico",
+   "published": "2026-11-28T23:56:00+00:00"
+  },
   {
    "title": "Game 12 Preview: at FIU",
    "link": "https://gobearkats.com/news/2026/11/25/football-game-12-preview-at-fiu",
@@ -82,15 +91,6 @@
    "image": "https://gobearkats.com/images/2026/11/7/12312.JPG?width=800",
    "sourceLogo": "https://gobearkats.com/favicon.ico",
    "published": "2026-11-08T04:42:00+00:00"
-  },
-  {
-   "title": "Game 9 Preview: at Jax State",
-   "link": "https://gobearkats.com/news/2026/11/5/football-game-9-preview-at-jax-state",
-   "source": "Sam Houston Athletics",
-   "summary": "<img alt=\"Grady O'Neill at Missouri State 2026\" src=\"https://gobearkats.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/4/1J4A9126.jpg\" /><br /><br />Game 9 \u2022 at Jax State",
-   "image": "https://gobearkats.com/images/2026/11/4/1J4A9126.jpg?width=800",
-   "sourceLogo": "https://gobearkats.com/favicon.ico",
-   "published": "2026-11-05T19:30:00+00:00"
   }
  ]
 }
