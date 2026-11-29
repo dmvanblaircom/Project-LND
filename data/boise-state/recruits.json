@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "68",
  "classYear": 2027,
- "listed": 16,
+ "listed": 17,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -204,6 +204,19 @@
    "status": "Verbal"
   },
   {
+   "id": "273057",
+   "name": "Linkin Apana",
+   "position": "OLB",
+   "highSchool": "Kamehameha Schools",
+   "city": "Honolulu",
+   "state": "HI",
+   "grade": 44,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Verbal"
+  },
+  {
    "id": "273532",
    "name": "Vuk Strbac",
    "position": "OT",
@@ -217,5 +230,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-25T15:09Z"
+ "fetchedAt": "2026-11-29T22:09Z"
 }

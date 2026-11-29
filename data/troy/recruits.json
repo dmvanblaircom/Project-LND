@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2653",
  "classYear": 2027,
- "listed": 24,
+ "listed": 23,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -19,19 +19,6 @@
    "rank": null,
    "positionRank": 46,
    "stateRank": 136,
-   "status": "Verbal"
-  },
-  {
-   "id": "273545",
-   "name": "Derion Gould",
-   "position": "DE",
-   "highSchool": null,
-   "city": "Pensacola",
-   "state": "FL",
-   "grade": 75,
-   "rank": 71,
-   "positionRank": 7,
-   "stateRank": 8,
    "status": "Verbal"
   },
   {
@@ -321,5 +308,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-25T15:15Z"
+ "fetchedAt": "2026-11-29T22:15Z"
 }

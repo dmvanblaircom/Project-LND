@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "6",
  "classYear": 2027,
- "listed": 27,
+ "listed": 26,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -123,19 +123,6 @@
    "rank": null,
    "positionRank": 95,
    "stateRank": 88,
-   "status": "Verbal"
-  },
-  {
-   "id": "273181",
-   "name": "Josh Wilson",
-   "position": "OLB",
-   "highSchool": "Lafayette Christian Academy",
-   "city": "Lafayette",
-   "state": "LA",
-   "grade": 72,
-   "rank": null,
-   "positionRank": 129,
-   "stateRank": 59,
    "status": "Verbal"
   },
   {
@@ -360,5 +347,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-25T15:14Z"
+ "fetchedAt": "2026-11-29T22:14Z"
 }

@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "202",
  "classYear": 2027,
- "listed": 15,
+ "listed": 14,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -32,19 +32,6 @@
    "rank": null,
    "positionRank": 142,
    "stateRank": 134,
-   "status": "Verbal"
-  },
-  {
-   "id": "273526",
-   "name": "Josiah Robinson",
-   "position": "ATH",
-   "highSchool": "Lee's Summit North High School",
-   "city": "Lee's Summit",
-   "state": "MO",
-   "grade": 74,
-   "rank": null,
-   "positionRank": 86,
-   "stateRank": 16,
    "status": "Verbal"
   },
   {
@@ -204,5 +191,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-25T15:15Z"
+ "fetchedAt": "2026-11-29T22:15Z"
 }
