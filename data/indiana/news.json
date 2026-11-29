@@ -1,6 +1,6 @@
 {
  "team": "indiana",
- "updated": "2026-11-29T06:38:06.589714+00:00",
+ "updated": "2026-11-29T07:08:00.812812+00:00",
  "items": [
   {
    "title": "Indiana Football Clinches Big Ten Championship Game Berth, Will Face UCLA",
@@ -98,6 +98,15 @@
    "source": "Indiana Athletics",
    "summary": "<img alt=\"BLOOMINGTON, IN - November 28, 2026 - wide receiver Charlie Becker #80 of the Indiana Hoosiers during the game between the Purdue Boilermakers and the Indiana Hoosiers at Merchants Bank Field at Memorial Stadium in Bloomington, IN. Photo By Indiana Athletics\" src=\"https://iuhoosiers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/28/20261128_FB_Purdue_0008.JPG\" /><br /><br />Postgame Quotes",
    "image": "https://iuhoosiers.com/images/2026/11/28/20261128_FB_Purdue_0008.JPG?width=800",
+   "sourceLogo": "https://iuhoosiers.com/favicon.ico",
+   "published": "2026-11-29T04:00:00+00:00"
+  },
+  {
+   "title": "Bucket Secured",
+   "link": "https://iuhoosiers.com/news/2026/11/28/football-bucket-secured-PETE",
+   "source": "Indiana Athletics",
+   "summary": "<img alt=\"Bucket\" src=\"https://iuhoosiers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/29/LJM_8731.JPG\" /><br /><br />",
+   "image": "https://iuhoosiers.com/images/2026/11/29/LJM_8731.JPG?width=800",
    "sourceLogo": "https://iuhoosiers.com/favicon.ico",
    "published": "2026-11-29T04:00:00+00:00"
   },
@@ -532,15 +541,6 @@
    "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_1768,h_994,x_1301,y_152/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/hoosiers_now/01m85hj0d747crh9adyf.jpg",
    "sourceLogo": "https://images2.minutemediacdn.com/image/upload/v1720431406/SI/ON_SI-Favicon_B_96x96_3.ico",
    "published": "2026-11-24T15:12:30+00:00"
-  },
-  {
-   "title": "NOTEBOOK: Oaken Bucket at Stake, and Much More",
-   "link": "https://iuhoosiers.com/news/2026/11/24/football-notebook-oaken-bucket-at-stake-and-much-more-PETE",
-   "source": "Indiana Athletics",
-   "summary": "<img alt=\"WEST LAFAYETTE, IN- November 29, 2025 - linebacker Aiden Fisher #4 of the Indiana Hoosiers during the game between the Purdue Boilermakers and the Indiana Hoosiers at Ross-Ade Stadium in West Lafayette, IN. Photo By Grace Urbanski/Indiana Athletics\" src=\"https://iuhoosiers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/24/20251128_FB_Purdue_GEU_5201.jpg\" /><br /><br />",
-   "image": "https://iuhoosiers.com/images/2026/11/24/20251128_FB_Purdue_GEU_5201.jpg?width=800",
-   "sourceLogo": "https://iuhoosiers.com/favicon.ico",
-   "published": "2026-11-24T12:00:00+00:00"
   }
  ]
 }
