@@ -1,7 +1,16 @@
 {
  "team": "boise-state",
- "updated": "2026-11-29T03:37:51.131058+00:00",
+ "updated": "2026-11-29T04:07:53.048965+00:00",
  "items": [
+  {
+   "title": "No. 22/21 Broncos Dismantle Rams",
+   "link": "https://broncosports.com/news/2026/11/28/football-no-22-21-broncos-dismantle-rams",
+   "source": "Boise State Athletics",
+   "summary": "<img alt=\"Stege Celebration\" src=\"https://broncosports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/28/DSC07983__1_.JPG\" /><br /><br />The Broncos (10-2, 6-1 Pac-12) recorded their 10th win of the season with the victory. It is the 20th time since Boise State joined the FBS in 1996 that the Broncos have recorded a 10+ win season.",
+   "image": "https://broncosports.com/images/2026/11/28/DSC07983__1_.JPG?width=800",
+   "sourceLogo": "https://broncosports.com/favicon.ico",
+   "published": "2026-11-29T03:40:00+00:00"
+  },
   {
    "title": "Spencer Danielson addresses lingering concern ahead of Boise State's Pac-12 championship game",
    "link": "https://www.si.com/college/boise-state/football/boise-state-spencer-danielson-laments-slow-start-praises-defensive-adjustments-in-victory-over-colorado-state?utm_source=RSS",
@@ -217,15 +226,6 @@
    "image": "https://broncosports.com/images/2026/11/22/DSC03874.jpg?width=800",
    "sourceLogo": "https://broncosports.com/favicon.ico",
    "published": "2026-11-22T19:05:00+00:00"
-  },
-  {
-   "title": "Broncos Head to Colorado State for Pac-12 Flex Game",
-   "link": "https://broncosports.com/news/2026/11/22/football-broncos-head-to-colorado-state-for-pac-12-flex-game",
-   "source": "Boise State Athletics",
-   "summary": "<img alt=\"FB: Flex Game\" src=\"https://broncosports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/22/FB26-Flex-Game-Announcement-WEB.jpg\" /><br /><br />The game will be scheduled for 4 p.m. MT on Saturday, Nov. 28 and will be broadcast on USA Sports.",
-   "image": "https://broncosports.com/images/2026/11/22/FB26-Flex-Game-Announcement-WEB.jpg?width=800",
-   "sourceLogo": "https://broncosports.com/favicon.ico",
-   "published": "2026-11-22T07:39:00+00:00"
   }
  ]
 }
