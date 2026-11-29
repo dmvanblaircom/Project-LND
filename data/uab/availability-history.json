@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "team": "uab",
- "updated": "2026-11-28T23:38:43.038275+00:00",
+ "updated": "2026-11-29T11:38:35.220500+00:00",
  "reports": [
   {
    "schema": 1,
@@ -495,12 +495,12 @@
    "sourceLabel": "TheAmerican.org",
    "pdf": null,
    "parser": 1,
-   "fetchedAt": "2026-11-28T23:38:43.038275+00:00",
+   "fetchedAt": "2026-11-29T11:38:35.220500+00:00",
    "reported": true,
    "effectiveAt": "2026-11-28",
    "heading": "Game Day",
    "kickoffDate": "2026-11-28",
-   "game": "North Texas",
+   "game": "at North Texas",
    "players": [
     {
      "pos": "WR",

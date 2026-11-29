@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "team": "south-florida",
- "updated": "2026-11-28T23:38:41.060498+00:00",
+ "updated": "2026-11-29T11:38:33.815581+00:00",
  "reports": [
   {
    "schema": 1,
@@ -733,12 +733,12 @@
    "sourceLabel": "TheAmerican.org",
    "pdf": null,
    "parser": 1,
-   "fetchedAt": "2026-11-28T23:38:41.060498+00:00",
+   "fetchedAt": "2026-11-29T11:38:33.815581+00:00",
    "reported": true,
    "effectiveAt": "2026-11-28",
    "heading": "Game Day",
    "kickoffDate": "2026-11-28",
-   "game": "Tulane",
+   "game": "vs. Tulane",
    "players": [
     {
      "pos": "WR",
