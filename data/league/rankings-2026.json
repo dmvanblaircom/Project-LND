@@ -6854,6 +6854,13 @@
    "week": 13,
    "label": "Week 13",
    "updated": "2026-11-30T09:00Z"
+  },
+  {
+   "id": "w14",
+   "type": 2,
+   "week": 14,
+   "label": "Week 14",
+   "updated": "2026-11-30T09:00Z"
   }
  ],
  "teams": {
