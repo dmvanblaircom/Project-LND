@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "98",
  "classYear": 2027,
- "listed": 24,
+ "listed": 23,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -100,19 +100,6 @@
    "status": "Verbal"
   },
   {
-   "id": "273245",
-   "name": "Firass Ibrahim",
-   "position": "S",
-   "highSchool": "Brookwood High School",
-   "city": "Snellville",
-   "state": "GA",
-   "grade": 73,
-   "rank": null,
-   "positionRank": 190,
-   "stateRank": 193,
-   "status": "Verbal"
-  },
-  {
    "id": "273120",
    "name": "Kevin Davis",
    "position": "OLB",
@@ -134,8 +121,8 @@
    "state": "FL",
    "grade": 73,
    "rank": null,
-   "positionRank": 168,
-   "stateRank": 201,
+   "positionRank": 169,
+   "stateRank": 202,
    "status": "Verbal"
   },
   {
@@ -321,5 +308,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-27T08:13Z"
+ "fetchedAt": "2026-11-30T19:17Z"
 }

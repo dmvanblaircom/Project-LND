@@ -31,7 +31,7 @@
    "grade": 79,
    "rank": null,
    "positionRank": 24,
-   "stateRank": 58,
+   "stateRank": 59,
    "status": "Verbal"
   },
   {
@@ -44,7 +44,7 @@
    "grade": 78,
    "rank": null,
    "positionRank": 83,
-   "stateRank": 92,
+   "stateRank": 93,
    "status": "Verbal"
   },
   {
@@ -70,7 +70,7 @@
    "grade": 77,
    "rank": null,
    "positionRank": 62,
-   "stateRank": 98,
+   "stateRank": 99,
    "status": "Verbal"
   },
   {
@@ -95,7 +95,7 @@
    "state": "OK",
    "grade": 76,
    "rank": null,
-   "positionRank": 105,
+   "positionRank": 106,
    "stateRank": 17,
    "status": "Verbal"
   },
@@ -147,7 +147,7 @@
    "state": "TX",
    "grade": 75,
    "rank": null,
-   "positionRank": 40,
+   "positionRank": 41,
    "stateRank": 169,
    "status": "Verbal"
   },
@@ -160,7 +160,7 @@
    "state": "LA",
    "grade": 75,
    "rank": null,
-   "positionRank": 124,
+   "positionRank": 125,
    "stateRank": 40,
    "status": "Verbal"
   },
@@ -256,5 +256,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-29T22:15Z"
+ "fetchedAt": "2026-11-30T19:15Z"
 }

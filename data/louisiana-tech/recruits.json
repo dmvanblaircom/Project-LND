@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2348",
  "classYear": 2027,
- "listed": 11,
+ "listed": 12,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -35,6 +35,19 @@
    "status": "Verbal"
   },
   {
+   "id": "274561",
+   "name": "Raymon McKneeley",
+   "position": "CB",
+   "highSchool": null,
+   "city": "Baton Rouge",
+   "state": "LA",
+   "grade": 74,
+   "rank": 84,
+   "positionRank": 21,
+   "stateRank": 2,
+   "status": "Verbal"
+  },
+  {
    "id": "274525",
    "name": "Zachais Ratliff",
    "position": "OG",
@@ -43,7 +56,7 @@
    "state": "TN",
    "grade": 73,
    "rank": null,
-   "positionRank": 116,
+   "positionRank": 115,
    "stateRank": 65,
    "status": "Verbal"
   },
@@ -55,9 +68,9 @@
    "city": "Ackerman",
    "state": "MS",
    "grade": 72,
-   "rank": 205,
-   "positionRank": 11,
-   "stateRank": 33,
+   "rank": 211,
+   "positionRank": 14,
+   "stateRank": 36,
    "status": "Verbal"
   },
   {
@@ -69,7 +82,7 @@
    "state": "TX",
    "grade": 72,
    "rank": null,
-   "positionRank": 256,
+   "positionRank": 257,
    "stateRank": 268,
    "status": "Verbal"
   },
@@ -152,5 +165,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-25T15:12Z"
+ "fetchedAt": "2026-11-30T19:12Z"
 }

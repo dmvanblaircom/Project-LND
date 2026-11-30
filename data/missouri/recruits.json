@@ -108,7 +108,7 @@
    "state": "LA",
    "grade": 79,
    "rank": null,
-   "positionRank": 32,
+   "positionRank": 33,
    "stateRank": 15,
    "status": "Verbal"
   },
@@ -226,7 +226,7 @@
    "grade": 76,
    "rank": null,
    "positionRank": 94,
-   "stateRank": 46,
+   "stateRank": 47,
    "status": "Verbal"
   },
   {
@@ -256,5 +256,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-27T08:11Z"
+ "fetchedAt": "2026-11-30T19:12Z"
 }

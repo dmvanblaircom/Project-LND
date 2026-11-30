@@ -108,7 +108,7 @@
    "state": "DC",
    "grade": 79,
    "rank": null,
-   "positionRank": 41,
+   "positionRank": 42,
    "stateRank": 1,
    "status": "Verbal"
   },
@@ -160,7 +160,7 @@
    "state": "OH",
    "grade": 77,
    "rank": null,
-   "positionRank": 86,
+   "positionRank": 87,
    "stateRank": 34,
    "status": "Verbal"
   },
@@ -212,7 +212,7 @@
    "state": "MD",
    "grade": 77,
    "rank": null,
-   "positionRank": 73,
+   "positionRank": 74,
    "stateRank": 22,
    "status": "Verbal"
   },
@@ -230,5 +230,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-25T15:11Z"
+ "fetchedAt": "2026-11-30T19:11Z"
 }

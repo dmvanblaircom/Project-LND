@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2",
  "classYear": 2027,
- "listed": 24,
+ "listed": 23,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -269,19 +269,6 @@
    "status": "Verbal"
   },
   {
-   "id": "273277",
-   "name": "Nasir Banks",
-   "position": "S",
-   "highSchool": "McEachern High School",
-   "city": "Powder Springs",
-   "state": "GA",
-   "grade": 76,
-   "rank": null,
-   "positionRank": 111,
-   "stateRank": 123,
-   "status": "Verbal"
-  },
-  {
    "id": "271271",
    "name": "Nazir Pitchford",
    "position": "CB",
@@ -290,8 +277,8 @@
    "state": "FL",
    "grade": 76,
    "rank": null,
-   "positionRank": 96,
-   "stateRank": 106,
+   "positionRank": 97,
+   "stateRank": 107,
    "status": "Verbal"
   },
   {
@@ -304,7 +291,7 @@
    "grade": 76,
    "rank": null,
    "positionRank": 2,
-   "stateRank": 126,
+   "stateRank": 127,
    "status": "Verbal"
   },
   {
@@ -321,5 +308,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-29T01:09Z"
+ "fetchedAt": "2026-11-30T19:09Z"
 }

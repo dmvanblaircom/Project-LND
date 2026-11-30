@@ -43,8 +43,8 @@
    "state": "FL",
    "grade": 77,
    "rank": null,
-   "positionRank": 88,
-   "stateRank": 97,
+   "positionRank": 89,
+   "stateRank": 98,
    "status": "Verbal"
   },
   {
@@ -109,7 +109,7 @@
    "grade": 76,
    "rank": null,
    "positionRank": 146,
-   "stateRank": 111,
+   "stateRank": 112,
    "status": "Verbal"
   },
   {
@@ -121,7 +121,7 @@
    "state": "VA",
    "grade": 75,
    "rank": null,
-   "positionRank": 188,
+   "positionRank": 189,
    "stateRank": 34,
    "status": "Verbal"
   },
@@ -147,7 +147,7 @@
    "state": "SC",
    "grade": 75,
    "rank": null,
-   "positionRank": 186,
+   "positionRank": 187,
    "stateRank": 32,
    "status": "Verbal"
   },
@@ -160,8 +160,8 @@
    "state": "OH",
    "grade": 75,
    "rank": null,
-   "positionRank": 41,
-   "stateRank": 49,
+   "positionRank": 42,
+   "stateRank": 50,
    "status": "Verbal"
   },
   {
@@ -199,8 +199,8 @@
    "state": "FL",
    "grade": 75,
    "rank": null,
-   "positionRank": 118,
-   "stateRank": 129,
+   "positionRank": 119,
+   "stateRank": 130,
    "status": "Verbal"
   },
   {
@@ -238,8 +238,8 @@
    "state": "NC",
    "grade": 75,
    "rank": null,
-   "positionRank": 190,
-   "stateRank": 41,
+   "positionRank": 191,
+   "stateRank": 42,
    "status": "Verbal"
   },
   {
@@ -251,7 +251,7 @@
    "state": "GA",
    "grade": 75,
    "rank": null,
-   "positionRank": 130,
+   "positionRank": 131,
    "stateRank": 152,
    "status": "Verbal"
   },
@@ -278,7 +278,7 @@
    "grade": 75,
    "rank": null,
    "positionRank": 144,
-   "stateRank": 133,
+   "stateRank": 134,
    "status": "Verbal"
   },
   {
@@ -291,7 +291,7 @@
    "grade": 74,
    "rank": null,
    "positionRank": 112,
-   "stateRank": 167,
+   "stateRank": 168,
    "status": "Verbal"
   },
   {
@@ -342,8 +342,8 @@
    "state": "NC",
    "grade": 74,
    "rank": null,
-   "positionRank": 219,
-   "stateRank": 47,
+   "positionRank": 220,
+   "stateRank": 48,
    "status": "Verbal"
   },
   {
@@ -382,7 +382,7 @@
    "grade": 73,
    "rank": null,
    "positionRank": 155,
-   "stateRank": 50,
+   "stateRank": 51,
    "status": "Verbal"
   },
   {
@@ -394,7 +394,7 @@
    "state": "AL",
    "grade": 73,
    "rank": null,
-   "positionRank": 156,
+   "positionRank": 157,
    "stateRank": 71,
    "status": "Verbal"
   },
@@ -438,5 +438,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-25T15:16Z"
+ "fetchedAt": "2026-11-30T19:17Z"
 }

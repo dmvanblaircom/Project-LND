@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "202",
  "classYear": 2027,
- "listed": 14,
+ "listed": 16,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -17,7 +17,7 @@
    "state": "TN",
    "grade": 76,
    "rank": null,
-   "positionRank": 104,
+   "positionRank": 105,
    "stateRank": 34,
    "status": "Verbal"
   },
@@ -56,7 +56,7 @@
    "state": "TX",
    "grade": 73,
    "rank": null,
-   "positionRank": 237,
+   "positionRank": 238,
    "stateRank": 242,
    "status": "Verbal"
   },
@@ -95,8 +95,21 @@
    "state": "MO",
    "grade": 72,
    "rank": null,
-   "positionRank": 138,
+   "positionRank": 137,
    "stateRank": 22,
+   "status": "Verbal"
+  },
+  {
+   "id": "275024",
+   "name": "Hudson Chadwick",
+   "position": "ILB",
+   "highSchool": "Calhoun High School",
+   "city": "Calhoun",
+   "state": "GA",
+   "grade": 44,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
    "status": "Verbal"
   },
   {
@@ -152,6 +165,19 @@
    "status": "Verbal"
   },
   {
+   "id": "275025",
+   "name": "Michael Rowe",
+   "position": "TE-H",
+   "highSchool": "Kell High School",
+   "city": "Marietta",
+   "state": "GA",
+   "grade": 43,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Verbal"
+  },
+  {
    "id": "273533",
    "name": "Ryan Powers",
    "position": "DE",
@@ -191,5 +217,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-29T22:15Z"
+ "fetchedAt": "2026-11-30T19:16Z"
 }

@@ -30,7 +30,7 @@
    "state": "SC",
    "grade": 77,
    "rank": null,
-   "positionRank": 87,
+   "positionRank": 88,
    "stateRank": 14,
    "status": "Verbal"
   },
@@ -83,7 +83,7 @@
    "grade": 75,
    "rank": null,
    "positionRank": 52,
-   "stateRank": 53,
+   "stateRank": 54,
    "status": "Verbal"
   },
   {
@@ -96,7 +96,7 @@
    "grade": 75,
    "rank": null,
    "positionRank": 137,
-   "stateRank": 38,
+   "stateRank": 39,
    "status": "Verbal"
   },
   {
@@ -148,7 +148,7 @@
    "grade": 74,
    "rank": null,
    "positionRank": 106,
-   "stateRank": 39,
+   "stateRank": 38,
    "status": "Verbal"
   },
   {
@@ -160,8 +160,8 @@
    "state": "NC",
    "grade": 74,
    "rank": null,
-   "positionRank": 105,
-   "stateRank": 46,
+   "positionRank": 104,
+   "stateRank": 47,
    "status": "Verbal"
   },
   {
@@ -174,7 +174,7 @@
    "grade": 74,
    "rank": null,
    "positionRank": 115,
-   "stateRank": 41,
+   "stateRank": 40,
    "status": "Verbal"
   },
   {
@@ -187,7 +187,7 @@
    "grade": 74,
    "rank": null,
    "positionRank": 141,
-   "stateRank": 40,
+   "stateRank": 39,
    "status": "Verbal"
   },
   {
@@ -200,7 +200,7 @@
    "grade": 73,
    "rank": null,
    "positionRank": 163,
-   "stateRank": 70,
+   "stateRank": 71,
    "status": "Verbal"
   },
   {
@@ -212,8 +212,8 @@
    "state": "NC",
    "grade": 73,
    "rank": null,
-   "positionRank": 25,
-   "stateRank": 49,
+   "positionRank": 26,
+   "stateRank": 50,
    "status": "Verbal"
   },
   {
@@ -239,7 +239,7 @@
    "grade": 73,
    "rank": null,
    "positionRank": 158,
-   "stateRank": 44,
+   "stateRank": 43,
    "status": "Verbal"
   },
   {
@@ -264,7 +264,7 @@
    "state": "PA",
    "grade": 73,
    "rank": null,
-   "positionRank": 62,
+   "positionRank": 63,
    "stateRank": 41,
    "status": "Verbal"
   },
@@ -290,10 +290,10 @@
    "state": "NJ",
    "grade": 71,
    "rank": null,
-   "positionRank": 155,
+   "positionRank": 154,
    "stateRank": 49,
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-27T08:10Z"
+ "fetchedAt": "2026-11-30T19:11Z"
 }

@@ -18,7 +18,7 @@
    "grade": 73,
    "rank": null,
    "positionRank": 121,
-   "stateRank": 77,
+   "stateRank": 78,
    "status": "Verbal"
   },
   {
@@ -30,7 +30,7 @@
    "state": "PA",
    "grade": 73,
    "rank": null,
-   "positionRank": 243,
+   "positionRank": 244,
    "stateRank": 45,
    "status": "Verbal"
   },
@@ -44,7 +44,7 @@
    "grade": 73,
    "rank": null,
    "positionRank": 138,
-   "stateRank": 80,
+   "stateRank": 81,
    "status": "Verbal"
   },
   {
@@ -69,7 +69,7 @@
    "state": "PA",
    "grade": 72,
    "rank": null,
-   "positionRank": 180,
+   "positionRank": 181,
    "stateRank": 47,
    "status": "Verbal"
   },
@@ -269,5 +269,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-25T15:12Z"
+ "fetchedAt": "2026-11-30T19:11Z"
 }

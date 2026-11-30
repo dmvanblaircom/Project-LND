@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "344",
  "classYear": 2027,
- "listed": 16,
+ "listed": 15,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -121,7 +121,7 @@
    "state": "MS",
    "grade": 76,
    "rank": null,
-   "positionRank": 60,
+   "positionRank": 61,
    "stateRank": 25,
    "status": "Verbal"
   },
@@ -147,7 +147,7 @@
    "state": "TN",
    "grade": 75,
    "rank": null,
-   "positionRank": 129,
+   "positionRank": 130,
    "stateRank": 45,
    "status": "Verbal"
   },
@@ -160,7 +160,7 @@
    "state": "TN",
    "grade": 75,
    "rank": null,
-   "positionRank": 42,
+   "positionRank": 43,
    "stateRank": 48,
    "status": "Verbal"
   },
@@ -175,19 +175,6 @@
    "rank": null,
    "positionRank": 90,
    "stateRank": 43,
-   "status": "Verbal"
-  },
-  {
-   "id": "274812",
-   "name": "Jourdan Butler",
-   "position": "TE-Y",
-   "highSchool": null,
-   "city": "Pearl",
-   "state": "MS",
-   "grade": 74,
-   "rank": 148,
-   "positionRank": 6,
-   "stateRank": 21,
    "status": "Verbal"
   },
   {
@@ -210,12 +197,12 @@
    "highSchool": null,
    "city": "Booneville",
    "state": "MS",
-   "grade": 4,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
+   "grade": 73,
+   "rank": 162,
+   "positionRank": 5,
+   "stateRank": 24,
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-29T01:12Z"
+ "fetchedAt": "2026-11-30T19:12Z"
 }

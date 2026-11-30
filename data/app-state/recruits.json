@@ -44,7 +44,7 @@
    "grade": 76,
    "rank": null,
    "positionRank": 80,
-   "stateRank": 103,
+   "stateRank": 104,
    "status": "Verbal"
   },
   {
@@ -69,8 +69,8 @@
    "state": "FL",
    "grade": 76,
    "rank": null,
-   "positionRank": 103,
-   "stateRank": 110,
+   "positionRank": 104,
+   "stateRank": 111,
    "status": "Verbal"
   },
   {
@@ -82,7 +82,7 @@
    "state": "GA",
    "grade": 75,
    "rank": null,
-   "positionRank": 128,
+   "positionRank": 129,
    "stateRank": 151,
    "status": "Verbal"
   },
@@ -95,7 +95,7 @@
    "state": "AL",
    "grade": 75,
    "rank": null,
-   "positionRank": 196,
+   "positionRank": 197,
    "stateRank": 61,
    "status": "Verbal"
   },
@@ -120,7 +120,7 @@
    "city": "Lewisville",
    "state": "TX",
    "grade": 74,
-   "rank": 142,
+   "rank": 144,
    "positionRank": 10,
    "stateRank": 9,
    "status": "Verbal"
@@ -134,8 +134,8 @@
    "state": "FL",
    "grade": 74,
    "rank": null,
-   "positionRank": 222,
-   "stateRank": 180,
+   "positionRank": 223,
+   "stateRank": 181,
    "status": "Verbal"
   },
   {
@@ -147,7 +147,7 @@
    "state": "GA",
    "grade": 74,
    "rank": null,
-   "positionRank": 151,
+   "positionRank": 152,
    "stateRank": 179,
    "status": "Verbal"
   },
@@ -186,7 +186,7 @@
    "state": "SC",
    "grade": 73,
    "rank": null,
-   "positionRank": 69,
+   "positionRank": 70,
    "stateRank": 36,
    "status": "Verbal"
   },
@@ -225,8 +225,8 @@
    "state": "NC",
    "grade": 72,
    "rank": null,
-   "positionRank": 144,
-   "stateRank": 58,
+   "positionRank": 143,
+   "stateRank": 59,
    "status": "Verbal"
   },
   {
@@ -243,5 +243,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-27T08:09Z"
+ "fetchedAt": "2026-11-30T19:09Z"
 }

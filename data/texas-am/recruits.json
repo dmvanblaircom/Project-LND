@@ -226,7 +226,7 @@
    "grade": 80,
    "rank": null,
    "positionRank": 38,
-   "stateRank": 45,
+   "stateRank": 46,
    "status": "Verbal"
   },
   {
@@ -252,7 +252,7 @@
    "grade": 79,
    "rank": null,
    "positionRank": 28,
-   "stateRank": 61,
+   "stateRank": 62,
    "status": "Verbal"
   },
   {
@@ -290,8 +290,8 @@
    "state": "OH",
    "grade": 74,
    "rank": null,
-   "positionRank": 215,
-   "stateRank": 59,
+   "positionRank": 216,
+   "stateRank": 60,
    "status": "Verbal"
   },
   {
@@ -321,5 +321,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-29T22:15Z"
+ "fetchedAt": "2026-11-30T19:15Z"
 }

@@ -238,7 +238,7 @@
    "state": "GA",
    "grade": 76,
    "rank": null,
-   "positionRank": 16,
+   "positionRank": 17,
    "stateRank": 135,
    "status": "Verbal"
   },
@@ -265,7 +265,7 @@
    "grade": 74,
    "rank": null,
    "positionRank": 168,
-   "stateRank": 43,
+   "stateRank": 44,
    "status": "Verbal"
   },
   {
@@ -277,10 +277,10 @@
    "state": "MO",
    "grade": 74,
    "rank": null,
-   "positionRank": 198,
+   "positionRank": 199,
    "stateRank": 14,
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-25T15:13Z"
+ "fetchedAt": "2026-11-30T19:13Z"
 }

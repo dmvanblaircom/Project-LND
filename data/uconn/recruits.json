@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "41",
  "classYear": 2027,
- "listed": 26,
+ "listed": 29,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -74,6 +74,19 @@
    "status": "Verbal"
   },
   {
+   "id": "265992",
+   "name": "Lual Aleu",
+   "position": "OT",
+   "highSchool": "Winton Woods High School",
+   "city": "Cincinnati",
+   "state": "OH",
+   "grade": 77,
+   "rank": null,
+   "positionRank": 84,
+   "stateRank": 33,
+   "status": "Verbal"
+  },
+  {
    "id": "267252",
    "name": "Minikon Johnson",
    "position": "OLB",
@@ -84,6 +97,19 @@
    "rank": null,
    "positionRank": 57,
    "stateRank": 26,
+   "status": "Verbal"
+  },
+  {
+   "id": "274859",
+   "name": "Cordall Brown",
+   "position": "CB",
+   "highSchool": null,
+   "city": "Tampa",
+   "state": "FL",
+   "grade": 76,
+   "rank": 22,
+   "positionRank": 6,
+   "stateRank": 2,
    "status": "Verbal"
   },
   {
@@ -108,8 +134,8 @@
    "state": "FL",
    "grade": 76,
    "rank": null,
-   "positionRank": 113,
-   "stateRank": 124,
+   "positionRank": 114,
+   "stateRank": 125,
    "status": "Verbal"
   },
   {
@@ -122,7 +148,7 @@
    "grade": 75,
    "rank": null,
    "positionRank": 57,
-   "stateRank": 142,
+   "stateRank": 143,
    "status": "Verbal"
   },
   {
@@ -135,7 +161,7 @@
    "grade": 75,
    "rank": null,
    "positionRank": 88,
-   "stateRank": 52,
+   "stateRank": 53,
    "status": "Verbal"
   },
   {
@@ -161,7 +187,7 @@
    "grade": 75,
    "rank": null,
    "positionRank": 76,
-   "stateRank": 137,
+   "stateRank": 138,
    "status": "Verbal"
   },
   {
@@ -213,7 +239,7 @@
    "grade": 74,
    "rank": null,
    "positionRank": 177,
-   "stateRank": 42,
+   "stateRank": 41,
    "status": "Verbal"
   },
   {
@@ -239,7 +265,7 @@
    "grade": 73,
    "rank": null,
    "positionRank": 166,
-   "stateRank": 78,
+   "stateRank": 79,
    "status": "Verbal"
   },
   {
@@ -277,7 +303,7 @@
    "state": "AZ",
    "grade": 73,
    "rank": null,
-   "positionRank": 231,
+   "positionRank": 232,
    "stateRank": 37,
    "status": "Verbal"
   },
@@ -290,8 +316,8 @@
    "state": "OH",
    "grade": 73,
    "rank": null,
-   "positionRank": 64,
-   "stateRank": 67,
+   "positionRank": 65,
+   "stateRank": 68,
    "status": "Verbal"
   },
   {
@@ -303,8 +329,8 @@
    "state": "FL",
    "grade": 73,
    "rank": null,
-   "positionRank": 225,
-   "stateRank": 185,
+   "positionRank": 226,
+   "stateRank": 186,
    "status": "Verbal"
   },
   {
@@ -334,6 +360,19 @@
    "status": "Verbal"
   },
   {
+   "id": "275006",
+   "name": "Evan Murfield",
+   "position": "TE-Y",
+   "highSchool": "New Albany High School",
+   "city": "New Albany",
+   "state": "OH",
+   "grade": 44,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Verbal"
+  },
+  {
    "id": "274606",
    "name": "Xavier Floyd",
    "position": "OLB",
@@ -347,5 +386,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-29T22:16Z"
+ "fetchedAt": "2026-11-30T19:16Z"
 }

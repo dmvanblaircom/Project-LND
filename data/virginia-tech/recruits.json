@@ -199,7 +199,7 @@
    "state": "PA",
    "grade": 78,
    "rank": null,
-   "positionRank": 46,
+   "positionRank": 47,
    "stateRank": 17,
    "status": "Verbal"
   },
@@ -277,7 +277,7 @@
    "state": "GA",
    "grade": 77,
    "rank": null,
-   "positionRank": 59,
+   "positionRank": 60,
    "stateRank": 107,
    "status": "Verbal"
   },
@@ -291,7 +291,7 @@
    "grade": 77,
    "rank": null,
    "positionRank": 88,
-   "stateRank": 82,
+   "stateRank": 83,
    "status": "Verbal"
   },
   {
@@ -321,5 +321,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-25T15:16Z"
+ "fetchedAt": "2026-11-30T19:16Z"
 }

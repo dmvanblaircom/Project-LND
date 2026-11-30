@@ -17,7 +17,7 @@
    "state": "TX",
    "grade": 77,
    "rank": null,
-   "positionRank": 31,
+   "positionRank": 32,
    "stateRank": 115,
    "status": "Verbal"
   },
@@ -43,7 +43,7 @@
    "state": "GA",
    "grade": 74,
    "rank": null,
-   "positionRank": 220,
+   "positionRank": 221,
    "stateRank": 177,
    "status": "Verbal"
   },
@@ -55,8 +55,8 @@
    "city": "Albany",
    "state": "GA",
    "grade": 73,
-   "rank": 193,
-   "positionRank": 15,
+   "rank": 198,
+   "positionRank": 16,
    "stateRank": 16,
    "status": "Verbal"
   },
@@ -82,7 +82,7 @@
    "state": "GA",
    "grade": 73,
    "rank": null,
-   "positionRank": 134,
+   "positionRank": 133,
    "stateRank": 212,
    "status": "Verbal"
   },
@@ -109,7 +109,7 @@
    "grade": 70,
    "rank": null,
    "positionRank": 11,
-   "stateRank": 245,
+   "stateRank": 246,
    "status": "Verbal"
   },
   {
@@ -139,5 +139,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-25T15:15Z"
+ "fetchedAt": "2026-11-30T19:16Z"
 }

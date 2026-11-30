@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2199",
  "classYear": 2027,
- "listed": 21,
+ "listed": 19,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -22,32 +22,6 @@
    "status": "Verbal"
   },
   {
-   "id": "274854",
-   "name": "Dylan Gill",
-   "position": "OLB",
-   "highSchool": null,
-   "city": "Homestead",
-   "state": "FL",
-   "grade": 80,
-   "rank": 2,
-   "positionRank": 1,
-   "stateRank": 1,
-   "status": "Verbal"
-  },
-  {
-   "id": "274803",
-   "name": "Kamren Greene",
-   "position": "OLB",
-   "highSchool": null,
-   "city": "Tallahassee",
-   "state": "FL",
-   "grade": 76,
-   "rank": 28,
-   "positionRank": 2,
-   "stateRank": 4,
-   "status": "Verbal"
-  },
-  {
    "id": "262564",
    "name": "Jayden St. Fort",
    "position": "WR",
@@ -56,8 +30,8 @@
    "state": "FL",
    "grade": 74,
    "rank": null,
-   "positionRank": 222,
-   "stateRank": 180,
+   "positionRank": 223,
+   "stateRank": 181,
    "status": "Verbal"
   },
   {
@@ -82,8 +56,8 @@
    "state": "FL",
    "grade": 72,
    "rank": null,
-   "positionRank": 251,
-   "stateRank": 233,
+   "positionRank": 252,
+   "stateRank": 234,
    "status": "Verbal"
   },
   {
@@ -109,7 +83,7 @@
    "grade": 68,
    "rank": null,
    "positionRank": 7,
-   "stateRank": 248,
+   "stateRank": 249,
    "status": "Verbal"
   },
   {
@@ -282,5 +256,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-27T08:09Z"
+ "fetchedAt": "2026-11-30T19:10Z"
 }

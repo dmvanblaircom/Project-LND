@@ -199,7 +199,7 @@
    "state": "VA",
    "grade": 75,
    "rank": null,
-   "positionRank": 132,
+   "positionRank": 133,
    "stateRank": 32,
    "status": "Verbal"
   },
@@ -212,7 +212,7 @@
    "state": "AL",
    "grade": 75,
    "rank": null,
-   "positionRank": 176,
+   "positionRank": 177,
    "stateRank": 54,
    "status": "Verbal"
   },
@@ -230,5 +230,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-25T15:12Z"
+ "fetchedAt": "2026-11-30T19:12Z"
 }

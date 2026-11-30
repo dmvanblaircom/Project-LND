@@ -30,7 +30,7 @@
    "state": "TN",
    "grade": 73,
    "rank": null,
-   "positionRank": 130,
+   "positionRank": 129,
    "stateRank": 69,
    "status": "Verbal"
   },
@@ -43,7 +43,7 @@
    "state": "TX",
    "grade": 73,
    "rank": null,
-   "positionRank": 26,
+   "positionRank": 27,
    "stateRank": 235,
    "status": "Verbal"
   },
@@ -57,7 +57,7 @@
    "grade": 72,
    "rank": null,
    "positionRank": 139,
-   "stateRank": 231,
+   "stateRank": 232,
    "status": "Verbal"
   },
   {
@@ -69,7 +69,7 @@
    "state": "GA",
    "grade": 72,
    "rank": null,
-   "positionRank": 255,
+   "positionRank": 256,
    "stateRank": 222,
    "status": "Verbal"
   },
@@ -82,8 +82,8 @@
    "state": "FL",
    "grade": 72,
    "rank": null,
-   "positionRank": 250,
-   "stateRank": 229,
+   "positionRank": 251,
+   "stateRank": 230,
    "status": "Verbal"
   },
   {
@@ -152,5 +152,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-29T22:39Z"
+ "fetchedAt": "2026-11-30T19:10Z"
 }

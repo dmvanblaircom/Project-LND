@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "6",
  "classYear": 2027,
- "listed": 26,
+ "listed": 27,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -22,6 +22,19 @@
    "status": "Verbal"
   },
   {
+   "id": "274888",
+   "name": "Daniel Watkins",
+   "position": "ILB",
+   "highSchool": null,
+   "city": "Brandon",
+   "state": "MS",
+   "grade": 74,
+   "rank": 78,
+   "positionRank": 2,
+   "stateRank": 8,
+   "status": "Verbal"
+  },
+  {
    "id": "274985",
    "name": "Brandon White",
    "position": "OT",
@@ -29,7 +42,7 @@
    "city": "Hattiesburg",
    "state": "MS",
    "grade": 74,
-   "rank": 151,
+   "rank": 153,
    "positionRank": 12,
    "stateRank": 22,
    "status": "Verbal"
@@ -42,9 +55,9 @@
    "city": "Pearl",
    "state": "MS",
    "grade": 73,
-   "rank": 189,
+   "rank": 194,
    "positionRank": 13,
-   "stateRank": 28,
+   "stateRank": 30,
    "status": "Verbal"
   },
   {
@@ -56,7 +69,7 @@
    "state": "AL",
    "grade": 73,
    "rank": null,
-   "positionRank": 245,
+   "positionRank": 246,
    "stateRank": 84,
    "status": "Verbal"
   },
@@ -70,7 +83,7 @@
    "grade": 73,
    "rank": null,
    "positionRank": 130,
-   "stateRank": 203,
+   "stateRank": 204,
    "status": "Verbal"
   },
   {
@@ -82,7 +95,7 @@
    "state": "LA",
    "grade": 73,
    "rank": null,
-   "positionRank": 243,
+   "positionRank": 244,
    "stateRank": 56,
    "status": "Verbal"
   },
@@ -108,7 +121,7 @@
    "state": "AL",
    "grade": 72,
    "rank": null,
-   "positionRank": 247,
+   "positionRank": 248,
    "stateRank": 85,
    "status": "Verbal"
   },
@@ -135,7 +148,7 @@
    "grade": 72,
    "rank": null,
    "positionRank": 141,
-   "stateRank": 223,
+   "stateRank": 224,
    "status": "Verbal"
   },
   {
@@ -147,7 +160,7 @@
    "state": "LA",
    "grade": 71,
    "rank": null,
-   "positionRank": 182,
+   "positionRank": 183,
    "stateRank": 61,
    "status": "Verbal"
   },
@@ -347,5 +360,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-29T22:14Z"
+ "fetchedAt": "2026-11-30T19:14Z"
 }

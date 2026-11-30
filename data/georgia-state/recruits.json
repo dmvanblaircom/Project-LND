@@ -43,7 +43,7 @@
    "state": "GA",
    "grade": 74,
    "rank": null,
-   "positionRank": 104,
+   "positionRank": 103,
    "stateRank": 176,
    "status": "Verbal"
   },
@@ -69,7 +69,7 @@
    "state": "GA",
    "grade": 73,
    "rank": null,
-   "positionRank": 175,
+   "positionRank": 176,
    "stateRank": 210,
    "status": "Verbal"
   },
@@ -95,7 +95,7 @@
    "state": "MD",
    "grade": 73,
    "rank": null,
-   "positionRank": 114,
+   "positionRank": 113,
    "stateRank": 37,
    "status": "Verbal"
   },
@@ -121,7 +121,7 @@
    "state": "AL",
    "grade": 73,
    "rank": null,
-   "positionRank": 124,
+   "positionRank": 123,
    "stateRank": 78,
    "status": "Verbal"
   },
@@ -160,7 +160,7 @@
    "state": "GA",
    "grade": 72,
    "rank": null,
-   "positionRank": 145,
+   "positionRank": 144,
    "stateRank": 226,
    "status": "Verbal"
   },
@@ -173,7 +173,7 @@
    "state": "GA",
    "grade": 72,
    "rank": null,
-   "positionRank": 79,
+   "positionRank": 80,
    "stateRank": 219,
    "status": "Verbal"
   },
@@ -213,7 +213,7 @@
    "grade": 72,
    "rank": null,
    "positionRank": 203,
-   "stateRank": 221,
+   "stateRank": 222,
    "status": "Verbal"
   },
   {
@@ -225,7 +225,7 @@
    "state": "GA",
    "grade": 72,
    "rank": null,
-   "positionRank": 254,
+   "positionRank": 255,
    "stateRank": 220,
    "status": "Verbal"
   },
@@ -238,7 +238,7 @@
    "state": "GA",
    "grade": 72,
    "rank": null,
-   "positionRank": 150,
+   "positionRank": 149,
    "stateRank": 231,
    "status": "Verbal"
   },
@@ -251,7 +251,7 @@
    "state": "GA",
    "grade": 72,
    "rank": null,
-   "positionRank": 81,
+   "positionRank": 82,
    "stateRank": 233,
    "status": "Verbal"
   },
@@ -277,7 +277,7 @@
    "state": "GA",
    "grade": 72,
    "rank": null,
-   "positionRank": 33,
+   "positionRank": 34,
    "stateRank": 232,
    "status": "Verbal"
   },
@@ -290,8 +290,8 @@
    "state": "FL",
    "grade": 72,
    "rank": null,
-   "positionRank": 148,
-   "stateRank": 241,
+   "positionRank": 147,
+   "stateRank": 242,
    "status": "Verbal"
   },
   {
@@ -334,5 +334,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-25T15:11Z"
+ "fetchedAt": "2026-11-30T19:11Z"
 }

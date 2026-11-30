@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "249",
  "classYear": 2027,
- "listed": 26,
+ "listed": 27,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -17,8 +17,21 @@
    "state": "TX",
    "grade": 80,
    "rank": null,
-   "positionRank": 24,
-   "stateRank": 40,
+   "positionRank": 25,
+   "stateRank": 41,
+   "status": "Verbal"
+  },
+  {
+   "id": "261583",
+   "name": "Jayden Mack",
+   "position": "OG",
+   "highSchool": "Hutto High School",
+   "city": "Hutto",
+   "state": "TX",
+   "grade": 78,
+   "rank": null,
+   "positionRank": 38,
+   "stateRank": 83,
    "status": "Verbal"
   },
   {
@@ -56,7 +69,7 @@
    "state": "TX",
    "grade": 75,
    "rank": null,
-   "positionRank": 182,
+   "positionRank": 183,
    "stateRank": 168,
    "status": "Verbal"
   },
@@ -95,7 +108,7 @@
    "state": "TX",
    "grade": 74,
    "rank": null,
-   "positionRank": 54,
+   "positionRank": 55,
    "stateRank": 199,
    "status": "Verbal"
   },
@@ -108,7 +121,7 @@
    "state": "TX",
    "grade": 73,
    "rank": null,
-   "positionRank": 133,
+   "positionRank": 132,
    "stateRank": 261,
    "status": "Verbal"
   },
@@ -186,7 +199,7 @@
    "state": "TX",
    "grade": 73,
    "rank": null,
-   "positionRank": 163,
+   "positionRank": 164,
    "stateRank": 227,
    "status": "Verbal"
   },
@@ -199,7 +212,7 @@
    "state": "TX",
    "grade": 73,
    "rank": null,
-   "positionRank": 158,
+   "positionRank": 159,
    "stateRank": 223,
    "status": "Verbal"
   },
@@ -347,5 +360,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-25T15:13Z"
+ "fetchedAt": "2026-11-30T19:13Z"
 }

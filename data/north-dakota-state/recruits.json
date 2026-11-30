@@ -30,7 +30,7 @@
    "state": "ND",
    "grade": 75,
    "rank": null,
-   "positionRank": 46,
+   "positionRank": 47,
    "stateRank": 4,
    "status": "Verbal"
   },
@@ -43,7 +43,7 @@
    "state": "TX",
    "grade": 75,
    "rank": null,
-   "positionRank": 139,
+   "positionRank": 140,
    "stateRank": 188,
    "status": "Verbal"
   },
@@ -56,7 +56,7 @@
    "state": "MO",
    "grade": 75,
    "rank": null,
-   "positionRank": 126,
+   "positionRank": 127,
    "stateRank": 13,
    "status": "Verbal"
   },
@@ -108,7 +108,7 @@
    "state": "TX",
    "grade": 72,
    "rank": null,
-   "positionRank": 257,
+   "positionRank": 258,
    "stateRank": 273,
    "status": "Verbal"
   },
@@ -295,5 +295,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-28T04:41Z"
+ "fetchedAt": "2026-11-30T19:13Z"
 }

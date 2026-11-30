@@ -225,7 +225,7 @@
    "state": "MS",
    "grade": 76,
    "rank": null,
-   "positionRank": 101,
+   "positionRank": 102,
    "stateRank": 28,
    "status": "Verbal"
   },
@@ -251,7 +251,7 @@
    "state": "IA",
    "grade": 76,
    "rank": null,
-   "positionRank": 71,
+   "positionRank": 72,
    "stateRank": 10,
    "status": "Verbal"
   },
@@ -316,7 +316,7 @@
    "state": "TN",
    "grade": 76,
    "rank": null,
-   "positionRank": 72,
+   "positionRank": 73,
    "stateRank": 35,
    "status": "Verbal"
   },
@@ -347,5 +347,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-27T08:11Z"
+ "fetchedAt": "2026-11-30T19:12Z"
 }

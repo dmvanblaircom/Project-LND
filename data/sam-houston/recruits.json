@@ -17,7 +17,7 @@
    "state": "TX",
    "grade": 73,
    "rank": null,
-   "positionRank": 61,
+   "positionRank": 62,
    "stateRank": 220,
    "status": "Verbal"
   },
@@ -178,5 +178,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-25T15:14Z"
+ "fetchedAt": "2026-11-30T19:14Z"
 }

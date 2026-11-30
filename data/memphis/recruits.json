@@ -56,7 +56,7 @@
    "state": "TX",
    "grade": 74,
    "rank": null,
-   "positionRank": 206,
+   "positionRank": 207,
    "stateRank": 198,
    "status": "Verbal"
   },
@@ -82,7 +82,7 @@
    "state": "MS",
    "grade": 71,
    "rank": null,
-   "positionRank": 156,
+   "positionRank": 155,
    "stateRank": 51,
    "status": "Verbal"
   },
@@ -100,5 +100,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-25T15:12Z"
+ "fetchedAt": "2026-11-30T19:12Z"
 }

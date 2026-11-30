@@ -43,7 +43,7 @@
    "state": "SC",
    "grade": 75,
    "rank": null,
-   "positionRank": 183,
+   "positionRank": 184,
    "stateRank": 31,
    "status": "Verbal"
   },
@@ -69,7 +69,7 @@
    "state": "MA",
    "grade": 73,
    "rank": null,
-   "positionRank": 239,
+   "positionRank": 240,
    "stateRank": 14,
    "status": "Verbal"
   },
@@ -83,7 +83,7 @@
    "grade": 73,
    "rank": null,
    "positionRank": 84,
-   "stateRank": 47,
+   "stateRank": 46,
    "status": "Verbal"
   },
   {
@@ -95,8 +95,8 @@
    "state": "FL",
    "grade": 73,
    "rank": null,
-   "positionRank": 119,
-   "stateRank": 196,
+   "positionRank": 118,
+   "stateRank": 197,
    "status": "Verbal"
   },
   {
@@ -230,5 +230,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-25T15:10Z"
+ "fetchedAt": "2026-11-30T19:10Z"
 }

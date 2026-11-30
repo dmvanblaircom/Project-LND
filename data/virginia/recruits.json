@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "258",
  "classYear": 2027,
- "listed": 15,
+ "listed": 14,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -30,8 +30,8 @@
    "state": "FL",
    "grade": 77,
    "rank": null,
-   "positionRank": 77,
-   "stateRank": 91,
+   "positionRank": 78,
+   "stateRank": 92,
    "status": "Verbal"
   },
   {
@@ -108,7 +108,7 @@
    "state": "GA",
    "grade": 76,
    "rank": null,
-   "positionRank": 36,
+   "positionRank": 37,
    "stateRank": 137,
    "status": "Verbal"
   },
@@ -121,7 +121,7 @@
    "state": "VA",
    "grade": 76,
    "rank": null,
-   "positionRank": 112,
+   "positionRank": 113,
    "stateRank": 28,
    "status": "Verbal"
   },
@@ -173,21 +173,8 @@
    "state": "MD",
    "grade": 75,
    "rank": null,
-   "positionRank": 18,
+   "positionRank": 19,
    "stateRank": 34,
-   "status": "Verbal"
-  },
-  {
-   "id": "274813",
-   "name": "Alvin Holland",
-   "position": "OG",
-   "highSchool": "King's Fork High School",
-   "city": "Suffolk",
-   "state": "VA",
-   "grade": 74,
-   "rank": null,
-   "positionRank": 99,
-   "stateRank": 38,
    "status": "Verbal"
   },
   {
@@ -199,10 +186,10 @@
    "state": "VA",
    "grade": 74,
    "rank": null,
-   "positionRank": 202,
+   "positionRank": 203,
    "stateRank": 36,
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-25T15:16Z"
+ "fetchedAt": "2026-11-30T19:16Z"
 }

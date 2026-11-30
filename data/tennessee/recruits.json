@@ -108,7 +108,7 @@
    "state": "TN",
    "grade": 79,
    "rank": null,
-   "positionRank": 31,
+   "positionRank": 32,
    "stateRank": 16,
    "status": "Verbal"
   },
@@ -200,7 +200,7 @@
    "grade": 76,
    "rank": null,
    "positionRank": 1,
-   "stateRank": 123,
+   "stateRank": 124,
    "status": "Verbal"
   },
   {
@@ -239,7 +239,7 @@
    "grade": 73,
    "rank": null,
    "positionRank": 23,
-   "stateRank": 54,
+   "stateRank": 55,
    "status": "Verbal"
   },
   {
@@ -256,5 +256,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-25T15:15Z"
+ "fetchedAt": "2026-11-30T19:15Z"
 }

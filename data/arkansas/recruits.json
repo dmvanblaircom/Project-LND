@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "8",
  "classYear": 2027,
- "listed": 21,
+ "listed": 23,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -70,7 +70,7 @@
    "grade": 77,
    "rank": null,
    "positionRank": 32,
-   "stateRank": 108,
+   "stateRank": 109,
    "status": "Verbal"
   },
   {
@@ -83,7 +83,20 @@
    "grade": 77,
    "rank": null,
    "positionRank": 86,
-   "stateRank": 94,
+   "stateRank": 95,
+   "status": "Verbal"
+  },
+  {
+   "id": "271650",
+   "name": "Keith Richmond",
+   "position": "OLB",
+   "highSchool": "Clay-Chalkville High School",
+   "city": "Pinson",
+   "state": "AL",
+   "grade": 77,
+   "rank": null,
+   "positionRank": 59,
+   "stateRank": 41,
    "status": "Verbal"
   },
   {
@@ -100,19 +113,6 @@
    "status": "Verbal"
   },
   {
-   "id": "271650",
-   "name": "Keith Richmond",
-   "position": "OLB",
-   "highSchool": "Clay-Chalkville High School",
-   "city": "Pinson",
-   "state": "AL",
-   "grade": 76,
-   "rank": null,
-   "positionRank": 73,
-   "stateRank": 50,
-   "status": "Verbal"
-  },
-  {
    "id": "272902",
    "name": "Kevin Grant",
    "position": "CB",
@@ -121,7 +121,7 @@
    "state": "TX",
    "grade": 76,
    "rank": null,
-   "positionRank": 105,
+   "positionRank": 106,
    "stateRank": 138,
    "status": "Verbal"
   },
@@ -147,7 +147,7 @@
    "state": "AR",
    "grade": 76,
    "rank": null,
-   "positionRank": 70,
+   "positionRank": 71,
    "stateRank": 5,
    "status": "Verbal"
   },
@@ -173,8 +173,21 @@
    "state": "TX",
    "grade": 75,
    "rank": null,
-   "positionRank": 193,
+   "positionRank": 194,
    "stateRank": 187,
+   "status": "Verbal"
+  },
+  {
+   "id": "274812",
+   "name": "Jourdan Butler",
+   "position": "TE-Y",
+   "highSchool": null,
+   "city": "Pearl",
+   "state": "MS",
+   "grade": 74,
+   "rank": 150,
+   "positionRank": 6,
+   "stateRank": 21,
    "status": "Verbal"
   },
   {
@@ -199,7 +212,7 @@
    "state": "AR",
    "grade": 74,
    "rank": null,
-   "positionRank": 101,
+   "positionRank": 100,
    "stateRank": 12,
    "status": "Verbal"
   },
@@ -264,7 +277,7 @@
    "state": "TN",
    "grade": 73,
    "rank": null,
-   "positionRank": 59,
+   "positionRank": 60,
    "stateRank": 62,
    "status": "Verbal"
   },
@@ -280,7 +293,20 @@
    "positionRank": 22,
    "stateRank": 19,
    "status": "Verbal"
+  },
+  {
+   "id": "275008",
+   "name": "Christain Reeves",
+   "position": "RB",
+   "highSchool": "North Little Rock High School",
+   "city": "North Little Rock",
+   "state": "AR",
+   "grade": 44,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-25T15:09Z"
+ "fetchedAt": "2026-11-30T19:09Z"
 }

@@ -316,7 +316,7 @@
    "state": "GA",
    "grade": 77,
    "rank": null,
-   "positionRank": 54,
+   "positionRank": 55,
    "stateRank": 98,
    "status": "Verbal"
   },
@@ -334,5 +334,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-25T15:11Z"
+ "fetchedAt": "2026-11-30T19:10Z"
 }

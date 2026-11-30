@@ -17,7 +17,7 @@
    "state": "NH",
    "grade": 75,
    "rank": null,
-   "positionRank": 39,
+   "positionRank": 40,
    "stateRank": 2,
    "status": "Verbal"
   },
@@ -30,7 +30,7 @@
    "state": "MA",
    "grade": 73,
    "rank": null,
-   "positionRank": 113,
+   "positionRank": 112,
    "stateRank": 13,
    "status": "Verbal"
   },
@@ -100,5 +100,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-26T11:39Z"
+ "fetchedAt": "2026-11-30T19:12Z"
 }

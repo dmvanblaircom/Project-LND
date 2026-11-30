@@ -5,22 +5,9 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2711",
  "classYear": 2027,
- "listed": 19,
+ "listed": 18,
  "committedElsewhere": 0,
  "recruits": [
-  {
-   "id": "272943",
-   "name": "Charles Nance",
-   "position": "DT",
-   "highSchool": "Dooly County High School",
-   "city": "Vienna",
-   "state": "GA",
-   "grade": 74,
-   "rank": null,
-   "positionRank": 99,
-   "stateRank": 168,
-   "status": "Verbal"
-  },
   {
    "id": "273457",
    "name": "Ayden Alexander",
@@ -30,7 +17,7 @@
    "state": "GA",
    "grade": 73,
    "rank": null,
-   "positionRank": 174,
+   "positionRank": 175,
    "stateRank": 209,
    "status": "Verbal"
   },
@@ -43,7 +30,7 @@
    "state": "GA",
    "grade": 73,
    "rank": null,
-   "positionRank": 176,
+   "positionRank": 177,
    "stateRank": 213,
    "status": "Verbal"
   },
@@ -57,7 +44,7 @@
    "grade": 72,
    "rank": null,
    "positionRank": 147,
-   "stateRank": 84,
+   "stateRank": 85,
    "status": "Verbal"
   },
   {
@@ -256,5 +243,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-25T15:16Z"
+ "fetchedAt": "2026-11-30T19:17Z"
 }

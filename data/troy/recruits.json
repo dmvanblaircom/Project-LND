@@ -55,7 +55,7 @@
    "city": "Greenwood",
    "state": "MS",
    "grade": 74,
-   "rank": 115,
+   "rank": 116,
    "positionRank": 2,
    "stateRank": 13,
    "status": "Verbal"
@@ -68,7 +68,7 @@
    "city": "Ellisville",
    "state": "MS",
    "grade": 74,
-   "rank": 123,
+   "rank": 124,
    "positionRank": 6,
    "stateRank": 15,
    "status": "Verbal"
@@ -82,7 +82,7 @@
    "state": "AL",
    "grade": 74,
    "rank": null,
-   "positionRank": 107,
+   "positionRank": 106,
    "stateRank": 68,
    "status": "Verbal"
   },
@@ -120,8 +120,8 @@
    "city": "Mobile",
    "state": "AL",
    "grade": 73,
-   "rank": 177,
-   "positionRank": 12,
+   "rank": 182,
+   "positionRank": 13,
    "stateRank": 9,
    "status": "Verbal"
   },
@@ -133,8 +133,8 @@
    "city": "Tuscaloosa",
    "state": "AL",
    "grade": 73,
-   "rank": 195,
-   "positionRank": 16,
+   "rank": 200,
+   "positionRank": 17,
    "stateRank": 12,
    "status": "Verbal"
   },
@@ -308,5 +308,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-29T22:15Z"
+ "fetchedAt": "2026-11-30T19:16Z"
 }

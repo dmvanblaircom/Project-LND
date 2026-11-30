@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "21",
  "classYear": 2027,
- "listed": 28,
+ "listed": 27,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -95,7 +95,7 @@
    "state": "AZ",
    "grade": 74,
    "rank": null,
-   "positionRank": 213,
+   "positionRank": 214,
    "stateRank": 35,
    "status": "Verbal"
   },
@@ -121,7 +121,7 @@
    "state": "CA",
    "grade": 74,
    "rank": null,
-   "positionRank": 22,
+   "positionRank": 23,
    "stateRank": 142,
    "status": "Verbal"
   },
@@ -152,19 +152,6 @@
    "status": "Verbal"
   },
   {
-   "id": "273136",
-   "name": "Augus Saunders",
-   "position": "CB",
-   "highSchool": "Centennial High School",
-   "city": "Corona",
-   "state": "CA",
-   "grade": 73,
-   "rank": null,
-   "positionRank": 177,
-   "stateRank": 173,
-   "status": "Verbal"
-  },
-  {
    "id": "268695",
    "name": "Brooklyn Bailey",
    "position": "ATH",
@@ -187,7 +174,7 @@
    "grade": 73,
    "rank": null,
    "positionRank": 117,
-   "stateRank": 17,
+   "stateRank": 18,
    "status": "Verbal"
   },
   {
@@ -199,7 +186,7 @@
    "state": "CA",
    "grade": 73,
    "rank": null,
-   "positionRank": 228,
+   "positionRank": 229,
    "stateRank": 151,
    "status": "Verbal"
   },
@@ -290,7 +277,7 @@
    "state": "CA",
    "grade": 73,
    "rank": null,
-   "positionRank": 235,
+   "positionRank": 236,
    "stateRank": 157,
    "status": "Verbal"
   },
@@ -303,7 +290,7 @@
    "state": "CA",
    "grade": 73,
    "rank": null,
-   "positionRank": 123,
+   "positionRank": 122,
    "stateRank": 162,
    "status": "Verbal"
   },
@@ -373,5 +360,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-25T15:14Z"
+ "fetchedAt": "2026-11-30T19:14Z"
 }

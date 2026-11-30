@@ -31,7 +31,7 @@
    "grade": 79,
    "rank": null,
    "positionRank": 54,
-   "stateRank": 69,
+   "stateRank": 70,
    "status": "Verbal"
   },
   {
@@ -43,7 +43,7 @@
    "state": "OH",
    "grade": 79,
    "rank": null,
-   "positionRank": 35,
+   "positionRank": 36,
    "stateRank": 16,
    "status": "Verbal"
   },
@@ -57,7 +57,7 @@
    "grade": 78,
    "rank": null,
    "positionRank": 69,
-   "stateRank": 91,
+   "stateRank": 92,
    "status": "Verbal"
   },
   {
@@ -82,7 +82,7 @@
    "state": "CO",
    "grade": 77,
    "rank": null,
-   "positionRank": 69,
+   "positionRank": 70,
    "stateRank": 5,
    "status": "Verbal"
   },
@@ -134,7 +134,7 @@
    "state": "MD",
    "grade": 76,
    "rank": null,
-   "positionRank": 64,
+   "positionRank": 65,
    "stateRank": 27,
    "status": "Verbal"
   },
@@ -161,7 +161,7 @@
    "grade": 75,
    "rank": null,
    "positionRank": 126,
-   "stateRank": 48,
+   "stateRank": 49,
    "status": "Verbal"
   },
   {
@@ -199,7 +199,7 @@
    "state": "NJ",
    "grade": 74,
    "rank": null,
-   "positionRank": 210,
+   "positionRank": 211,
    "stateRank": 43,
    "status": "Verbal"
   },
@@ -213,7 +213,7 @@
    "grade": 74,
    "rank": null,
    "positionRank": 130,
-   "stateRank": 56,
+   "stateRank": 57,
    "status": "Verbal"
   },
   {
@@ -239,7 +239,7 @@
    "grade": 74,
    "rank": null,
    "positionRank": 141,
-   "stateRank": 151,
+   "stateRank": 152,
    "status": "Verbal"
   },
   {
@@ -251,8 +251,8 @@
    "state": "FL",
    "grade": 74,
    "rank": null,
-   "positionRank": 203,
-   "stateRank": 157,
+   "positionRank": 204,
+   "stateRank": 158,
    "status": "Verbal"
   },
   {
@@ -264,7 +264,7 @@
    "state": "NE",
    "grade": 74,
    "rank": null,
-   "positionRank": 56,
+   "positionRank": 57,
    "stateRank": 10,
    "status": "Verbal"
   },
@@ -290,7 +290,7 @@
    "state": "IL",
    "grade": 73,
    "rank": null,
-   "positionRank": 60,
+   "positionRank": 61,
    "stateRank": 50,
    "status": "Verbal"
   },
@@ -304,9 +304,9 @@
    "grade": 73,
    "rank": null,
    "positionRank": 83,
-   "stateRank": 75,
+   "stateRank": 76,
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-25T15:13Z"
+ "fetchedAt": "2026-11-30T19:13Z"
 }

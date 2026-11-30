@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2579",
  "classYear": 2027,
- "listed": 19,
+ "listed": 18,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -74,19 +74,6 @@
    "status": "Verbal"
   },
   {
-   "id": "265479",
-   "name": "Nathan Carson",
-   "position": "OT",
-   "highSchool": "Irmo High School",
-   "city": "Columbia",
-   "state": "SC",
-   "grade": 80,
-   "rank": 281,
-   "positionRank": 30,
-   "stateRank": 6,
-   "status": "Verbal"
-  },
-  {
    "id": "261478",
    "name": "Brayden Tyson",
    "position": "RB",
@@ -95,7 +82,7 @@
    "state": "GA",
    "grade": 80,
    "rank": null,
-   "positionRank": 23,
+   "positionRank": 24,
    "stateRank": 37,
    "status": "Verbal"
   },
@@ -200,7 +187,7 @@
    "grade": 77,
    "rank": null,
    "positionRank": 31,
-   "stateRank": 100,
+   "stateRank": 101,
    "status": "Verbal"
   },
   {
@@ -213,7 +200,7 @@
    "grade": 76,
    "rank": null,
    "positionRank": 91,
-   "stateRank": 101,
+   "stateRank": 102,
    "status": "Verbal"
   },
   {
@@ -225,7 +212,7 @@
    "state": "SC",
    "grade": 76,
    "rank": null,
-   "positionRank": 60,
+   "positionRank": 61,
    "stateRank": 18,
    "status": "Verbal"
   },
@@ -256,5 +243,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-27T08:12Z"
+ "fetchedAt": "2026-11-30T19:15Z"
 }

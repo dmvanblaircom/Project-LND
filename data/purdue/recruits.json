@@ -44,7 +44,7 @@
    "grade": 77,
    "rank": null,
    "positionRank": 74,
-   "stateRank": 98,
+   "stateRank": 99,
    "status": "Verbal"
   },
   {
@@ -161,7 +161,7 @@
    "grade": 75,
    "rank": null,
    "positionRank": 110,
-   "stateRank": 47,
+   "stateRank": 48,
    "status": "Verbal"
   },
   {
@@ -173,8 +173,8 @@
    "state": "OH",
    "grade": 75,
    "rank": null,
-   "positionRank": 120,
-   "stateRank": 44,
+   "positionRank": 121,
+   "stateRank": 45,
    "status": "Verbal"
   },
   {
@@ -186,7 +186,7 @@
    "state": "IL",
    "grade": 74,
    "rank": null,
-   "positionRank": 100,
+   "positionRank": 99,
    "stateRank": 45,
    "status": "Verbal"
   },
@@ -217,5 +217,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-25T15:14Z"
+ "fetchedAt": "2026-11-30T19:14Z"
 }

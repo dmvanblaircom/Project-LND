@@ -30,7 +30,7 @@
    "state": "SC",
    "grade": 78,
    "rank": null,
-   "positionRank": 44,
+   "positionRank": 45,
    "stateRank": 12,
    "status": "Verbal"
   },
@@ -95,7 +95,7 @@
    "state": "NY",
    "grade": 76,
    "rank": null,
-   "positionRank": 12,
+   "positionRank": 13,
    "stateRank": 4,
    "status": "Verbal"
   },
@@ -108,7 +108,7 @@
    "state": "NJ",
    "grade": 76,
    "rank": null,
-   "positionRank": 35,
+   "positionRank": 36,
    "stateRank": 34,
    "status": "Verbal"
   },
@@ -161,7 +161,7 @@
    "grade": 75,
    "rank": null,
    "positionRank": 134,
-   "stateRank": 37,
+   "stateRank": 38,
    "status": "Verbal"
   },
   {
@@ -174,7 +174,7 @@
    "grade": 75,
    "rank": null,
    "positionRank": 152,
-   "stateRank": 145,
+   "stateRank": 146,
    "status": "Verbal"
   },
   {
@@ -187,7 +187,7 @@
    "grade": 74,
    "rank": null,
    "positionRank": 145,
-   "stateRank": 43,
+   "stateRank": 42,
    "status": "Verbal"
   },
   {
@@ -199,10 +199,10 @@
    "state": "PA",
    "grade": 73,
    "rank": null,
-   "positionRank": 109,
+   "positionRank": 108,
    "stateRank": 39,
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-28T04:42Z"
+ "fetchedAt": "2026-11-30T19:14Z"
 }

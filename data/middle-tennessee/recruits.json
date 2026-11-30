@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2393",
  "classYear": 2027,
- "listed": 9,
+ "listed": 10,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -17,7 +17,7 @@
    "state": "GA",
    "grade": 73,
    "rank": null,
-   "positionRank": 30,
+   "positionRank": 31,
    "stateRank": 214,
    "status": "Verbal"
   },
@@ -30,7 +30,7 @@
    "state": "TN",
    "grade": 73,
    "rank": null,
-   "positionRank": 227,
+   "positionRank": 228,
    "stateRank": 63,
    "status": "Verbal"
   },
@@ -57,7 +57,7 @@
    "grade": 72,
    "rank": null,
    "positionRank": 205,
-   "stateRank": 228,
+   "stateRank": 229,
    "status": "Verbal"
   },
   {
@@ -70,7 +70,7 @@
    "grade": 71,
    "rank": null,
    "positionRank": 209,
-   "stateRank": 244,
+   "stateRank": 245,
    "status": "Verbal"
   },
   {
@@ -93,6 +93,19 @@
    "highSchool": "Stephenson High School",
    "city": "Stone Mountain",
    "state": "GA",
+   "grade": 43,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Verbal"
+  },
+  {
+   "id": "275023",
+   "name": "Karmelo Jordan",
+   "position": "WR",
+   "highSchool": "Lakota West High School",
+   "city": "West Chester",
+   "state": "OH",
    "grade": 43,
    "rank": null,
    "positionRank": null,
@@ -126,5 +139,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-27T08:10Z"
+ "fetchedAt": "2026-11-30T19:12Z"
 }

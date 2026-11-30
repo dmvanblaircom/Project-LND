@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2655",
  "classYear": 2027,
- "listed": 26,
+ "listed": 25,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -30,21 +30,8 @@
    "state": "MS",
    "grade": 79,
    "rank": null,
-   "positionRank": 39,
+   "positionRank": 40,
    "stateRank": 14,
-   "status": "Verbal"
-  },
-  {
-   "id": "272583",
-   "name": "Anquan Jackson",
-   "position": "ATH",
-   "highSchool": "South Jones High School",
-   "city": "Ellisville",
-   "state": "MS",
-   "grade": 77,
-   "rank": null,
-   "positionRank": 51,
-   "stateRank": 22,
    "status": "Verbal"
   },
   {
@@ -70,7 +57,7 @@
    "grade": 77,
    "rank": null,
    "positionRank": 54,
-   "stateRank": 44,
+   "stateRank": 45,
    "status": "Verbal"
   },
   {
@@ -108,7 +95,7 @@
    "state": "TX",
    "grade": 75,
    "rank": null,
-   "positionRank": 177,
+   "positionRank": 178,
    "stateRank": 161,
    "status": "Verbal"
   },
@@ -134,7 +121,7 @@
    "state": "LA",
    "grade": 75,
    "rank": null,
-   "positionRank": 136,
+   "positionRank": 137,
    "stateRank": 42,
    "status": "Verbal"
   },
@@ -173,7 +160,7 @@
    "state": "GA",
    "grade": 75,
    "rank": null,
-   "positionRank": 116,
+   "positionRank": 117,
    "stateRank": 145,
    "status": "Verbal"
   },
@@ -252,7 +239,7 @@
    "grade": 74,
    "rank": null,
    "positionRank": 153,
-   "stateRank": 150,
+   "stateRank": 151,
    "status": "Verbal"
   },
   {
@@ -277,7 +264,7 @@
    "state": "TX",
    "grade": 73,
    "rank": null,
-   "positionRank": 120,
+   "positionRank": 119,
    "stateRank": 240,
    "status": "Verbal"
   },
@@ -290,8 +277,8 @@
    "state": "FL",
    "grade": 73,
    "rank": null,
-   "positionRank": 233,
-   "stateRank": 193,
+   "positionRank": 234,
+   "stateRank": 194,
    "status": "Verbal"
   },
   {
@@ -303,8 +290,8 @@
    "state": "FL",
    "grade": 73,
    "rank": null,
-   "positionRank": 236,
-   "stateRank": 197,
+   "positionRank": 237,
+   "stateRank": 198,
    "status": "Verbal"
   },
   {
@@ -329,7 +316,7 @@
    "state": "TN",
    "grade": 71,
    "rank": null,
-   "positionRank": 84,
+   "positionRank": 85,
    "stateRank": 76,
    "status": "Verbal"
   },
@@ -347,5 +334,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-25T15:15Z"
+ "fetchedAt": "2026-11-30T19:16Z"
 }

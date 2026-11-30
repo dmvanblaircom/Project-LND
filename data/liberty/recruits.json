@@ -31,7 +31,7 @@
    "grade": 76,
    "rank": null,
    "positionRank": 114,
-   "stateRank": 108,
+   "stateRank": 109,
    "status": "Verbal"
   },
   {
@@ -57,20 +57,7 @@
    "grade": 74,
    "rank": null,
    "positionRank": 145,
-   "stateRank": 159,
-   "status": "Verbal"
-  },
-  {
-   "id": "274565",
-   "name": "Russell Davis",
-   "position": "DT",
-   "highSchool": null,
-   "city": "Atlanta",
-   "state": "GA",
-   "grade": 73,
-   "rank": 181,
-   "positionRank": 13,
-   "stateRank": 15,
+   "stateRank": 160,
    "status": "Verbal"
   },
   {
@@ -81,9 +68,22 @@
    "city": "Seattle",
    "state": "WA",
    "grade": 73,
-   "rank": 208,
-   "positionRank": null,
-   "stateRank": null,
+   "rank": 167,
+   "positionRank": 8,
+   "stateRank": 2,
+   "status": "Verbal"
+  },
+  {
+   "id": "274565",
+   "name": "Russell Davis",
+   "position": "DT",
+   "highSchool": null,
+   "city": "Atlanta",
+   "state": "GA",
+   "grade": 73,
+   "rank": 186,
+   "positionRank": 14,
+   "stateRank": 15,
    "status": "Verbal"
   },
   {
@@ -96,7 +96,7 @@
    "grade": 73,
    "rank": null,
    "positionRank": 114,
-   "stateRank": 200,
+   "stateRank": 201,
    "status": "Verbal"
   },
   {
@@ -122,7 +122,7 @@
    "grade": 73,
    "rank": null,
    "positionRank": 159,
-   "stateRank": 182,
+   "stateRank": 183,
    "status": "Verbal"
   },
   {
@@ -134,8 +134,8 @@
    "state": "FL",
    "grade": 72,
    "rank": null,
-   "positionRank": 143,
-   "stateRank": 232,
+   "positionRank": 142,
+   "stateRank": 233,
    "status": "Verbal"
   },
   {
@@ -217,5 +217,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-29T01:11Z"
+ "fetchedAt": "2026-11-30T19:12Z"
 }

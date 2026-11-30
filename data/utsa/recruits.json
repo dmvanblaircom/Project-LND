@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2636",
  "classYear": 2027,
- "listed": 16,
+ "listed": 15,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -18,7 +18,7 @@
    "grade": 78,
    "rank": null,
    "positionRank": 95,
-   "stateRank": 93,
+   "stateRank": 94,
    "status": "Verbal"
   },
   {
@@ -31,7 +31,7 @@
    "grade": 77,
    "rank": null,
    "positionRank": 115,
-   "stateRank": 107,
+   "stateRank": 108,
    "status": "Verbal"
   },
   {
@@ -82,7 +82,7 @@
    "state": "TX",
    "grade": 73,
    "rank": null,
-   "positionRank": 27,
+   "positionRank": 28,
    "stateRank": 244,
    "status": "Verbal"
   },
@@ -97,19 +97,6 @@
    "rank": null,
    "positionRank": 124,
    "stateRank": 228,
-   "status": "Verbal"
-  },
-  {
-   "id": "273118",
-   "name": "Cameron Grady",
-   "position": "RB",
-   "highSchool": "Sonia M. Sotomayor High School",
-   "city": "San Antonio",
-   "state": "TX",
-   "grade": 73,
-   "rank": null,
-   "positionRank": 127,
-   "stateRank": 237,
    "status": "Verbal"
   },
   {
@@ -134,7 +121,7 @@
    "state": "TX",
    "grade": 73,
    "rank": null,
-   "positionRank": 127,
+   "positionRank": 126,
    "stateRank": 249,
    "status": "Verbal"
   },
@@ -217,5 +204,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-25T15:16Z"
+ "fetchedAt": "2026-11-30T19:16Z"
 }

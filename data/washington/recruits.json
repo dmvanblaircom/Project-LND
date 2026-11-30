@@ -160,7 +160,7 @@
    "state": "AZ",
    "grade": 78,
    "rank": null,
-   "positionRank": 43,
+   "positionRank": 44,
    "stateRank": 13,
    "status": "Verbal"
   },
@@ -251,8 +251,8 @@
    "state": "WA",
    "grade": 76,
    "rank": null,
-   "positionRank": 33,
-   "stateRank": 11,
+   "positionRank": 34,
+   "stateRank": 12,
    "status": "Verbal"
   },
   {
@@ -295,5 +295,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-20T10:45Z"
+ "fetchedAt": "2026-11-30T19:17Z"
 }

@@ -30,7 +30,7 @@
    "state": "GA",
    "grade": 75,
    "rank": null,
-   "positionRank": 192,
+   "positionRank": 193,
    "stateRank": 157,
    "status": "Verbal"
   },
@@ -43,8 +43,8 @@
    "state": "FL",
    "grade": 74,
    "rank": null,
-   "positionRank": 208,
-   "stateRank": 159,
+   "positionRank": 209,
+   "stateRank": 160,
    "status": "Verbal"
   },
   {
@@ -69,7 +69,7 @@
    "state": "GA",
    "grade": 73,
    "rank": null,
-   "positionRank": 74,
+   "positionRank": 75,
    "stateRank": 204,
    "status": "Verbal"
   },
@@ -95,8 +95,8 @@
    "state": "NC",
    "grade": 73,
    "rank": null,
-   "positionRank": 23,
-   "stateRank": 48,
+   "positionRank": 24,
+   "stateRank": 49,
    "status": "Verbal"
   },
   {
@@ -109,7 +109,7 @@
    "grade": 73,
    "rank": null,
    "positionRank": 32,
-   "stateRank": 206,
+   "stateRank": 207,
    "status": "Verbal"
   },
   {
@@ -120,8 +120,8 @@
    "city": "Stockbridge",
    "state": "GA",
    "grade": 72,
-   "rank": 204,
-   "positionRank": 10,
+   "rank": 209,
+   "positionRank": 12,
    "stateRank": 18,
    "status": "Verbal"
   },
@@ -191,5 +191,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-25T15:11Z"
+ "fetchedAt": "2026-11-30T19:11Z"
 }

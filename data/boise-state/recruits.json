@@ -9,19 +9,6 @@
  "committedElsewhere": 0,
  "recruits": [
   {
-   "id": "273025",
-   "name": "Ryce Palepoi",
-   "position": "OLB",
-   "highSchool": "Corner Canyon High School",
-   "city": "Draper",
-   "state": "UT",
-   "grade": 78,
-   "rank": null,
-   "positionRank": 46,
-   "stateRank": 9,
-   "status": "Verbal"
-  },
-  {
    "id": "273279",
    "name": "Ben Rainwater",
    "position": "OT",
@@ -31,7 +18,7 @@
    "grade": 77,
    "rank": null,
    "positionRank": 87,
-   "stateRank": 10,
+   "stateRank": 11,
    "status": "Verbal"
   },
   {
@@ -57,7 +44,7 @@
    "grade": 77,
    "rank": null,
    "positionRank": 48,
-   "stateRank": 9,
+   "stateRank": 10,
    "status": "Verbal"
   },
   {
@@ -134,7 +121,7 @@
    "state": "AZ",
    "grade": 75,
    "rank": null,
-   "positionRank": 119,
+   "positionRank": 120,
    "stateRank": 26,
    "status": "Verbal"
   },
@@ -147,7 +134,7 @@
    "state": "GA",
    "grade": 74,
    "rank": null,
-   "positionRank": 147,
+   "positionRank": 148,
    "stateRank": 171,
    "status": "Verbal"
   },
@@ -160,7 +147,7 @@
    "state": "IA",
    "grade": 73,
    "rank": null,
-   "positionRank": 73,
+   "positionRank": 74,
    "stateRank": 20,
    "status": "Verbal"
   },
@@ -187,7 +174,7 @@
    "grade": 73,
    "rank": null,
    "positionRank": 21,
-   "stateRank": 18,
+   "stateRank": 19,
    "status": "Verbal"
   },
   {
@@ -228,7 +215,20 @@
    "positionRank": null,
    "stateRank": null,
    "status": "Verbal"
+  },
+  {
+   "id": "275014",
+   "name": "Kealii Sione",
+   "position": "ILB",
+   "highSchool": null,
+   "city": "Waianae",
+   "state": "HI",
+   "grade": 4,
+   "rank": 214,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-29T22:09Z"
+ "fetchedAt": "2026-11-30T19:09Z"
 }

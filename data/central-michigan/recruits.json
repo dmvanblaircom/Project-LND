@@ -44,7 +44,7 @@
    "grade": 72,
    "rank": null,
    "positionRank": 84,
-   "stateRank": 60,
+   "stateRank": 61,
    "status": "Verbal"
   },
   {
@@ -57,7 +57,7 @@
    "grade": 71,
    "rank": null,
    "positionRank": 97,
-   "stateRank": 85,
+   "stateRank": 86,
    "status": "Verbal"
   },
   {
@@ -204,5 +204,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-27T08:09Z"
+ "fetchedAt": "2026-11-30T19:09Z"
 }

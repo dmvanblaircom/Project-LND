@@ -17,7 +17,7 @@
    "state": "GA",
    "grade": 79,
    "rank": null,
-   "positionRank": 33,
+   "positionRank": 34,
    "stateRank": 54,
    "status": "Verbal"
   },
@@ -82,8 +82,8 @@
    "state": "FL",
    "grade": 76,
    "rank": null,
-   "positionRank": 109,
-   "stateRank": 117,
+   "positionRank": 110,
+   "stateRank": 118,
    "status": "Verbal"
   },
   {
@@ -122,7 +122,7 @@
    "grade": 75,
    "rank": null,
    "positionRank": 90,
-   "stateRank": 143,
+   "stateRank": 144,
    "status": "Verbal"
   },
   {
@@ -135,7 +135,7 @@
    "grade": 74,
    "rank": null,
    "positionRank": 74,
-   "stateRank": 174,
+   "stateRank": 175,
    "status": "Verbal"
   },
   {
@@ -187,7 +187,7 @@
    "grade": 73,
    "rank": null,
    "positionRank": 181,
-   "stateRank": 55,
+   "stateRank": 56,
    "status": "Verbal"
   },
   {
@@ -199,8 +199,8 @@
    "state": "FL",
    "grade": 73,
    "rank": null,
-   "positionRank": 112,
-   "stateRank": 191,
+   "positionRank": 111,
+   "stateRank": 192,
    "status": "Verbal"
   },
   {
@@ -212,8 +212,8 @@
    "state": "FL",
    "grade": 73,
    "rank": null,
-   "positionRank": 29,
-   "stateRank": 211,
+   "positionRank": 30,
+   "stateRank": 212,
    "status": "Verbal"
   },
   {
@@ -226,7 +226,7 @@
    "grade": 73,
    "rank": null,
    "positionRank": 199,
-   "stateRank": 216,
+   "stateRank": 217,
    "status": "Verbal"
   },
   {
@@ -238,7 +238,7 @@
    "state": "AR",
    "grade": 73,
    "rank": null,
-   "positionRank": 24,
+   "positionRank": 25,
    "stateRank": 14,
    "status": "Verbal"
   },
@@ -252,7 +252,7 @@
    "grade": 73,
    "rank": null,
    "positionRank": 201,
-   "stateRank": 219,
+   "stateRank": 220,
    "status": "Verbal"
   },
   {
@@ -265,7 +265,7 @@
    "grade": 72,
    "rank": null,
    "positionRank": 145,
-   "stateRank": 238,
+   "stateRank": 239,
    "status": "Verbal"
   },
   {
@@ -277,8 +277,8 @@
    "state": "FL",
    "grade": 71,
    "rank": null,
-   "positionRank": 153,
-   "stateRank": 242,
+   "positionRank": 152,
+   "stateRank": 243,
    "status": "Verbal"
   },
   {
@@ -295,5 +295,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-25T15:14Z"
+ "fetchedAt": "2026-11-30T19:15Z"
 }

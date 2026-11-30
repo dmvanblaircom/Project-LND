@@ -56,7 +56,7 @@
    "state": "VA",
    "grade": 75,
    "rank": null,
-   "positionRank": 188,
+   "positionRank": 189,
    "stateRank": 34,
    "status": "Verbal"
   },
@@ -68,7 +68,7 @@
    "city": "Gretna",
    "state": "LA",
    "grade": 74,
-   "rank": 120,
+   "rank": 121,
    "positionRank": 9,
    "stateRank": 5,
    "status": "Verbal"
@@ -121,7 +121,7 @@
    "state": "NJ",
    "grade": 72,
    "rank": null,
-   "positionRank": 31,
+   "positionRank": 32,
    "stateRank": 46,
    "status": "Verbal"
   },
@@ -256,5 +256,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-25T15:15Z"
+ "fetchedAt": "2026-11-30T19:15Z"
 }

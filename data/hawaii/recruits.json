@@ -30,7 +30,7 @@
    "state": "NV",
    "grade": 71,
    "rank": null,
-   "positionRank": 181,
+   "positionRank": 182,
    "stateRank": 18,
    "status": "Verbal"
   },
@@ -113,5 +113,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-25T15:11Z"
+ "fetchedAt": "2026-11-30T19:11Z"
 }
