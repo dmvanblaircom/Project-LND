@@ -1,7 +1,16 @@
 {
  "team": "virginia",
- "updated": "2026-11-30T13:08:08.099248+00:00",
+ "updated": "2026-11-30T17:38:12.486115+00:00",
  "items": [
+  {
+   "title": "CavsCorner Video: Pribula and Robinson talk beating the Hokies",
+   "link": "https://on3.com/sites/cavs-corner/news/cavscorner-video-pribula-and-robinson-talk-beating-the-hokies/",
+   "source": "CavsCorner",
+   "summary": "Following UVa's 37-13 win, QB Beau Pribula and LB Kam Robinson talk about beating the Hokies in Lane Stadium, how it went down, and more.",
+   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/11/29152911/935727142_2366556200757737_3810082503064152940_n.png.jpeg",
+   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
+   "published": "2026-11-30T17:30:00+00:00"
+  },
   {
    "title": "Latest Bowl Projections for Virginia Football After Rivalry Win Over Virginia Tech",
    "link": "https://www.si.com/college/virginia/latest-bowl-projections-for-virginia-football-after-rivalry-win-over-virginia-tech-01m8n6bt561j?utm_source=RSS",
@@ -289,15 +298,6 @@
    "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/04/09193132/Deuce-Prince-blue.jpeg",
    "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
    "published": "2026-11-17T17:30:00+00:00"
-  },
-  {
-   "title": "Take Two: Breaking down UVa's win over the Golden Bears",
-   "link": "https://on3.com/sites/cavs-corner/news/take-two-breaking-down-uvas-win-over-the-golden-bears/",
-   "source": "CavsCorner",
-   "summary": "We look back at UVa's 36-7 blowout win over Cal as we break down what stood out and how things looked in a bounce-back win over the Golden Bears.",
-   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/11/15084737/2026-11-14T214113Z_1031088982_MT1USATODAY30353716_RTRMADP_3_NCAA-FOOTBALL-CALIFORNIA-AT-VIRGINIA.jpg",
-   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
-   "published": "2026-11-16T11:30:00+00:00"
   }
  ]
 }
