@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-11-29T20:13:34Z",
+ "builtAt": "2026-11-30T16:41:07Z",
  "ranked": {
   "passOffense": true,
   "turnoverMargin": true
@@ -792,7 +792,7 @@
   "228": {
    "games": 12,
    "giveaways": 17,
-   "passAllowed": 193.7,
+   "passAllowed": 193.8,
    "ranks": {
     "passOffense": {
      "rank": 114,
@@ -1336,7 +1336,7 @@
   "256": {
    "games": 12,
    "giveaways": 12,
-   "passAllowed": 231.9,
+   "passAllowed": 232.0,
    "ranks": {
     "passOffense": {
      "rank": 32,
