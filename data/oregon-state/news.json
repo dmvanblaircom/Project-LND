@@ -1,7 +1,16 @@
 {
  "team": "oregon-state",
- "updated": "2026-12-01T14:08:07.177457+00:00",
+ "updated": "2026-12-01T15:08:16.213593+00:00",
  "items": [
+  {
+   "title": "Dam Podcast: Signing Day Preview",
+   "link": "https://on3.com/teams/oregon-state-beavers/news/dam-podcast-signing-day-preview/",
+   "source": "BeaverBlitz (On3)",
+   "summary": "Join BeaverBlitz staff as we preview Oregon State's signing class. We will also recap the Beavers win over Fresno State and talk bowl game possibilities.",
+   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/09/06104922/2026-09-05T205817Z_394677882_MT1USATODAY29749674_RTRMADP_3_NCAA-FOOTBALL-OREGON-STATE-AT-HOUSTON.jpg",
+   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
+   "published": "2026-12-01T14:49:58+00:00"
+  },
   {
    "title": "PFF: Where Oregon State Football Ranks Nationally After 7-5 Regular Season",
    "link": "https://on3.com/teams/oregon-state-beavers/news/pff-where-oregon-state-football-ranks-nationally-after-7-5-regular-season/",
@@ -190,15 +199,6 @@
    "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/11/22081349/112126-team-01.jpg",
    "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
    "published": "2026-11-27T13:00:00+00:00"
-  },
-  {
-   "title": "Opponent Deep Dive: Learning More About Fresno State",
-   "link": "https://on3.com/teams/oregon-state-beavers/news/opponent-deep-dive-learning-more-about-fresno-state-2/",
-   "source": "BeaverBlitz (On3)",
-   "summary": "With the Oregon State football team gearing up to face Fresno State on Saturday, BeaverBlitz's Brenden Slaughter takes a closer look at Matt Entz's Bulldogs!",
-   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/11/23204530/2026-09-06T045516Z_1415803311_MT1USATODAY29755681_RTRMADP_3_NCAA-FOOTBALL-FRESNO-STATE-AT-SOUTHERN-CALIFORNIA.jpg",
-   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
-   "published": "2026-11-26T16:00:00+00:00"
   },
   {
    "title": "Oregon State Football: Offense, Defense Meets The Media (Nov. 24, 2026)",
