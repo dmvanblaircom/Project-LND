@@ -1,7 +1,16 @@
 {
  "team": "virginia",
- "updated": "2026-12-01T15:38:10.189855+00:00",
+ "updated": "2026-12-01T17:38:14.736901+00:00",
  "items": [
+  {
+   "title": "CavsCorner 4-3-4 Breakdown: Hoos Own the Commonwealth",
+   "link": "https://on3.com/sites/cavs-corner/news/cavscorner-4-3-4-breakdown-hoos-own-the-commonwealth/",
+   "source": "CavsCorner",
+   "summary": "In his latest feature for CavsCorner, Deuce Prince breaks down UVa's dominant win at Virginia Tech, its implications for the rivalry going forward, and its impact on the future of Virginia football.",
+   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/04/09193132/Deuce-Prince-blue.jpeg",
+   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
+   "published": "2026-12-01T17:30:00+00:00"
+  },
   {
    "title": "Pre-Portal, What Could Virginia Football 2027 Roster Look Like?",
    "link": "https://www.si.com/college/virginia/pre-portal-what-could-virginia-football-2027-roster-look-like-01m8q43vb2y5?utm_source=RSS",
@@ -289,15 +298,6 @@
    "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/11/07151651/ed-ob.jpg",
    "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
    "published": "2026-11-18T17:30:00+00:00"
-  },
-  {
-   "title": "The 3-2-1: Hoos to close out home schedule against UNC",
-   "link": "https://on3.com/sites/cavs-corner/news/the-3-2-1-hoos-to-close-out-home-schedule-against-unc/",
-   "source": "CavsCorner",
-   "summary": "The 3-2-1 is back to look at three things we know, ask two questions, and make one prediction coming off yesterday's press conference.",
-   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2025/09/17052747/USATSI_27072439-scaled.jpg",
-   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
-   "published": "2026-11-18T11:30:00+00:00"
   }
  ]
 }

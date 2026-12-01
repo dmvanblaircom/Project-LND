@@ -8,7 +8,7 @@
  "seasonType": 2,
  "week": 14,
  "weekText": "Week 14",
- "sourceUpdated": "2026-11-30T09:00Z",
+ "sourceUpdated": "2026-12-01T09:00Z",
  "teams": [
   {
    "espnId": "61",
@@ -20,18 +20,18 @@
    "record": "11-1",
    "odds": {
     "playoff": 100.0,
-    "title": 29.5,
-    "titleGame": 46.8,
-    "conference": 64.4,
-    "winOut": 64.4
+    "title": 30.2,
+    "titleGame": 47.8,
+    "conference": 66.3,
+    "winOut": 66.3
    },
    "projected": {
-    "wins": 11.6,
-    "losses": 1.4
+    "wins": 11.7,
+    "losses": 1.3
    },
    "prev": {
     "playoff": 100.0,
-    "title": 30.0
+    "title": 29.5
    }
   },
   {
@@ -44,8 +44,8 @@
    "record": "11-1",
    "odds": {
     "playoff": 100.0,
-    "title": 22.5,
-    "titleGame": 39.4,
+    "title": 22.7,
+    "titleGame": 40.0,
     "conference": 0.0,
     "winOut": 0.0
    },
@@ -55,7 +55,7 @@
    },
    "prev": {
     "playoff": 100.0,
-    "title": 23.0
+    "title": 22.5
    }
   },
   {
@@ -68,18 +68,18 @@
    "record": "10-2",
    "odds": {
     "playoff": 100.0,
-    "title": 15.6,
-    "titleGame": 31.5,
-    "conference": 35.6,
-    "winOut": 35.6
+    "title": 15.3,
+    "titleGame": 31.3,
+    "conference": 33.8,
+    "winOut": 33.8
    },
    "projected": {
-    "wins": 10.4,
-    "losses": 2.6
+    "wins": 10.3,
+    "losses": 2.7
    },
    "prev": {
     "playoff": 100.0,
-    "title": 15.3
+    "title": 15.6
    }
   },
   {
@@ -88,7 +88,7 @@
    "abbr": "OSU",
    "rank": 4,
    "rating": 24.6,
-   "rankChange": 2,
+   "rankChange": 0,
    "record": "8-4",
    "odds": {
     "playoff": 0.0,
@@ -112,22 +112,22 @@
    "abbr": "MIA",
    "rank": 5,
    "rating": 24.4,
-   "rankChange": -1,
+   "rankChange": 0,
    "record": "11-1",
    "odds": {
     "playoff": 99.5,
-    "title": 10.1,
-    "titleGame": 20.2,
-    "conference": 59.8,
-    "winOut": 59.8
+    "title": 9.6,
+    "titleGame": 20.1,
+    "conference": 57.9,
+    "winOut": 57.9
    },
    "projected": {
     "wins": 11.6,
     "losses": 1.4
    },
    "prev": {
-    "playoff": 99.7,
-    "title": 9.2
+    "playoff": 99.5,
+    "title": 10.1
    }
   },
   {
@@ -136,12 +136,12 @@
    "abbr": "ALA",
    "rank": 6,
    "rating": 22.7,
-   "rankChange": -1,
+   "rankChange": 0,
    "record": "9-3",
    "odds": {
-    "playoff": 24.7,
-    "title": 1.1,
-    "titleGame": 2.6,
+    "playoff": 23.9,
+    "title": 1.0,
+    "titleGame": 2.4,
     "conference": 0.0,
     "winOut": 0.0
    },
@@ -150,8 +150,8 @@
     "losses": 3.0
    },
    "prev": {
-    "playoff": 24.8,
-    "title": 1.2
+    "playoff": 24.7,
+    "title": 1.1
    }
   },
   {
@@ -160,22 +160,22 @@
    "abbr": "IU",
    "rank": 7,
    "rating": 21.1,
-   "rankChange": 1,
+   "rankChange": 0,
    "record": "10-2",
    "odds": {
-    "playoff": 81.6,
-    "title": 3.0,
-    "titleGame": 7.5,
-    "conference": 79.3,
-    "winOut": 79.3
+    "playoff": 85.4,
+    "title": 3.1,
+    "titleGame": 7.4,
+    "conference": 83.4,
+    "winOut": 83.4
    },
    "projected": {
     "wins": 10.8,
     "losses": 2.2
    },
    "prev": {
-    "playoff": 82.0,
-    "title": 2.8
+    "playoff": 81.6,
+    "title": 3.0
    }
   },
   {
@@ -184,14 +184,14 @@
    "abbr": "WAKE",
    "rank": 8,
    "rating": 21.0,
-   "rankChange": 2,
+   "rankChange": 0,
    "record": "11-1",
    "odds": {
     "playoff": 99.6,
     "title": 4.9,
-    "titleGame": 12.8,
-    "conference": 40.3,
-    "winOut": 40.3
+    "titleGame": 12.9,
+    "conference": 42.1,
+    "winOut": 42.1
    },
    "projected": {
     "wins": 11.4,
@@ -199,7 +199,7 @@
    },
    "prev": {
     "playoff": 99.6,
-    "title": 5.0
+    "title": 4.9
    }
   },
   {
@@ -232,18 +232,18 @@
    "abbr": "UTAH",
    "rank": 10,
    "rating": 19.8,
-   "rankChange": 1,
+   "rankChange": 0,
    "record": "12-0",
    "odds": {
     "playoff": 100.0,
     "title": 6.1,
-    "titleGame": 17.0,
-    "conference": 57.2,
-    "winOut": 57.2
+    "titleGame": 16.6,
+    "conference": 54.1,
+    "winOut": 54.1
    },
    "projected": {
-    "wins": 12.6,
-    "losses": 0.4
+    "wins": 12.5,
+    "losses": 0.5
    },
    "prev": {
     "playoff": 100.0,
@@ -256,7 +256,7 @@
    "abbr": "ORE",
    "rank": 11,
    "rating": 19.8,
-   "rankChange": -4,
+   "rankChange": 0,
    "record": "8-4",
    "odds": {
     "playoff": 0.0,
@@ -284,8 +284,8 @@
    "record": "10-2",
    "odds": {
     "playoff": 100.0,
-    "title": 3.1,
-    "titleGame": 8.9,
+    "title": 3.3,
+    "titleGame": 8.7,
     "conference": 0.0,
     "winOut": 0.0
    },
@@ -295,7 +295,7 @@
    },
    "prev": {
     "playoff": 100.0,
-    "title": 3.3
+    "title": 3.1
    }
   },
   {
@@ -331,19 +331,19 @@
    "rankChange": 0,
    "record": "11-1",
    "odds": {
-    "playoff": 76.0,
-    "title": 1.4,
-    "titleGame": 3.9,
-    "conference": 42.8,
-    "winOut": 42.8
+    "playoff": 77.5,
+    "title": 1.2,
+    "titleGame": 3.8,
+    "conference": 45.9,
+    "winOut": 45.9
    },
    "projected": {
-    "wins": 11.4,
-    "losses": 1.6
+    "wins": 11.5,
+    "losses": 1.5
    },
    "prev": {
-    "playoff": 75.9,
-    "title": 1.2
+    "playoff": 76.0,
+    "title": 1.4
    }
   },
   {
@@ -352,12 +352,12 @@
    "abbr": "IOWA",
    "rank": 15,
    "rating": 17.3,
-   "rankChange": 1,
+   "rankChange": 0,
    "record": "10-2",
    "odds": {
-    "playoff": 90.1,
-    "title": 1.4,
-    "titleGame": 4.3,
+    "playoff": 89.9,
+    "title": 1.3,
+    "titleGame": 4.1,
     "conference": 0.0,
     "winOut": 0.0
    },
@@ -366,7 +366,7 @@
     "losses": 2.0
    },
    "prev": {
-    "playoff": 90.2,
+    "playoff": 90.1,
     "title": 1.4
    }
   },
@@ -376,12 +376,12 @@
    "abbr": "BYU",
    "rank": 16,
    "rating": 16.7,
-   "rankChange": 1,
+   "rankChange": 0,
    "record": "10-2",
    "odds": {
     "playoff": 98.9,
-    "title": 1.3,
-    "titleGame": 4.3,
+    "title": 1.2,
+    "titleGame": 4.0,
     "conference": 0.0,
     "winOut": 0.0
    },
@@ -391,7 +391,7 @@
    },
    "prev": {
     "playoff": 98.9,
-    "title": 1.4
+    "title": 1.3
    }
   },
   {
@@ -400,11 +400,11 @@
    "abbr": "USC",
    "rank": 17,
    "rating": 16.0,
-   "rankChange": 3,
+   "rankChange": 0,
    "record": "9-3",
    "odds": {
-    "playoff": 7.0,
-    "title": 0.1,
+    "playoff": 6.7,
+    "title": 0.0,
     "titleGame": 0.2,
     "conference": 0.0,
     "winOut": 0.0
@@ -424,7 +424,7 @@
    "abbr": "LOU",
    "rank": 18,
    "rating": 15.1,
-   "rankChange": -3,
+   "rankChange": 0,
    "record": "8-4",
    "odds": {
     "playoff": 0.0,
@@ -472,7 +472,7 @@
    "abbr": "NEB",
    "rank": 20,
    "rating": 13.7,
-   "rankChange": -2,
+   "rankChange": 0,
    "record": "7-5",
    "odds": {
     "playoff": 0.0,
@@ -520,7 +520,7 @@
    "abbr": "ARIZ",
    "rank": 22,
    "rating": 13.1,
-   "rankChange": 2,
+   "rankChange": 0,
    "record": "9-3",
    "odds": {
     "playoff": 0.0,
@@ -568,7 +568,7 @@
    "abbr": "NU",
    "rank": 24,
    "rating": 12.2,
-   "rankChange": 4,
+   "rankChange": 0,
    "record": "7-5",
    "odds": {
     "playoff": 0.0,
@@ -592,7 +592,7 @@
    "abbr": "AUB",
    "rank": 25,
    "rating": 11.6,
-   "rankChange": 9,
+   "rankChange": 0,
    "record": "8-4",
    "odds": {
     "playoff": 0.0,
@@ -616,7 +616,7 @@
    "abbr": "HOU",
    "rank": 26,
    "rating": 11.4,
-   "rankChange": 3,
+   "rankChange": 0,
    "record": "9-3",
    "odds": {
     "playoff": 0.0,
@@ -664,7 +664,7 @@
    "abbr": "PSU",
    "rank": 28,
    "rating": 11.2,
-   "rankChange": -2,
+   "rankChange": 0,
    "record": "7-5",
    "odds": {
     "playoff": 0.0,
@@ -688,7 +688,7 @@
    "abbr": "WIS",
    "rank": 29,
    "rating": 10.9,
-   "rankChange": 3,
+   "rankChange": 0,
    "record": "8-4",
    "odds": {
     "playoff": 0.0,
@@ -712,7 +712,7 @@
    "abbr": "DUKE",
    "rank": 30,
    "rating": 10.6,
-   "rankChange": -5,
+   "rankChange": 0,
    "record": "7-5",
    "odds": {
     "playoff": 0.0,
@@ -760,7 +760,7 @@
    "abbr": "BAY",
    "rank": 32,
    "rating": 10.4,
-   "rankChange": -2,
+   "rankChange": 0,
    "record": "6-6",
    "odds": {
     "playoff": 0.0,
@@ -784,21 +784,21 @@
    "abbr": "UCLA",
    "rank": 33,
    "rating": 10.0,
-   "rankChange": -11,
+   "rankChange": 0,
    "record": "10-2",
    "odds": {
-    "playoff": 22.4,
+    "playoff": 18.4,
     "title": 0.0,
     "titleGame": 0.2,
-    "conference": 20.7,
-    "winOut": 20.7
+    "conference": 16.6,
+    "winOut": 16.6
    },
    "projected": {
     "wins": 10.2,
     "losses": 2.8
    },
    "prev": {
-    "playoff": 21.9,
+    "playoff": 22.4,
     "title": 0.0
    }
   },
@@ -808,7 +808,7 @@
    "abbr": "UK",
    "rank": 34,
    "rating": 9.7,
-   "rankChange": 2,
+   "rankChange": 0,
    "record": "8-4",
    "odds": {
     "playoff": 0.0,
@@ -832,21 +832,21 @@
    "abbr": "BOIS",
    "rank": 35,
    "rating": 9.4,
-   "rankChange": -2,
+   "rankChange": 0,
    "record": "10-2",
    "odds": {
-    "playoff": 48.6,
-    "title": 0.1,
-    "titleGame": 0.3,
-    "conference": 87.8,
-    "winOut": 87.8
+    "playoff": 46.7,
+    "title": 0.0,
+    "titleGame": 0.4,
+    "conference": 90.5,
+    "winOut": 90.5
    },
    "projected": {
     "wins": 10.9,
     "losses": 2.1
    },
    "prev": {
-    "playoff": 48.4,
+    "playoff": 48.6,
     "title": 0.1
    }
   },
@@ -856,7 +856,7 @@
    "abbr": "WASH",
    "rank": 36,
    "rating": 9.4,
-   "rankChange": 3,
+   "rankChange": 0,
    "record": "8-4",
    "odds": {
     "playoff": 0.1,
@@ -870,7 +870,7 @@
     "losses": 4.0
    },
    "prev": {
-    "playoff": 0.2,
+    "playoff": 0.1,
     "title": 0.0
    }
   },
@@ -880,7 +880,7 @@
    "abbr": "SC",
    "rank": 37,
    "rating": 9.2,
-   "rankChange": -2,
+   "rankChange": 0,
    "record": "6-6",
    "odds": {
     "playoff": 0.0,
@@ -904,7 +904,7 @@
    "abbr": "UNC",
    "rank": 38,
    "rating": 8.4,
-   "rankChange": 2,
+   "rankChange": 0,
    "record": "6-6",
    "odds": {
     "playoff": 0.0,
@@ -928,7 +928,7 @@
    "abbr": "SMU",
    "rank": 39,
    "rating": 7.4,
-   "rankChange": -2,
+   "rankChange": 0,
    "record": "7-5",
    "odds": {
     "playoff": 0.0,
@@ -952,7 +952,7 @@
    "abbr": "KU",
    "rank": 40,
    "rating": 6.9,
-   "rankChange": 1,
+   "rankChange": 0,
    "record": "4-8",
    "odds": {
     "playoff": 0.0,
@@ -976,18 +976,18 @@
    "abbr": "UNM",
    "rank": 41,
    "rating": 6.5,
-   "rankChange": 4,
+   "rankChange": 0,
    "record": "10-2",
    "odds": {
-    "playoff": 0.8,
+    "playoff": 0.7,
     "title": 0.0,
     "titleGame": 0.0,
-    "conference": 70.3,
-    "winOut": 70.3
+    "conference": 77.1,
+    "winOut": 77.1
    },
    "projected": {
-    "wins": 10.7,
-    "losses": 2.3
+    "wins": 10.8,
+    "losses": 2.2
    },
    "prev": {
     "playoff": 0.8,
@@ -1000,7 +1000,7 @@
    "abbr": "UVA",
    "rank": 42,
    "rating": 6.5,
-   "rankChange": 5,
+   "rankChange": 0,
    "record": "7-5",
    "odds": {
     "playoff": 0.0,
@@ -1024,7 +1024,7 @@
    "abbr": "TCU",
    "rank": 43,
    "rating": 6.3,
-   "rankChange": -1,
+   "rankChange": 0,
    "record": "5-7",
    "odds": {
     "playoff": 0.0,
@@ -1048,7 +1048,7 @@
    "abbr": "MICH",
    "rank": 44,
    "rating": 6.1,
-   "rankChange": -6,
+   "rankChange": 0,
    "record": "6-6",
    "odds": {
     "playoff": 0.0,
@@ -1072,7 +1072,7 @@
    "abbr": "ILL",
    "rank": 45,
    "rating": 5.9,
-   "rankChange": -2,
+   "rankChange": 0,
    "record": "6-6",
    "odds": {
     "playoff": 0.0,
@@ -1120,7 +1120,7 @@
    "abbr": "JMU",
    "rank": 47,
    "rating": 5.0,
-   "rankChange": 11,
+   "rankChange": 0,
    "record": "9-3",
    "odds": {
     "playoff": 0.0,
@@ -1144,21 +1144,21 @@
    "abbr": "LIB",
    "rank": 48,
    "rating": 4.4,
-   "rankChange": 3,
+   "rankChange": 0,
    "record": "11-1",
    "odds": {
-    "playoff": 24.4,
+    "playoff": 24.1,
     "title": 0.0,
     "titleGame": 0.1,
-    "conference": 76.6,
-    "winOut": 76.6
+    "conference": 80.7,
+    "winOut": 80.7
    },
    "projected": {
     "wins": 11.8,
     "losses": 1.2
    },
    "prev": {
-    "playoff": 24.6,
+    "playoff": 24.4,
     "title": 0.0
    }
   },
@@ -1168,7 +1168,7 @@
    "abbr": "FSU",
    "rank": 49,
    "rating": 4.2,
-   "rankChange": -5,
+   "rankChange": 0,
    "record": "5-7",
    "odds": {
     "playoff": 0.0,
@@ -1192,7 +1192,7 @@
    "abbr": "ORST",
    "rank": 50,
    "rating": 3.6,
-   "rankChange": 12,
+   "rankChange": 0,
    "record": "7-5",
    "odds": {
     "playoff": 0.0,
@@ -1216,7 +1216,7 @@
    "abbr": "TXST",
    "rank": 51,
    "rating": 3.6,
-   "rankChange": -2,
+   "rankChange": 0,
    "record": "7-5",
    "odds": {
     "playoff": 0.0,
@@ -1240,7 +1240,7 @@
    "abbr": "ISU",
    "rank": 52,
    "rating": 3.4,
-   "rankChange": 8,
+   "rankChange": 0,
    "record": "6-6",
    "odds": {
     "playoff": 0.0,
@@ -1288,7 +1288,7 @@
    "abbr": "ASU",
    "rank": 54,
    "rating": 3.0,
-   "rankChange": -2,
+   "rankChange": 0,
    "record": "6-6",
    "odds": {
     "playoff": 0.0,
@@ -1312,7 +1312,7 @@
    "abbr": "UCF",
    "rank": 55,
    "rating": 2.7,
-   "rankChange": -5,
+   "rankChange": 0,
    "record": "6-6",
    "odds": {
     "playoff": 0.0,
@@ -1336,18 +1336,18 @@
    "abbr": "GASO",
    "rank": 56,
    "rating": 2.5,
-   "rankChange": 15,
+   "rankChange": 0,
    "record": "8-4",
    "odds": {
     "playoff": 0.0,
     "title": 0.0,
     "titleGame": 0.0,
-    "conference": 58.1,
-    "winOut": 58.1
+    "conference": 65.6,
+    "winOut": 65.6
    },
    "projected": {
-    "wins": 8.6,
-    "losses": 4.4
+    "wins": 8.7,
+    "losses": 4.3
    },
    "prev": {
     "playoff": 0.0,
@@ -1360,7 +1360,7 @@
    "abbr": "PITT",
    "rank": 57,
    "rating": 2.5,
-   "rankChange": -9,
+   "rankChange": 0,
    "record": "6-6",
    "odds": {
     "playoff": 0.0,
@@ -1384,7 +1384,7 @@
    "abbr": "ARK",
    "rank": 58,
    "rating": 2.4,
-   "rankChange": 1,
+   "rankChange": 0,
    "record": "4-8",
    "odds": {
     "playoff": 0.0,
@@ -1408,7 +1408,7 @@
    "abbr": "VAN",
    "rank": 59,
    "rating": 1.6,
-   "rankChange": 6,
+   "rankChange": 0,
    "record": "4-8",
    "odds": {
     "playoff": 0.0,
@@ -1432,7 +1432,7 @@
    "abbr": "CIN",
    "rank": 60,
    "rating": 1.5,
-   "rankChange": -4,
+   "rankChange": 0,
    "record": "6-6",
    "odds": {
     "playoff": 0.0,
@@ -1456,18 +1456,18 @@
    "abbr": "UNT",
    "rank": 61,
    "rating": 1.4,
-   "rankChange": 2,
+   "rankChange": 0,
    "record": "8-4",
    "odds": {
     "playoff": 0.0,
     "title": 0.0,
     "titleGame": 0.0,
-    "conference": 59.0,
-    "winOut": 59.0
+    "conference": 53.0,
+    "winOut": 53.0
    },
    "projected": {
-    "wins": 8.6,
-    "losses": 4.4
+    "wins": 8.5,
+    "losses": 4.5
    },
    "prev": {
     "playoff": 0.0,
@@ -1480,7 +1480,7 @@
    "abbr": "COLO",
    "rank": 62,
    "rating": 1.1,
-   "rankChange": 10,
+   "rankChange": 0,
    "record": "5-7",
    "odds": {
     "playoff": 0.0,
@@ -1504,7 +1504,7 @@
    "abbr": "MEM",
    "rank": 63,
    "rating": 1.1,
-   "rankChange": -8,
+   "rankChange": 0,
    "record": "8-4",
    "odds": {
     "playoff": 0.0,
@@ -1552,7 +1552,7 @@
    "abbr": "VT",
    "rank": 65,
    "rating": 0.9,
-   "rankChange": -11,
+   "rankChange": 0,
    "record": "6-6",
    "odds": {
     "playoff": 0.0,
@@ -1576,7 +1576,7 @@
    "abbr": "KSU",
    "rank": 66,
    "rating": 0.8,
-   "rankChange": -5,
+   "rankChange": 0,
    "record": "4-8",
    "odds": {
     "playoff": 0.0,
@@ -1600,7 +1600,7 @@
    "abbr": "MSU",
    "rank": 67,
    "rating": 0.3,
-   "rankChange": 3,
+   "rankChange": 0,
    "record": "4-8",
    "odds": {
     "playoff": 0.0,
@@ -1624,7 +1624,7 @@
    "abbr": "MINN",
    "rank": 68,
    "rating": 0.0,
-   "rankChange": -1,
+   "rankChange": 0,
    "record": "6-6",
    "odds": {
     "playoff": 0.0,
@@ -1672,7 +1672,7 @@
    "abbr": "SYR",
    "rank": 70,
    "rating": -0.1,
-   "rankChange": -2,
+   "rankChange": 0,
    "record": "5-7",
    "odds": {
     "playoff": 0.0,
@@ -1696,18 +1696,18 @@
    "abbr": "LT",
    "rank": 71,
    "rating": -0.1,
-   "rankChange": -14,
+   "rankChange": 0,
    "record": "9-3",
    "odds": {
     "playoff": 0.0,
     "title": 0.0,
     "titleGame": 0.0,
-    "conference": 41.9,
-    "winOut": 41.9
+    "conference": 34.4,
+    "winOut": 34.4
    },
    "projected": {
-    "wins": 9.4,
-    "losses": 3.6
+    "wins": 9.3,
+    "losses": 3.7
    },
    "prev": {
     "playoff": 0.0,
@@ -1720,7 +1720,7 @@
    "abbr": "NCSU",
    "rank": 72,
    "rating": -0.2,
-   "rankChange": -6,
+   "rankChange": 0,
    "record": "5-7",
    "odds": {
     "playoff": 0.0,
@@ -1744,18 +1744,18 @@
    "abbr": "NDSU",
    "rank": 73,
    "rating": -0.6,
-   "rankChange": 2,
+   "rankChange": 0,
    "record": "10-2",
    "odds": {
     "playoff": 0.1,
     "title": 0.0,
     "titleGame": 0.0,
-    "conference": 29.7,
-    "winOut": 29.7
+    "conference": 22.9,
+    "winOut": 22.9
    },
    "projected": {
-    "wins": 10.3,
-    "losses": 2.7
+    "wins": 10.2,
+    "losses": 2.8
    },
    "prev": {
     "playoff": 0.1,
@@ -1768,7 +1768,7 @@
    "abbr": "PUR",
    "rank": 74,
    "rating": -1.1,
-   "rankChange": 2,
+   "rankChange": 0,
    "record": "3-9",
    "odds": {
     "playoff": 0.0,
@@ -1792,7 +1792,7 @@
    "abbr": "AFA",
    "rank": 75,
    "rating": -1.1,
-   "rankChange": -2,
+   "rankChange": 0,
    "record": "9-3",
    "odds": {
     "playoff": 0.0,
@@ -1816,21 +1816,21 @@
    "abbr": "UTSA",
    "rank": 76,
    "rating": -1.4,
-   "rankChange": 1,
+   "rankChange": 0,
    "record": "10-2",
    "odds": {
-    "playoff": 26.1,
+    "playoff": 28.4,
     "title": 0.0,
     "titleGame": 0.0,
-    "conference": 41.1,
-    "winOut": 41.1
+    "conference": 47.0,
+    "winOut": 47.0
    },
    "projected": {
-    "wins": 10.4,
-    "losses": 2.6
+    "wins": 10.5,
+    "losses": 2.5
    },
    "prev": {
-    "playoff": 26.2,
+    "playoff": 26.1,
     "title": 0.0
    }
   },
@@ -1840,7 +1840,7 @@
    "abbr": "MD",
    "rank": 77,
    "rating": -1.6,
-   "rankChange": 1,
+   "rankChange": 0,
    "record": "4-8",
    "odds": {
     "playoff": 0.0,
@@ -1864,7 +1864,7 @@
    "abbr": "FRES",
    "rank": 78,
    "rating": -1.6,
-   "rankChange": -4,
+   "rankChange": 0,
    "record": "6-6",
    "odds": {
     "playoff": 0.0,
@@ -1888,14 +1888,14 @@
    "abbr": "ARMY",
    "rank": 79,
    "rating": -2.9,
-   "rankChange": 2,
+   "rankChange": 0,
    "record": "6-5",
    "odds": {
     "playoff": 0.0,
     "title": 0.0,
     "titleGame": 0.0,
     "conference": 0.0,
-    "winOut": 54.7
+    "winOut": 54.9
    },
    "projected": {
     "wins": 6.5,
@@ -1912,14 +1912,14 @@
    "abbr": "TOL",
    "rank": 80,
    "rating": -3.1,
-   "rankChange": 2,
+   "rankChange": 0,
    "record": "10-2",
    "odds": {
     "playoff": 0.0,
     "title": 0.0,
     "titleGame": 0.0,
-    "conference": 71.2,
-    "winOut": 71.2
+    "conference": 71.6,
+    "winOut": 71.6
    },
    "projected": {
     "wins": 10.7,
@@ -1936,7 +1936,7 @@
    "abbr": "UNLV",
    "rank": 81,
    "rating": -3.3,
-   "rankChange": 5,
+   "rankChange": 0,
    "record": "8-4",
    "odds": {
     "playoff": 0.0,
@@ -1960,7 +1960,7 @@
    "abbr": "UL",
    "rank": 82,
    "rating": -3.3,
-   "rankChange": -2,
+   "rankChange": 0,
    "record": "9-3",
    "odds": {
     "playoff": 0.0,
@@ -1984,7 +1984,7 @@
    "abbr": "CONN",
    "rank": 83,
    "rating": -3.8,
-   "rankChange": 4,
+   "rankChange": 0,
    "record": "7-5",
    "odds": {
     "playoff": 0.0,
@@ -2008,14 +2008,14 @@
    "abbr": "NAVY",
    "rank": 84,
    "rating": -4.3,
-   "rankChange": -1,
+   "rankChange": 0,
    "record": "5-6",
    "odds": {
     "playoff": 0.0,
     "title": 0.0,
     "titleGame": 0.0,
     "conference": 0.0,
-    "winOut": 45.3
+    "winOut": 45.1
    },
    "projected": {
     "wins": 5.5,
@@ -2032,7 +2032,7 @@
    "abbr": "WMU",
    "rank": 85,
    "rating": -4.5,
-   "rankChange": -1,
+   "rankChange": 0,
    "record": "8-4",
    "odds": {
     "playoff": 0.0,
@@ -2056,7 +2056,7 @@
    "abbr": "FAU",
    "rank": 86,
    "rating": -4.6,
-   "rankChange": 7,
+   "rankChange": 0,
    "record": "8-4",
    "odds": {
     "playoff": 0.0,
@@ -2080,7 +2080,7 @@
    "abbr": "USU",
    "rank": 87,
    "rating": -4.6,
-   "rankChange": 4,
+   "rankChange": 0,
    "record": "5-7",
    "odds": {
     "playoff": 0.0,
@@ -2104,7 +2104,7 @@
    "abbr": "BC",
    "rank": 88,
    "rating": -4.9,
-   "rankChange": -3,
+   "rankChange": 0,
    "record": "5-7",
    "odds": {
     "playoff": 0.0,
@@ -2128,7 +2128,7 @@
    "abbr": "USF",
    "rank": 89,
    "rating": -4.9,
-   "rankChange": 1,
+   "rankChange": 0,
    "record": "7-5",
    "odds": {
     "playoff": 0.0,
@@ -2152,7 +2152,7 @@
    "abbr": "GT",
    "rank": 90,
    "rating": -4.9,
-   "rankChange": -11,
+   "rankChange": 0,
    "record": "3-9",
    "odds": {
     "playoff": 0.0,
@@ -2176,7 +2176,7 @@
    "abbr": "STAN",
    "rank": 91,
    "rating": -5.1,
-   "rankChange": 1,
+   "rankChange": 0,
    "record": "7-5",
    "odds": {
     "playoff": 0.0,
@@ -2200,7 +2200,7 @@
    "abbr": "RUTG",
    "rank": 92,
    "rating": -5.1,
-   "rankChange": -3,
+   "rankChange": 0,
    "record": "3-9",
    "odds": {
     "playoff": 0.0,
@@ -2224,14 +2224,14 @@
    "abbr": "JXST",
    "rank": 93,
    "rating": -5.1,
-   "rankChange": 1,
+   "rankChange": 0,
    "record": "9-3",
    "odds": {
     "playoff": 0.0,
     "title": 0.0,
     "titleGame": 0.0,
-    "conference": 23.4,
-    "winOut": 23.4
+    "conference": 19.3,
+    "winOut": 19.3
    },
    "projected": {
     "wins": 9.2,
@@ -2248,7 +2248,7 @@
    "abbr": "WSU",
    "rank": 94,
    "rating": -5.9,
-   "rankChange": 2,
+   "rankChange": 0,
    "record": "3-9",
    "odds": {
     "playoff": 0.0,
@@ -2272,7 +2272,7 @@
    "abbr": "ECU",
    "rank": 95,
    "rating": -6.4,
-   "rankChange": -7,
+   "rankChange": 0,
    "record": "7-5",
    "odds": {
     "playoff": 0.0,
@@ -2296,14 +2296,14 @@
    "abbr": "SDSU",
    "rank": 96,
    "rating": -6.6,
-   "rankChange": -1,
+   "rankChange": 0,
    "record": "6-6",
    "odds": {
     "playoff": 0.0,
     "title": 0.0,
     "titleGame": 0.0,
-    "conference": 12.2,
-    "winOut": 12.2
+    "conference": 9.5,
+    "winOut": 9.5
    },
    "projected": {
     "wins": 6.1,
@@ -2320,7 +2320,7 @@
    "abbr": "CAL",
    "rank": 97,
    "rating": -6.9,
-   "rankChange": 3,
+   "rankChange": 0,
    "record": "4-8",
    "odds": {
     "playoff": 0.0,
@@ -2344,7 +2344,7 @@
    "abbr": "M-OH",
    "rank": 98,
    "rating": -8.0,
-   "rankChange": 1,
+   "rankChange": 0,
    "record": "8-4",
    "odds": {
     "playoff": 0.0,
@@ -2368,7 +2368,7 @@
    "abbr": "GAST",
    "rank": 99,
    "rating": -9.1,
-   "rankChange": 3,
+   "rankChange": 0,
    "record": "5-7",
    "odds": {
     "playoff": 0.0,
@@ -2392,7 +2392,7 @@
    "abbr": "NEV",
    "rank": 100,
    "rating": -9.2,
-   "rankChange": -3,
+   "rankChange": 0,
    "record": "5-7",
    "odds": {
     "playoff": 0.0,
@@ -2440,7 +2440,7 @@
    "abbr": "DEL",
    "rank": 102,
    "rating": -9.3,
-   "rankChange": -4,
+   "rankChange": 0,
    "record": "6-6",
    "odds": {
     "playoff": 0.0,
@@ -2512,7 +2512,7 @@
    "abbr": "KENN",
    "rank": 105,
    "rating": -10.2,
-   "rankChange": 1,
+   "rankChange": 0,
    "record": "6-6",
    "odds": {
     "playoff": 0.0,
@@ -2536,14 +2536,14 @@
    "abbr": "BUFF",
    "rank": 106,
    "rating": -10.5,
-   "rankChange": -1,
+   "rankChange": 0,
    "record": "9-3",
    "odds": {
     "playoff": 0.0,
     "title": 0.0,
     "titleGame": 0.0,
-    "conference": 28.8,
-    "winOut": 28.8
+    "conference": 28.4,
+    "winOut": 28.4
    },
    "projected": {
     "wins": 9.3,
@@ -2560,7 +2560,7 @@
    "abbr": "WYO",
    "rank": 107,
    "rating": -11.1,
-   "rankChange": 1,
+   "rankChange": 0,
    "record": "7-5",
    "odds": {
     "playoff": 0.0,
@@ -2584,7 +2584,7 @@
    "abbr": "APP",
    "rank": 108,
    "rating": -11.5,
-   "rankChange": 1,
+   "rankChange": 0,
    "record": "7-5",
    "odds": {
     "playoff": 0.0,
@@ -2608,7 +2608,7 @@
    "abbr": "UAB",
    "rank": 109,
    "rating": -11.6,
-   "rankChange": 1,
+   "rankChange": 0,
    "record": "6-6",
    "odds": {
     "playoff": 0.0,
@@ -2632,7 +2632,7 @@
    "abbr": "HAW",
    "rank": 110,
    "rating": -11.7,
-   "rankChange": -3,
+   "rankChange": 0,
    "record": "4-8",
    "odds": {
     "playoff": 0.0,
@@ -2656,7 +2656,7 @@
    "abbr": "TEM",
    "rank": 111,
    "rating": -11.9,
-   "rankChange": 3,
+   "rankChange": 0,
    "record": "3-9",
    "odds": {
     "playoff": 0.0,
@@ -2680,7 +2680,7 @@
    "abbr": "ARST",
    "rank": 112,
    "rating": -12.4,
-   "rankChange": 1,
+   "rankChange": 0,
    "record": "5-7",
    "odds": {
     "playoff": 0.0,
@@ -2704,7 +2704,7 @@
    "abbr": "SJSU",
    "rank": 113,
    "rating": -12.7,
-   "rankChange": -1,
+   "rankChange": 0,
    "record": "5-8",
    "odds": {
     "playoff": 0.0,
@@ -2728,7 +2728,7 @@
    "abbr": "CMU",
    "rank": 114,
    "rating": -13.2,
-   "rankChange": 1,
+   "rankChange": 0,
    "record": "6-6",
    "odds": {
     "playoff": 0.0,
@@ -2752,7 +2752,7 @@
    "abbr": "FIU",
    "rank": 115,
    "rating": -13.3,
-   "rankChange": 1,
+   "rankChange": 0,
    "record": "5-7",
    "odds": {
     "playoff": 0.0,
@@ -2776,7 +2776,7 @@
    "abbr": "MTSU",
    "rank": 116,
    "rating": -14.3,
-   "rankChange": 4,
+   "rankChange": 0,
    "record": "7-5",
    "odds": {
     "playoff": 0.0,
@@ -2800,7 +2800,7 @@
    "abbr": "CCU",
    "rank": 117,
    "rating": -14.7,
-   "rankChange": -6,
+   "rankChange": 0,
    "record": "4-8",
    "odds": {
     "playoff": 0.0,
@@ -2824,7 +2824,7 @@
    "abbr": "USM",
    "rank": 118,
    "rating": -14.8,
-   "rankChange": 7,
+   "rankChange": 0,
    "record": "4-8",
    "odds": {
     "playoff": 0.0,
@@ -2848,7 +2848,7 @@
    "abbr": "TROY",
    "rank": 119,
    "rating": -15.0,
-   "rankChange": -2,
+   "rankChange": 0,
    "record": "4-8",
    "odds": {
     "playoff": 0.0,
@@ -2872,7 +2872,7 @@
    "abbr": "RICE",
    "rank": 120,
    "rating": -15.1,
-   "rankChange": -2,
+   "rankChange": 0,
    "record": "2-10",
    "odds": {
     "playoff": 0.0,
@@ -2896,7 +2896,7 @@
    "abbr": "MRSH",
    "rank": 121,
    "rating": -15.1,
-   "rankChange": 1,
+   "rankChange": 0,
    "record": "7-5",
    "odds": {
     "playoff": 0.0,
@@ -2920,7 +2920,7 @@
    "abbr": "WKU",
    "rank": 122,
    "rating": -15.2,
-   "rankChange": -1,
+   "rankChange": 0,
    "record": "4-8",
    "odds": {
     "playoff": 0.0,
@@ -2968,7 +2968,7 @@
    "abbr": "ODU",
    "rank": 124,
    "rating": -16.0,
-   "rankChange": -5,
+   "rankChange": 0,
    "record": "3-9",
    "odds": {
     "playoff": 0.0,
@@ -2992,7 +2992,7 @@
    "abbr": "MOST",
    "rank": 125,
    "rating": -16.4,
-   "rankChange": -1,
+   "rankChange": 0,
    "record": "4-8",
    "odds": {
     "playoff": 0.0,
@@ -3016,7 +3016,7 @@
    "abbr": "MASS",
    "rank": 126,
    "rating": -16.5,
-   "rankChange": 1,
+   "rankChange": 0,
    "record": "6-6",
    "odds": {
     "playoff": 0.0,
@@ -3040,7 +3040,7 @@
    "abbr": "NMSU",
    "rank": 127,
    "rating": -17.2,
-   "rankChange": -1,
+   "rankChange": 0,
    "record": "3-9",
    "odds": {
     "playoff": 0.0,
@@ -3112,7 +3112,7 @@
    "abbr": "CLT",
    "rank": 130,
    "rating": -20.5,
-   "rankChange": 2,
+   "rankChange": 0,
    "record": "1-11",
    "odds": {
     "playoff": 0.0,
@@ -3136,7 +3136,7 @@
    "abbr": "NIU",
    "rank": 131,
    "rating": -20.9,
-   "rankChange": -1,
+   "rankChange": 0,
    "record": "1-11",
    "odds": {
     "playoff": 0.0,
@@ -3160,7 +3160,7 @@
    "abbr": "BALL",
    "rank": 132,
    "rating": -21.1,
-   "rankChange": -1,
+   "rankChange": 0,
    "record": "3-9",
    "odds": {
     "playoff": 0.0,
@@ -3323,5 +3323,5 @@
    }
   }
  ],
- "fetchedAt": "2026-11-30T13:07Z"
+ "fetchedAt": "2026-12-01T17:37Z"
 }
