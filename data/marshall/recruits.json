@@ -5,22 +5,9 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "276",
  "classYear": 2027,
- "listed": 21,
+ "listed": 20,
  "committedElsewhere": 0,
  "recruits": [
-  {
-   "id": "273138",
-   "name": "Jackson Failla",
-   "position": "QB-DT",
-   "highSchool": "Phillips Exeter Academy",
-   "city": "Exeter",
-   "state": "NH",
-   "grade": 76,
-   "rank": null,
-   "positionRank": 16,
-   "stateRank": 1,
-   "status": "Verbal"
-  },
   {
    "id": "271936",
    "name": "Ace Clements",
@@ -30,7 +17,7 @@
    "state": "NC",
    "grade": 75,
    "rank": null,
-   "positionRank": 124,
+   "positionRank": 128,
    "stateRank": 40,
    "status": "Verbal"
   },
@@ -44,7 +31,7 @@
    "grade": 75,
    "rank": null,
    "positionRank": 140,
-   "stateRank": 35,
+   "stateRank": 36,
    "status": "Verbal"
   },
   {
@@ -56,8 +43,8 @@
    "state": "FL",
    "grade": 75,
    "rank": null,
-   "positionRank": 149,
-   "stateRank": 141,
+   "positionRank": 151,
+   "stateRank": 142,
    "status": "Verbal"
   },
   {
@@ -69,8 +56,8 @@
    "state": "FL",
    "grade": 74,
    "rank": null,
-   "positionRank": 222,
-   "stateRank": 179,
+   "positionRank": 228,
+   "stateRank": 182,
    "status": "Verbal"
   },
   {
@@ -83,7 +70,7 @@
    "grade": 74,
    "rank": null,
    "positionRank": 25,
-   "stateRank": 46,
+   "stateRank": 48,
    "status": "Verbal"
   },
   {
@@ -95,7 +82,7 @@
    "state": "KY",
    "grade": 74,
    "rank": null,
-   "positionRank": 96,
+   "positionRank": 99,
    "stateRank": 21,
    "status": "Verbal"
   },
@@ -108,8 +95,8 @@
    "state": "FL",
    "grade": 73,
    "rank": null,
-   "positionRank": 196,
-   "stateRank": 212,
+   "positionRank": 202,
+   "stateRank": 217,
    "status": "Verbal"
   },
   {
@@ -121,7 +108,7 @@
    "state": "WV",
    "grade": 73,
    "rank": null,
-   "positionRank": 117,
+   "positionRank": 119,
    "stateRank": 2,
    "status": "Verbal"
   },
@@ -134,7 +121,7 @@
    "state": "DC",
    "grade": 72,
    "rank": null,
-   "positionRank": 140,
+   "positionRank": 150,
    "stateRank": 4,
    "status": "Verbal"
   },
@@ -282,5 +269,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-30T19:12Z"
+ "fetchedAt": "2026-12-01T15:41Z"
 }

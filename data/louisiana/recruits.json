@@ -22,6 +22,32 @@
    "status": "Verbal"
   },
   {
+   "id": "274014",
+   "name": "Bryce Coleman",
+   "position": "TE-H",
+   "highSchool": "Shadow Creek High School",
+   "city": "Pearland",
+   "state": "TX",
+   "grade": 74,
+   "rank": null,
+   "positionRank": 57,
+   "stateRank": 202,
+   "status": "Verbal"
+  },
+  {
+   "id": "274016",
+   "name": "John Walker V",
+   "position": "WR",
+   "highSchool": "Plaquemine High School",
+   "city": "Plaquemine",
+   "state": "LA",
+   "grade": 74,
+   "rank": null,
+   "positionRank": 203,
+   "stateRank": 48,
+   "status": "Verbal"
+  },
+  {
    "id": "273627",
    "name": "Ansinneo Charles",
    "position": "DE",
@@ -30,8 +56,8 @@
    "state": "LA",
    "grade": 73,
    "rank": null,
-   "positionRank": 179,
-   "stateRank": 55,
+   "positionRank": 181,
+   "stateRank": 56,
    "status": "Verbal"
   },
   {
@@ -44,7 +70,7 @@
    "grade": 73,
    "rank": null,
    "positionRank": 34,
-   "stateRank": 260,
+   "stateRank": 265,
    "status": "Verbal"
   },
   {
@@ -56,8 +82,8 @@
    "state": "MS",
    "grade": 73,
    "rank": null,
-   "positionRank": 115,
-   "stateRank": 42,
+   "positionRank": 118,
+   "stateRank": 41,
    "status": "Verbal"
   },
   {
@@ -70,7 +96,7 @@
    "grade": 73,
    "rank": null,
    "positionRank": 31,
-   "stateRank": 246,
+   "stateRank": 251,
    "status": "Verbal"
   },
   {
@@ -82,8 +108,8 @@
    "state": "TX",
    "grade": 72,
    "rank": null,
-   "positionRank": 180,
-   "stateRank": 265,
+   "positionRank": 189,
+   "stateRank": 270,
    "status": "Verbal"
   },
   {
@@ -92,19 +118,6 @@
    "position": "OT",
    "highSchool": "Hendrickson High School",
    "city": "Pflugerville",
-   "state": "TX",
-   "grade": 43,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Verbal"
-  },
-  {
-   "id": "274014",
-   "name": "Bryce Coleman",
-   "position": "TE-H",
-   "highSchool": "Shadow Creek High School",
-   "city": "Pearland",
    "state": "TX",
    "grade": 43,
    "rank": null,
@@ -131,19 +144,6 @@
    "position": "S",
    "highSchool": "Archbishop Rummel School For Boys",
    "city": "Metairie",
-   "state": "LA",
-   "grade": 43,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Verbal"
-  },
-  {
-   "id": "274016",
-   "name": "John Walker V",
-   "position": "WR",
-   "highSchool": "Plaquemine High School",
-   "city": "Plaquemine",
    "state": "LA",
    "grade": 43,
    "rank": null,
@@ -230,5 +230,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-30T19:12Z"
+ "fetchedAt": "2026-12-01T15:41Z"
 }

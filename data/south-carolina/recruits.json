@@ -160,7 +160,7 @@
    "state": "GA",
    "grade": 79,
    "rank": null,
-   "positionRank": 44,
+   "positionRank": 45,
    "stateRank": 56,
    "status": "Verbal"
   },
@@ -200,7 +200,7 @@
    "grade": 76,
    "rank": null,
    "positionRank": 91,
-   "stateRank": 102,
+   "stateRank": 101,
    "status": "Verbal"
   },
   {
@@ -212,7 +212,7 @@
    "state": "SC",
    "grade": 76,
    "rank": null,
-   "positionRank": 61,
+   "positionRank": 62,
    "stateRank": 18,
    "status": "Verbal"
   },
@@ -225,7 +225,7 @@
    "state": "SC",
    "grade": 76,
    "rank": null,
-   "positionRank": 63,
+   "positionRank": 64,
    "stateRank": 23,
    "status": "Verbal"
   },
@@ -238,10 +238,10 @@
    "state": "TX",
    "grade": 76,
    "rank": null,
-   "positionRank": 60,
-   "stateRank": 131,
+   "positionRank": 61,
+   "stateRank": 132,
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-30T19:15Z"
+ "fetchedAt": "2026-12-01T15:44Z"
 }

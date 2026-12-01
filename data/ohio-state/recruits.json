@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "194",
  "classYear": 2027,
- "listed": 22,
+ "listed": 24,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -139,6 +139,19 @@
    "status": "Verbal"
   },
   {
+   "id": "271592",
+   "name": "Evan Via",
+   "position": "CB",
+   "highSchool": "Ladue Horton Watkins High School",
+   "city": "Saint Louis",
+   "state": "MO",
+   "grade": 81,
+   "rank": 242,
+   "positionRank": 27,
+   "stateRank": 4,
+   "status": "Verbal"
+  },
+  {
    "id": "262021",
    "name": "Jimmy Kalis",
    "position": "OT",
@@ -172,8 +185,8 @@
    "city": "Wylie",
    "state": "TX",
    "grade": 80,
-   "rank": null,
-   "positionRank": 23,
+   "rank": 294,
+   "positionRank": 21,
    "stateRank": 39,
    "status": "Verbal"
   },
@@ -238,8 +251,8 @@
    "state": "FL",
    "grade": 77,
    "rank": null,
-   "positionRank": 77,
-   "stateRank": 90,
+   "positionRank": 78,
+   "stateRank": 89,
    "status": "Verbal"
   },
   {
@@ -252,7 +265,7 @@
    "grade": 77,
    "rank": null,
    "positionRank": 122,
-   "stateRank": 89,
+   "stateRank": 88,
    "status": "Verbal"
   },
   {
@@ -290,10 +303,23 @@
    "state": "OH",
    "grade": 76,
    "rank": null,
-   "positionRank": 43,
+   "positionRank": 44,
    "stateRank": 37,
+   "status": "Verbal"
+  },
+  {
+   "id": "273028",
+   "name": "Gio Jackson Jr.",
+   "position": "WR",
+   "highSchool": "Washington High School",
+   "city": "Massillon",
+   "state": "OH",
+   "grade": 75,
+   "rank": null,
+   "positionRank": 176,
+   "stateRank": 43,
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-30T19:13Z"
+ "fetchedAt": "2026-12-01T15:43Z"
 }

@@ -9,6 +9,19 @@
  "committedElsewhere": 0,
  "recruits": [
   {
+   "id": "273268",
+   "name": "Isaiah Reed",
+   "position": "OLB",
+   "highSchool": "Hamshire Fannett High",
+   "city": "Hamshire",
+   "state": "TX",
+   "grade": 77,
+   "rank": null,
+   "positionRank": 59,
+   "stateRank": 111,
+   "status": "Verbal"
+  },
+  {
    "id": "272764",
    "name": "Kyle Horde",
    "position": "ILB",
@@ -17,7 +30,7 @@
    "state": "LA",
    "grade": 77,
    "rank": null,
-   "positionRank": 39,
+   "positionRank": 40,
    "stateRank": 27,
    "status": "Verbal"
   },
@@ -31,7 +44,7 @@
    "grade": 76,
    "rank": null,
    "positionRank": 72,
-   "stateRank": 119,
+   "stateRank": 120,
    "status": "Verbal"
   },
   {
@@ -44,7 +57,7 @@
    "grade": 76,
    "rank": null,
    "positionRank": 118,
-   "stateRank": 155,
+   "stateRank": 157,
    "status": "Verbal"
   },
   {
@@ -56,8 +69,8 @@
    "state": "TX",
    "grade": 75,
    "rank": null,
-   "positionRank": 196,
-   "stateRank": 190,
+   "positionRank": 198,
+   "stateRank": 192,
    "status": "Verbal"
   },
   {
@@ -69,8 +82,8 @@
    "state": "TX",
    "grade": 75,
    "rank": null,
-   "positionRank": 195,
-   "stateRank": 188,
+   "positionRank": 197,
+   "stateRank": 190,
    "status": "Verbal"
   },
   {
@@ -82,8 +95,8 @@
    "state": "LA",
    "grade": 74,
    "rank": null,
-   "positionRank": 57,
-   "stateRank": 49,
+   "positionRank": 59,
+   "stateRank": 50,
    "status": "Verbal"
   },
   {
@@ -108,8 +121,8 @@
    "state": "TX",
    "grade": 74,
    "rank": null,
-   "positionRank": 173,
-   "stateRank": 212,
+   "positionRank": 178,
+   "stateRank": 217,
    "status": "Verbal"
   },
   {
@@ -121,8 +134,8 @@
    "state": "TX",
    "grade": 73,
    "rank": null,
-   "positionRank": 128,
-   "stateRank": 258,
+   "positionRank": 130,
+   "stateRank": 263,
    "status": "Verbal"
   },
   {
@@ -134,8 +147,8 @@
    "state": "CA",
    "grade": 73,
    "rank": null,
-   "positionRank": 230,
-   "stateRank": 153,
+   "positionRank": 236,
+   "stateRank": 155,
    "status": "Verbal"
   },
   {
@@ -147,8 +160,8 @@
    "state": "LA",
    "grade": 72,
    "rank": null,
-   "positionRank": 135,
-   "stateRank": 58,
+   "positionRank": 137,
+   "stateRank": 59,
    "status": "Verbal"
   },
   {
@@ -191,19 +204,6 @@
    "status": "Verbal"
   },
   {
-   "id": "273268",
-   "name": "Isaiah Reed",
-   "position": "ATH",
-   "highSchool": "Hamshire Fannett High",
-   "city": "Hamshire",
-   "state": "TX",
-   "grade": 43,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Verbal"
-  },
-  {
    "id": "274792",
    "name": "Jeremy Rawls",
    "position": "OT",
@@ -230,5 +230,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-30T19:15Z"
+ "fetchedAt": "2026-12-01T15:44Z"
 }

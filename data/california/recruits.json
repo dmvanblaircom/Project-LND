@@ -226,20 +226,20 @@
    "grade": 75,
    "rank": null,
    "positionRank": 55,
-   "stateRank": 114,
+   "stateRank": 115,
    "status": "Verbal"
   },
   {
    "id": "272973",
    "name": "Jamie Spurgeon",
    "position": "TE-H",
-   "highSchool": "Clovis East High School",
-   "city": "Clovis",
+   "highSchool": "Minarets High School",
+   "city": "O'Neals",
    "state": "CA",
    "grade": 75,
    "rank": null,
-   "positionRank": 43,
-   "stateRank": 115,
+   "positionRank": 44,
+   "stateRank": 116,
    "status": "Verbal"
   },
   {
@@ -264,8 +264,8 @@
    "state": "CA",
    "grade": 73,
    "rank": null,
-   "positionRank": 116,
-   "stateRank": 152,
+   "positionRank": 117,
+   "stateRank": 154,
    "status": "Verbal"
   },
   {
@@ -277,8 +277,8 @@
    "state": "AZ",
    "grade": 73,
    "rank": null,
-   "positionRank": 76,
-   "stateRank": 40,
+   "positionRank": 78,
+   "stateRank": 41,
    "status": "Verbal"
   },
   {
@@ -291,9 +291,9 @@
    "grade": 73,
    "rank": null,
    "positionRank": 17,
-   "stateRank": 211,
+   "stateRank": 216,
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-30T19:09Z"
+ "fetchedAt": "2026-12-01T15:39Z"
 }

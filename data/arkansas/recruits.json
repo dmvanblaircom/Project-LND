@@ -56,7 +56,7 @@
    "state": "MS",
    "grade": 78,
    "rank": null,
-   "positionRank": 62,
+   "positionRank": 63,
    "stateRank": 16,
    "status": "Verbal"
   },
@@ -83,7 +83,7 @@
    "grade": 77,
    "rank": null,
    "positionRank": 86,
-   "stateRank": 95,
+   "stateRank": 94,
    "status": "Verbal"
   },
   {
@@ -95,7 +95,7 @@
    "state": "AL",
    "grade": 77,
    "rank": null,
-   "positionRank": 59,
+   "positionRank": 60,
    "stateRank": 41,
    "status": "Verbal"
   },
@@ -121,8 +121,8 @@
    "state": "TX",
    "grade": 76,
    "rank": null,
-   "positionRank": 106,
-   "stateRank": 138,
+   "positionRank": 107,
+   "stateRank": 140,
    "status": "Verbal"
   },
   {
@@ -147,7 +147,7 @@
    "state": "AR",
    "grade": 76,
    "rank": null,
-   "positionRank": 71,
+   "positionRank": 72,
    "stateRank": 5,
    "status": "Verbal"
   },
@@ -160,7 +160,7 @@
    "state": "AR",
    "grade": 75,
    "rank": null,
-   "positionRank": 72,
+   "positionRank": 73,
    "stateRank": 7,
    "status": "Verbal"
   },
@@ -173,8 +173,8 @@
    "state": "TX",
    "grade": 75,
    "rank": null,
-   "positionRank": 194,
-   "stateRank": 187,
+   "positionRank": 196,
+   "stateRank": 189,
    "status": "Verbal"
   },
   {
@@ -185,7 +185,7 @@
    "city": "Pearl",
    "state": "MS",
    "grade": 74,
-   "rank": 150,
+   "rank": 151,
    "positionRank": 6,
    "stateRank": 21,
    "status": "Verbal"
@@ -199,7 +199,7 @@
    "state": "AR",
    "grade": 74,
    "rank": null,
-   "positionRank": 103,
+   "positionRank": 104,
    "stateRank": 11,
    "status": "Verbal"
   },
@@ -212,7 +212,7 @@
    "state": "AR",
    "grade": 74,
    "rank": null,
-   "positionRank": 100,
+   "positionRank": 102,
    "stateRank": 12,
    "status": "Verbal"
   },
@@ -225,8 +225,8 @@
    "state": "TN",
    "grade": 74,
    "rank": null,
-   "positionRank": 102,
-   "stateRank": 58,
+   "positionRank": 103,
+   "stateRank": 60,
    "status": "Verbal"
   },
   {
@@ -239,7 +239,20 @@
    "grade": 74,
    "rank": null,
    "positionRank": 129,
-   "stateRank": 52,
+   "stateRank": 54,
+   "status": "Verbal"
+  },
+  {
+   "id": "275008",
+   "name": "Christain Reeves",
+   "position": "RB",
+   "highSchool": "North Little Rock High School",
+   "city": "North Little Rock",
+   "state": "AR",
+   "grade": 73,
+   "rank": null,
+   "positionRank": 134,
+   "stateRank": 15,
    "status": "Verbal"
   },
   {
@@ -252,7 +265,7 @@
    "grade": 73,
    "rank": null,
    "positionRank": 15,
-   "stateRank": 253,
+   "stateRank": 258,
    "status": "Verbal"
   },
   {
@@ -264,8 +277,8 @@
    "state": "AR",
    "grade": 73,
    "rank": null,
-   "positionRank": 164,
-   "stateRank": 16,
+   "positionRank": 166,
+   "stateRank": 17,
    "status": "Verbal"
   },
   {
@@ -277,8 +290,8 @@
    "state": "TN",
    "grade": 73,
    "rank": null,
-   "positionRank": 60,
-   "stateRank": 62,
+   "positionRank": 64,
+   "stateRank": 64,
    "status": "Verbal"
   },
   {
@@ -291,22 +304,9 @@
    "grade": 73,
    "rank": null,
    "positionRank": 22,
-   "stateRank": 19,
-   "status": "Verbal"
-  },
-  {
-   "id": "275008",
-   "name": "Christain Reeves",
-   "position": "RB",
-   "highSchool": "North Little Rock High School",
-   "city": "North Little Rock",
-   "state": "AR",
-   "grade": 44,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
+   "stateRank": 21,
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-30T19:09Z"
+ "fetchedAt": "2026-12-01T15:39Z"
 }

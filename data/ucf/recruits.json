@@ -31,7 +31,7 @@
    "grade": 77,
    "rank": null,
    "positionRank": 110,
-   "stateRank": 78,
+   "stateRank": 77,
    "status": "Verbal"
   },
   {
@@ -44,7 +44,7 @@
    "grade": 76,
    "rank": null,
    "positionRank": 56,
-   "stateRank": 105,
+   "stateRank": 104,
    "status": "Verbal"
   },
   {
@@ -70,7 +70,7 @@
    "grade": 75,
    "rank": null,
    "positionRank": 79,
-   "stateRank": 184,
+   "stateRank": 186,
    "status": "Verbal"
   },
   {
@@ -82,8 +82,8 @@
    "state": "FL",
    "grade": 75,
    "rank": null,
-   "positionRank": 99,
-   "stateRank": 137,
+   "positionRank": 102,
+   "stateRank": 138,
    "status": "Verbal"
   },
   {
@@ -95,8 +95,8 @@
    "state": "FL",
    "grade": 75,
    "rank": null,
-   "positionRank": 86,
-   "stateRank": 140,
+   "positionRank": 87,
+   "stateRank": 141,
    "status": "Verbal"
   },
   {
@@ -108,8 +108,8 @@
    "state": "FL",
    "grade": 74,
    "rank": null,
-   "positionRank": 59,
-   "stateRank": 164,
+   "positionRank": 61,
+   "stateRank": 166,
    "status": "Verbal"
   },
   {
@@ -121,7 +121,7 @@
    "state": "OH",
    "grade": 74,
    "rank": null,
-   "positionRank": 97,
+   "positionRank": 100,
    "stateRank": 62,
    "status": "Verbal"
   },
@@ -134,8 +134,8 @@
    "state": "FL",
    "grade": 74,
    "rank": null,
-   "positionRank": 160,
-   "stateRank": 159,
+   "positionRank": 164,
+   "stateRank": 161,
    "status": "Verbal"
   },
   {
@@ -147,8 +147,21 @@
    "state": "FL",
    "grade": 74,
    "rank": null,
-   "positionRank": 149,
-   "stateRank": 172,
+   "positionRank": 157,
+   "stateRank": 175,
+   "status": "Verbal"
+  },
+  {
+   "id": "274894",
+   "name": "C.J. Clemons",
+   "position": "OT",
+   "highSchool": "State College High School",
+   "city": "State College",
+   "state": "PA",
+   "grade": 73,
+   "rank": null,
+   "positionRank": 165,
+   "stateRank": 43,
    "status": "Verbal"
   },
   {
@@ -160,8 +173,8 @@
    "state": "FL",
    "grade": 73,
    "rank": null,
-   "positionRank": 177,
-   "stateRank": 214,
+   "positionRank": 179,
+   "stateRank": 219,
    "status": "Verbal"
   },
   {
@@ -173,8 +186,8 @@
    "state": "FL",
    "grade": 73,
    "rank": null,
-   "positionRank": 227,
-   "stateRank": 189,
+   "positionRank": 233,
+   "stateRank": 192,
    "status": "Verbal"
   },
   {
@@ -186,8 +199,8 @@
    "state": "FL",
    "grade": 73,
    "rank": null,
-   "positionRank": 166,
-   "stateRank": 200,
+   "positionRank": 168,
+   "stateRank": 204,
    "status": "Verbal"
   },
   {
@@ -199,8 +212,8 @@
    "state": "AL",
    "grade": 73,
    "rank": null,
-   "positionRank": 67,
-   "stateRank": 74,
+   "positionRank": 71,
+   "stateRank": 76,
    "status": "Verbal"
   },
   {
@@ -212,8 +225,8 @@
    "state": "FL",
    "grade": 73,
    "rank": null,
-   "positionRank": 151,
-   "stateRank": 188,
+   "positionRank": 152,
+   "stateRank": 191,
    "status": "Verbal"
   },
   {
@@ -226,22 +239,9 @@
    "grade": 72,
    "rank": null,
    "positionRank": 29,
-   "stateRank": 237,
-   "status": "Verbal"
-  },
-  {
-   "id": "274894",
-   "name": "C.J. Clemons",
-   "position": "OT",
-   "highSchool": "State College High School",
-   "city": "State College",
-   "state": "PA",
-   "grade": 44,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
+   "stateRank": 243,
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-30T19:16Z"
+ "fetchedAt": "2026-12-01T15:45Z"
 }

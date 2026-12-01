@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "295",
  "classYear": 2027,
- "listed": 14,
+ "listed": 13,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -17,7 +17,7 @@
    "state": "VA",
    "grade": 76,
    "rank": null,
-   "positionRank": 62,
+   "positionRank": 63,
    "stateRank": 24,
    "status": "Verbal"
   },
@@ -30,8 +30,8 @@
    "state": "FL",
    "grade": 73,
    "rank": null,
-   "positionRank": 199,
-   "stateRank": 217,
+   "positionRank": 205,
+   "stateRank": 222,
    "status": "Verbal"
   },
   {
@@ -43,8 +43,8 @@
    "state": "MS",
    "grade": 73,
    "rank": null,
-   "positionRank": 86,
-   "stateRank": 45,
+   "positionRank": 87,
+   "stateRank": 44,
    "status": "Verbal"
   },
   {
@@ -139,19 +139,6 @@
    "status": "Verbal"
   },
   {
-   "id": "274529",
-   "name": "Maurikus Banks",
-   "position": "QB-DT",
-   "highSchool": "Green Run High School",
-   "city": "Virginia Beach",
-   "state": "VA",
-   "grade": 43,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Verbal"
-  },
-  {
    "id": "274023",
    "name": "Miguel Davis",
    "position": "TE-Y",
@@ -191,5 +178,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-30T19:14Z"
+ "fetchedAt": "2026-12-01T15:43Z"
 }

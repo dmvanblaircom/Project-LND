@@ -9,6 +9,32 @@
  "committedElsewhere": 0,
  "recruits": [
   {
+   "id": "273129",
+   "name": "James Klopfenstein",
+   "position": "WR",
+   "highSchool": "Horizon High School",
+   "city": "Scottsdale",
+   "state": "AZ",
+   "grade": 75,
+   "rank": null,
+   "positionRank": 186,
+   "stateRank": 28,
+   "status": "Verbal"
+  },
+  {
+   "id": "273273",
+   "name": "Malik Sika",
+   "position": "ATH",
+   "highSchool": "Westlake High School",
+   "city": "Saratoga Springs",
+   "state": "UT",
+   "grade": 74,
+   "rank": null,
+   "positionRank": 84,
+   "stateRank": 27,
+   "status": "Verbal"
+  },
+  {
    "id": "271835",
    "name": "Landon Guenter",
    "position": "OT",
@@ -17,8 +43,8 @@
    "state": "CA",
    "grade": 72,
    "rank": null,
-   "positionRank": 174,
-   "stateRank": 183,
+   "positionRank": 176,
+   "stateRank": 187,
    "status": "Verbal"
   },
   {
@@ -48,37 +74,11 @@
    "status": "Verbal"
   },
   {
-   "id": "273129",
-   "name": "James Klopfenstein",
-   "position": "WR",
-   "highSchool": "Horizon High School",
-   "city": "Scottsdale",
-   "state": "AZ",
-   "grade": 43,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Verbal"
-  },
-  {
    "id": "273274",
    "name": "Makai Gordon",
    "position": "OLB",
    "highSchool": "Orem High School",
    "city": "East Orem",
-   "state": "UT",
-   "grade": 43,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Verbal"
-  },
-  {
-   "id": "273273",
-   "name": "Malik Sika",
-   "position": "ATH",
-   "highSchool": "Westlake High School",
-   "city": "Saratoga Springs",
    "state": "UT",
    "grade": 43,
    "rank": null,
@@ -113,5 +113,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-22T04:10Z"
+ "fetchedAt": "2026-12-01T15:45Z"
 }

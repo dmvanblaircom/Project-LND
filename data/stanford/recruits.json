@@ -5,22 +5,9 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "24",
  "classYear": 2027,
- "listed": 17,
+ "listed": 16,
  "committedElsewhere": 0,
  "recruits": [
-  {
-   "id": "271592",
-   "name": "Evan Via",
-   "position": "CB",
-   "highSchool": "Ladue Horton Watkins High School",
-   "city": "Saint Louis",
-   "state": "MO",
-   "grade": 81,
-   "rank": 242,
-   "positionRank": 27,
-   "stateRank": 4,
-   "status": "Verbal"
-  },
   {
    "id": "268487",
    "name": "Ben Kolar",
@@ -95,7 +82,7 @@
    "state": "GA",
    "grade": 77,
    "rank": null,
-   "positionRank": 44,
+   "positionRank": 43,
    "stateRank": 109,
    "status": "Verbal"
   },
@@ -122,7 +109,7 @@
    "grade": 76,
    "rank": null,
    "positionRank": 78,
-   "stateRank": 129,
+   "stateRank": 130,
    "status": "Verbal"
   },
   {
@@ -161,7 +148,7 @@
    "grade": 75,
    "rank": null,
    "positionRank": 127,
-   "stateRank": 136,
+   "stateRank": 137,
    "status": "Verbal"
   },
   {
@@ -174,7 +161,7 @@
    "grade": 74,
    "rank": null,
    "positionRank": 127,
-   "stateRank": 119,
+   "stateRank": 120,
    "status": "Verbal"
   },
   {
@@ -187,7 +174,7 @@
    "grade": 74,
    "rank": null,
    "positionRank": 9,
-   "stateRank": 139,
+   "stateRank": 141,
    "status": "Verbal"
   },
   {
@@ -212,8 +199,8 @@
    "state": "AZ",
    "grade": 74,
    "rank": null,
-   "positionRank": 91,
-   "stateRank": 33,
+   "positionRank": 92,
+   "stateRank": 34,
    "status": "Verbal"
   },
   {
@@ -230,5 +217,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-30T19:15Z"
+ "fetchedAt": "2026-12-01T15:44Z"
 }

@@ -9,6 +9,19 @@
  "committedElsewhere": 0,
  "recruits": [
   {
+   "id": "273358",
+   "name": "Kane Morris",
+   "position": "ATH",
+   "highSchool": "Portage Northern High School",
+   "city": "Portage",
+   "state": "MI",
+   "grade": 77,
+   "rank": null,
+   "positionRank": 45,
+   "stateRank": 13,
+   "status": "Verbal"
+  },
+  {
    "id": "273457",
    "name": "Ayden Alexander",
    "position": "CB",
@@ -17,8 +30,8 @@
    "state": "GA",
    "grade": 73,
    "rank": null,
-   "positionRank": 175,
-   "stateRank": 209,
+   "positionRank": 183,
+   "stateRank": 213,
    "status": "Verbal"
   },
   {
@@ -30,8 +43,8 @@
    "state": "GA",
    "grade": 73,
    "rank": null,
-   "positionRank": 177,
-   "stateRank": 213,
+   "positionRank": 185,
+   "stateRank": 217,
    "status": "Verbal"
   },
   {
@@ -43,7 +56,7 @@
    "state": "OH",
    "grade": 72,
    "rank": null,
-   "positionRank": 147,
+   "positionRank": 157,
    "stateRank": 85,
    "status": "Verbal"
   },
@@ -131,19 +144,6 @@
    "position": "OT",
    "highSchool": "Marshall High School",
    "city": "Marshall",
-   "state": "MI",
-   "grade": 43,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Verbal"
-  },
-  {
-   "id": "273358",
-   "name": "Kane Morris",
-   "position": "ATH",
-   "highSchool": "Portage Northern High School",
-   "city": "Portage",
    "state": "MI",
    "grade": 43,
    "rank": null,
@@ -243,5 +243,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-30T19:17Z"
+ "fetchedAt": "2026-12-01T15:46Z"
 }

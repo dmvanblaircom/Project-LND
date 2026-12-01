@@ -9,6 +9,19 @@
  "committedElsewhere": 0,
  "recruits": [
   {
+   "id": "273443",
+   "name": "Aidan Jacobs",
+   "position": "TE-H",
+   "highSchool": "Traverse City West High School",
+   "city": "Traverse City",
+   "state": "MI",
+   "grade": 74,
+   "rank": null,
+   "positionRank": 55,
+   "stateRank": 22,
+   "status": "Verbal"
+  },
+  {
    "id": "274504",
    "name": "Jerry Black Jr.",
    "position": "OLB",
@@ -17,7 +30,7 @@
    "state": "OH",
    "grade": 73,
    "rank": null,
-   "positionRank": 121,
+   "positionRank": 124,
    "stateRank": 78,
    "status": "Verbal"
   },
@@ -30,8 +43,8 @@
    "state": "PA",
    "grade": 73,
    "rank": null,
-   "positionRank": 244,
-   "stateRank": 45,
+   "positionRank": 250,
+   "stateRank": 46,
    "status": "Verbal"
   },
   {
@@ -43,7 +56,7 @@
    "state": "OH",
    "grade": 73,
    "rank": null,
-   "positionRank": 138,
+   "positionRank": 148,
    "stateRank": 81,
    "status": "Verbal"
   },
@@ -57,7 +70,7 @@
    "grade": 72,
    "rank": null,
    "positionRank": 37,
-   "stateRank": 48,
+   "stateRank": 49,
    "status": "Verbal"
   },
   {
@@ -69,8 +82,8 @@
    "state": "PA",
    "grade": 72,
    "rank": null,
-   "positionRank": 181,
-   "stateRank": 47,
+   "positionRank": 190,
+   "stateRank": 48,
    "status": "Verbal"
   },
   {
@@ -82,21 +95,8 @@
    "state": "PA",
    "grade": 71,
    "rank": null,
-   "positionRank": 210,
-   "stateRank": 51,
-   "status": "Verbal"
-  },
-  {
-   "id": "273443",
-   "name": "Aidan Jacobs",
-   "position": "TE-H",
-   "highSchool": "Traverse City West High School",
-   "city": "Traverse City",
-   "state": "MI",
-   "grade": 43,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
+   "positionRank": 216,
+   "stateRank": 52,
    "status": "Verbal"
   },
   {
@@ -269,5 +269,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-30T19:11Z"
+ "fetchedAt": "2026-12-01T15:41Z"
 }

@@ -18,7 +18,20 @@
    "grade": 76,
    "rank": null,
    "positionRank": 63,
-   "stateRank": 36,
+   "stateRank": 37,
+   "status": "Verbal"
+  },
+  {
+   "id": "273326",
+   "name": "Bradley Stamper",
+   "position": "CB",
+   "highSchool": "University School of Jackson",
+   "city": "Jackson",
+   "state": "TN",
+   "grade": 75,
+   "rank": null,
+   "positionRank": 133,
+   "stateRank": 46,
    "status": "Verbal"
   },
   {
@@ -30,8 +43,8 @@
    "state": "TN",
    "grade": 75,
    "rank": null,
-   "positionRank": 79,
-   "stateRank": 44,
+   "positionRank": 80,
+   "stateRank": 45,
    "status": "Verbal"
   },
   {
@@ -44,7 +57,7 @@
    "grade": 74,
    "rank": null,
    "positionRank": 75,
-   "stateRank": 180,
+   "stateRank": 182,
    "status": "Verbal"
   },
   {
@@ -56,8 +69,8 @@
    "state": "TX",
    "grade": 74,
    "rank": null,
-   "positionRank": 207,
-   "stateRank": 198,
+   "positionRank": 210,
+   "stateRank": 201,
    "status": "Verbal"
   },
   {
@@ -69,8 +82,8 @@
    "state": "GA",
    "grade": 73,
    "rank": null,
-   "positionRank": 163,
-   "stateRank": 201,
+   "positionRank": 164,
+   "stateRank": 205,
    "status": "Verbal"
   },
   {
@@ -82,23 +95,10 @@
    "state": "MS",
    "grade": 71,
    "rank": null,
-   "positionRank": 155,
-   "stateRank": 51,
-   "status": "Verbal"
-  },
-  {
-   "id": "273326",
-   "name": "Bradley Stamper",
-   "position": "CB",
-   "highSchool": "University School of Jackson",
-   "city": "Jackson",
-   "state": "TN",
-   "grade": 43,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
+   "positionRank": 158,
+   "stateRank": 50,
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-30T19:12Z"
+ "fetchedAt": "2026-12-01T15:41Z"
 }

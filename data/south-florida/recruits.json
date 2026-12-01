@@ -43,8 +43,8 @@
    "state": "FL",
    "grade": 78,
    "rank": null,
-   "positionRank": 38,
-   "stateRank": 57,
+   "positionRank": 37,
+   "stateRank": 56,
    "status": "Verbal"
   },
   {
@@ -57,7 +57,7 @@
    "grade": 78,
    "rank": null,
    "positionRank": 26,
-   "stateRank": 54,
+   "stateRank": 53,
    "status": "Verbal"
   },
   {
@@ -82,7 +82,7 @@
    "state": "FL",
    "grade": 76,
    "rank": null,
-   "positionRank": 110,
+   "positionRank": 111,
    "stateRank": 118,
    "status": "Verbal"
   },
@@ -108,8 +108,8 @@
    "state": "AL",
    "grade": 75,
    "rank": null,
-   "positionRank": 81,
-   "stateRank": 57,
+   "positionRank": 82,
+   "stateRank": 58,
    "status": "Verbal"
   },
   {
@@ -121,8 +121,8 @@
    "state": "FL",
    "grade": 75,
    "rank": null,
-   "positionRank": 90,
-   "stateRank": 144,
+   "positionRank": 91,
+   "stateRank": 145,
    "status": "Verbal"
   },
   {
@@ -135,7 +135,7 @@
    "grade": 74,
    "rank": null,
    "positionRank": 74,
-   "stateRank": 175,
+   "stateRank": 178,
    "status": "Verbal"
   },
   {
@@ -147,8 +147,8 @@
    "state": "TN",
    "grade": 74,
    "rank": null,
-   "positionRank": 68,
-   "stateRank": 60,
+   "positionRank": 70,
+   "stateRank": 62,
    "status": "Verbal"
   },
   {
@@ -160,8 +160,8 @@
    "state": "GA",
    "grade": 74,
    "rank": null,
-   "positionRank": 137,
-   "stateRank": 169,
+   "positionRank": 138,
+   "stateRank": 170,
    "status": "Verbal"
   },
   {
@@ -173,8 +173,8 @@
    "state": "GA",
    "grade": 74,
    "rank": null,
-   "positionRank": 98,
-   "stateRank": 172,
+   "positionRank": 100,
+   "stateRank": 173,
    "status": "Verbal"
   },
   {
@@ -186,8 +186,8 @@
    "state": "NC",
    "grade": 73,
    "rank": null,
-   "positionRank": 181,
-   "stateRank": 56,
+   "positionRank": 183,
+   "stateRank": 58,
    "status": "Verbal"
   },
   {
@@ -199,8 +199,8 @@
    "state": "FL",
    "grade": 73,
    "rank": null,
-   "positionRank": 111,
-   "stateRank": 192,
+   "positionRank": 113,
+   "stateRank": 195,
    "status": "Verbal"
   },
   {
@@ -213,7 +213,7 @@
    "grade": 73,
    "rank": null,
    "positionRank": 30,
-   "stateRank": 212,
+   "stateRank": 217,
    "status": "Verbal"
   },
   {
@@ -225,8 +225,8 @@
    "state": "FL",
    "grade": 73,
    "rank": null,
-   "positionRank": 199,
-   "stateRank": 217,
+   "positionRank": 205,
+   "stateRank": 222,
    "status": "Verbal"
   },
   {
@@ -251,8 +251,8 @@
    "state": "FL",
    "grade": 73,
    "rank": null,
-   "positionRank": 201,
-   "stateRank": 220,
+   "positionRank": 207,
+   "stateRank": 225,
    "status": "Verbal"
   },
   {
@@ -264,8 +264,8 @@
    "state": "FL",
    "grade": 72,
    "rank": null,
-   "positionRank": 145,
-   "stateRank": 239,
+   "positionRank": 147,
+   "stateRank": 245,
    "status": "Verbal"
   },
   {
@@ -277,8 +277,8 @@
    "state": "FL",
    "grade": 71,
    "rank": null,
-   "positionRank": 152,
-   "stateRank": 243,
+   "positionRank": 155,
+   "stateRank": 249,
    "status": "Verbal"
   },
   {
@@ -288,12 +288,12 @@
    "highSchool": "The Villages Charter High School",
    "city": "The Villages",
    "state": "FL",
-   "grade": 43,
+   "grade": 44,
    "rank": null,
    "positionRank": null,
    "stateRank": null,
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-30T19:15Z"
+ "fetchedAt": "2026-12-01T15:44Z"
 }

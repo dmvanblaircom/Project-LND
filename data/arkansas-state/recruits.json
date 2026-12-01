@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2032",
  "classYear": 2027,
- "listed": 18,
+ "listed": 17,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -17,7 +17,7 @@
    "state": "GA",
    "grade": 74,
    "rank": null,
-   "positionRank": 93,
+   "positionRank": 95,
    "stateRank": 161,
    "status": "Verbal"
   },
@@ -30,8 +30,8 @@
    "state": "GA",
    "grade": 74,
    "rank": null,
-   "positionRank": 152,
-   "stateRank": 173,
+   "positionRank": 153,
+   "stateRank": 175,
    "status": "Verbal"
   },
   {
@@ -43,8 +43,8 @@
    "state": "AL",
    "grade": 73,
    "rank": null,
-   "positionRank": 162,
-   "stateRank": 73,
+   "positionRank": 170,
+   "stateRank": 75,
    "status": "Verbal"
   },
   {
@@ -56,21 +56,8 @@
    "state": "TN",
    "grade": 73,
    "rank": null,
-   "positionRank": 94,
-   "stateRank": 66,
-   "status": "Verbal"
-  },
-  {
-   "id": "271567",
-   "name": "Prentice Mackyeon Jr.",
-   "position": "S",
-   "highSchool": "John Curtis Christian High School",
-   "city": "River Ridge",
-   "state": "LA",
-   "grade": 73,
-   "rank": null,
-   "positionRank": 187,
-   "stateRank": 53,
+   "positionRank": 95,
+   "stateRank": 68,
    "status": "Verbal"
   },
   {
@@ -82,8 +69,8 @@
    "state": "AL",
    "grade": 73,
    "rank": null,
-   "positionRank": 124,
-   "stateRank": 83,
+   "positionRank": 127,
+   "stateRank": 85,
    "status": "Verbal"
   },
   {
@@ -95,8 +82,8 @@
    "state": "GA",
    "grade": 73,
    "rank": null,
-   "positionRank": 128,
-   "stateRank": 198,
+   "positionRank": 130,
+   "stateRank": 202,
    "status": "Verbal"
   },
   {
@@ -108,8 +95,8 @@
    "state": "MO",
    "grade": 72,
    "rank": null,
-   "positionRank": 88,
-   "stateRank": 21,
+   "positionRank": 89,
+   "stateRank": 23,
    "status": "Verbal"
   },
   {
@@ -243,5 +230,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-30T19:09Z"
+ "fetchedAt": "2026-12-01T15:39Z"
 }

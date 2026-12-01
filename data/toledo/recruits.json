@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2649",
  "classYear": 2027,
- "listed": 24,
+ "listed": 25,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -43,8 +43,21 @@
    "state": "OH",
    "grade": 75,
    "rank": null,
-   "positionRank": 48,
+   "positionRank": 50,
    "stateRank": 46,
+   "status": "Verbal"
+  },
+  {
+   "id": "272775",
+   "name": "Zeke Walkup",
+   "position": "DE",
+   "highSchool": "Cannon County High School",
+   "city": "Woodbury",
+   "state": "TN",
+   "grade": 75,
+   "rank": null,
+   "positionRank": 124,
+   "stateRank": 43,
    "status": "Verbal"
   },
   {
@@ -56,8 +69,8 @@
    "state": "TN",
    "grade": 74,
    "rank": null,
-   "positionRank": 213,
-   "stateRank": 56,
+   "positionRank": 218,
+   "stateRank": 58,
    "status": "Verbal"
   },
   {
@@ -69,7 +82,7 @@
    "state": "OH",
    "grade": 73,
    "rank": null,
-   "positionRank": 121,
+   "positionRank": 123,
    "stateRank": 75,
    "status": "Verbal"
   },
@@ -82,7 +95,7 @@
    "state": "VA",
    "grade": 73,
    "rank": null,
-   "positionRank": 191,
+   "positionRank": 197,
    "stateRank": 44,
    "status": "Verbal"
   },
@@ -95,8 +108,8 @@
    "state": "FL",
    "grade": 72,
    "rank": null,
-   "positionRank": 142,
-   "stateRank": 227,
+   "positionRank": 152,
+   "stateRank": 233,
    "status": "Verbal"
   },
   {
@@ -108,8 +121,8 @@
    "state": "TN",
    "grade": 72,
    "rank": null,
-   "positionRank": 93,
-   "stateRank": 74,
+   "positionRank": 95,
+   "stateRank": 76,
    "status": "Verbal"
   },
   {
@@ -121,8 +134,8 @@
    "state": "FL",
    "grade": 72,
    "rank": null,
-   "positionRank": 144,
-   "stateRank": 235,
+   "positionRank": 154,
+   "stateRank": 241,
    "status": "Verbal"
   },
   {
@@ -321,5 +334,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-30T19:15Z"
+ "fetchedAt": "2026-12-01T15:45Z"
 }

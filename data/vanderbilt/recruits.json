@@ -82,7 +82,7 @@
    "state": "VA",
    "grade": 80,
    "rank": null,
-   "positionRank": 31,
+   "positionRank": 32,
    "stateRank": 6,
    "status": "Verbal"
   },
@@ -96,7 +96,7 @@
    "grade": 79,
    "rank": null,
    "positionRank": 45,
-   "stateRank": 46,
+   "stateRank": 45,
    "status": "Verbal"
   },
   {
@@ -148,7 +148,7 @@
    "grade": 78,
    "rank": null,
    "positionRank": 73,
-   "stateRank": 49,
+   "stateRank": 48,
    "status": "Verbal"
   },
   {
@@ -252,7 +252,7 @@
    "grade": 74,
    "rank": null,
    "positionRank": 128,
-   "stateRank": 51,
+   "stateRank": 53,
    "status": "Verbal"
   },
   {
@@ -264,8 +264,8 @@
    "state": "AL",
    "grade": 74,
    "rank": null,
-   "positionRank": 110,
-   "stateRank": 63,
+   "positionRank": 114,
+   "stateRank": 64,
    "status": "Verbal"
   },
   {
@@ -278,7 +278,7 @@
    "grade": 72,
    "rank": null,
    "positionRank": 35,
-   "stateRank": 73,
+   "stateRank": 75,
    "status": "Verbal"
   },
   {
@@ -291,9 +291,9 @@
    "grade": 68,
    "rank": null,
    "positionRank": 5,
-   "stateRank": 242,
+   "stateRank": 246,
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-30T19:16Z"
+ "fetchedAt": "2026-12-01T15:45Z"
 }

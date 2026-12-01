@@ -129,12 +129,12 @@
    "id": "262667",
    "name": "Maurice Williams",
    "position": "CB",
-   "highSchool": "Graham-Kapowsin High School",
+   "highSchool": "Timberline High School",
    "city": "Graham",
    "state": "WA",
    "grade": 79,
    "rank": null,
-   "positionRank": 50,
+   "positionRank": 51,
    "stateRank": 5,
    "status": "Verbal"
   },
@@ -265,7 +265,7 @@
    "grade": 75,
    "rank": null,
    "positionRank": 5,
-   "stateRank": 32,
+   "stateRank": 33,
    "status": "Verbal"
   },
   {
@@ -277,7 +277,7 @@
    "state": "ID",
    "grade": 74,
    "rank": null,
-   "positionRank": 94,
+   "positionRank": 96,
    "stateRank": 3,
    "status": "Verbal"
   },
@@ -291,9 +291,9 @@
    "grade": 68,
    "rank": null,
    "positionRank": 3,
-   "stateRank": 51,
+   "stateRank": 52,
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-30T19:17Z"
+ "fetchedAt": "2026-12-01T15:46Z"
 }

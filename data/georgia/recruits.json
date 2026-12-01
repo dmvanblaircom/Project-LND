@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "61",
  "classYear": 2027,
- "listed": 25,
+ "listed": 26,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -152,6 +152,19 @@
    "status": "Verbal"
   },
   {
+   "id": "267487",
+   "name": "Langston Pridgeon",
+   "position": "CB",
+   "highSchool": "DeMatha Catholic High School",
+   "city": "Hyattsville",
+   "state": "MD",
+   "grade": 80,
+   "rank": null,
+   "positionRank": 30,
+   "stateRank": 6,
+   "status": "Verbal"
+  },
+  {
    "id": "271553",
    "name": "Seth Williams",
    "position": "S",
@@ -212,7 +225,7 @@
    "state": "GA",
    "grade": 79,
    "rank": null,
-   "positionRank": 49,
+   "positionRank": 50,
    "stateRank": 67,
    "status": "Verbal"
   },
@@ -329,10 +342,10 @@
    "state": "TN",
    "grade": 70,
    "rank": null,
-   "positionRank": 107,
-   "stateRank": 81,
+   "positionRank": 109,
+   "stateRank": 83,
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-30T19:10Z"
+ "fetchedAt": "2026-12-01T15:40Z"
 }

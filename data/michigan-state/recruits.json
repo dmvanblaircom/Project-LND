@@ -25,7 +25,7 @@
    "id": "268519",
    "name": "Ohimai Ozolua",
    "position": "DE",
-   "highSchool": "Romeoville High School",
+   "highSchool": "Saint Rita High School",
    "city": "Romeoville",
    "state": "IL",
    "grade": 79,
@@ -44,7 +44,7 @@
    "grade": 77,
    "rank": null,
    "positionRank": 128,
-   "stateRank": 117,
+   "stateRank": 118,
    "status": "Verbal"
   },
   {
@@ -57,7 +57,7 @@
    "grade": 76,
    "rank": null,
    "positionRank": 58,
-   "stateRank": 15,
+   "stateRank": 16,
    "status": "Verbal"
   },
   {
@@ -82,7 +82,7 @@
    "state": "GA",
    "grade": 74,
    "rank": null,
-   "positionRank": 146,
+   "positionRank": 152,
    "stateRank": 166,
    "status": "Verbal"
   },
@@ -108,8 +108,8 @@
    "state": "IL",
    "grade": 74,
    "rank": null,
-   "positionRank": 169,
-   "stateRank": 46,
+   "positionRank": 174,
+   "stateRank": 49,
    "status": "Verbal"
   },
   {
@@ -121,8 +121,8 @@
    "state": "MI",
    "grade": 74,
    "rank": null,
-   "positionRank": 134,
-   "stateRank": 20,
+   "positionRank": 135,
+   "stateRank": 23,
    "status": "Verbal"
   },
   {
@@ -134,7 +134,7 @@
    "state": "OH",
    "grade": 74,
    "rank": null,
-   "positionRank": 157,
+   "positionRank": 158,
    "stateRank": 64,
    "status": "Verbal"
   },
@@ -147,8 +147,8 @@
    "state": "IL",
    "grade": 74,
    "rank": null,
-   "positionRank": 92,
-   "stateRank": 42,
+   "positionRank": 94,
+   "stateRank": 43,
    "status": "Verbal"
   },
   {
@@ -160,7 +160,7 @@
    "state": "NJ",
    "grade": 74,
    "rank": null,
-   "positionRank": 156,
+   "positionRank": 158,
    "stateRank": 39,
    "status": "Verbal"
   },
@@ -173,8 +173,8 @@
    "state": "MI",
    "grade": 73,
    "rank": null,
-   "positionRank": 110,
-   "stateRank": 23,
+   "positionRank": 112,
+   "stateRank": 26,
    "status": "Verbal"
   },
   {
@@ -199,7 +199,7 @@
    "state": "OH",
    "grade": 73,
    "rank": null,
-   "positionRank": 121,
+   "positionRank": 127,
    "stateRank": 67,
    "status": "Verbal"
   },
@@ -212,10 +212,10 @@
    "state": "AL",
    "grade": 73,
    "rank": null,
-   "positionRank": 185,
-   "stateRank": 77,
+   "positionRank": 190,
+   "stateRank": 79,
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-30T19:12Z"
+ "fetchedAt": "2026-12-01T15:42Z"
 }

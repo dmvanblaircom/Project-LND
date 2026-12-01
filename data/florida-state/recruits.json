@@ -83,7 +83,7 @@
    "grade": 79,
    "rank": null,
    "positionRank": 66,
-   "stateRank": 48,
+   "stateRank": 47,
    "status": "Verbal"
   },
   {
@@ -96,7 +96,7 @@
    "grade": 78,
    "rank": null,
    "positionRank": 29,
-   "stateRank": 62,
+   "stateRank": 61,
    "status": "Verbal"
   },
   {
@@ -116,13 +116,13 @@
    "id": "268003",
    "name": "Jemari Foreman",
    "position": "S",
-   "highSchool": "Plantation High School",
-   "city": "Fort Lauderdale",
+   "highSchool": "West Boca Raton High School",
+   "city": "Boca Raton",
    "state": "FL",
    "grade": 77,
    "rank": null,
    "positionRank": 95,
-   "stateRank": 96,
+   "stateRank": 95,
    "status": "Verbal"
   },
   {
@@ -134,7 +134,7 @@
    "state": "GA",
    "grade": 76,
    "rank": null,
-   "positionRank": 41,
+   "positionRank": 42,
    "stateRank": 121,
    "status": "Verbal"
   },
@@ -147,7 +147,7 @@
    "state": "GA",
    "grade": 75,
    "rank": null,
-   "positionRank": 79,
+   "positionRank": 80,
    "stateRank": 146,
    "status": "Verbal"
   },
@@ -161,7 +161,7 @@
    "grade": 75,
    "rank": null,
    "positionRank": 92,
-   "stateRank": 33,
+   "stateRank": 32,
    "status": "Verbal"
   },
   {
@@ -174,9 +174,9 @@
    "grade": 73,
    "rank": null,
    "positionRank": 16,
-   "stateRank": 210,
+   "stateRank": 215,
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-30T19:10Z"
+ "fetchedAt": "2026-12-01T15:40Z"
 }

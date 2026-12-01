@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "145",
  "classYear": 2027,
- "listed": 24,
+ "listed": 25,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -269,6 +269,19 @@
    "status": "Verbal"
   },
   {
+   "id": "274549",
+   "name": "Coaleon Johnson",
+   "position": "CB",
+   "highSchool": null,
+   "city": "Chicago",
+   "state": "IL",
+   "grade": 77,
+   "rank": 12,
+   "positionRank": 2,
+   "stateRank": 1,
+   "status": "Verbal"
+  },
+  {
    "id": "271677",
    "name": "Colton Johnson",
    "position": "TE-Y",
@@ -290,7 +303,7 @@
    "state": "MS",
    "grade": 76,
    "rank": null,
-   "positionRank": 59,
+   "positionRank": 60,
    "stateRank": 26,
    "status": "Verbal"
   },
@@ -303,7 +316,7 @@
    "state": "LA",
    "grade": 76,
    "rank": null,
-   "positionRank": 101,
+   "positionRank": 102,
    "stateRank": 31,
    "status": "Verbal"
   },
@@ -317,9 +330,9 @@
    "grade": 74,
    "rank": null,
    "positionRank": 63,
-   "stateRank": 50,
+   "stateRank": 52,
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-30T19:14Z"
+ "fetchedAt": "2026-12-01T15:43Z"
 }

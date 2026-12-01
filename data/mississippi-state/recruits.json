@@ -82,7 +82,7 @@
    "state": "GA",
    "grade": 77,
    "rank": null,
-   "positionRank": 65,
+   "positionRank": 66,
    "stateRank": 103,
    "status": "Verbal"
   },
@@ -121,7 +121,7 @@
    "state": "MS",
    "grade": 76,
    "rank": null,
-   "positionRank": 61,
+   "positionRank": 62,
    "stateRank": 25,
    "status": "Verbal"
   },
@@ -134,8 +134,8 @@
    "state": "MS",
    "grade": 76,
    "rank": null,
-   "positionRank": 158,
-   "stateRank": 30,
+   "positionRank": 159,
+   "stateRank": 29,
    "status": "Verbal"
   },
   {
@@ -147,8 +147,8 @@
    "state": "TN",
    "grade": 75,
    "rank": null,
-   "positionRank": 130,
-   "stateRank": 45,
+   "positionRank": 135,
+   "stateRank": 47,
    "status": "Verbal"
   },
   {
@@ -160,8 +160,8 @@
    "state": "TN",
    "grade": 75,
    "rank": null,
-   "positionRank": 43,
-   "stateRank": 48,
+   "positionRank": 44,
+   "stateRank": 50,
    "status": "Verbal"
   },
   {
@@ -173,7 +173,7 @@
    "state": "LA",
    "grade": 75,
    "rank": null,
-   "positionRank": 90,
+   "positionRank": 91,
    "stateRank": 43,
    "status": "Verbal"
   },
@@ -187,7 +187,7 @@
    "grade": 74,
    "rank": null,
    "positionRank": 19,
-   "stateRank": 37,
+   "stateRank": 36,
    "status": "Verbal"
   },
   {
@@ -198,11 +198,11 @@
    "city": "Booneville",
    "state": "MS",
    "grade": 73,
-   "rank": 162,
+   "rank": 163,
    "positionRank": 5,
    "stateRank": 24,
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-30T19:12Z"
+ "fetchedAt": "2026-12-01T15:42Z"
 }

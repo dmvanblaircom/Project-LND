@@ -30,8 +30,8 @@
    "state": "AZ",
    "grade": 73,
    "rank": null,
-   "positionRank": 172,
-   "stateRank": 42,
+   "positionRank": 180,
+   "stateRank": 43,
    "status": "Verbal"
   },
   {
@@ -43,8 +43,8 @@
    "state": "AZ",
    "grade": 72,
    "rank": null,
-   "positionRank": 189,
-   "stateRank": 46,
+   "positionRank": 191,
+   "stateRank": 47,
    "status": "Verbal"
   },
   {
@@ -56,8 +56,8 @@
    "state": "CA",
    "grade": 72,
    "rank": null,
-   "positionRank": 145,
-   "stateRank": 185,
+   "positionRank": 148,
+   "stateRank": 189,
    "status": "Verbal"
   },
   {
@@ -69,8 +69,8 @@
    "state": "AZ",
    "grade": 72,
    "rank": null,
-   "positionRank": 79,
-   "stateRank": 43,
+   "positionRank": 84,
+   "stateRank": 44,
    "status": "Verbal"
   },
   {
@@ -82,8 +82,8 @@
    "state": "OR",
    "grade": 72,
    "rank": null,
-   "positionRank": 253,
-   "stateRank": 8,
+   "positionRank": 259,
+   "stateRank": 9,
    "status": "Verbal"
   },
   {
@@ -191,5 +191,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-30T19:13Z"
+ "fetchedAt": "2026-12-01T15:42Z"
 }

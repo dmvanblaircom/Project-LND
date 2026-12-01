@@ -56,7 +56,7 @@
    "state": "IN",
    "grade": 77,
    "rank": null,
-   "positionRank": 40,
+   "positionRank": 39,
    "stateRank": 14,
    "status": "Verbal"
   },
@@ -69,7 +69,7 @@
    "state": "GA",
    "grade": 76,
    "rank": null,
-   "positionRank": 68,
+   "positionRank": 69,
    "stateRank": 125,
    "status": "Verbal"
   },
@@ -82,7 +82,7 @@
    "state": "GA",
    "grade": 76,
    "rank": null,
-   "positionRank": 108,
+   "positionRank": 109,
    "stateRank": 129,
    "status": "Verbal"
   },
@@ -108,7 +108,7 @@
    "state": "GA",
    "grade": 76,
    "rank": null,
-   "positionRank": 94,
+   "positionRank": 95,
    "stateRank": 122,
    "status": "Verbal"
   },
@@ -121,7 +121,7 @@
    "state": "OH",
    "grade": 75,
    "rank": null,
-   "positionRank": 75,
+   "positionRank": 76,
    "stateRank": 47,
    "status": "Verbal"
   },
@@ -135,7 +135,7 @@
    "grade": 75,
    "rank": null,
    "positionRank": 123,
-   "stateRank": 55,
+   "stateRank": 56,
    "status": "Verbal"
   },
   {
@@ -161,7 +161,7 @@
    "grade": 74,
    "rank": null,
    "positionRank": 61,
-   "stateRank": 192,
+   "stateRank": 194,
    "status": "Verbal"
   },
   {
@@ -173,8 +173,21 @@
    "state": "LA",
    "grade": 74,
    "rank": null,
-   "positionRank": 99,
-   "stateRank": 52,
+   "positionRank": 102,
+   "stateRank": 53,
+   "status": "Verbal"
+  },
+  {
+   "id": "273229",
+   "name": "Isaiah Calixte",
+   "position": "CB",
+   "highSchool": "Coconut Creek High School",
+   "city": "Coconut Creek",
+   "state": "FL",
+   "grade": 74,
+   "rank": null,
+   "positionRank": 156,
+   "stateRank": 174,
    "status": "Verbal"
   },
   {
@@ -186,8 +199,8 @@
    "state": "GA",
    "grade": 74,
    "rank": null,
-   "positionRank": 110,
-   "stateRank": 177,
+   "positionRank": 111,
+   "stateRank": 179,
    "status": "Verbal"
   },
   {
@@ -199,8 +212,8 @@
    "state": "FL",
    "grade": 74,
    "rank": null,
-   "positionRank": 105,
-   "stateRank": 155,
+   "positionRank": 109,
+   "stateRank": 156,
    "status": "Verbal"
   },
   {
@@ -212,8 +225,8 @@
    "state": "FL",
    "grade": 74,
    "rank": null,
-   "positionRank": 215,
-   "stateRank": 166,
+   "positionRank": 221,
+   "stateRank": 168,
    "status": "Verbal"
   },
   {
@@ -225,7 +238,7 @@
    "state": "OH",
    "grade": 74,
    "rank": null,
-   "positionRank": 143,
+   "positionRank": 144,
    "stateRank": 65,
    "status": "Verbal"
   },
@@ -238,7 +251,7 @@
    "state": "GA",
    "grade": 74,
    "rank": null,
-   "positionRank": 157,
+   "positionRank": 159,
    "stateRank": 163,
    "status": "Verbal"
   },
@@ -251,7 +264,7 @@
    "state": "OH",
    "grade": 74,
    "rank": null,
-   "positionRank": 135,
+   "positionRank": 136,
    "stateRank": 58,
    "status": "Verbal"
   },
@@ -264,7 +277,7 @@
    "state": "OH",
    "grade": 73,
    "rank": null,
-   "positionRank": 162,
+   "positionRank": 163,
    "stateRank": 77,
    "status": "Verbal"
   },
@@ -277,8 +290,8 @@
    "state": "GA",
    "grade": 73,
    "rank": null,
-   "positionRank": 107,
-   "stateRank": 181,
+   "positionRank": 109,
+   "stateRank": 183,
    "status": "Verbal"
   },
   {
@@ -303,23 +316,10 @@
    "state": "FL",
    "grade": 73,
    "rank": null,
-   "positionRank": 91,
-   "stateRank": 195,
-   "status": "Verbal"
-  },
-  {
-   "id": "273229",
-   "name": "Isaiah Calixte",
-   "position": "CB",
-   "highSchool": "Coconut Creek High School",
-   "city": "Coconut Creek",
-   "state": "FL",
-   "grade": 44,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
+   "positionRank": 92,
+   "stateRank": 199,
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-30T19:10Z"
+ "fetchedAt": "2026-12-01T15:39Z"
 }

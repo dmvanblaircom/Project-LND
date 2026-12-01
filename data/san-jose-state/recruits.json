@@ -17,7 +17,7 @@
    "state": "CA",
    "grade": 77,
    "rank": null,
-   "positionRank": 82,
+   "positionRank": 83,
    "stateRank": 79,
    "status": "Verbal"
   },
@@ -43,8 +43,8 @@
    "state": "CA",
    "grade": 74,
    "rank": null,
-   "positionRank": 204,
-   "stateRank": 123,
+   "positionRank": 207,
+   "stateRank": 125,
    "status": "Verbal"
   },
   {
@@ -56,8 +56,8 @@
    "state": "CA",
    "grade": 74,
    "rank": null,
-   "positionRank": 155,
-   "stateRank": 147,
+   "positionRank": 163,
+   "stateRank": 149,
    "status": "Verbal"
   },
   {
@@ -69,8 +69,8 @@
    "state": "CA",
    "grade": 73,
    "rank": null,
-   "positionRank": 131,
-   "stateRank": 171,
+   "positionRank": 133,
+   "stateRank": 174,
    "status": "Verbal"
   },
   {
@@ -139,5 +139,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-30T19:14Z"
+ "fetchedAt": "2026-12-01T15:44Z"
 }

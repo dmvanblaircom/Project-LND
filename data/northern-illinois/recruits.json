@@ -9,6 +9,32 @@
  "committedElsewhere": 0,
  "recruits": [
   {
+   "id": "272587",
+   "name": "Bryce Tolliver",
+   "position": "CB",
+   "highSchool": "Hobart Senior High School",
+   "city": "Hobart",
+   "state": "IN",
+   "grade": 75,
+   "rank": null,
+   "positionRank": 138,
+   "stateRank": 25,
+   "status": "Verbal"
+  },
+  {
+   "id": "273133",
+   "name": "Cashmere Coleman",
+   "position": "CB",
+   "highSchool": "Nazareth Academy",
+   "city": "La Grange Park",
+   "state": "IL",
+   "grade": 75,
+   "rank": null,
+   "positionRank": 124,
+   "stateRank": 40,
+   "status": "Verbal"
+  },
+  {
    "id": "273498",
    "name": "Ziere Alston",
    "position": "CB",
@@ -17,7 +43,7 @@
    "state": "OH",
    "grade": 75,
    "rank": null,
-   "positionRank": 139,
+   "positionRank": 145,
    "stateRank": 54,
    "status": "Verbal"
   },
@@ -30,8 +56,8 @@
    "state": "FL",
    "grade": 74,
    "rank": null,
-   "positionRank": 117,
-   "stateRank": 180,
+   "positionRank": 123,
+   "stateRank": 183,
    "status": "Verbal"
   },
   {
@@ -43,8 +69,21 @@
    "state": "IL",
    "grade": 74,
    "rank": null,
-   "positionRank": 113,
-   "stateRank": 49,
+   "positionRank": 114,
+   "stateRank": 52,
+   "status": "Verbal"
+  },
+  {
+   "id": "273494",
+   "name": "Lucas Matykiewicz",
+   "position": "TE-H",
+   "highSchool": "Carl Sandburg High School",
+   "city": "Orland Park",
+   "state": "IL",
+   "grade": 74,
+   "rank": null,
+   "positionRank": 56,
+   "stateRank": 46,
    "status": "Verbal"
   },
   {
@@ -57,7 +96,7 @@
    "grade": 73,
    "rank": null,
    "positionRank": 81,
-   "stateRank": 193,
+   "stateRank": 197,
    "status": "Verbal"
   },
   {
@@ -79,32 +118,6 @@
    "position": "WR",
    "highSchool": "Batavia High School",
    "city": "Batavia",
-   "state": "IL",
-   "grade": 43,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Verbal"
-  },
-  {
-   "id": "272587",
-   "name": "Bryce Tolliver",
-   "position": "CB",
-   "highSchool": "Hobart Senior High School",
-   "city": "Hobart",
-   "state": "IN",
-   "grade": 43,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Verbal"
-  },
-  {
-   "id": "273133",
-   "name": "Cashmere Coleman",
-   "position": "CB",
-   "highSchool": "Nazareth Academy",
-   "city": "La Grange Park",
    "state": "IL",
    "grade": 43,
    "rank": null,
@@ -217,19 +230,6 @@
    "status": "Verbal"
   },
   {
-   "id": "273494",
-   "name": "Lucas Matykiewicz",
-   "position": "TE-H",
-   "highSchool": "Carl Sandburg High School",
-   "city": "Orland Park",
-   "state": "IL",
-   "grade": 43,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Verbal"
-  },
-  {
    "id": "273491",
    "name": "Luke Potts",
    "position": "WR",
@@ -308,5 +308,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-30T19:13Z"
+ "fetchedAt": "2026-12-01T15:43Z"
 }

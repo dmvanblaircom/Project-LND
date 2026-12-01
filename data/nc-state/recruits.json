@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "152",
  "classYear": 2027,
- "listed": 18,
+ "listed": 19,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -95,7 +95,7 @@
    "state": "NC",
    "grade": 77,
    "rank": null,
-   "positionRank": 79,
+   "positionRank": 80,
    "stateRank": 30,
    "status": "Verbal"
   },
@@ -173,8 +173,8 @@
    "state": "FL",
    "grade": 76,
    "rank": null,
-   "positionRank": 70,
-   "stateRank": 110,
+   "positionRank": 71,
+   "stateRank": 109,
    "status": "Verbal"
   },
   {
@@ -186,7 +186,7 @@
    "state": "GA",
    "grade": 75,
    "rank": null,
-   "positionRank": 51,
+   "positionRank": 53,
    "stateRank": 153,
    "status": "Verbal"
   },
@@ -199,8 +199,8 @@
    "state": "FL",
    "grade": 74,
    "rank": null,
-   "positionRank": 105,
-   "stateRank": 171,
+   "positionRank": 106,
+   "stateRank": 173,
    "status": "Verbal"
   },
   {
@@ -213,7 +213,7 @@
    "grade": 74,
    "rank": null,
    "positionRank": 7,
-   "stateRank": 45,
+   "stateRank": 47,
    "status": "Verbal"
   },
   {
@@ -225,8 +225,21 @@
    "state": "GA",
    "grade": 73,
    "rank": null,
-   "positionRank": 64,
-   "stateRank": 183,
+   "positionRank": 68,
+   "stateRank": 185,
+   "status": "Verbal"
+  },
+  {
+   "id": "272399",
+   "name": "Gus Faulkner",
+   "position": "OLB",
+   "highSchool": "Fairhope High School",
+   "city": "Fairhope",
+   "state": "AL",
+   "grade": 73,
+   "rank": null,
+   "positionRank": 109,
+   "stateRank": 74,
    "status": "Verbal"
   },
   {
@@ -238,10 +251,10 @@
    "state": "FL",
    "grade": 72,
    "rank": null,
-   "positionRank": 138,
-   "stateRank": 228,
+   "positionRank": 140,
+   "stateRank": 234,
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-30T19:13Z"
+ "fetchedAt": "2026-12-01T15:42Z"
 }

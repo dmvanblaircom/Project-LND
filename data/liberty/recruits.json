@@ -31,7 +31,7 @@
    "grade": 76,
    "rank": null,
    "positionRank": 114,
-   "stateRank": 109,
+   "stateRank": 108,
    "status": "Verbal"
   },
   {
@@ -42,7 +42,7 @@
    "city": "Prichard",
    "state": "AL",
    "grade": 74,
-   "rank": 103,
+   "rank": 104,
    "positionRank": 6,
    "stateRank": 7,
    "status": "Verbal"
@@ -57,7 +57,7 @@
    "grade": 74,
    "rank": null,
    "positionRank": 145,
-   "stateRank": 160,
+   "stateRank": 162,
    "status": "Verbal"
   },
   {
@@ -68,7 +68,7 @@
    "city": "Seattle",
    "state": "WA",
    "grade": 73,
-   "rank": 167,
+   "rank": 168,
    "positionRank": 8,
    "stateRank": 2,
    "status": "Verbal"
@@ -81,8 +81,8 @@
    "city": "Atlanta",
    "state": "GA",
    "grade": 73,
-   "rank": 186,
-   "positionRank": 14,
+   "rank": 188,
+   "positionRank": 15,
    "stateRank": 15,
    "status": "Verbal"
   },
@@ -95,8 +95,8 @@
    "state": "FL",
    "grade": 73,
    "rank": null,
-   "positionRank": 114,
-   "stateRank": 201,
+   "positionRank": 117,
+   "stateRank": 205,
    "status": "Verbal"
   },
   {
@@ -108,8 +108,8 @@
    "state": "TN",
    "grade": 73,
    "rank": null,
-   "positionRank": 75,
-   "stateRank": 67,
+   "positionRank": 77,
+   "stateRank": 69,
    "status": "Verbal"
   },
   {
@@ -121,8 +121,8 @@
    "state": "FL",
    "grade": 73,
    "rank": null,
-   "positionRank": 159,
-   "stateRank": 183,
+   "positionRank": 160,
+   "stateRank": 186,
    "status": "Verbal"
   },
   {
@@ -134,8 +134,8 @@
    "state": "FL",
    "grade": 72,
    "rank": null,
-   "positionRank": 142,
-   "stateRank": 233,
+   "positionRank": 144,
+   "stateRank": 239,
    "status": "Verbal"
   },
   {
@@ -217,5 +217,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-30T19:12Z"
+ "fetchedAt": "2026-12-01T15:41Z"
 }

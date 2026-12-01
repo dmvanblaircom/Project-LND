@@ -55,7 +55,7 @@
    "city": "Greenwood",
    "state": "MS",
    "grade": 74,
-   "rank": 116,
+   "rank": 117,
    "positionRank": 2,
    "stateRank": 13,
    "status": "Verbal"
@@ -68,8 +68,8 @@
    "city": "Ellisville",
    "state": "MS",
    "grade": 74,
-   "rank": 124,
-   "positionRank": 6,
+   "rank": 125,
+   "positionRank": 7,
    "stateRank": 15,
    "status": "Verbal"
   },
@@ -82,8 +82,8 @@
    "state": "AL",
    "grade": 74,
    "rank": null,
-   "positionRank": 106,
-   "stateRank": 68,
+   "positionRank": 108,
+   "stateRank": 70,
    "status": "Verbal"
   },
   {
@@ -95,7 +95,7 @@
    "state": "GA",
    "grade": 74,
    "rank": null,
-   "positionRank": 60,
+   "positionRank": 62,
    "stateRank": 165,
    "status": "Verbal"
   },
@@ -108,8 +108,8 @@
    "state": "MS",
    "grade": 74,
    "rank": null,
-   "positionRank": 154,
-   "stateRank": 38,
+   "positionRank": 156,
+   "stateRank": 37,
    "status": "Verbal"
   },
   {
@@ -120,8 +120,8 @@
    "city": "Mobile",
    "state": "AL",
    "grade": 73,
-   "rank": 182,
-   "positionRank": 13,
+   "rank": 184,
+   "positionRank": 14,
    "stateRank": 9,
    "status": "Verbal"
   },
@@ -133,8 +133,8 @@
    "city": "Tuscaloosa",
    "state": "AL",
    "grade": 73,
-   "rank": 200,
-   "positionRank": 17,
+   "rank": 203,
+   "positionRank": 18,
    "stateRank": 12,
    "status": "Verbal"
   },
@@ -147,8 +147,8 @@
    "state": "AL",
    "grade": 73,
    "rank": null,
-   "positionRank": 121,
-   "stateRank": 75,
+   "positionRank": 122,
+   "stateRank": 77,
    "status": "Verbal"
   },
   {
@@ -161,7 +161,7 @@
    "grade": 72,
    "rank": null,
    "positionRank": 30,
-   "stateRank": 224,
+   "stateRank": 228,
    "status": "Verbal"
   },
   {
@@ -173,8 +173,8 @@
    "state": "AL",
    "grade": 71,
    "rank": null,
-   "positionRank": 200,
-   "stateRank": 89,
+   "positionRank": 203,
+   "stateRank": 91,
    "status": "Verbal"
   },
   {
@@ -308,5 +308,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-30T19:16Z"
+ "fetchedAt": "2026-12-01T15:45Z"
 }

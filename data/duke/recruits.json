@@ -43,7 +43,7 @@
    "state": "TX",
    "grade": 79,
    "rank": null,
-   "positionRank": 51,
+   "positionRank": 52,
    "stateRank": 69,
    "status": "Verbal"
   },
@@ -121,8 +121,8 @@
    "state": "TX",
    "grade": 77,
    "rank": null,
-   "positionRank": 84,
-   "stateRank": 114,
+   "positionRank": 85,
+   "stateRank": 115,
    "status": "Verbal"
   },
   {
@@ -187,7 +187,7 @@
    "grade": 77,
    "rank": null,
    "positionRank": 58,
-   "stateRank": 87,
+   "stateRank": 86,
    "status": "Verbal"
   },
   {
@@ -207,13 +207,13 @@
    "id": "262466",
    "name": "Mikel Stephen",
    "position": "RB",
-   "highSchool": "Madison Central High School",
-   "city": "Madison",
-   "state": "MS",
+   "highSchool": "David Lipscomb High School",
+   "city": "Nashville",
+   "state": "TN",
    "grade": 76,
    "rank": null,
    "positionRank": 87,
-   "stateRank": 29,
+   "stateRank": 36,
    "status": "Verbal"
   },
   {
@@ -225,8 +225,8 @@
    "state": "TN",
    "grade": 75,
    "rank": null,
-   "positionRank": 84,
-   "stateRank": 47,
+   "positionRank": 85,
+   "stateRank": 49,
    "status": "Verbal"
   },
   {
@@ -243,5 +243,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-30T19:10Z"
+ "fetchedAt": "2026-12-01T15:40Z"
 }

@@ -22,16 +22,16 @@
    "status": "Verbal"
   },
   {
-   "id": "274560",
-   "name": "Tyran Mosley",
-   "position": "WR",
+   "id": "274908",
+   "name": "Russell Richmond",
+   "position": "S",
    "highSchool": null,
-   "city": "Kosciusko",
-   "state": "MS",
-   "grade": 75,
-   "rank": 43,
-   "positionRank": 4,
-   "stateRank": 3,
+   "city": "Lawrenceville",
+   "state": "GA",
+   "grade": 74,
+   "rank": 103,
+   "positionRank": 14,
+   "stateRank": 9,
    "status": "Verbal"
   },
   {
@@ -42,7 +42,7 @@
    "city": "Powder Springs",
    "state": "GA",
    "grade": 74,
-   "rank": 130,
+   "rank": 131,
    "positionRank": 9,
    "stateRank": 12,
    "status": "Verbal"
@@ -56,8 +56,8 @@
    "state": "AL",
    "grade": 74,
    "rank": null,
-   "positionRank": 154,
-   "stateRank": 69,
+   "positionRank": 162,
+   "stateRank": 71,
    "status": "Verbal"
   },
   {
@@ -70,7 +70,7 @@
    "grade": 73,
    "rank": null,
    "positionRank": 82,
-   "stateRank": 196,
+   "stateRank": 200,
    "status": "Verbal"
   },
   {
@@ -82,8 +82,8 @@
    "state": "GA",
    "grade": 73,
    "rank": null,
-   "positionRank": 190,
-   "stateRank": 193,
+   "positionRank": 196,
+   "stateRank": 197,
    "status": "Verbal"
   },
   {
@@ -95,8 +95,8 @@
    "state": "GA",
    "grade": 73,
    "rank": null,
-   "positionRank": 77,
-   "stateRank": 195,
+   "positionRank": 79,
+   "stateRank": 199,
    "status": "Verbal"
   },
   {
@@ -107,8 +107,8 @@
    "city": "Mobile",
    "state": "AL",
    "grade": 72,
-   "rank": 212,
-   "positionRank": 18,
+   "rank": 216,
+   "positionRank": 19,
    "stateRank": 14,
    "status": "Verbal"
   },
@@ -121,8 +121,8 @@
    "state": "GA",
    "grade": 72,
    "rank": null,
-   "positionRank": 185,
-   "stateRank": 217,
+   "positionRank": 187,
+   "stateRank": 221,
    "status": "Verbal"
   },
   {
@@ -134,8 +134,8 @@
    "state": "MS",
    "grade": 72,
    "rank": null,
-   "positionRank": 250,
-   "stateRank": 46,
+   "positionRank": 256,
+   "stateRank": 45,
    "status": "Verbal"
   },
   {
@@ -147,8 +147,8 @@
    "state": "GA",
    "grade": 72,
    "rank": null,
-   "positionRank": 140,
-   "stateRank": 218,
+   "positionRank": 142,
+   "stateRank": 222,
    "status": "Verbal"
   },
   {
@@ -217,5 +217,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-30T19:11Z"
+ "fetchedAt": "2026-12-01T15:41Z"
 }

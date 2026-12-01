@@ -135,7 +135,7 @@
    "grade": 78,
    "rank": null,
    "positionRank": 58,
-   "stateRank": 61,
+   "stateRank": 60,
    "status": "Verbal"
   },
   {
@@ -174,7 +174,7 @@
    "grade": 78,
    "rank": null,
    "positionRank": 25,
-   "stateRank": 56,
+   "stateRank": 55,
    "status": "Verbal"
   },
   {
@@ -244,15 +244,15 @@
   },
   {
    "id": "265965",
-   "name": "Tristan Willis",
+   "name": "Triston Willis",
    "position": "RB",
-   "highSchool": "Shadow Creek High School",
-   "city": "Pearland",
+   "highSchool": "C. E. King High School",
+   "city": "Houston",
    "state": "TX",
    "grade": 77,
    "rank": null,
    "positionRank": 72,
-   "stateRank": 116,
+   "stateRank": 117,
    "status": "Verbal"
   },
   {
@@ -264,7 +264,7 @@
    "state": "GA",
    "grade": 76,
    "rank": null,
-   "positionRank": 153,
+   "positionRank": 154,
    "stateRank": 131,
    "status": "Verbal"
   },
@@ -304,9 +304,9 @@
    "grade": 73,
    "rank": null,
    "positionRank": 24,
-   "stateRank": 211,
+   "stateRank": 215,
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-30T19:11Z"
+ "fetchedAt": "2026-12-01T15:40Z"
 }

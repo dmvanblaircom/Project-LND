@@ -42,7 +42,7 @@
    "city": "Hattiesburg",
    "state": "MS",
    "grade": 74,
-   "rank": 153,
+   "rank": 154,
    "positionRank": 12,
    "stateRank": 22,
    "status": "Verbal"
@@ -55,7 +55,7 @@
    "city": "Pearl",
    "state": "MS",
    "grade": 73,
-   "rank": 194,
+   "rank": 196,
    "positionRank": 13,
    "stateRank": 30,
    "status": "Verbal"
@@ -69,8 +69,8 @@
    "state": "AL",
    "grade": 73,
    "rank": null,
-   "positionRank": 246,
-   "stateRank": 84,
+   "positionRank": 252,
+   "stateRank": 86,
    "status": "Verbal"
   },
   {
@@ -82,8 +82,8 @@
    "state": "FL",
    "grade": 73,
    "rank": null,
-   "positionRank": 130,
-   "stateRank": 204,
+   "positionRank": 140,
+   "stateRank": 208,
    "status": "Verbal"
   },
   {
@@ -95,8 +95,8 @@
    "state": "LA",
    "grade": 73,
    "rank": null,
-   "positionRank": 244,
-   "stateRank": 56,
+   "positionRank": 250,
+   "stateRank": 57,
    "status": "Verbal"
   },
   {
@@ -108,8 +108,8 @@
    "state": "AL",
    "grade": 73,
    "rank": null,
-   "positionRank": 122,
-   "stateRank": 82,
+   "positionRank": 125,
+   "stateRank": 84,
    "status": "Verbal"
   },
   {
@@ -121,8 +121,8 @@
    "state": "AL",
    "grade": 72,
    "rank": null,
-   "positionRank": 248,
-   "stateRank": 85,
+   "positionRank": 254,
+   "stateRank": 87,
    "status": "Verbal"
   },
   {
@@ -134,8 +134,8 @@
    "state": "AL",
    "grade": 72,
    "rank": null,
-   "positionRank": 95,
-   "stateRank": 88,
+   "positionRank": 97,
+   "stateRank": 90,
    "status": "Verbal"
   },
   {
@@ -147,8 +147,8 @@
    "state": "FL",
    "grade": 72,
    "rank": null,
-   "positionRank": 141,
-   "stateRank": 224,
+   "positionRank": 151,
+   "stateRank": 230,
    "status": "Verbal"
   },
   {
@@ -160,8 +160,8 @@
    "state": "LA",
    "grade": 71,
    "rank": null,
-   "positionRank": 183,
-   "stateRank": 61,
+   "positionRank": 192,
+   "stateRank": 62,
    "status": "Verbal"
   },
   {
@@ -173,8 +173,8 @@
    "state": "GA",
    "grade": 71,
    "rank": null,
-   "positionRank": 199,
-   "stateRank": 237,
+   "positionRank": 202,
+   "stateRank": 241,
    "status": "Verbal"
   },
   {
@@ -360,5 +360,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-30T19:14Z"
+ "fetchedAt": "2026-12-01T15:44Z"
 }

@@ -17,8 +17,21 @@
    "state": "NE",
    "grade": 76,
    "rank": null,
-   "positionRank": 69,
+   "positionRank": 70,
    "stateRank": 9,
+   "status": "Verbal"
+  },
+  {
+   "id": "273511",
+   "name": "Martin Sleen",
+   "position": "RB",
+   "highSchool": "Hermantown High School",
+   "city": "Duluth",
+   "state": "MN",
+   "grade": 76,
+   "rank": null,
+   "positionRank": 96,
+   "stateRank": 10,
    "status": "Verbal"
   },
   {
@@ -30,7 +43,7 @@
    "state": "ND",
    "grade": 75,
    "rank": null,
-   "positionRank": 47,
+   "positionRank": 48,
    "stateRank": 4,
    "status": "Verbal"
   },
@@ -43,8 +56,8 @@
    "state": "TX",
    "grade": 75,
    "rank": null,
-   "positionRank": 140,
-   "stateRank": 188,
+   "positionRank": 146,
+   "stateRank": 190,
    "status": "Verbal"
   },
   {
@@ -56,7 +69,20 @@
    "state": "MO",
    "grade": 75,
    "rank": null,
-   "positionRank": 127,
+   "positionRank": 131,
+   "stateRank": 14,
+   "status": "Verbal"
+  },
+  {
+   "id": "273516",
+   "name": "Cody Braun",
+   "position": "S",
+   "highSchool": "Minnetonka High School",
+   "city": "Minnetonka",
+   "state": "MN",
+   "grade": 74,
+   "rank": null,
+   "positionRank": 166,
    "stateRank": 13,
    "status": "Verbal"
   },
@@ -69,7 +95,7 @@
    "state": "WI",
    "grade": 73,
    "rank": null,
-   "positionRank": 118,
+   "positionRank": 124,
    "stateRank": 14,
    "status": "Verbal"
   },
@@ -83,7 +109,7 @@
    "grade": 73,
    "rank": null,
    "positionRank": 27,
-   "stateRank": 18,
+   "stateRank": 20,
    "status": "Verbal"
   },
   {
@@ -95,8 +121,8 @@
    "state": "IL",
    "grade": 73,
    "rank": null,
-   "positionRank": 92,
-   "stateRank": 53,
+   "positionRank": 93,
+   "stateRank": 56,
    "status": "Verbal"
   },
   {
@@ -108,8 +134,8 @@
    "state": "TX",
    "grade": 72,
    "rank": null,
-   "positionRank": 258,
-   "stateRank": 273,
+   "positionRank": 264,
+   "stateRank": 278,
    "status": "Verbal"
   },
   {
@@ -122,7 +148,7 @@
    "grade": 72,
    "rank": null,
    "positionRank": 37,
-   "stateRank": 18,
+   "stateRank": 19,
    "status": "Verbal"
   },
   {
@@ -134,7 +160,7 @@
    "state": "NE",
    "grade": 70,
    "rank": null,
-   "positionRank": 202,
+   "positionRank": 205,
    "stateRank": 11,
    "status": "Verbal"
   },
@@ -158,19 +184,6 @@
    "highSchool": "Neenah High School",
    "city": "Neenah",
    "state": "WI",
-   "grade": 43,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Verbal"
-  },
-  {
-   "id": "273516",
-   "name": "Cody Braun",
-   "position": "S",
-   "highSchool": "Minnetonka High School",
-   "city": "Minnetonka",
-   "state": "MN",
    "grade": 43,
    "rank": null,
    "positionRank": null,
@@ -269,19 +282,6 @@
    "status": "Verbal"
   },
   {
-   "id": "273511",
-   "name": "Martin Sleen",
-   "position": "RB",
-   "highSchool": "Hermantown High School",
-   "city": "Duluth",
-   "state": "MN",
-   "grade": 43,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Verbal"
-  },
-  {
    "id": "273524",
    "name": "Peyton Seil",
    "position": "OT",
@@ -295,5 +295,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-30T19:13Z"
+ "fetchedAt": "2026-12-01T15:42Z"
 }

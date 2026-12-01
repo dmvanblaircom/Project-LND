@@ -74,6 +74,19 @@
    "status": "Verbal"
   },
   {
+   "id": "266209",
+   "name": "Cameron Payne",
+   "position": "RB",
+   "highSchool": "Byron Center High School",
+   "city": "Byron Center",
+   "state": "MI",
+   "grade": 76,
+   "rank": null,
+   "positionRank": 92,
+   "stateRank": 18,
+   "status": "Verbal"
+  },
+  {
    "id": "272518",
    "name": "Corey Randolph",
    "position": "DT",
@@ -95,7 +108,7 @@
    "state": "GA",
    "grade": 76,
    "rank": null,
-   "positionRank": 115,
+   "positionRank": 116,
    "stateRank": 142,
    "status": "Verbal"
   },
@@ -108,8 +121,8 @@
    "state": "FL",
    "grade": 75,
    "rank": null,
-   "positionRank": 48,
-   "stateRank": 146,
+   "positionRank": 49,
+   "stateRank": 147,
    "status": "Verbal"
   },
   {
@@ -135,7 +148,7 @@
    "grade": 75,
    "rank": null,
    "positionRank": 75,
-   "stateRank": 18,
+   "stateRank": 20,
    "status": "Verbal"
   },
   {
@@ -147,7 +160,7 @@
    "state": "NY",
    "grade": 75,
    "rank": null,
-   "positionRank": 148,
+   "positionRank": 150,
    "stateRank": 9,
    "status": "Verbal"
   },
@@ -160,7 +173,7 @@
    "state": "GA",
    "grade": 74,
    "rank": null,
-   "positionRank": 202,
+   "positionRank": 205,
    "stateRank": 162,
    "status": "Verbal"
   },
@@ -173,7 +186,7 @@
    "state": "OH",
    "grade": 74,
    "rank": null,
-   "positionRank": 155,
+   "positionRank": 157,
    "stateRank": 56,
    "status": "Verbal"
   },
@@ -186,21 +199,21 @@
    "state": "IL",
    "grade": 74,
    "rank": null,
-   "positionRank": 52,
-   "stateRank": 43,
+   "positionRank": 53,
+   "stateRank": 44,
    "status": "Verbal"
   },
   {
    "id": "272777",
    "name": "Franklon Evans",
    "position": "ATH",
-   "highSchool": "Lake Dallas High School",
-   "city": "Corinth",
+   "highSchool": "Lake Highlands High School",
+   "city": "Dallas",
    "state": "TX",
    "grade": 74,
    "rank": null,
-   "positionRank": 89,
-   "stateRank": 215,
+   "positionRank": 90,
+   "stateRank": 220,
    "status": "Verbal"
   },
   {
@@ -225,8 +238,8 @@
    "state": "FL",
    "grade": 74,
    "rank": null,
-   "positionRank": 201,
-   "stateRank": 153,
+   "positionRank": 204,
+   "stateRank": 154,
    "status": "Verbal"
   },
   {
@@ -238,8 +251,8 @@
    "state": "IL",
    "grade": 74,
    "rank": null,
-   "positionRank": 63,
-   "stateRank": 44,
+   "positionRank": 65,
+   "stateRank": 47,
    "status": "Verbal"
   },
   {
@@ -251,8 +264,8 @@
    "state": "GA",
    "grade": 73,
    "rank": null,
-   "positionRank": 111,
-   "stateRank": 190,
+   "positionRank": 114,
+   "stateRank": 193,
    "status": "Verbal"
   },
   {
@@ -277,8 +290,8 @@
    "state": "GA",
    "grade": 73,
    "rank": null,
-   "positionRank": 117,
-   "stateRank": 185,
+   "positionRank": 118,
+   "stateRank": 188,
    "status": "Verbal"
   },
   {
@@ -303,7 +316,7 @@
    "state": "MA",
    "grade": 73,
    "rank": null,
-   "positionRank": 103,
+   "positionRank": 106,
    "stateRank": 11,
    "status": "Verbal"
   },
@@ -316,7 +329,7 @@
    "state": "MA",
    "grade": 73,
    "rank": null,
-   "positionRank": 97,
+   "positionRank": 98,
    "stateRank": 15,
    "status": "Verbal"
   },
@@ -329,7 +342,7 @@
    "state": "CT",
    "grade": 72,
    "rank": null,
-   "positionRank": 136,
+   "positionRank": 138,
    "stateRank": 13,
    "status": "Verbal"
   },
@@ -343,22 +356,9 @@
    "grade": 72,
    "rank": null,
    "positionRank": 31,
-   "stateRank": 238,
-   "status": "Verbal"
-  },
-  {
-   "id": "266209",
-   "name": "Cameron Payne",
-   "position": "RB",
-   "highSchool": "Byron Center High School",
-   "city": "Byron Center",
-   "state": "MI",
-   "grade": 44,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
+   "stateRank": 244,
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-30T19:09Z"
+ "fetchedAt": "2026-12-01T15:39Z"
 }

@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "193",
  "classYear": 2027,
- "listed": 23,
+ "listed": 22,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -17,21 +17,8 @@
    "state": "IN",
    "grade": 75,
    "rank": null,
-   "positionRank": 122,
+   "positionRank": 126,
    "stateRank": 22,
-   "status": "Verbal"
-  },
-  {
-   "id": "273028",
-   "name": "Gio Jackson Jr.",
-   "position": "WR",
-   "highSchool": "Washington High School",
-   "city": "Massillon",
-   "state": "OH",
-   "grade": 75,
-   "rank": null,
-   "positionRank": 175,
-   "stateRank": 43,
    "status": "Verbal"
   },
   {
@@ -43,7 +30,7 @@
    "state": "OH",
    "grade": 74,
    "rank": null,
-   "positionRank": 101,
+   "positionRank": 103,
    "stateRank": 61,
    "status": "Verbal"
   },
@@ -56,7 +43,7 @@
    "state": "OH",
    "grade": 73,
    "rank": null,
-   "positionRank": 162,
+   "positionRank": 163,
    "stateRank": 70,
    "status": "Verbal"
   },
@@ -69,7 +56,7 @@
    "state": "OH",
    "grade": 73,
    "rank": null,
-   "positionRank": 196,
+   "positionRank": 202,
    "stateRank": 80,
    "status": "Verbal"
   },
@@ -82,8 +69,8 @@
    "state": "IL",
    "grade": 73,
    "rank": null,
-   "positionRank": 69,
-   "stateRank": 52,
+   "positionRank": 73,
+   "stateRank": 55,
    "status": "Verbal"
   },
   {
@@ -95,7 +82,7 @@
    "state": "PA",
    "grade": 73,
    "rank": null,
-   "positionRank": 102,
+   "positionRank": 105,
    "stateRank": 40,
    "status": "Verbal"
   },
@@ -108,8 +95,8 @@
    "state": "IL",
    "grade": 72,
    "rank": null,
-   "positionRank": 146,
-   "stateRank": 56,
+   "positionRank": 149,
+   "stateRank": 60,
    "status": "Verbal"
   },
   {
@@ -121,8 +108,8 @@
    "state": "PA",
    "grade": 72,
    "rank": null,
-   "positionRank": 131,
-   "stateRank": 49,
+   "positionRank": 134,
+   "stateRank": 50,
    "status": "Verbal"
   },
   {
@@ -308,5 +295,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-30T19:12Z"
+ "fetchedAt": "2026-12-01T15:42Z"
 }

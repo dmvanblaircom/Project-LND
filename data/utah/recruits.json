@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "254",
  "classYear": 2027,
- "listed": 22,
+ "listed": 23,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -43,7 +43,7 @@
    "state": "TX",
    "grade": 79,
    "rank": null,
-   "positionRank": 43,
+   "positionRank": 44,
    "stateRank": 57,
    "status": "Verbal"
   },
@@ -56,7 +56,7 @@
    "state": "TX",
    "grade": 78,
    "rank": null,
-   "positionRank": 37,
+   "positionRank": 36,
    "stateRank": 89,
    "status": "Verbal"
   },
@@ -84,6 +84,19 @@
    "rank": null,
    "positionRank": 71,
    "stateRank": 10,
+   "status": "Verbal"
+  },
+  {
+   "id": "273025",
+   "name": "Ryce Palepoi",
+   "position": "OLB",
+   "highSchool": "Corner Canyon High School",
+   "city": "Draper",
+   "state": "UT",
+   "grade": 78,
+   "rank": null,
+   "positionRank": 46,
+   "stateRank": 9,
    "status": "Verbal"
   },
   {
@@ -148,7 +161,7 @@
    "grade": 76,
    "rank": null,
    "positionRank": 117,
-   "stateRank": 137,
+   "stateRank": 139,
    "status": "Verbal"
   },
   {
@@ -173,7 +186,7 @@
    "state": "UT",
    "grade": 76,
    "rank": null,
-   "positionRank": 168,
+   "positionRank": 169,
    "stateRank": 25,
    "status": "Verbal"
   },
@@ -212,8 +225,8 @@
    "state": "CA",
    "grade": 75,
    "rank": null,
-   "positionRank": 83,
-   "stateRank": 113,
+   "positionRank": 84,
+   "stateRank": 114,
    "status": "Verbal"
   },
   {
@@ -239,7 +252,7 @@
    "grade": 75,
    "rank": null,
    "positionRank": 98,
-   "stateRank": 30,
+   "stateRank": 31,
    "status": "Verbal"
   },
   {
@@ -251,8 +264,8 @@
    "state": "OK",
    "grade": 74,
    "rank": null,
-   "positionRank": 49,
-   "stateRank": 22,
+   "positionRank": 50,
+   "stateRank": 24,
    "status": "Verbal"
   },
   {
@@ -265,7 +278,7 @@
    "grade": 74,
    "rank": null,
    "positionRank": 64,
-   "stateRank": 34,
+   "stateRank": 35,
    "status": "Verbal"
   },
   {
@@ -277,8 +290,8 @@
    "state": "UT",
    "grade": 73,
    "rank": null,
-   "positionRank": 125,
-   "stateRank": 32,
+   "positionRank": 135,
+   "stateRank": 36,
    "status": "Verbal"
   },
   {
@@ -290,10 +303,10 @@
    "state": "AZ",
    "grade": 73,
    "rank": null,
-   "positionRank": 114,
-   "stateRank": 39,
+   "positionRank": 116,
+   "stateRank": 40,
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-30T19:16Z"
+ "fetchedAt": "2026-12-01T15:45Z"
 }

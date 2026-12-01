@@ -30,7 +30,7 @@
    "state": "KY",
    "grade": 73,
    "rank": null,
-   "positionRank": 167,
+   "positionRank": 175,
    "stateRank": 24,
    "status": "Verbal"
   },
@@ -43,7 +43,7 @@
    "state": "KY",
    "grade": 73,
    "rank": null,
-   "positionRank": 72,
+   "positionRank": 77,
    "stateRank": 27,
    "status": "Verbal"
   },
@@ -56,7 +56,7 @@
    "state": "KY",
    "grade": 73,
    "rank": null,
-   "positionRank": 93,
+   "positionRank": 94,
    "stateRank": 25,
    "status": "Verbal"
   },
@@ -69,7 +69,7 @@
    "state": "OH",
    "grade": 72,
    "rank": null,
-   "positionRank": 179,
+   "positionRank": 188,
    "stateRank": 83,
    "status": "Verbal"
   },
@@ -165,5 +165,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-30T19:09Z"
+ "fetchedAt": "2026-12-01T15:39Z"
 }

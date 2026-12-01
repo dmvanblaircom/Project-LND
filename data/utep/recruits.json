@@ -17,8 +17,8 @@
    "state": "TX",
    "grade": 73,
    "rank": null,
-   "positionRank": 166,
-   "stateRank": 233,
+   "positionRank": 174,
+   "stateRank": 238,
    "status": "Verbal"
   },
   {
@@ -30,8 +30,8 @@
    "state": "TX",
    "grade": 73,
    "rank": null,
-   "positionRank": 113,
-   "stateRank": 239,
+   "positionRank": 116,
+   "stateRank": 244,
    "status": "Verbal"
   },
   {
@@ -43,8 +43,8 @@
    "state": "TX",
    "grade": 73,
    "rank": null,
-   "positionRank": 101,
-   "stateRank": 219,
+   "positionRank": 104,
+   "stateRank": 224,
    "status": "Verbal"
   },
   {
@@ -57,7 +57,7 @@
    "grade": 72,
    "rank": null,
    "positionRank": 38,
-   "stateRank": 272,
+   "stateRank": 277,
    "status": "Verbal"
   },
   {
@@ -126,5 +126,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-30T19:16Z"
+ "fetchedAt": "2026-12-01T15:45Z"
 }

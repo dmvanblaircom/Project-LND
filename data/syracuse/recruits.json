@@ -70,7 +70,7 @@
    "grade": 78,
    "rank": null,
    "positionRank": 56,
-   "stateRank": 60,
+   "stateRank": 59,
    "status": "Verbal"
   },
   {
@@ -83,7 +83,7 @@
    "grade": 78,
    "rank": null,
    "positionRank": 66,
-   "stateRank": 58,
+   "stateRank": 57,
    "status": "Verbal"
   },
   {
@@ -95,7 +95,7 @@
    "state": "PA",
    "grade": 77,
    "rank": null,
-   "positionRank": 68,
+   "positionRank": 69,
    "stateRank": 25,
    "status": "Verbal"
   },
@@ -155,7 +155,7 @@
    "id": "272465",
    "name": "Edan Richardson",
    "position": "DE",
-   "highSchool": "Calvary Christian Academy",
+   "highSchool": "Archbishop McCarthy High School",
    "city": "Fort Lauderdale",
    "state": "FL",
    "grade": 76,
@@ -173,7 +173,7 @@
    "state": "NJ",
    "grade": 76,
    "rank": null,
-   "positionRank": 166,
+   "positionRank": 167,
    "stateRank": 35,
    "status": "Verbal"
   },
@@ -226,7 +226,7 @@
    "grade": 74,
    "rank": null,
    "positionRank": 124,
-   "stateRank": 148,
+   "stateRank": 149,
    "status": "Verbal"
   },
   {
@@ -238,7 +238,7 @@
    "state": "OH",
    "grade": 73,
    "rank": null,
-   "positionRank": 108,
+   "positionRank": 111,
    "stateRank": 72,
    "status": "Verbal"
   },
@@ -251,8 +251,8 @@
    "state": "IL",
    "grade": 73,
    "rank": null,
-   "positionRank": 74,
-   "stateRank": 54,
+   "positionRank": 76,
+   "stateRank": 57,
    "status": "Verbal"
   },
   {
@@ -264,7 +264,7 @@
    "state": "OH",
    "grade": 72,
    "rank": null,
-   "positionRank": 249,
+   "positionRank": 255,
    "stateRank": 82,
    "status": "Verbal"
   },
@@ -277,8 +277,8 @@
    "state": "PA",
    "grade": 72,
    "rank": null,
-   "positionRank": 173,
-   "stateRank": 46,
+   "positionRank": 175,
+   "stateRank": 47,
    "status": "Verbal"
   },
   {
@@ -295,5 +295,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-30T19:15Z"
+ "fetchedAt": "2026-12-01T15:44Z"
 }
