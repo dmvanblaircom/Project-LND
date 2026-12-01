@@ -1,6 +1,6 @@
 {
  "team": "memphis",
- "updated": "2026-12-01T18:37:58.259422+00:00",
+ "updated": "2026-12-01T22:07:59.475837+00:00",
  "items": [
   {
    "title": "Memphis football true freshman Kadan Spratling named American Conference Rookie of the Year",
@@ -19,6 +19,15 @@
    "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/11/27203224/DSC01310.jpg",
    "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
    "published": "2026-12-01T18:03:13+00:00"
+  },
+  {
+   "title": "2027 Memphis Football National Signing Day Hub",
+   "link": "https://gotigersgo.com/news/2026/12/1/2027-memphis-football-national-signing-day-hub",
+   "source": "Memphis Athletics",
+   "summary": "<img alt=\"NSD Cover\" src=\"https://gotigersgo.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/1/NSD-Cover.jpeg\" /><br /><br />MEMPHIS, Tenn. \u2013 The University of Memphis football program and head coach Charles Huff\u00a0are set to welcome the 2027 Signing Day Class on Wednesday, Dec. 2.",
+   "image": "https://gotigersgo.com/images/2026/12/1/NSD-Cover.jpeg?width=800",
+   "sourceLogo": "https://gotigersgo.com/favicon.ico",
+   "published": "2026-12-01T18:00:00+00:00"
   },
   {
    "title": "Spratling Named American Rookie of the Year, 12 Tigers Receive All-Conference Nods",
@@ -217,15 +226,6 @@
    "image": "https://gotigersgo.com/images/2026/11/17/26_EM_vs_USF_409.JPG?width=800",
    "sourceLogo": "https://gotigersgo.com/favicon.ico",
    "published": "2026-11-17T17:00:00+00:00"
-  },
-  {
-   "title": "Tigers Ranked at No. 24 in Associated Press Poll, Receiving Votes in US LBM Coaches Poll",
-   "link": "https://gotigersgo.com/news/2026/11/16/football-tigers-ranked-at-no-24-in-associated-press-poll-receiving-votes-in-us-lbm-coaches-poll",
-   "source": "Memphis Athletics",
-   "summary": "<img alt=\"AP Poll Rank\" src=\"https://gotigersgo.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/16/AP-Poll-Ranking-Week-11-Web.jpeg\" /><br /><br />MEMPHIS, Tenn. \u2013\u00a0The University of Memphis football program was ranked in the Associated Press Poll for the first time this season, while also receiving votes in the US LBM Coaches Poll for the fifth time in 2026.",
-   "image": "https://gotigersgo.com/images/2026/11/16/AP-Poll-Ranking-Week-11-Web.jpeg?width=800",
-   "sourceLogo": "https://gotigersgo.com/favicon.ico",
-   "published": "2026-11-16T20:18:00+00:00"
   }
  ]
 }
