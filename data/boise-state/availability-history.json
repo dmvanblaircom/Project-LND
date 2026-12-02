@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "team": "boise-state",
- "updated": "2026-11-28T23:38:30.855148+00:00",
+ "updated": "2026-12-02T04:08:35.162916+00:00",
  "reports": [
   {
    "schema": 1,
@@ -155,6 +155,32 @@
      "pos": "OL",
      "no": "",
      "name": "Carson Rasmmusen",
+     "status": "out-game",
+     "detail": ""
+    }
+   ],
+   "current": true
+  },
+  {
+   "schema": 1,
+   "team": "boise-state",
+   "capability": "availability",
+   "tier": "official",
+   "sourceUrl": "https://pac-12.com/news/2026/9/11/2026-football-reports.aspx",
+   "sourceLabel": "Pac-12.com",
+   "pdf": null,
+   "parser": 1,
+   "fetchedAt": "2026-12-02T04:08:35.162916+00:00",
+   "reported": true,
+   "effectiveAt": "2026-12-02",
+   "heading": "Initial",
+   "kickoffDate": "2026-12-04",
+   "game": "vs. San Diego State",
+   "players": [
+    {
+     "pos": "OL",
+     "no": "",
+     "name": "Carson Rasmussen",
      "status": "out-game",
      "detail": ""
     }

@@ -7,18 +7,18 @@
  "sourceLabel": "Pac-12.com",
  "pdf": null,
  "parser": 1,
- "fetchedAt": "2026-11-28T23:38:40.524820+00:00",
+ "fetchedAt": "2026-12-02T04:08:42.761235+00:00",
  "reported": true,
- "effectiveAt": "2026-11-28",
- "heading": "Game Day",
- "kickoffDate": "2026-11-28",
- "game": "at Washington State",
+ "effectiveAt": "2026-12-02",
+ "heading": "Initial",
+ "kickoffDate": "2026-12-04",
+ "game": "at Boise State",
  "players": [
   {
-   "pos": "DL",
+   "pos": "OLB",
    "no": "",
-   "name": "Gavriel Lightfoot",
-   "status": "gtd",
+   "name": "Dom Coelho",
+   "status": "probable",
    "detail": ""
   },
   {
@@ -29,7 +29,7 @@
    "detail": ""
   },
   {
-   "pos": "OLB",
+   "pos": "ILB",
    "no": "",
    "name": "Charlie Stewart",
    "status": "out-game",
@@ -39,7 +39,7 @@
    "pos": "ILB",
    "no": "",
    "name": "Tano Letuli",
-   "status": "gtd",
+   "status": "questionable",
    "detail": ""
   },
   {
@@ -52,7 +52,14 @@
   {
    "pos": "WR",
    "no": "",
-   "name": "Bert Emanuel Jr",
+   "name": "Donovan Brown",
+   "status": "doubtful",
+   "detail": ""
+  },
+  {
+   "pos": "WR",
+   "no": "",
+   "name": "Bert Emanuel JR",
    "status": "out-game",
    "detail": ""
   },
@@ -60,7 +67,14 @@
    "pos": "WR",
    "no": "",
    "name": "Jaylon Hawkins",
-   "status": "gtd",
+   "status": "questionable",
+   "detail": ""
+  },
+  {
+   "pos": "RB",
+   "no": "",
+   "name": "Javion Kinnard",
+   "status": "questionable",
    "detail": ""
   },
   {
@@ -74,14 +88,14 @@
    "pos": "TE",
    "no": "",
    "name": "Jackson Ford",
-   "status": "gtd",
+   "status": "questionable",
    "detail": ""
   },
   {
    "pos": "OL",
    "no": "",
    "name": "Dennis Jones",
-   "status": "gtd",
+   "status": "questionable",
    "detail": ""
   },
   {
