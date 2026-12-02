@@ -1,7 +1,16 @@
 {
  "team": "washington",
- "updated": "2026-12-02T22:38:21.276539+00:00",
+ "updated": "2026-12-02T23:38:08.885503+00:00",
  "items": [
+  {
+   "title": "UW Football Adds 25 High School Athletes On Signing Day",
+   "link": "https://gohuskies.com/news/2026/12/2/uw-football-adds-25-high-school-athletes-on-signing-day",
+   "source": "Washington Athletics",
+   "summary": "The Washington football team has received signed financial aid agreements from 25 high school seniors who will join the UW football program for the 2027 season.",
+   "image": null,
+   "sourceLogo": "https://gohuskies.com/favicon.ico",
+   "published": "2026-12-02T23:28:00+00:00"
+  },
   {
    "title": "Maurice Williams is a Husky",
    "link": "https://www.uwdawgpound.com/washington-football/79324/maurice-williams-is-a-husky",
@@ -307,15 +316,6 @@
    "image": "https://gohuskies.com/images/2026/11/14/d4e965db-0bae-483c-97e5-5c55f716d91d213A0064.jpeg?width=800",
    "sourceLogo": "https://gohuskies.com/favicon.ico",
    "published": "2026-11-15T02:43:00+00:00"
-  },
-  {
-   "title": "Football At MSU Moved To 2:30 p.m. PT Kickoff On Saturday",
-   "link": "https://gohuskies.com/news/2026/11/13/football-at-msu-moved-to-2-30-pm-pt-kickoff-on-saturday",
-   "source": "Washington Athletics",
-   "summary": "<img alt=\"Washington Football game time at Michigan State moved to 2:30 p.m. PT\" src=\"https://gohuskies.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/13/FinalKickoffWide.jpg\" /><br /><br />Due to travel delays from the FAA ground stoppage, Washington football's game at Michigan State has been moved to Saturday, Nov. 14 at 2:30 p.m. PT on Big Ten Network.",
-   "image": "https://gohuskies.com/images/2026/11/13/FinalKickoffWide.jpg?width=800",
-   "sourceLogo": "https://gohuskies.com/favicon.ico",
-   "published": "2026-11-14T04:40:00+00:00"
   }
  ]
 }
