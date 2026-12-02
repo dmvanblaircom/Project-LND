@@ -1,7 +1,16 @@
 {
  "team": "army",
- "updated": "2026-12-01T17:07:56.226512+00:00",
+ "updated": "2026-12-02T04:37:53.097787+00:00",
  "items": [
+  {
+   "title": "Monday Morning QB \u2013 Rice",
+   "link": "https://on3.com/sites/go-black-knights/news/monday-morning-qb-rice/",
+   "source": "GoBlackKnights",
+   "summary": "This is premium content.",
+   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/11/01221216/Army-Rice-112826-2353-copy-e1796184771485.jpg",
+   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
+   "published": "2026-12-02T04:14:55+00:00"
+  },
   {
    "title": "Football Sees Six Named to American Conference All-Conference Teams",
    "link": "https://goarmywestpoint.com/news/2026/12/1/football-sees-six-named-to-american-conference-all-conference-teams",
@@ -217,15 +226,6 @@
    "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/10/29081202/2026-10-23T000005Z_1933958166_MT1USATODAY30157522_RTRMADP_3_NCAA-FOOTBALL-EAST-CAROLINA-AT-MEMPHIS.jpg",
    "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
    "published": "2026-10-29T13:14:50+00:00"
-  },
-  {
-   "title": "Monday Morning QB | Army Football: Fourth-Quarter Redemption Saves Win Over Tulsa",
-   "link": "https://on3.com/sites/go-black-knights/news/army-football-tulsa-comeback-win-2026/",
-   "source": "GoBlackKnights",
-   "summary": "This is premium content.",
-   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/10/29074618/Army-Tulsa-102326-467707-copy-1-e1793278368898.jpg",
-   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
-   "published": "2026-10-27T12:30:29+00:00"
   }
  ]
 }
