@@ -1,7 +1,16 @@
 {
  "team": "miami-oh",
- "updated": "2026-11-30T20:07:58.964954+00:00",
+ "updated": "2026-12-02T16:08:03.306080+00:00",
  "items": [
+  {
+   "title": "Martin Announces 2027 Recruiting Class",
+   "link": "https://miamiredhawks.com/news/2026/12/1/football-martin-announces-2027-recruiting-class",
+   "source": "Miami Athletics",
+   "summary": "<img alt=\"Chuck Martin\" src=\"https://miamiredhawks.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/10/26/20261017vs.Akron_LL.JPG-6.jpg\" /><br /><br />",
+   "image": "https://miamiredhawks.com/images/2026/10/26/20261017vs.Akron_LL.JPG-6.jpg?width=800",
+   "sourceLogo": "https://miamiredhawks.com/favicon.ico",
+   "published": "2026-12-02T01:28:00+00:00"
+  },
   {
    "title": "Martin Holds Weekly Press Conference",
    "link": "https://miamiredhawks.com/news/2026/11/30/football-martin-holds-weekly-press-conference",
@@ -73,15 +82,6 @@
    "image": "https://miamiredhawks.com/images/2026/11/3/A36I6492.JPG?width=800",
    "sourceLogo": "https://miamiredhawks.com/favicon.ico",
    "published": "2026-11-13T12:30:00+00:00"
-  },
-  {
-   "title": "RedHawks Hold Weekly Press Conference",
-   "link": "https://miamiredhawks.com/news/2026/11/12/football-redhawks-hold-weekly-press-conference",
-   "source": "Miami Athletics",
-   "summary": "<img alt=\"Chuck Martin\" src=\"https://miamiredhawks.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/12/IMG_7016.jpeg\" /><br /><br />OXFORD, Ohio -- Miami University head football coach Chuck Martin, along with running back D'Shawntae Jones spoke with the local media on Thursday morning as the RedHawks prepare to face Kent State on Tuesday, Nov. 17.",
-   "image": "https://miamiredhawks.com/images/2026/11/12/IMG_7016.jpeg?width=800",
-   "sourceLogo": "https://miamiredhawks.com/favicon.ico",
-   "published": "2026-11-12T19:25:00+00:00"
   }
  ]
 }
