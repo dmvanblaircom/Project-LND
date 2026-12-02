@@ -56,6 +56,10 @@ var THREE_DAYS = new Date(Date.now() - 3 * 864e5).toUTCString();
     var ctx = await browser.newContext({ viewport: { width: 390, height: 844 },
       serviceWorkers: opts.worker ? "allow" : "block" });
     var page = await ctx.newPage();
+    // The fixtures' week, never the real date: after the fixture season's
+    // last game the app turns to the postseason and asks for more, and the
+    // checks that count requests failed on their own (2026-11-28).
+    await page.clock.setSystemTime(new Date("2026-09-25T12:00:00Z"));
     var st = { mode: { espn: "ok", beat: "ok", team: "ok", schedule: "ok", scoreboard: "ok", odds: "ok", snap: "ok", roster: "ok", stats: "ok", oppstats: "ok" }, n: {} };
     var H = { "access-control-allow-origin": "*", "access-control-expose-headers": "X-IW-Cached" };
     async function answer(route, key, body) {
