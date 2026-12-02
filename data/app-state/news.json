@@ -1,7 +1,16 @@
 {
  "team": "app-state",
- "updated": "2026-12-02T07:07:57.264590+00:00",
+ "updated": "2026-12-02T17:07:52.892208+00:00",
  "items": [
+  {
+   "title": "#NSD27: Signing Day Central",
+   "link": "https://appstatesports.com/news/2026/12/2/football-nsd27-signing-day-central.aspx",
+   "source": "App State Athletics",
+   "summary": "<img alt=\"NSD 27 Signing Day\" src=\"https://appstatesports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/2/NSD_Website_Image.png\" /><br /><br />",
+   "image": "https://appstatesports.com/images/2026/12/2/NSD_Website_Image.png?width=800",
+   "sourceLogo": "https://appstatesports.com/favicon.ico",
+   "published": "2026-12-02T16:37:00+00:00"
+  },
   {
    "title": "Mountaineers marred by mistakes in Mobile, lose to South Alabama 20-13",
    "link": "https://theappalachianonline.com/mountaineers-marred-by-mistakes-in-mobile-lose-to-south-alabama-20-13/",
@@ -172,15 +181,6 @@
    "image": "https://theappalachianonline.com/wp-content/uploads/2026/11/DSC_1997-600x397.jpg",
    "sourceLogo": null,
    "published": "2026-11-03T03:01:00+00:00"
-  },
-  {
-   "title": "MOUNTAINEER MODE: Split the Uprights",
-   "link": "https://appstatesports.com/news/2026/10/8/athletics-mountaineer-mode-giant-killer-challenge.aspx",
-   "source": "App State Athletics",
-   "summary": "<img alt=\"Mountaineer Mode: Split The Uprights\" src=\"https://appstatesports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/11/26_FB_EA-SPlit-Uprights_1920x1080.png\" /><br /><br />",
-   "image": "https://appstatesports.com/images/2026/11/11/26_FB_EA-SPlit-Uprights_1920x1080.png?width=800",
-   "sourceLogo": "https://appstatesports.com/favicon.ico",
-   "published": "2026-10-08T21:30:00+00:00"
   }
  ]
 }
