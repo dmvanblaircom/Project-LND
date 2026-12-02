@@ -1,7 +1,16 @@
 {
  "team": "arkansas",
- "updated": "2026-12-02T19:07:59.142803+00:00",
+ "updated": "2026-12-02T19:38:01.653761+00:00",
  "items": [
+  {
+   "title": "Third Arkansas specialist plans to enter transfer portal",
+   "link": "https://on3.com/sites/hawg-beat/news/third-arkansas-specialist-plans-to-enter-transfer-portal/",
+   "source": "HawgBeat",
+   "summary": "A third Arkansas specialist announced intent to enter the transfer portal.",
+   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/08/07184549/Luns-1.jpeg",
+   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
+   "published": "2026-12-02T19:26:46+00:00"
+  },
   {
    "title": "Discussions between Silverfield, Tim Cramsey 'ongoing'",
    "link": "https://on3.com/sites/hawg-beat/news/discussions-between-silverfield-tim-cramsey-ongoing/",
@@ -262,15 +271,6 @@
    "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/11/28163019/a-3-1.png",
    "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
    "published": "2026-11-28T22:35:00+00:00"
-  },
-  {
-   "title": "WATCH: Ryan Silverfield postgame \u2013 LSU 25, Arkansas 10",
-   "link": "https://on3.com/sites/hawg-beat/news/watch-ryan-silverfield-postgame-lsu-25-arkansas-10/",
-   "source": "HawgBeat",
-   "summary": "Hear from Arkansas head football coach Ryan Silverfield following the season-ending loss to LSU.",
-   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/11/28155944/Silv-t.jpg",
-   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
-   "published": "2026-11-28T22:21:40+00:00"
   }
  ]
 }
