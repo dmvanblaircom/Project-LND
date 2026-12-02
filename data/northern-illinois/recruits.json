@@ -18,7 +18,7 @@
    "grade": 75,
    "rank": null,
    "positionRank": 138,
-   "stateRank": 25,
+   "stateRank": 24,
    "status": "Verbal"
   },
   {
@@ -56,8 +56,8 @@
    "state": "FL",
    "grade": 74,
    "rank": null,
-   "positionRank": 123,
-   "stateRank": 183,
+   "positionRank": 124,
+   "stateRank": 185,
    "status": "Verbal"
   },
   {
@@ -69,7 +69,7 @@
    "state": "IL",
    "grade": 74,
    "rank": null,
-   "positionRank": 114,
+   "positionRank": 116,
    "stateRank": 52,
    "status": "Verbal"
   },
@@ -96,7 +96,7 @@
    "grade": 73,
    "rank": null,
    "positionRank": 81,
-   "stateRank": 197,
+   "stateRank": 200,
    "status": "Verbal"
   },
   {
@@ -259,8 +259,8 @@
    "id": "273293",
    "name": "Mason Hitchcock",
    "position": "WR",
-   "highSchool": "Andover High School",
-   "city": "Bloomfield Hills",
+   "highSchool": "Saint Mary's Preparatory School",
+   "city": "Orchard Lake",
    "state": "MI",
    "grade": 43,
    "rank": null,
@@ -283,7 +283,7 @@
   },
   {
    "id": "273173",
-   "name": "Riley Buddle",
+   "name": "Riley Budde",
    "position": "OT",
    "highSchool": "Brookfield Central High School",
    "city": "Brookfield",
@@ -308,5 +308,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-01T15:43Z"
+ "fetchedAt": "2026-12-02T12:13Z"
 }

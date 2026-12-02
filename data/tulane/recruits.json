@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2655",
  "classYear": 2027,
- "listed": 24,
+ "listed": 23,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -44,7 +44,7 @@
    "grade": 77,
    "rank": null,
    "positionRank": 101,
-   "stateRank": 23,
+   "stateRank": 22,
    "status": "Verbal"
   },
   {
@@ -69,7 +69,7 @@
    "state": "LA",
    "grade": 76,
    "rank": null,
-   "positionRank": 95,
+   "positionRank": 96,
    "stateRank": 36,
    "status": "Verbal"
   },
@@ -82,7 +82,7 @@
    "state": "LA",
    "grade": 76,
    "rank": null,
-   "positionRank": 144,
+   "positionRank": 145,
    "stateRank": 32,
    "status": "Verbal"
   },
@@ -95,8 +95,8 @@
    "state": "TX",
    "grade": 75,
    "rank": null,
-   "positionRank": 179,
-   "stateRank": 163,
+   "positionRank": 181,
+   "stateRank": 164,
    "status": "Verbal"
   },
   {
@@ -108,7 +108,7 @@
    "state": "AL",
    "grade": 75,
    "rank": null,
-   "positionRank": 137,
+   "positionRank": 138,
    "stateRank": 60,
    "status": "Verbal"
   },
@@ -147,8 +147,8 @@
    "state": "TX",
    "grade": 75,
    "rank": null,
-   "positionRank": 78,
-   "stateRank": 185,
+   "positionRank": 79,
+   "stateRank": 188,
    "status": "Verbal"
   },
   {
@@ -161,7 +161,7 @@
    "grade": 75,
    "rank": null,
    "positionRank": 118,
-   "stateRank": 145,
+   "stateRank": 146,
    "status": "Verbal"
   },
   {
@@ -186,21 +186,8 @@
    "state": "TN",
    "grade": 74,
    "rank": null,
-   "positionRank": 149,
-   "stateRank": 58,
-   "status": "Verbal"
-  },
-  {
-   "id": "272619",
-   "name": "Jackson Shaw",
-   "position": "OT",
-   "highSchool": "Catholic High School",
-   "city": "Baton Rouge",
-   "state": "LA",
-   "grade": 74,
-   "rank": null,
-   "positionRank": 125,
-   "stateRank": 45,
+   "positionRank": 151,
+   "stateRank": 59,
    "status": "Verbal"
   },
   {
@@ -212,7 +199,7 @@
    "state": "LA",
    "grade": 74,
    "rank": null,
-   "positionRank": 120,
+   "positionRank": 121,
    "stateRank": 51,
    "status": "Verbal"
   },
@@ -226,7 +213,7 @@
    "grade": 74,
    "rank": null,
    "positionRank": 24,
-   "stateRank": 39,
+   "stateRank": 41,
    "status": "Verbal"
   },
   {
@@ -238,8 +225,8 @@
    "state": "MS",
    "grade": 74,
    "rank": null,
-   "positionRank": 86,
-   "stateRank": 38,
+   "positionRank": 89,
+   "stateRank": 40,
    "status": "Verbal"
   },
   {
@@ -251,8 +238,8 @@
    "state": "FL",
    "grade": 74,
    "rank": null,
-   "positionRank": 155,
-   "stateRank": 152,
+   "positionRank": 157,
+   "stateRank": 154,
    "status": "Verbal"
   },
   {
@@ -265,7 +252,7 @@
    "grade": 73,
    "rank": null,
    "positionRank": 121,
-   "stateRank": 245,
+   "stateRank": 249,
    "status": "Verbal"
   },
   {
@@ -277,21 +264,21 @@
    "state": "FL",
    "grade": 73,
    "rank": null,
-   "positionRank": 240,
-   "stateRank": 198,
+   "positionRank": 243,
+   "stateRank": 201,
    "status": "Verbal"
   },
   {
    "id": "273476",
    "name": "Korden Randle",
    "position": "WR",
-   "highSchool": "Gulf Breeze High School",
-   "city": "Gulf Breeze",
+   "highSchool": "Pine Forest High School",
+   "city": "Pensacola",
    "state": "FL",
    "grade": 73,
    "rank": null,
-   "positionRank": 243,
-   "stateRank": 202,
+   "positionRank": 246,
+   "stateRank": 205,
    "status": "Verbal"
   },
   {
@@ -303,8 +290,8 @@
    "state": "MS",
    "grade": 72,
    "rank": null,
-   "positionRank": 194,
-   "stateRank": 46,
+   "positionRank": 199,
+   "stateRank": 49,
    "status": "Verbal"
   },
   {
@@ -317,9 +304,9 @@
    "grade": 71,
    "rank": null,
    "positionRank": 91,
-   "stateRank": 78,
+   "stateRank": 79,
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-01T15:45Z"
+ "fetchedAt": "2026-12-02T12:16Z"
 }

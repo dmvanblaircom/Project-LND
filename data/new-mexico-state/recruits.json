@@ -16,7 +16,7 @@
    "city": "Tipp City",
    "state": "OH",
    "grade": 74,
-   "rank": 143,
+   "rank": 147,
    "positionRank": 6,
    "stateRank": 2,
    "status": "Verbal"
@@ -38,8 +38,8 @@
    "id": "274602",
    "name": "Brayden Mendoza",
    "position": "OT",
-   "highSchool": "Vista Grande High School",
-   "city": "Casa Grande",
+   "highSchool": "Chandler High School",
+   "city": "Chandler",
    "state": "AZ",
    "grade": 43,
    "rank": null,
@@ -87,5 +87,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-01T15:42Z"
+ "fetchedAt": "2026-12-02T12:13Z"
 }

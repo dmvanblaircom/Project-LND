@@ -173,7 +173,7 @@
    "state": "IN",
    "grade": 79,
    "rank": null,
-   "positionRank": 50,
+   "positionRank": 49,
    "stateRank": 10,
    "status": "Verbal"
   },
@@ -213,7 +213,7 @@
    "grade": 78,
    "rank": null,
    "positionRank": 39,
-   "stateRank": 74,
+   "stateRank": 73,
    "status": "Verbal"
   },
   {
@@ -238,7 +238,7 @@
    "state": "MI",
    "grade": 77,
    "rank": null,
-   "positionRank": 47,
+   "positionRank": 48,
    "stateRank": 15,
    "status": "Verbal"
   },
@@ -252,7 +252,7 @@
    "grade": 76,
    "rank": null,
    "positionRank": 107,
-   "stateRank": 105,
+   "stateRank": 107,
    "status": "Verbal"
   },
   {
@@ -291,7 +291,7 @@
    "grade": 74,
    "rank": null,
    "positionRank": 8,
-   "stateRank": 176,
+   "stateRank": 177,
    "status": "Verbal"
   },
   {
@@ -316,10 +316,10 @@
    "state": "FL",
    "grade": 73,
    "rank": null,
-   "positionRank": 245,
-   "stateRank": 207,
+   "positionRank": 248,
+   "stateRank": 210,
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-01T15:42Z"
+ "fetchedAt": "2026-12-02T12:13Z"
 }

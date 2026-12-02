@@ -44,7 +44,7 @@
    "grade": 78,
    "rank": null,
    "positionRank": 37,
-   "stateRank": 56,
+   "stateRank": 57,
    "status": "Verbal"
   },
   {
@@ -57,7 +57,7 @@
    "grade": 78,
    "rank": null,
    "positionRank": 26,
-   "stateRank": 53,
+   "stateRank": 54,
    "status": "Verbal"
   },
   {
@@ -83,7 +83,7 @@
    "grade": 76,
    "rank": null,
    "positionRank": 111,
-   "stateRank": 118,
+   "stateRank": 120,
    "status": "Verbal"
   },
   {
@@ -95,8 +95,8 @@
    "state": "MS",
    "grade": 76,
    "rank": null,
-   "positionRank": 140,
-   "stateRank": 27,
+   "positionRank": 141,
+   "stateRank": 28,
    "status": "Verbal"
   },
   {
@@ -121,8 +121,8 @@
    "state": "FL",
    "grade": 75,
    "rank": null,
-   "positionRank": 91,
-   "stateRank": 145,
+   "positionRank": 92,
+   "stateRank": 147,
    "status": "Verbal"
   },
   {
@@ -135,7 +135,7 @@
    "grade": 74,
    "rank": null,
    "positionRank": 74,
-   "stateRank": 178,
+   "stateRank": 180,
    "status": "Verbal"
   },
   {
@@ -147,8 +147,8 @@
    "state": "TN",
    "grade": 74,
    "rank": null,
-   "positionRank": 70,
-   "stateRank": 62,
+   "positionRank": 71,
+   "stateRank": 63,
    "status": "Verbal"
   },
   {
@@ -161,7 +161,7 @@
    "grade": 74,
    "rank": null,
    "positionRank": 138,
-   "stateRank": 170,
+   "stateRank": 171,
    "status": "Verbal"
   },
   {
@@ -174,7 +174,7 @@
    "grade": 74,
    "rank": null,
    "positionRank": 100,
-   "stateRank": 173,
+   "stateRank": 174,
    "status": "Verbal"
   },
   {
@@ -186,8 +186,8 @@
    "state": "NC",
    "grade": 73,
    "rank": null,
-   "positionRank": 183,
-   "stateRank": 58,
+   "positionRank": 187,
+   "stateRank": 59,
    "status": "Verbal"
   },
   {
@@ -200,7 +200,7 @@
    "grade": 73,
    "rank": null,
    "positionRank": 113,
-   "stateRank": 195,
+   "stateRank": 198,
    "status": "Verbal"
   },
   {
@@ -213,7 +213,7 @@
    "grade": 73,
    "rank": null,
    "positionRank": 30,
-   "stateRank": 217,
+   "stateRank": 220,
    "status": "Verbal"
   },
   {
@@ -225,8 +225,8 @@
    "state": "FL",
    "grade": 73,
    "rank": null,
-   "positionRank": 205,
-   "stateRank": 222,
+   "positionRank": 208,
+   "stateRank": 225,
    "status": "Verbal"
   },
   {
@@ -251,8 +251,21 @@
    "state": "FL",
    "grade": 73,
    "rank": null,
-   "positionRank": 207,
-   "stateRank": 225,
+   "positionRank": 210,
+   "stateRank": 228,
+   "status": "Verbal"
+  },
+  {
+   "id": "274669",
+   "name": "Julian Eliscard",
+   "position": "OT",
+   "highSchool": "The Villages Charter High School",
+   "city": "The Villages",
+   "state": "FL",
+   "grade": 72,
+   "rank": null,
+   "positionRank": 176,
+   "stateRank": 246,
    "status": "Verbal"
   },
   {
@@ -264,8 +277,8 @@
    "state": "FL",
    "grade": 72,
    "rank": null,
-   "positionRank": 147,
-   "stateRank": 245,
+   "positionRank": 153,
+   "stateRank": 249,
    "status": "Verbal"
   },
   {
@@ -277,23 +290,10 @@
    "state": "FL",
    "grade": 71,
    "rank": null,
-   "positionRank": 155,
-   "stateRank": 249,
-   "status": "Verbal"
-  },
-  {
-   "id": "274669",
-   "name": "Julian Eliscard",
-   "position": "OT",
-   "highSchool": "The Villages Charter High School",
-   "city": "The Villages",
-   "state": "FL",
-   "grade": 44,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
+   "positionRank": 156,
+   "stateRank": 253,
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-01T15:44Z"
+ "fetchedAt": "2026-12-02T12:15Z"
 }

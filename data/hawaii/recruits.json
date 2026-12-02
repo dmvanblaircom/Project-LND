@@ -9,6 +9,19 @@
  "committedElsewhere": 0,
  "recruits": [
   {
+   "id": "273291",
+   "name": "James Aloisio",
+   "position": "OG",
+   "highSchool": null,
+   "city": "Provo",
+   "state": "UT",
+   "grade": 75,
+   "rank": 41,
+   "positionRank": 4,
+   "stateRank": 1,
+   "status": "Verbal"
+  },
+  {
    "id": "272569",
    "name": "Carvell Wafer",
    "position": "RB",
@@ -17,8 +30,21 @@
    "state": "CA",
    "grade": 74,
    "rank": null,
-   "positionRank": 118,
+   "positionRank": 119,
    "stateRank": 138,
+   "status": "Verbal"
+  },
+  {
+   "id": "274852",
+   "name": "Kaho Valikoula",
+   "position": "OG",
+   "highSchool": "Kahuku High School",
+   "city": "Kahuku",
+   "state": "HI",
+   "grade": 72,
+   "rank": null,
+   "positionRank": 146,
+   "stateRank": 5,
    "status": "Verbal"
   },
   {
@@ -30,34 +56,8 @@
    "state": "NV",
    "grade": 71,
    "rank": null,
-   "positionRank": 191,
+   "positionRank": 194,
    "stateRank": 19,
-   "status": "Verbal"
-  },
-  {
-   "id": "271762",
-   "name": "Jaden Jefferson",
-   "position": "QB-DT",
-   "highSchool": "Centennial High School",
-   "city": "Corona",
-   "state": "CA",
-   "grade": 70,
-   "rank": null,
-   "positionRank": 40,
-   "stateRank": 199,
-   "status": "Verbal"
-  },
-  {
-   "id": "274852",
-   "name": "Kaho Valikoula",
-   "position": "OG",
-   "highSchool": "Kahuku High School",
-   "city": "Kahuku",
-   "state": "HI",
-   "grade": 44,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
    "status": "Verbal"
   },
   {
@@ -113,5 +113,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-01T15:40Z"
+ "fetchedAt": "2026-12-02T12:11Z"
 }

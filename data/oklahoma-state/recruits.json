@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "197",
  "classYear": 2027,
- "listed": 25,
+ "listed": 27,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -43,7 +43,7 @@
    "state": "TX",
    "grade": 79,
    "rank": null,
-   "positionRank": 50,
+   "positionRank": 49,
    "stateRank": 70,
    "status": "Verbal"
   },
@@ -65,7 +65,7 @@
    "name": "Carson White",
    "position": "QB-DT",
    "highSchool": "Iowa Colony High School",
-   "city": "Iowa Colony",
+   "city": "Missouri City",
    "state": "TX",
    "grade": 78,
    "rank": null,
@@ -77,13 +77,13 @@
    "id": "271586",
    "name": "Cooper Hooker",
    "position": "WR",
-   "highSchool": "Salina Central High School",
-   "city": "Salina",
-   "state": "KS",
+   "highSchool": "Pryor High School",
+   "city": "Pryor",
+   "state": "OK",
    "grade": 78,
    "rank": null,
    "positionRank": 82,
-   "stateRank": 7,
+   "stateRank": 15,
    "status": "Verbal"
   },
   {
@@ -121,8 +121,8 @@
    "state": "OK",
    "grade": 77,
    "rank": null,
-   "positionRank": 90,
-   "stateRank": 16,
+   "positionRank": 89,
+   "stateRank": 17,
    "status": "Verbal"
   },
   {
@@ -148,7 +148,7 @@
    "grade": 77,
    "rank": null,
    "positionRank": 95,
-   "stateRank": 107,
+   "stateRank": 108,
    "status": "Verbal"
   },
   {
@@ -165,6 +165,19 @@
    "status": "Verbal"
   },
   {
+   "id": "274842",
+   "name": "Ashford Landheart",
+   "position": "WR",
+   "highSchool": null,
+   "city": "Fresno",
+   "state": "TX",
+   "grade": 76,
+   "rank": 23,
+   "positionRank": 1,
+   "stateRank": 2,
+   "status": "Verbal"
+  },
+  {
    "id": "272501",
    "name": "J'lynnd Kellow",
    "position": "CB",
@@ -174,7 +187,7 @@
    "grade": 76,
    "rank": null,
    "positionRank": 97,
-   "stateRank": 128,
+   "stateRank": 129,
    "status": "Verbal"
   },
   {
@@ -186,8 +199,8 @@
    "state": "TX",
    "grade": 76,
    "rank": null,
-   "positionRank": 141,
-   "stateRank": 134,
+   "positionRank": 142,
+   "stateRank": 135,
    "status": "Verbal"
   },
   {
@@ -199,7 +212,7 @@
    "state": "TN",
    "grade": 76,
    "rank": null,
-   "positionRank": 75,
+   "positionRank": 76,
    "stateRank": 33,
    "status": "Verbal"
   },
@@ -212,7 +225,7 @@
    "state": "IL",
    "grade": 76,
    "rank": null,
-   "positionRank": 93,
+   "positionRank": 94,
    "stateRank": 34,
    "status": "Verbal"
   },
@@ -225,8 +238,8 @@
    "state": "TX",
    "grade": 75,
    "rank": null,
-   "positionRank": 181,
-   "stateRank": 166,
+   "positionRank": 183,
+   "stateRank": 167,
    "status": "Verbal"
   },
   {
@@ -238,8 +251,21 @@
    "state": "OK",
    "grade": 75,
    "rank": null,
-   "positionRank": 85,
-   "stateRank": 19,
+   "positionRank": 86,
+   "stateRank": 20,
+   "status": "Verbal"
+  },
+  {
+   "id": "273481",
+   "name": "Omosefe Ayemere",
+   "position": "OLB",
+   "highSchool": "Elkins High School",
+   "city": "Fort Bend",
+   "state": "TX",
+   "grade": 75,
+   "rank": null,
+   "positionRank": 81,
+   "stateRank": 170,
    "status": "Verbal"
   },
   {
@@ -252,7 +278,7 @@
    "grade": 75,
    "rank": null,
    "positionRank": 47,
-   "stateRank": 30,
+   "stateRank": 31,
    "status": "Verbal"
   },
   {
@@ -264,7 +290,7 @@
    "state": "UT",
    "grade": 74,
    "rank": null,
-   "positionRank": 101,
+   "positionRank": 102,
    "stateRank": 28,
    "status": "Verbal"
   },
@@ -291,7 +317,7 @@
    "grade": 74,
    "rank": null,
    "positionRank": 140,
-   "stateRank": 212,
+   "stateRank": 216,
    "status": "Verbal"
   },
   {
@@ -316,8 +342,8 @@
    "state": "TX",
    "grade": 73,
    "rank": null,
-   "positionRank": 146,
-   "stateRank": 259,
+   "positionRank": 147,
+   "stateRank": 265,
    "status": "Verbal"
   },
   {
@@ -329,10 +355,10 @@
    "state": "TX",
    "grade": 71,
    "rank": null,
-   "positionRank": 182,
-   "stateRank": 280,
+   "positionRank": 184,
+   "stateRank": 286,
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-01T15:43Z"
+ "fetchedAt": "2026-12-02T12:14Z"
 }

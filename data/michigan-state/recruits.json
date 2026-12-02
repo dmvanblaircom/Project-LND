@@ -30,7 +30,7 @@
    "state": "IL",
    "grade": 79,
    "rank": null,
-   "positionRank": 60,
+   "positionRank": 58,
    "stateRank": 20,
    "status": "Verbal"
   },
@@ -44,7 +44,7 @@
    "grade": 77,
    "rank": null,
    "positionRank": 128,
-   "stateRank": 118,
+   "stateRank": 119,
    "status": "Verbal"
   },
   {
@@ -56,7 +56,7 @@
    "state": "MI",
    "grade": 76,
    "rank": null,
-   "positionRank": 58,
+   "positionRank": 59,
    "stateRank": 16,
    "status": "Verbal"
   },
@@ -69,7 +69,7 @@
    "state": "OH",
    "grade": 75,
    "rank": null,
-   "positionRank": 129,
+   "positionRank": 130,
    "stateRank": 51,
    "status": "Verbal"
   },
@@ -82,8 +82,8 @@
    "state": "GA",
    "grade": 74,
    "rank": null,
-   "positionRank": 152,
-   "stateRank": 166,
+   "positionRank": 153,
+   "stateRank": 167,
    "status": "Verbal"
   },
   {
@@ -96,7 +96,7 @@
    "grade": 74,
    "rank": null,
    "positionRank": 70,
-   "stateRank": 59,
+   "stateRank": 60,
    "status": "Verbal"
   },
   {
@@ -108,7 +108,7 @@
    "state": "IL",
    "grade": 74,
    "rank": null,
-   "positionRank": 174,
+   "positionRank": 176,
    "stateRank": 49,
    "status": "Verbal"
   },
@@ -134,8 +134,8 @@
    "state": "OH",
    "grade": 74,
    "rank": null,
-   "positionRank": 158,
-   "stateRank": 64,
+   "positionRank": 160,
+   "stateRank": 65,
    "status": "Verbal"
   },
   {
@@ -147,7 +147,7 @@
    "state": "IL",
    "grade": 74,
    "rank": null,
-   "positionRank": 94,
+   "positionRank": 95,
    "stateRank": 43,
    "status": "Verbal"
   },
@@ -160,7 +160,7 @@
    "state": "NJ",
    "grade": 74,
    "rank": null,
-   "positionRank": 158,
+   "positionRank": 160,
    "stateRank": 39,
    "status": "Verbal"
   },
@@ -199,8 +199,8 @@
    "state": "OH",
    "grade": 73,
    "rank": null,
-   "positionRank": 127,
-   "stateRank": 67,
+   "positionRank": 128,
+   "stateRank": 68,
    "status": "Verbal"
   },
   {
@@ -212,10 +212,10 @@
    "state": "AL",
    "grade": 73,
    "rank": null,
-   "positionRank": 190,
-   "stateRank": 79,
+   "positionRank": 192,
+   "stateRank": 80,
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-01T15:42Z"
+ "fetchedAt": "2026-12-02T12:13Z"
 }

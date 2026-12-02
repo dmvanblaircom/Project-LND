@@ -31,7 +31,7 @@
    "grade": 77,
    "rank": null,
    "positionRank": 110,
-   "stateRank": 77,
+   "stateRank": 78,
    "status": "Verbal"
   },
   {
@@ -43,8 +43,8 @@
    "state": "FL",
    "grade": 76,
    "rank": null,
-   "positionRank": 56,
-   "stateRank": 104,
+   "positionRank": 57,
+   "stateRank": 106,
    "status": "Verbal"
   },
   {
@@ -56,8 +56,8 @@
    "state": "FL",
    "grade": 75,
    "rank": null,
-   "positionRank": 122,
-   "stateRank": 131,
+   "positionRank": 123,
+   "stateRank": 133,
    "status": "Verbal"
   },
   {
@@ -69,8 +69,8 @@
    "state": "TX",
    "grade": 75,
    "rank": null,
-   "positionRank": 79,
-   "stateRank": 186,
+   "positionRank": 80,
+   "stateRank": 189,
    "status": "Verbal"
   },
   {
@@ -82,35 +82,35 @@
    "state": "FL",
    "grade": 75,
    "rank": null,
-   "positionRank": 102,
-   "stateRank": 138,
+   "positionRank": 103,
+   "stateRank": 140,
    "status": "Verbal"
   },
   {
    "id": "273020",
    "name": "Ty MontsDeOca",
    "position": "OG",
-   "highSchool": "Fort Meade Senior High School",
-   "city": "Fort Meade",
+   "highSchool": "Lakeland Christian School",
+   "city": "Lakeland",
    "state": "FL",
    "grade": 75,
    "rank": null,
    "positionRank": 87,
-   "stateRank": 141,
+   "stateRank": 143,
    "status": "Verbal"
   },
   {
    "id": "271350",
    "name": "Debonaire Johnson",
    "position": "ILB",
-   "highSchool": "McArthur High School",
-   "city": "Hollywood",
+   "highSchool": "Carol City High School",
+   "city": "Miami",
    "state": "FL",
    "grade": 74,
    "rank": null,
-   "positionRank": 61,
-   "stateRank": 166,
-   "status": "Verbal"
+   "positionRank": 62,
+   "stateRank": 168,
+   "status": "Signed"
   },
   {
    "id": "273104",
@@ -121,8 +121,8 @@
    "state": "OH",
    "grade": 74,
    "rank": null,
-   "positionRank": 100,
-   "stateRank": 62,
+   "positionRank": 101,
+   "stateRank": 63,
    "status": "Verbal"
   },
   {
@@ -134,8 +134,8 @@
    "state": "FL",
    "grade": 74,
    "rank": null,
-   "positionRank": 164,
-   "stateRank": 161,
+   "positionRank": 166,
+   "stateRank": 163,
    "status": "Verbal"
   },
   {
@@ -147,9 +147,9 @@
    "state": "FL",
    "grade": 74,
    "rank": null,
-   "positionRank": 157,
-   "stateRank": 175,
-   "status": "Verbal"
+   "positionRank": 159,
+   "stateRank": 177,
+   "status": "Signed"
   },
   {
    "id": "274894",
@@ -173,8 +173,8 @@
    "state": "FL",
    "grade": 73,
    "rank": null,
-   "positionRank": 179,
-   "stateRank": 219,
+   "positionRank": 183,
+   "stateRank": 222,
    "status": "Verbal"
   },
   {
@@ -186,21 +186,21 @@
    "state": "FL",
    "grade": 73,
    "rank": null,
-   "positionRank": 233,
-   "stateRank": 192,
+   "positionRank": 236,
+   "stateRank": 195,
    "status": "Verbal"
   },
   {
    "id": "272457",
    "name": "Noah Robinson",
    "position": "DE",
-   "highSchool": "Vanguard High School",
-   "city": "Ocala",
+   "highSchool": "Jones High School",
+   "city": "Orlando",
    "state": "FL",
    "grade": 73,
    "rank": null,
-   "positionRank": 168,
-   "stateRank": 204,
+   "positionRank": 170,
+   "stateRank": 207,
    "status": "Verbal"
   },
   {
@@ -213,7 +213,7 @@
    "grade": 73,
    "rank": null,
    "positionRank": 71,
-   "stateRank": 76,
+   "stateRank": 77,
    "status": "Verbal"
   },
   {
@@ -226,7 +226,7 @@
    "grade": 73,
    "rank": null,
    "positionRank": 152,
-   "stateRank": 191,
+   "stateRank": 194,
    "status": "Verbal"
   },
   {
@@ -239,9 +239,9 @@
    "grade": 72,
    "rank": null,
    "positionRank": 29,
-   "stateRank": 243,
+   "stateRank": 247,
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-01T15:45Z"
+ "fetchedAt": "2026-12-02T12:16Z"
 }

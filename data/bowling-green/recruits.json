@@ -17,8 +17,8 @@
    "state": "FL",
    "grade": 74,
    "rank": null,
-   "positionRank": 158,
-   "stateRank": 179,
+   "positionRank": 160,
+   "stateRank": 181,
    "status": "Verbal"
   },
   {
@@ -31,7 +31,7 @@
    "grade": 73,
    "rank": null,
    "positionRank": 78,
-   "stateRank": 66,
+   "stateRank": 67,
    "status": "Verbal"
   },
   {
@@ -43,8 +43,8 @@
    "state": "FL",
    "grade": 73,
    "rank": null,
-   "positionRank": 178,
-   "stateRank": 209,
+   "positionRank": 180,
+   "stateRank": 212,
    "status": "Verbal"
   },
   {
@@ -57,7 +57,7 @@
    "grade": 73,
    "rank": null,
    "positionRank": 18,
-   "stateRank": 43,
+   "stateRank": 46,
    "status": "Verbal"
   },
   {
@@ -69,8 +69,8 @@
    "state": "FL",
    "grade": 73,
    "rank": null,
-   "positionRank": 185,
-   "stateRank": 194,
+   "positionRank": 187,
+   "stateRank": 197,
    "status": "Verbal"
   },
   {
@@ -82,8 +82,8 @@
    "state": "FL",
    "grade": 73,
    "rank": null,
-   "positionRank": 248,
-   "stateRank": 213,
+   "positionRank": 251,
+   "stateRank": 216,
    "status": "Verbal"
   },
   {
@@ -103,13 +103,13 @@
    "id": "262556",
    "name": "Jance Henry Jr.",
    "position": "RB",
-   "highSchool": "Central Valley High School",
-   "city": "Monaca",
-   "state": "PA",
+   "highSchool": "Archbishop Hoban High School",
+   "city": "Akron",
+   "state": "OH",
    "grade": 72,
    "rank": null,
-   "positionRank": 156,
-   "stateRank": 50,
+   "positionRank": 157,
+   "stateRank": 88,
    "status": "Verbal"
   },
   {
@@ -121,8 +121,8 @@
    "state": "FL",
    "grade": 72,
    "rank": null,
-   "positionRank": 139,
-   "stateRank": 232,
+   "positionRank": 144,
+   "stateRank": 235,
    "status": "Verbal"
   },
   {
@@ -134,8 +134,8 @@
    "state": "OH",
    "grade": 71,
    "rank": null,
-   "positionRank": 266,
-   "stateRank": 87,
+   "positionRank": 269,
+   "stateRank": 91,
    "status": "Verbal"
   },
   {
@@ -246,8 +246,8 @@
    "id": "273335",
    "name": "Knud Davis",
    "position": "DE",
-   "highSchool": "Lyman High School",
-   "city": "Longwood",
+   "highSchool": "Winter Park High School",
+   "city": "Winter Park",
    "state": "FL",
    "grade": 43,
    "rank": null,
@@ -321,5 +321,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-01T15:39Z"
+ "fetchedAt": "2026-12-02T12:10Z"
 }

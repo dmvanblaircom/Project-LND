@@ -9,6 +9,19 @@
  "committedElsewhere": 0,
  "recruits": [
   {
+   "id": "273382",
+   "name": "Nigel Gardner",
+   "position": "RB",
+   "highSchool": "Brunswick High School",
+   "city": "Brunswick",
+   "state": "GA",
+   "grade": 76,
+   "rank": null,
+   "positionRank": 82,
+   "stateRank": 123,
+   "status": "Verbal"
+  },
+  {
    "id": "272506",
    "name": "D.J. Mitchell",
    "position": "CB",
@@ -18,7 +31,7 @@
    "grade": 75,
    "rank": null,
    "positionRank": 126,
-   "stateRank": 22,
+   "stateRank": 21,
    "status": "Verbal"
   },
   {
@@ -31,7 +44,7 @@
    "grade": 74,
    "rank": null,
    "positionRank": 103,
-   "stateRank": 61,
+   "stateRank": 62,
    "status": "Verbal"
   },
   {
@@ -43,8 +56,8 @@
    "state": "OH",
    "grade": 73,
    "rank": null,
-   "positionRank": 163,
-   "stateRank": 70,
+   "positionRank": 165,
+   "stateRank": 71,
    "status": "Verbal"
   },
   {
@@ -56,8 +69,8 @@
    "state": "OH",
    "grade": 73,
    "rank": null,
-   "positionRank": 202,
-   "stateRank": 80,
+   "positionRank": 205,
+   "stateRank": 82,
    "status": "Verbal"
   },
   {
@@ -82,7 +95,7 @@
    "state": "PA",
    "grade": 73,
    "rank": null,
-   "positionRank": 105,
+   "positionRank": 107,
    "stateRank": 40,
    "status": "Verbal"
   },
@@ -95,7 +108,7 @@
    "state": "IL",
    "grade": 72,
    "rank": null,
-   "positionRank": 149,
+   "positionRank": 150,
    "stateRank": 60,
    "status": "Verbal"
   },
@@ -108,8 +121,8 @@
    "state": "PA",
    "grade": 72,
    "rank": null,
-   "positionRank": 134,
-   "stateRank": 50,
+   "positionRank": 137,
+   "stateRank": 51,
    "status": "Verbal"
   },
   {
@@ -230,19 +243,6 @@
    "status": "Verbal"
   },
   {
-   "id": "273382",
-   "name": "Nigel Gardner",
-   "position": "RB",
-   "highSchool": "Brunswick High School",
-   "city": "Brunswick",
-   "state": "GA",
-   "grade": 43,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Verbal"
-  },
-  {
    "id": "273367",
    "name": "Ryder Anderson",
    "position": "OG",
@@ -295,5 +295,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-01T15:42Z"
+ "fetchedAt": "2026-12-02T12:12Z"
 }

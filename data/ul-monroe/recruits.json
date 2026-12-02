@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2433",
  "classYear": 2027,
- "listed": 3,
+ "listed": 4,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -16,9 +16,22 @@
    "city": "Oklahoma City",
    "state": "OK",
    "grade": 74,
-   "rank": 124,
+   "rank": 128,
    "positionRank": 6,
    "stateRank": 3,
+   "status": "Verbal"
+  },
+  {
+   "id": "275041",
+   "name": "Zaylin Dedeaux",
+   "position": "OT",
+   "highSchool": null,
+   "city": "Ocean Springs",
+   "state": "MS",
+   "grade": 74,
+   "rank": 160,
+   "positionRank": 13,
+   "stateRank": 24,
    "status": "Verbal"
   },
   {
@@ -30,7 +43,7 @@
    "state": "LA",
    "grade": 72,
    "rank": null,
-   "positionRank": 93,
+   "positionRank": 94,
    "stateRank": 61,
    "status": "Verbal"
   },
@@ -38,15 +51,15 @@
    "id": "264821",
    "name": "Kason Delgado",
    "position": "QB-PP",
-   "highSchool": "Broken Arrow High School",
-   "city": "Broken Arrow",
+   "highSchool": "Mustang High School",
+   "city": "Mustang",
    "state": "OK",
    "grade": 71,
    "rank": null,
-   "positionRank": 101,
-   "stateRank": 27,
+   "positionRank": 103,
+   "stateRank": 29,
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-01T15:45Z"
+ "fetchedAt": "2026-12-02T12:16Z"
 }

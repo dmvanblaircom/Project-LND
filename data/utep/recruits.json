@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2638",
  "classYear": 2027,
- "listed": 9,
+ "listed": 10,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -17,8 +17,8 @@
    "state": "TX",
    "grade": 73,
    "rank": null,
-   "positionRank": 174,
-   "stateRank": 238,
+   "positionRank": 176,
+   "stateRank": 242,
    "status": "Verbal"
   },
   {
@@ -30,8 +30,8 @@
    "state": "TX",
    "grade": 73,
    "rank": null,
-   "positionRank": 116,
-   "stateRank": 244,
+   "positionRank": 118,
+   "stateRank": 248,
    "status": "Verbal"
   },
   {
@@ -43,8 +43,8 @@
    "state": "TX",
    "grade": 73,
    "rank": null,
-   "positionRank": 104,
-   "stateRank": 224,
+   "positionRank": 106,
+   "stateRank": 228,
    "status": "Verbal"
   },
   {
@@ -57,7 +57,7 @@
    "grade": 72,
    "rank": null,
    "positionRank": 38,
-   "stateRank": 277,
+   "stateRank": 283,
    "status": "Verbal"
   },
   {
@@ -100,6 +100,19 @@
    "status": "Verbal"
   },
   {
+   "id": "273374",
+   "name": "Joshua Ochelli",
+   "position": "DE",
+   "highSchool": "Travis High School",
+   "city": "Richmond",
+   "state": "TX",
+   "grade": 43,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Verbal"
+  },
+  {
    "id": "273110",
    "name": "Maxwell Nichols",
    "position": "WR",
@@ -126,5 +139,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-01T15:45Z"
+ "fetchedAt": "2026-12-02T12:17Z"
 }

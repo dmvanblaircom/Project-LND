@@ -251,7 +251,7 @@
    "state": "WA",
    "grade": 78,
    "rank": null,
-   "positionRank": 75,
+   "positionRank": 74,
    "stateRank": 8,
    "status": "Verbal"
   },
@@ -290,7 +290,7 @@
    "state": "CA",
    "grade": 78,
    "rank": null,
-   "positionRank": 51,
+   "positionRank": 50,
    "stateRank": 44,
    "status": "Verbal"
   },
@@ -316,7 +316,7 @@
    "state": "OR",
    "grade": 76,
    "rank": null,
-   "positionRank": 158,
+   "positionRank": 160,
    "stateRank": 3,
    "status": "Verbal"
   },
@@ -329,7 +329,7 @@
    "state": "CA",
    "grade": 76,
    "rank": null,
-   "positionRank": 162,
+   "positionRank": 164,
    "stateRank": 96,
    "status": "Verbal"
   },
@@ -342,7 +342,7 @@
    "state": "OR",
    "grade": 75,
    "rank": null,
-   "positionRank": 135,
+   "positionRank": 136,
    "stateRank": 5,
    "status": "Verbal"
   },
@@ -360,5 +360,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-01T15:43Z"
+ "fetchedAt": "2026-12-02T12:14Z"
 }

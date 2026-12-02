@@ -109,7 +109,7 @@
    "grade": 79,
    "rank": null,
    "positionRank": 33,
-   "stateRank": 15,
+   "stateRank": 14,
    "status": "Verbal"
   },
   {
@@ -147,7 +147,7 @@
    "state": "IL",
    "grade": 78,
    "rank": null,
-   "positionRank": 77,
+   "positionRank": 76,
    "stateRank": 23,
    "status": "Verbal"
   },
@@ -161,7 +161,7 @@
    "grade": 78,
    "rank": null,
    "positionRank": 57,
-   "stateRank": 13,
+   "stateRank": 12,
    "status": "Verbal"
   },
   {
@@ -188,7 +188,7 @@
    "rank": null,
    "positionRank": 123,
    "stateRank": 14,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "268550",
@@ -199,7 +199,7 @@
    "state": "IL",
    "grade": 77,
    "rank": null,
-   "positionRank": 71,
+   "positionRank": 70,
    "stateRank": 25,
    "status": "Verbal"
   },
@@ -239,7 +239,7 @@
    "grade": 76,
    "rank": null,
    "positionRank": 56,
-   "stateRank": 122,
+   "stateRank": 123,
    "status": "Verbal"
   },
   {
@@ -256,5 +256,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-01T15:42Z"
+ "fetchedAt": "2026-12-02T12:13Z"
 }

@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2390",
  "classYear": 2027,
- "listed": 28,
+ "listed": 29,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -265,7 +265,7 @@
    "grade": 78,
    "rank": null,
    "positionRank": 42,
-   "stateRank": 50,
+   "stateRank": 51,
    "status": "Verbal"
   },
   {
@@ -278,7 +278,7 @@
    "grade": 77,
    "rank": null,
    "positionRank": 48,
-   "stateRank": 68,
+   "stateRank": 69,
    "status": "Verbal"
   },
   {
@@ -291,7 +291,7 @@
    "grade": 77,
    "rank": null,
    "positionRank": 70,
-   "stateRank": 78,
+   "stateRank": 79,
    "status": "Verbal"
   },
   {
@@ -304,7 +304,7 @@
    "grade": 77,
    "rank": null,
    "positionRank": 72,
-   "stateRank": 80,
+   "stateRank": 81,
    "status": "Verbal"
   },
   {
@@ -343,7 +343,7 @@
    "grade": 76,
    "rank": null,
    "positionRank": 106,
-   "stateRank": 100,
+   "stateRank": 101,
    "status": "Verbal"
   },
   {
@@ -355,8 +355,21 @@
    "state": "LA",
    "grade": 74,
    "rank": null,
-   "positionRank": 202,
+   "positionRank": 204,
    "stateRank": 47,
+   "status": "Verbal"
+  },
+  {
+   "id": "272987",
+   "name": "Grant Moser",
+   "position": "S",
+   "highSchool": "Buchanan High School",
+   "city": "Clovis",
+   "state": "CA",
+   "grade": 74,
+   "rank": null,
+   "positionRank": 170,
+   "stateRank": 137,
    "status": "Verbal"
   },
   {
@@ -368,10 +381,10 @@
    "state": "FL",
    "grade": 73,
    "rank": null,
-   "positionRank": 132,
-   "stateRank": 196,
+   "positionRank": 133,
+   "stateRank": 199,
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-01T15:42Z"
+ "fetchedAt": "2026-12-02T12:12Z"
 }

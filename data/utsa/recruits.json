@@ -5,22 +5,9 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2636",
  "classYear": 2027,
- "listed": 12,
+ "listed": 9,
  "committedElsewhere": 0,
  "recruits": [
-  {
-   "id": "273215",
-   "name": "Dylan Medlock",
-   "position": "WR",
-   "highSchool": "Robinson High School",
-   "city": "Waco",
-   "state": "TX",
-   "grade": 77,
-   "rank": null,
-   "positionRank": 115,
-   "stateRank": 108,
-   "status": "Verbal"
-  },
   {
    "id": "259426",
    "name": "Jordan Smith",
@@ -30,8 +17,8 @@
    "state": "TX",
    "grade": 76,
    "rank": null,
-   "positionRank": 66,
-   "stateRank": 158,
+   "positionRank": 67,
+   "stateRank": 159,
    "status": "Verbal"
   },
   {
@@ -43,8 +30,8 @@
    "state": "TX",
    "grade": 75,
    "rank": null,
-   "positionRank": 131,
-   "stateRank": 175,
+   "positionRank": 132,
+   "stateRank": 178,
    "status": "Verbal"
   },
   {
@@ -56,8 +43,8 @@
    "state": "TX",
    "grade": 74,
    "rank": null,
-   "positionRank": 101,
-   "stateRank": 219,
+   "positionRank": 102,
+   "stateRank": 223,
    "status": "Verbal"
   },
   {
@@ -70,7 +57,7 @@
    "grade": 73,
    "rank": null,
    "positionRank": 28,
-   "stateRank": 249,
+   "stateRank": 253,
    "status": "Verbal"
   },
   {
@@ -82,8 +69,8 @@
    "state": "TX",
    "grade": 73,
    "rank": null,
-   "positionRank": 132,
-   "stateRank": 233,
+   "positionRank": 133,
+   "stateRank": 237,
    "status": "Verbal"
   },
   {
@@ -95,8 +82,8 @@
    "state": "TX",
    "grade": 73,
    "rank": null,
-   "positionRank": 126,
-   "stateRank": 222,
+   "positionRank": 127,
+   "stateRank": 226,
    "status": "Verbal"
   },
   {
@@ -109,20 +96,7 @@
    "grade": 73,
    "rank": null,
    "positionRank": 76,
-   "stateRank": 223,
-   "status": "Verbal"
-  },
-  {
-   "id": "265744",
-   "name": "Quincy Carter",
-   "position": "S",
-   "highSchool": "Klein Oak High School",
-   "city": "Spring",
-   "state": "TX",
-   "grade": 73,
-   "rank": null,
-   "positionRank": 187,
-   "stateRank": 237,
+   "stateRank": 227,
    "status": "Verbal"
   },
   {
@@ -135,20 +109,7 @@
    "grade": 72,
    "rank": null,
    "positionRank": 171,
-   "stateRank": 267,
-   "status": "Verbal"
-  },
-  {
-   "id": "274672",
-   "name": "Arshawn Spann",
-   "position": "WR",
-   "highSchool": "Harker Heights High School",
-   "city": "Harker Heights",
-   "state": "TX",
-   "grade": 43,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
+   "stateRank": 273,
    "status": "Verbal"
   },
   {
@@ -165,5 +126,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-01T15:45Z"
+ "fetchedAt": "2026-12-02T12:17Z"
 }

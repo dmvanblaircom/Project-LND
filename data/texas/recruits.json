@@ -238,7 +238,7 @@
    "state": "VA",
    "grade": 79,
    "rank": null,
-   "positionRank": 52,
+   "positionRank": 51,
    "stateRank": 8,
    "status": "Verbal"
   },
@@ -317,9 +317,9 @@
    "grade": 77,
    "rank": null,
    "positionRank": 118,
-   "stateRank": 110,
+   "stateRank": 111,
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-01T15:44Z"
+ "fetchedAt": "2026-12-02T12:16Z"
 }

@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "9",
  "classYear": 2027,
- "listed": 16,
+ "listed": 18,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -69,7 +69,7 @@
    "state": "TX",
    "grade": 78,
    "rank": null,
-   "positionRank": 77,
+   "positionRank": 76,
    "stateRank": 90,
    "status": "Verbal"
   },
@@ -121,8 +121,8 @@
    "state": "AZ",
    "grade": 76,
    "rank": null,
-   "positionRank": 62,
-   "stateRank": 98,
+   "positionRank": 63,
+   "stateRank": 26,
    "status": "Verbal"
   },
   {
@@ -148,7 +148,20 @@
    "grade": 76,
    "rank": null,
    "positionRank": 43,
-   "stateRank": 133,
+   "stateRank": 134,
+   "status": "Verbal"
+  },
+  {
+   "id": "274869",
+   "name": "La'Zeric Johnson",
+   "position": "S",
+   "highSchool": null,
+   "city": "Mobile",
+   "state": "AL",
+   "grade": 75,
+   "rank": 46,
+   "positionRank": 4,
+   "stateRank": 2,
    "status": "Verbal"
   },
   {
@@ -174,7 +187,7 @@
    "grade": 75,
    "rank": null,
    "positionRank": 4,
-   "stateRank": 32,
+   "stateRank": 33,
    "status": "Verbal"
   },
   {
@@ -199,7 +212,7 @@
    "state": "CA",
    "grade": 74,
    "rank": null,
-   "positionRank": 143,
+   "positionRank": 144,
    "stateRank": 123,
    "status": "Verbal"
   },
@@ -212,10 +225,23 @@
    "state": "TX",
    "grade": 73,
    "rank": null,
-   "positionRank": 162,
-   "stateRank": 230,
+   "positionRank": 164,
+   "stateRank": 234,
+   "status": "Verbal"
+  },
+  {
+   "id": "271762",
+   "name": "Jaden Jefferson",
+   "position": "QB-DT",
+   "highSchool": "Centennial High School",
+   "city": "Corona",
+   "state": "CA",
+   "grade": 70,
+   "rank": null,
+   "positionRank": 41,
+   "stateRank": 201,
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-01T15:38Z"
+ "fetchedAt": "2026-12-02T12:09Z"
 }

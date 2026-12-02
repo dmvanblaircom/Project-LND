@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "152",
  "classYear": 2027,
- "listed": 19,
+ "listed": 20,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -44,7 +44,7 @@
    "grade": 79,
    "rank": null,
    "positionRank": 28,
-   "stateRank": 70,
+   "stateRank": 69,
    "status": "Verbal"
   },
   {
@@ -70,7 +70,20 @@
    "grade": 78,
    "rank": null,
    "positionRank": 40,
-   "stateRank": 89,
+   "stateRank": 88,
+   "status": "Verbal"
+  },
+  {
+   "id": "265616",
+   "name": "Majay Thompson",
+   "position": "WR",
+   "highSchool": "Shelby High School",
+   "city": "Shelby",
+   "state": "NC",
+   "grade": 78,
+   "rank": null,
+   "positionRank": 75,
+   "stateRank": 20,
    "status": "Verbal"
   },
   {
@@ -83,7 +96,7 @@
    "grade": 78,
    "rank": null,
    "positionRank": 30,
-   "stateRank": 73,
+   "stateRank": 72,
    "status": "Verbal"
   },
   {
@@ -148,7 +161,7 @@
    "grade": 76,
    "rank": null,
    "positionRank": 112,
-   "stateRank": 124,
+   "stateRank": 125,
    "status": "Verbal"
   },
   {
@@ -174,7 +187,7 @@
    "grade": 76,
    "rank": null,
    "positionRank": 71,
-   "stateRank": 109,
+   "stateRank": 111,
    "status": "Verbal"
   },
   {
@@ -186,8 +199,8 @@
    "state": "GA",
    "grade": 75,
    "rank": null,
-   "positionRank": 53,
-   "stateRank": 153,
+   "positionRank": 54,
+   "stateRank": 154,
    "status": "Verbal"
   },
   {
@@ -199,8 +212,8 @@
    "state": "FL",
    "grade": 74,
    "rank": null,
-   "positionRank": 106,
-   "stateRank": 173,
+   "positionRank": 107,
+   "stateRank": 175,
    "status": "Verbal"
   },
   {
@@ -213,8 +226,8 @@
    "grade": 74,
    "rank": null,
    "positionRank": 7,
-   "stateRank": 47,
-   "status": "Verbal"
+   "stateRank": 48,
+   "status": "Signed"
   },
   {
    "id": "271442",
@@ -226,7 +239,7 @@
    "grade": 73,
    "rank": null,
    "positionRank": 68,
-   "stateRank": 185,
+   "stateRank": 186,
    "status": "Verbal"
   },
   {
@@ -238,8 +251,8 @@
    "state": "AL",
    "grade": 73,
    "rank": null,
-   "positionRank": 109,
-   "stateRank": 74,
+   "positionRank": 111,
+   "stateRank": 75,
    "status": "Verbal"
   },
   {
@@ -252,9 +265,9 @@
    "grade": 72,
    "rank": null,
    "positionRank": 140,
-   "stateRank": 234,
+   "stateRank": 237,
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-01T15:42Z"
+ "fetchedAt": "2026-12-02T12:13Z"
 }

@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "26",
  "classYear": 2027,
- "listed": 23,
+ "listed": 24,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -147,7 +147,7 @@
    "state": "CA",
    "grade": 79,
    "rank": null,
-   "positionRank": 42,
+   "positionRank": 41,
    "stateRank": 35,
    "status": "Verbal"
   },
@@ -243,6 +243,19 @@
    "status": "Verbal"
   },
   {
+   "id": "267363",
+   "name": "Miles Schirmer",
+   "position": "DE",
+   "highSchool": "Centennial High School",
+   "city": "Corona",
+   "state": "CA",
+   "grade": 77,
+   "rank": null,
+   "positionRank": 97,
+   "stateRank": 69,
+   "status": "Verbal"
+  },
+  {
    "id": "266468",
    "name": "Rob Larson",
    "position": "WR",
@@ -278,7 +291,7 @@
    "grade": 75,
    "rank": null,
    "positionRank": 118,
-   "stateRank": 174,
+   "stateRank": 177,
    "status": "Verbal"
   },
   {
@@ -291,7 +304,7 @@
    "grade": 75,
    "rank": null,
    "positionRank": 74,
-   "stateRank": 107,
+   "stateRank": 106,
    "status": "Verbal"
   },
   {
@@ -303,10 +316,10 @@
    "state": "CA",
    "grade": 74,
    "rank": null,
-   "positionRank": 56,
-   "stateRank": 119,
+   "positionRank": 57,
+   "stateRank": 118,
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-01T15:45Z"
+ "fetchedAt": "2026-12-02T12:16Z"
 }

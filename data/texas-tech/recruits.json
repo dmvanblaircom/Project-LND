@@ -173,7 +173,7 @@
    "state": "TX",
    "grade": 79,
    "rank": null,
-   "positionRank": 39,
+   "positionRank": 38,
    "stateRank": 52,
    "status": "Verbal"
   },
@@ -187,15 +187,15 @@
    "grade": 79,
    "rank": null,
    "positionRank": 37,
-   "stateRank": 69,
+   "stateRank": 68,
    "status": "Verbal"
   },
   {
    "id": "267353",
    "name": "Zayden Smith",
    "position": "ATH",
-   "highSchool": "Cumberland Valley High School",
-   "city": "Mechanicsburg",
+   "highSchool": "Bishop McDevitt High School",
+   "city": "Harrisburg",
    "state": "PA",
    "grade": 79,
    "rank": null,
@@ -226,7 +226,7 @@
    "grade": 77,
    "rank": null,
    "positionRank": 85,
-   "stateRank": 113,
+   "stateRank": 114,
    "status": "Verbal"
   },
   {
@@ -238,8 +238,8 @@
    "state": "TX",
    "grade": 75,
    "rank": null,
-   "positionRank": 93,
-   "stateRank": 169,
+   "positionRank": 94,
+   "stateRank": 172,
    "status": "Verbal"
   },
   {
@@ -251,8 +251,8 @@
    "state": "TX",
    "grade": 74,
    "rank": null,
-   "positionRank": 66,
-   "stateRank": 213,
+   "positionRank": 67,
+   "stateRank": 217,
    "status": "Verbal"
   },
   {
@@ -266,7 +266,7 @@
    "rank": null,
    "positionRank": 137,
    "stateRank": 5,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273411",
@@ -278,9 +278,9 @@
    "grade": 68,
    "rank": null,
    "positionRank": 10,
-   "stateRank": 284,
+   "stateRank": 291,
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-01T15:44Z"
+ "fetchedAt": "2026-12-02T12:16Z"
 }

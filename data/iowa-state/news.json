@@ -1,7 +1,16 @@
 {
  "team": "iowa-state",
- "updated": "2026-12-02T01:08:01.054270+00:00",
+ "updated": "2026-12-02T12:08:03.045285+00:00",
  "items": [
+  {
+   "title": "Football Signing Day Central",
+   "link": "https://cyclones.com/news/2026/12/2/football-signing-day-central",
+   "source": "Iowa State Athletics",
+   "summary": "<img alt=\"A graphic with various Iowa State logos for football signing day.\" src=\"https://cyclones.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/1/26-NSD-Websiteheader.jpg\" /><br /><br />",
+   "image": "https://cyclones.com/images/2026/12/1/26-NSD-Websiteheader.jpg?width=800",
+   "sourceLogo": "https://cyclones.com/favicon.ico",
+   "published": "2026-12-02T11:30:00+00:00"
+  },
   {
    "title": "Building a Case for Jimmy Rogers as Big 12 Coach of the Year",
    "link": "https://www.si.com/college/iowa-state/football/building-a-case-for-jimmy-rogers-as-big-12-coach-of-the-year?utm_source=RSS",
@@ -370,15 +379,6 @@
    "image": "https://cyclones.com/images/2026/11/18/Primer_Cover_Photo.jpg?width=800",
    "sourceLogo": "https://cyclones.com/favicon.ico",
    "published": "2026-11-17T22:29:00+00:00"
-  },
-  {
-   "title": "Flora the Paul Hornung Award Player of the Week",
-   "link": "https://cyclones.com/news/2026/11/17/football-flora-the-paul-hornung-award-player-of-the-week",
-   "source": "Iowa State Athletics",
-   "summary": "<img alt=\"Aiden Flora runs the ball vs. Cincinnati (2026)\" src=\"https://cyclones.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/17/20261114_Cincinnati_0083.JPG\" /><br /><br />AMES, Iowa \u2013 Iowa State running back\u00a0Aiden Flora is the Paul Hornung Award Player of the Week, the Louisville Sports Commission announced Tuesday. The award is presented annually by Texas Roadhouse to the most versatile player in major college football.",
-   "image": "https://cyclones.com/images/2026/11/17/20261114_Cincinnati_0083.JPG?width=800",
-   "sourceLogo": "https://cyclones.com/favicon.ico",
-   "published": "2026-11-17T17:00:00+00:00"
   }
  ]
 }

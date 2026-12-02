@@ -227,7 +227,7 @@
    "rank": null,
    "positionRank": 43,
    "stateRank": 41,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271829",
@@ -277,7 +277,7 @@
    "state": "NY",
    "grade": 79,
    "rank": null,
-   "positionRank": 56,
+   "positionRank": 55,
    "stateRank": 3,
    "status": "Verbal"
   },
@@ -303,7 +303,7 @@
    "state": "NC",
    "grade": 78,
    "rank": null,
-   "positionRank": 60,
+   "positionRank": 59,
    "stateRank": 22,
    "status": "Verbal"
   },
@@ -317,7 +317,7 @@
    "grade": 77,
    "rank": null,
    "positionRank": 81,
-   "stateRank": 92,
+   "stateRank": 93,
    "status": "Verbal"
   },
   {
@@ -330,7 +330,7 @@
    "grade": 75,
    "rank": null,
    "positionRank": 3,
-   "stateRank": 154,
+   "stateRank": 155,
    "status": "Verbal"
   },
   {
@@ -343,7 +343,7 @@
    "grade": 75,
    "rank": null,
    "positionRank": 119,
-   "stateRank": 41,
+   "stateRank": 42,
    "status": "Verbal"
   },
   {
@@ -356,9 +356,9 @@
    "grade": 68,
    "rank": null,
    "positionRank": 6,
-   "stateRank": 51,
+   "stateRank": 54,
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-01T15:40Z"
+ "fetchedAt": "2026-12-02T12:10Z"
 }

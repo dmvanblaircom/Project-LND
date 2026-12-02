@@ -17,8 +17,8 @@
    "state": "GA",
    "grade": 74,
    "rank": null,
-   "positionRank": 95,
-   "stateRank": 161,
+   "positionRank": 96,
+   "stateRank": 162,
    "status": "Verbal"
   },
   {
@@ -30,8 +30,8 @@
    "state": "GA",
    "grade": 74,
    "rank": null,
-   "positionRank": 153,
-   "stateRank": 175,
+   "positionRank": 155,
+   "stateRank": 176,
    "status": "Verbal"
   },
   {
@@ -43,8 +43,8 @@
    "state": "AL",
    "grade": 73,
    "rank": null,
-   "positionRank": 170,
-   "stateRank": 75,
+   "positionRank": 172,
+   "stateRank": 76,
    "status": "Verbal"
   },
   {
@@ -56,8 +56,8 @@
    "state": "TN",
    "grade": 73,
    "rank": null,
-   "positionRank": 95,
-   "stateRank": 68,
+   "positionRank": 98,
+   "stateRank": 69,
    "status": "Verbal"
   },
   {
@@ -69,8 +69,8 @@
    "state": "AL",
    "grade": 73,
    "rank": null,
-   "positionRank": 127,
-   "stateRank": 85,
+   "positionRank": 129,
+   "stateRank": 86,
    "status": "Verbal"
   },
   {
@@ -82,8 +82,8 @@
    "state": "GA",
    "grade": 73,
    "rank": null,
-   "positionRank": 130,
-   "stateRank": 202,
+   "positionRank": 134,
+   "stateRank": 203,
    "status": "Verbal"
   },
   {
@@ -95,7 +95,7 @@
    "state": "MO",
    "grade": 72,
    "rank": null,
-   "positionRank": 89,
+   "positionRank": 90,
    "stateRank": 23,
    "status": "Verbal"
   },
@@ -129,9 +129,9 @@
    "id": "274518",
    "name": "Corneil Mills",
    "position": "CB",
-   "highSchool": "Tuscaloosa Central High School",
-   "city": "Tuscaloosa",
-   "state": "AL",
+   "highSchool": "Central Gwinnett High School",
+   "city": "Lawrenceville",
+   "state": "GA",
    "grade": 43,
    "rank": null,
    "positionRank": null,
@@ -230,5 +230,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-01T15:39Z"
+ "fetchedAt": "2026-12-02T12:09Z"
 }

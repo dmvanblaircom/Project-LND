@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2579",
  "classYear": 2027,
- "listed": 18,
+ "listed": 19,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -96,7 +96,7 @@
    "grade": 79,
    "rank": null,
    "positionRank": 66,
-   "stateRank": 66,
+   "stateRank": 65,
    "status": "Verbal"
   },
   {
@@ -200,7 +200,7 @@
    "grade": 76,
    "rank": null,
    "positionRank": 91,
-   "stateRank": 101,
+   "stateRank": 102,
    "status": "Verbal"
   },
   {
@@ -226,7 +226,20 @@
    "grade": 76,
    "rank": null,
    "positionRank": 64,
-   "stateRank": 23,
+   "stateRank": 24,
+   "status": "Verbal"
+  },
+  {
+   "id": "268483",
+   "name": "Maleek Miller",
+   "position": "WR",
+   "highSchool": "Dutch Fork High School",
+   "city": "Irmo",
+   "state": "SC",
+   "grade": 76,
+   "rank": null,
+   "positionRank": 137,
+   "stateRank": 19,
    "status": "Verbal"
   },
   {
@@ -239,9 +252,9 @@
    "grade": 76,
    "rank": null,
    "positionRank": 61,
-   "stateRank": 132,
+   "stateRank": 133,
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-01T15:44Z"
+ "fetchedAt": "2026-12-02T12:15Z"
 }

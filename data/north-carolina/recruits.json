@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "153",
  "classYear": 2027,
- "listed": 19,
+ "listed": 20,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -32,6 +32,19 @@
    "rank": 165,
    "positionRank": 31,
    "stateRank": 2,
+   "status": "Verbal"
+  },
+  {
+   "id": "267636",
+   "name": "Blake Roskopf",
+   "position": "QB-PP",
+   "highSchool": "Desert Edge High School",
+   "city": "Goodyear",
+   "state": "AZ",
+   "grade": 81,
+   "rank": 223,
+   "positionRank": 15,
+   "stateRank": 5,
    "status": "Verbal"
   },
   {
@@ -70,7 +83,7 @@
    "grade": 79,
    "rank": null,
    "positionRank": 25,
-   "stateRank": 64,
+   "stateRank": 63,
    "status": "Verbal"
   },
   {
@@ -147,7 +160,7 @@
    "state": "TX",
    "grade": 77,
    "rank": null,
-   "positionRank": 81,
+   "positionRank": 80,
    "stateRank": 103,
    "status": "Verbal"
   },
@@ -173,8 +186,8 @@
    "state": "FL",
    "grade": 76,
    "rank": null,
-   "positionRank": 89,
-   "stateRank": 115,
+   "positionRank": 90,
+   "stateRank": 117,
    "status": "Verbal"
   },
   {
@@ -187,7 +200,7 @@
    "grade": 76,
    "rank": null,
    "positionRank": 43,
-   "stateRank": 147,
+   "stateRank": 148,
    "status": "Verbal"
   },
   {
@@ -200,7 +213,7 @@
    "grade": 75,
    "rank": null,
    "positionRank": 86,
-   "stateRank": 33,
+   "stateRank": 34,
    "status": "Verbal"
   },
   {
@@ -212,7 +225,7 @@
    "state": "AR",
    "grade": 74,
    "rank": null,
-   "positionRank": 110,
+   "positionRank": 111,
    "stateRank": 10,
    "status": "Verbal"
   },
@@ -225,8 +238,8 @@
    "state": "GA",
    "grade": 73,
    "rank": null,
-   "positionRank": 71,
-   "stateRank": 183,
+   "positionRank": 72,
+   "stateRank": 184,
    "status": "Verbal"
   },
   {
@@ -238,8 +251,8 @@
    "state": "GA",
    "grade": 73,
    "rank": null,
-   "positionRank": 182,
-   "stateRank": 211,
+   "positionRank": 184,
+   "stateRank": 213,
    "status": "Verbal"
   },
   {
@@ -252,9 +265,9 @@
    "grade": 68,
    "rank": null,
    "positionRank": 11,
-   "stateRank": 247,
+   "stateRank": 248,
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-01T15:42Z"
+ "fetchedAt": "2026-12-02T12:13Z"
 }

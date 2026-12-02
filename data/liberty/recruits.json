@@ -18,20 +18,20 @@
    "grade": 78,
    "rank": null,
    "positionRank": 81,
-   "stateRank": 91,
+   "stateRank": 90,
    "status": "Verbal"
   },
   {
    "id": "261571",
    "name": "Damari Jerry",
    "position": "S",
-   "highSchool": "Somerset Academy",
-   "city": "Pembroke Park",
+   "highSchool": "West Boca Raton High School",
+   "city": "Boca Raton",
    "state": "FL",
    "grade": 76,
    "rank": null,
    "positionRank": 114,
-   "stateRank": 108,
+   "stateRank": 110,
    "status": "Verbal"
   },
   {
@@ -56,8 +56,8 @@
    "state": "FL",
    "grade": 74,
    "rank": null,
-   "positionRank": 145,
-   "stateRank": 162,
+   "positionRank": 146,
+   "stateRank": 164,
    "status": "Verbal"
   },
   {
@@ -68,7 +68,7 @@
    "city": "Seattle",
    "state": "WA",
    "grade": 73,
-   "rank": 168,
+   "rank": 175,
    "positionRank": 8,
    "stateRank": 2,
    "status": "Verbal"
@@ -81,9 +81,9 @@
    "city": "Atlanta",
    "state": "GA",
    "grade": 73,
-   "rank": 188,
+   "rank": 195,
    "positionRank": 15,
-   "stateRank": 15,
+   "stateRank": 16,
    "status": "Verbal"
   },
   {
@@ -95,8 +95,8 @@
    "state": "FL",
    "grade": 73,
    "rank": null,
-   "positionRank": 117,
-   "stateRank": 205,
+   "positionRank": 119,
+   "stateRank": 208,
    "status": "Verbal"
   },
   {
@@ -108,8 +108,8 @@
    "state": "TN",
    "grade": 73,
    "rank": null,
-   "positionRank": 77,
-   "stateRank": 69,
+   "positionRank": 78,
+   "stateRank": 70,
    "status": "Verbal"
   },
   {
@@ -121,8 +121,8 @@
    "state": "FL",
    "grade": 73,
    "rank": null,
-   "positionRank": 160,
-   "stateRank": 186,
+   "positionRank": 162,
+   "stateRank": 188,
    "status": "Verbal"
   },
   {
@@ -135,7 +135,7 @@
    "grade": 72,
    "rank": null,
    "positionRank": 144,
-   "stateRank": 239,
+   "stateRank": 242,
    "status": "Verbal"
   },
   {
@@ -217,5 +217,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-01T15:41Z"
+ "fetchedAt": "2026-12-02T12:12Z"
 }

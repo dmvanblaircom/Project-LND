@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "248",
  "classYear": 2027,
- "listed": 16,
+ "listed": 17,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -48,6 +48,19 @@
    "status": "Verbal"
   },
   {
+   "id": "271711",
+   "name": "Blake Gunter",
+   "position": "WR",
+   "highSchool": "Carroll High School",
+   "city": "Southlake",
+   "state": "TX",
+   "grade": 77,
+   "rank": null,
+   "positionRank": 103,
+   "stateRank": 102,
+   "status": "Verbal"
+  },
+  {
    "id": "268476",
    "name": "Kendray Porter Jr.",
    "position": "RB",
@@ -70,7 +83,7 @@
    "grade": 76,
    "rank": null,
    "positionRank": 41,
-   "stateRank": 141,
+   "stateRank": 142,
    "status": "Verbal"
   },
   {
@@ -83,7 +96,7 @@
    "grade": 76,
    "rank": null,
    "positionRank": 104,
-   "stateRank": 125,
+   "stateRank": 126,
    "status": "Verbal"
   },
   {
@@ -96,7 +109,7 @@
    "grade": 76,
    "rank": null,
    "positionRank": 65,
-   "stateRank": 127,
+   "stateRank": 128,
    "status": "Verbal"
   },
   {
@@ -109,7 +122,7 @@
    "grade": 76,
    "rank": null,
    "positionRank": 92,
-   "stateRank": 121,
+   "stateRank": 122,
    "status": "Verbal"
   },
   {
@@ -121,8 +134,8 @@
    "state": "TX",
    "grade": 75,
    "rank": null,
-   "positionRank": 177,
-   "stateRank": 161,
+   "positionRank": 179,
+   "stateRank": 162,
    "status": "Verbal"
   },
   {
@@ -135,7 +148,7 @@
    "grade": 75,
    "rank": null,
    "positionRank": 142,
-   "stateRank": 184,
+   "stateRank": 187,
    "status": "Verbal"
   },
   {
@@ -147,8 +160,8 @@
    "state": "TX",
    "grade": 74,
    "rank": null,
-   "positionRank": 64,
-   "stateRank": 206,
+   "positionRank": 65,
+   "stateRank": 210,
    "status": "Verbal"
   },
   {
@@ -160,7 +173,7 @@
    "state": "LA",
    "grade": 74,
    "rank": null,
-   "positionRank": 200,
+   "positionRank": 202,
    "stateRank": 44,
    "status": "Verbal"
   },
@@ -174,7 +187,7 @@
    "grade": 74,
    "rank": null,
    "positionRank": 99,
-   "stateRank": 205,
+   "stateRank": 208,
    "status": "Verbal"
   },
   {
@@ -186,8 +199,8 @@
    "state": "TX",
    "grade": 74,
    "rank": null,
-   "positionRank": 167,
-   "stateRank": 207,
+   "positionRank": 169,
+   "stateRank": 211,
    "status": "Verbal"
   },
   {
@@ -200,7 +213,7 @@
    "grade": 73,
    "rank": null,
    "positionRank": 160,
-   "stateRank": 246,
+   "stateRank": 250,
    "status": "Verbal"
   },
   {
@@ -212,10 +225,10 @@
    "state": "TX",
    "grade": 70,
    "rank": null,
-   "positionRank": 268,
-   "stateRank": 283,
+   "positionRank": 271,
+   "stateRank": 290,
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-01T15:40Z"
+ "fetchedAt": "2026-12-02T12:11Z"
 }

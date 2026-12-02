@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "97",
  "classYear": 2027,
- "listed": 21,
+ "listed": 19,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -95,7 +95,7 @@
    "state": "NC",
    "grade": 79,
    "rank": null,
-   "positionRank": 61,
+   "positionRank": 59,
    "stateRank": 18,
    "status": "Verbal"
   },
@@ -110,19 +110,6 @@
    "rank": null,
    "positionRank": 43,
    "stateRank": 24,
-   "status": "Verbal"
-  },
-  {
-   "id": "268147",
-   "name": "Tristin Hughes",
-   "position": "ATH",
-   "highSchool": "Rocky River High School",
-   "city": "Rocky River",
-   "state": "OH",
-   "grade": 79,
-   "rank": null,
-   "positionRank": 20,
-   "stateRank": 12,
    "status": "Verbal"
   },
   {
@@ -147,7 +134,7 @@
    "state": "KY",
    "grade": 78,
    "rank": null,
-   "positionRank": 57,
+   "positionRank": 56,
    "stateRank": 8,
    "status": "Verbal"
   },
@@ -161,7 +148,7 @@
    "grade": 78,
    "rank": null,
    "positionRank": 50,
-   "stateRank": 49,
+   "stateRank": 50,
    "status": "Verbal"
   },
   {
@@ -174,7 +161,7 @@
    "grade": 78,
    "rank": null,
    "positionRank": 43,
-   "stateRank": 94,
+   "stateRank": 93,
    "status": "Verbal"
   },
   {
@@ -187,7 +174,7 @@
    "grade": 77,
    "rank": null,
    "positionRank": 70,
-   "stateRank": 96,
+   "stateRank": 97,
    "status": "Verbal"
   },
   {
@@ -226,7 +213,7 @@
    "grade": 76,
    "rank": null,
    "positionRank": 76,
-   "stateRank": 148,
+   "stateRank": 149,
    "status": "Verbal"
   },
   {
@@ -243,19 +230,6 @@
    "status": "Verbal"
   },
   {
-   "id": "268416",
-   "name": "Waymond Jenerette Jr.",
-   "position": "WR",
-   "highSchool": null,
-   "city": "Rock Hill",
-   "state": "SC",
-   "grade": 75,
-   "rank": 49,
-   "positionRank": 6,
-   "stateRank": 2,
-   "status": "Verbal"
-  },
-  {
    "id": "262676",
    "name": "Darrian Tomlin",
    "position": "OLB",
@@ -264,7 +238,7 @@
    "state": "KY",
    "grade": 73,
    "rank": null,
-   "positionRank": 107,
+   "positionRank": 109,
    "stateRank": 23,
    "status": "Verbal"
   },
@@ -277,10 +251,10 @@
    "state": "KY",
    "grade": 73,
    "rank": null,
-   "positionRank": 126,
+   "positionRank": 128,
    "stateRank": 28,
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-01T15:41Z"
+ "fetchedAt": "2026-12-02T12:12Z"
 }

@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2567",
  "classYear": 2027,
- "listed": 12,
+ "listed": 13,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -82,7 +82,7 @@
    "state": "TX",
    "grade": 79,
    "rank": null,
-   "positionRank": 46,
+   "positionRank": 45,
    "stateRank": 66,
    "status": "Verbal"
   },
@@ -134,8 +134,8 @@
    "state": "TX",
    "grade": 76,
    "rank": null,
-   "positionRank": 130,
-   "stateRank": 155,
+   "positionRank": 131,
+   "stateRank": 156,
    "status": "Verbal"
   },
   {
@@ -148,7 +148,7 @@
    "grade": 74,
    "rank": null,
    "positionRank": 62,
-   "stateRank": 195,
+   "stateRank": 198,
    "status": "Verbal"
   },
   {
@@ -161,9 +161,22 @@
    "grade": 74,
    "rank": null,
    "positionRank": 95,
-   "stateRank": 198,
+   "stateRank": 201,
+   "status": "Verbal"
+  },
+  {
+   "id": "275050",
+   "name": "Chance Finley",
+   "position": "CB",
+   "highSchool": "Duncanville High School",
+   "city": "Duncanville",
+   "state": "TX",
+   "grade": 44,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-01T15:44Z"
+ "fetchedAt": "2026-12-02T12:15Z"
 }

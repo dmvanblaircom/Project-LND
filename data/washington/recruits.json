@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "264",
  "classYear": 2027,
- "listed": 22,
+ "listed": 23,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -121,7 +121,7 @@
    "state": "CA",
    "grade": 79,
    "rank": null,
-   "positionRank": 44,
+   "positionRank": 43,
    "stateRank": 37,
    "status": "Verbal"
   },
@@ -265,7 +265,7 @@
    "grade": 75,
    "rank": null,
    "positionRank": 5,
-   "stateRank": 33,
+   "stateRank": 34,
    "status": "Verbal"
   },
   {
@@ -277,8 +277,21 @@
    "state": "ID",
    "grade": 74,
    "rank": null,
-   "positionRank": 96,
+   "positionRank": 97,
    "stateRank": 3,
+   "status": "Verbal"
+  },
+  {
+   "id": "273154",
+   "name": "Ace Herman-Dawson",
+   "position": "DT",
+   "highSchool": "Crean Lutheran High School",
+   "city": "Irvine",
+   "state": "CA",
+   "grade": 73,
+   "rank": null,
+   "positionRank": 119,
+   "stateRank": 154,
    "status": "Verbal"
   },
   {
@@ -295,5 +308,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-01T15:46Z"
+ "fetchedAt": "2026-12-02T12:17Z"
 }

@@ -51,8 +51,8 @@
    "id": "273805",
    "name": "Jordan Matthewson",
    "position": "OLB",
-   "highSchool": "Riverside High School",
-   "city": "Durham",
+   "highSchool": "Martin County High School",
+   "city": "Williamston",
    "state": "NC",
    "grade": 76,
    "rank": null,
@@ -69,8 +69,8 @@
    "state": "SC",
    "grade": 76,
    "rank": null,
-   "positionRank": 59,
-   "stateRank": 20,
+   "positionRank": 60,
+   "stateRank": 21,
    "status": "Verbal"
   },
   {
@@ -82,8 +82,8 @@
    "state": "GA",
    "grade": 76,
    "rank": null,
-   "positionRank": 173,
-   "stateRank": 144,
+   "positionRank": 175,
+   "stateRank": 145,
    "status": "Verbal"
   },
   {
@@ -95,7 +95,7 @@
    "state": "NJ",
    "grade": 75,
    "rank": null,
-   "positionRank": 152,
+   "positionRank": 154,
    "stateRank": 38,
    "status": "Verbal"
   },
@@ -108,8 +108,8 @@
    "state": "NC",
    "grade": 75,
    "rank": null,
-   "positionRank": 92,
-   "stateRank": 43,
+   "positionRank": 93,
+   "stateRank": 44,
    "status": "Verbal"
   },
   {
@@ -121,8 +121,8 @@
    "state": "SC",
    "grade": 74,
    "rank": null,
-   "positionRank": 156,
-   "stateRank": 36,
+   "positionRank": 158,
+   "stateRank": 37,
    "status": "Verbal"
   },
   {
@@ -134,8 +134,8 @@
    "state": "SC",
    "grade": 74,
    "rank": null,
-   "positionRank": 224,
-   "stateRank": 35,
+   "positionRank": 227,
+   "stateRank": 36,
    "status": "Verbal"
   },
   {
@@ -147,8 +147,8 @@
    "state": "FL",
    "grade": 74,
    "rank": null,
-   "positionRank": 108,
-   "stateRank": 151,
+   "positionRank": 109,
+   "stateRank": 153,
    "status": "Verbal"
   },
   {
@@ -160,8 +160,8 @@
    "state": "SC",
    "grade": 74,
    "rank": null,
-   "positionRank": 100,
-   "stateRank": 34,
+   "positionRank": 101,
+   "stateRank": 35,
    "status": "Verbal"
   },
   {
@@ -173,8 +173,8 @@
    "state": "AL",
    "grade": 74,
    "rank": null,
-   "positionRank": 155,
-   "stateRank": 66,
+   "positionRank": 157,
+   "stateRank": 67,
    "status": "Verbal"
   },
   {
@@ -186,8 +186,8 @@
    "state": "NC",
    "grade": 73,
    "rank": null,
-   "positionRank": 201,
-   "stateRank": 56,
+   "positionRank": 204,
+   "stateRank": 57,
    "status": "Verbal"
   },
   {
@@ -199,7 +199,7 @@
    "state": "NY",
    "grade": 73,
    "rank": null,
-   "positionRank": 122,
+   "positionRank": 124,
    "stateRank": 14,
    "status": "Verbal"
   },
@@ -212,8 +212,8 @@
    "state": "AL",
    "grade": 73,
    "rank": null,
-   "positionRank": 179,
-   "stateRank": 82,
+   "positionRank": 181,
+   "stateRank": 83,
    "status": "Verbal"
   },
   {
@@ -226,7 +226,7 @@
    "grade": 73,
    "rank": null,
    "positionRank": 75,
-   "stateRank": 54,
+   "stateRank": 55,
    "status": "Verbal"
   },
   {
@@ -239,7 +239,7 @@
    "grade": 73,
    "rank": null,
    "positionRank": 76,
-   "stateRank": 212,
+   "stateRank": 215,
    "status": "Verbal"
   },
   {
@@ -252,7 +252,7 @@
    "grade": 72,
    "rank": null,
    "positionRank": 36,
-   "stateRank": 62,
+   "stateRank": 64,
    "status": "Verbal"
   },
   {
@@ -265,7 +265,7 @@
    "grade": 72,
    "rank": null,
    "positionRank": 143,
-   "stateRank": 60,
+   "stateRank": 62,
    "status": "Verbal"
   },
   {
@@ -278,7 +278,7 @@
    "grade": 72,
    "rank": null,
    "positionRank": 142,
-   "stateRank": 73,
+   "stateRank": 74,
    "status": "Verbal"
   },
   {
@@ -290,8 +290,8 @@
    "state": "NC",
    "grade": 72,
    "rank": null,
-   "positionRank": 138,
-   "stateRank": 59,
+   "positionRank": 143,
+   "stateRank": 60,
    "status": "Verbal"
   },
   {
@@ -303,8 +303,8 @@
    "state": "FL",
    "grade": 72,
    "rank": null,
-   "positionRank": 90,
-   "stateRank": 228,
+   "positionRank": 91,
+   "stateRank": 231,
    "status": "Verbal"
   },
   {
@@ -316,10 +316,10 @@
    "state": "NC",
    "grade": 71,
    "rank": null,
-   "positionRank": 179,
-   "stateRank": 64,
+   "positionRank": 181,
+   "stateRank": 66,
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-01T15:40Z"
+ "fetchedAt": "2026-12-02T12:10Z"
 }

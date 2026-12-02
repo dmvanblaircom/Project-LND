@@ -18,7 +18,7 @@
    "grade": 77,
    "rank": null,
    "positionRank": 7,
-   "stateRank": 89,
+   "stateRank": 90,
    "status": "Verbal"
   },
   {
@@ -35,6 +35,19 @@
    "status": "Verbal"
   },
   {
+   "id": "275030",
+   "name": "Jayden Williams",
+   "position": "DE",
+   "highSchool": null,
+   "city": "Booneville",
+   "state": "MS",
+   "grade": 74,
+   "rank": 111,
+   "positionRank": 10,
+   "stateRank": 12,
+   "status": "Verbal"
+  },
+  {
    "id": "271372",
    "name": "Adarian Dotson",
    "position": "OT",
@@ -44,7 +57,7 @@
    "grade": 74,
    "rank": null,
    "positionRank": 139,
-   "stateRank": 169,
+   "stateRank": 171,
    "status": "Verbal"
   },
   {
@@ -56,34 +69,34 @@
    "state": "FL",
    "grade": 74,
    "rank": null,
-   "positionRank": 223,
-   "stateRank": 171,
+   "positionRank": 226,
+   "stateRank": 173,
    "status": "Verbal"
   },
   {
    "id": "271390",
    "name": "Tacori Allen",
    "position": "CB",
-   "highSchool": "Columbia High School",
-   "city": "Lake City",
+   "highSchool": "Raines High School",
+   "city": "Jacksonville",
    "state": "FL",
    "grade": 74,
    "rank": null,
-   "positionRank": 159,
-   "stateRank": 180,
+   "positionRank": 161,
+   "stateRank": 182,
    "status": "Verbal"
   },
   {
    "id": "265073",
    "name": "Amari Oquendo",
    "position": "S",
-   "highSchool": "Miami Northwestern High School",
-   "city": "Miami",
+   "highSchool": "Eau Gallie High School",
+   "city": "Melbourne",
    "state": "FL",
    "grade": 73,
    "rank": null,
-   "positionRank": 204,
-   "stateRank": 221,
+   "positionRank": 207,
+   "stateRank": 224,
    "status": "Verbal"
   },
   {
@@ -96,7 +109,7 @@
    "grade": 73,
    "rank": null,
    "positionRank": 148,
-   "stateRank": 72,
+   "stateRank": 73,
    "status": "Verbal"
   },
   {
@@ -108,8 +121,8 @@
    "state": "FL",
    "grade": 73,
    "rank": null,
-   "positionRank": 149,
-   "stateRank": 224,
+   "positionRank": 150,
+   "stateRank": 227,
    "status": "Verbal"
   },
   {
@@ -122,7 +135,7 @@
    "grade": 73,
    "rank": null,
    "positionRank": 161,
-   "stateRank": 213,
+   "stateRank": 216,
    "status": "Verbal"
   },
   {
@@ -135,7 +148,7 @@
    "grade": 73,
    "rank": null,
    "positionRank": 79,
-   "stateRank": 190,
+   "stateRank": 193,
    "status": "Verbal"
   },
   {
@@ -228,20 +241,7 @@
    "positionRank": null,
    "stateRank": null,
    "status": "Verbal"
-  },
-  {
-   "id": "275030",
-   "name": "Jayden Williams",
-   "position": "DE",
-   "highSchool": null,
-   "city": "Booneville",
-   "state": "MS",
-   "grade": 4,
-   "rank": 218,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-01T15:40Z"
+ "fetchedAt": "2026-12-02T12:11Z"
 }

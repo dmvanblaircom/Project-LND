@@ -30,8 +30,8 @@
    "state": "TX",
    "grade": 76,
    "rank": null,
-   "positionRank": 142,
-   "stateRank": 135,
+   "positionRank": 143,
+   "stateRank": 136,
    "status": "Verbal"
   },
   {
@@ -43,8 +43,8 @@
    "state": "TX",
    "grade": 74,
    "rank": null,
-   "positionRank": 68,
-   "stateRank": 217,
+   "positionRank": 69,
+   "stateRank": 221,
    "status": "Verbal"
   },
   {
@@ -56,8 +56,21 @@
    "state": "TX",
    "grade": 73,
    "rank": null,
-   "positionRank": 244,
-   "stateRank": 247,
+   "positionRank": 247,
+   "stateRank": 251,
+   "status": "Verbal"
+  },
+  {
+   "id": "275024",
+   "name": "Hudson Chadwick",
+   "position": "ILB",
+   "highSchool": "Calhoun High School",
+   "city": "Calhoun",
+   "state": "GA",
+   "grade": 73,
+   "rank": null,
+   "positionRank": 83,
+   "stateRank": 204,
    "status": "Verbal"
   },
   {
@@ -69,7 +82,7 @@
    "state": "LA",
    "grade": 73,
    "rank": null,
-   "positionRank": 136,
+   "positionRank": 141,
    "stateRank": 55,
    "status": "Verbal"
   },
@@ -82,8 +95,34 @@
    "state": "OK",
    "grade": 73,
    "rank": null,
-   "positionRank": 181,
-   "stateRank": 26,
+   "positionRank": 185,
+   "stateRank": 28,
+   "status": "Verbal"
+  },
+  {
+   "id": "274019",
+   "name": "Shamar Banner",
+   "position": "QB-PP",
+   "highSchool": "Broken Arrow High School",
+   "city": "Broken Arrow",
+   "state": "OK",
+   "grade": 73,
+   "rank": null,
+   "positionRank": 85,
+   "stateRank": 27,
+   "status": "Verbal"
+  },
+  {
+   "id": "274690",
+   "name": "Reign Illian",
+   "position": "QB-PP",
+   "highSchool": "Maize South High School",
+   "city": "Wichita",
+   "state": "KS",
+   "grade": 72,
+   "rank": null,
+   "positionRank": 95,
+   "stateRank": 10,
    "status": "Verbal"
   },
   {
@@ -97,45 +136,6 @@
    "rank": null,
    "positionRank": 139,
    "stateRank": 24,
-   "status": "Verbal"
-  },
-  {
-   "id": "275024",
-   "name": "Hudson Chadwick",
-   "position": "ILB",
-   "highSchool": "Calhoun High School",
-   "city": "Calhoun",
-   "state": "GA",
-   "grade": 44,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Verbal"
-  },
-  {
-   "id": "274690",
-   "name": "Reign Illian",
-   "position": "QB-PP",
-   "highSchool": "Maize South High School",
-   "city": "Wichita",
-   "state": "KS",
-   "grade": 44,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Verbal"
-  },
-  {
-   "id": "274019",
-   "name": "Shamar Banner",
-   "position": "QB-PP",
-   "highSchool": "Broken Arrow High School",
-   "city": "Broken Arrow",
-   "state": "OK",
-   "grade": 44,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
    "status": "Verbal"
   },
   {
@@ -230,5 +230,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-01T15:45Z"
+ "fetchedAt": "2026-12-02T12:16Z"
 }

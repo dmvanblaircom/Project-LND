@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "245",
  "classYear": 2027,
- "listed": 24,
+ "listed": 23,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -58,20 +58,7 @@
    "rank": 23,
    "positionRank": 2,
    "stateRank": 3,
-   "status": "Verbal"
-  },
-  {
-   "id": "261537",
-   "name": "Kaden Henderson",
-   "position": "OLB",
-   "highSchool": "Jesuit High School",
-   "city": "Tampa",
-   "state": "FL",
-   "grade": 89,
-   "rank": 26,
-   "positionRank": 1,
-   "stateRank": 5,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "265138",
@@ -278,7 +265,7 @@
    "grade": 75,
    "rank": null,
    "positionRank": 6,
-   "stateRank": 193,
+   "stateRank": 196,
    "status": "Verbal"
   },
   {
@@ -290,8 +277,8 @@
    "state": "SC",
    "grade": 75,
    "rank": null,
-   "positionRank": 99,
-   "stateRank": 30,
+   "positionRank": 100,
+   "stateRank": 31,
    "status": "Verbal"
   },
   {
@@ -303,8 +290,8 @@
    "state": "OH",
    "grade": 74,
    "rank": null,
-   "positionRank": 222,
-   "stateRank": 60,
+   "positionRank": 225,
+   "stateRank": 61,
    "status": "Verbal"
   },
   {
@@ -321,5 +308,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-01T15:44Z"
+ "fetchedAt": "2026-12-02T12:16Z"
 }

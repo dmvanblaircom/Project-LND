@@ -1,7 +1,16 @@
 {
  "team": "minnesota",
- "updated": "2026-12-02T09:07:57.754441+00:00",
+ "updated": "2026-12-02T12:08:05.224018+00:00",
  "items": [
+  {
+   "title": "Gopher Football Signing Day Central",
+   "link": "https://gophersports.com/news/2026/12/2/gopher-football-signing-day-central",
+   "source": "Minnesota Athletics",
+   "summary": "<img alt=\"Signing Day Central\" src=\"https://gophersports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/2/SigningDay-27-1920x1080-NoLogos__1_.png\" /><br /><br />Tune-in to\u00a0the Gopher Football social media channels and\u00a0Signing Day Central\u00a0to follow along with the signees as they commit!\u00a0\u00a0Coverage starts at 6 A.M. CT Wednesday (12/2) morning.",
+   "image": "https://gophersports.com/images/2026/12/2/SigningDay-27-1920x1080-NoLogos__1_.png?width=800",
+   "sourceLogo": "https://gophersports.com/favicon.ico",
+   "published": "2026-12-02T11:30:00+00:00"
+  },
   {
    "title": "Minnesota Football 2026 Transfer Portal Tracker",
    "link": "https://www.thedailygopher.com/minnesota-golden-gophers-football/41963/minnesota-football-2026-transfer-portal-tracker",
@@ -163,15 +172,6 @@
    "image": "https://gophersports.com/images/2026/11/21/Drzewiecki_Luke__celebration.jpg?width=800",
    "sourceLogo": "https://gophersports.com/favicon.ico",
    "published": "2026-11-21T20:51:00+00:00"
-  },
-  {
-   "title": "Sights & Sounds: Gophers-Northwestern",
-   "link": "https://gophersports.com/news/2026/11/21/football-sights-sounds-gophers-northwestern",
-   "source": "Minnesota Athletics",
-   "summary": "<img alt=\"Goldy Gopher; Sights & Sounds\" src=\"https://gophersports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/21/sights-112126.png\" /><br /><br />Watch the Sights & Sounds from the Gophers' game against Northwestern! Presented by the Minnesota Lottery.",
-   "image": "https://gophersports.com/images/2026/11/21/sights-112126.png?width=800",
-   "sourceLogo": "https://gophersports.com/favicon.ico",
-   "published": "2026-11-21T20:29:00+00:00"
   },
   {
    "title": "Gophers host Northwestern in final home game of the season",

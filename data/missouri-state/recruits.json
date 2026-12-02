@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2623",
  "classYear": 2027,
- "listed": 26,
+ "listed": 27,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -17,8 +17,8 @@
    "state": "TX",
    "grade": 76,
    "rank": null,
-   "positionRank": 168,
-   "stateRank": 155,
+   "positionRank": 170,
+   "stateRank": 156,
    "status": "Verbal"
   },
   {
@@ -31,7 +31,7 @@
    "grade": 75,
    "rank": null,
    "positionRank": 120,
-   "stateRank": 181,
+   "stateRank": 184,
    "status": "Verbal"
   },
   {
@@ -43,8 +43,21 @@
    "state": "AR",
    "grade": 75,
    "rank": null,
-   "positionRank": 194,
+   "positionRank": 196,
    "stateRank": 8,
+   "status": "Verbal"
+  },
+  {
+   "id": "273462",
+   "name": "Zechariah Wallace",
+   "position": "WR",
+   "highSchool": "Warren Central High School",
+   "city": "Indianapolis",
+   "state": "IN",
+   "grade": 74,
+   "rank": null,
+   "positionRank": 208,
+   "stateRank": 26,
    "status": "Verbal"
   },
   {
@@ -55,9 +68,9 @@
    "city": "Cooper",
    "state": "TX",
    "grade": 73,
-   "rank": 199,
-   "positionRank": 14,
-   "stateRank": 16,
+   "rank": 208,
+   "positionRank": 16,
+   "stateRank": 18,
    "status": "Verbal"
   },
   {
@@ -69,8 +82,8 @@
    "state": "TX",
    "grade": 73,
    "rank": null,
-   "positionRank": 145,
-   "stateRank": 257,
+   "positionRank": 146,
+   "stateRank": 263,
    "status": "Verbal"
   },
   {
@@ -82,7 +95,7 @@
    "state": "MO",
    "grade": 73,
    "rank": null,
-   "positionRank": 180,
+   "positionRank": 184,
    "stateRank": 22,
    "status": "Verbal"
   },
@@ -95,7 +108,7 @@
    "state": "AR",
    "grade": 73,
    "rank": null,
-   "positionRank": 198,
+   "positionRank": 200,
    "stateRank": 16,
    "status": "Verbal"
   },
@@ -108,8 +121,8 @@
    "state": "TX",
    "grade": 72,
    "rank": null,
-   "positionRank": 153,
-   "stateRank": 268,
+   "positionRank": 154,
+   "stateRank": 274,
    "status": "Verbal"
   },
   {
@@ -121,7 +134,7 @@
    "state": "MO",
    "grade": 71,
    "rank": null,
-   "positionRank": 106,
+   "positionRank": 109,
    "stateRank": 25,
    "status": "Verbal"
   },
@@ -134,8 +147,8 @@
    "state": "TN",
    "grade": 71,
    "rank": null,
-   "positionRank": 101,
-   "stateRank": 77,
+   "positionRank": 103,
+   "stateRank": 78,
    "status": "Verbal"
   },
   {
@@ -147,7 +160,7 @@
    "state": "MO",
    "grade": 71,
    "rank": null,
-   "positionRank": 87,
+   "positionRank": 89,
    "stateRank": 26,
    "status": "Verbal"
   },
@@ -259,9 +272,9 @@
    "id": "273100",
    "name": "Ja'tavion Wilson",
    "position": "CB",
-   "highSchool": "Blythewood High School",
-   "city": "Blythewood",
-   "state": "SC",
+   "highSchool": "Blytheville High School",
+   "city": "Blytheville",
+   "state": "AR",
    "grade": 43,
    "rank": null,
    "positionRank": null,
@@ -347,5 +360,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-01T15:42Z"
+ "fetchedAt": "2026-12-02T12:13Z"
 }

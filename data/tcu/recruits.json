@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2628",
  "classYear": 2027,
- "listed": 18,
+ "listed": 17,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -35,19 +35,6 @@
    "status": "Verbal"
   },
   {
-   "id": "268472",
-   "name": "Brice McCurdy",
-   "position": "QB-DT",
-   "highSchool": "Robinson High School",
-   "city": "Waco",
-   "state": "TX",
-   "grade": 77,
-   "rank": null,
-   "positionRank": 13,
-   "stateRank": 119,
-   "status": "Verbal"
-  },
-  {
    "id": "271421",
    "name": "Darrien Neal",
    "position": "DT",
@@ -69,8 +56,8 @@
    "state": "TX",
    "grade": 76,
    "rank": null,
-   "positionRank": 165,
-   "stateRank": 152,
+   "positionRank": 167,
+   "stateRank": 153,
    "status": "Verbal"
   },
   {
@@ -83,7 +70,7 @@
    "grade": 76,
    "rank": null,
    "positionRank": 107,
-   "stateRank": 18,
+   "stateRank": 19,
    "status": "Verbal"
   },
   {
@@ -108,8 +95,8 @@
    "state": "TX",
    "grade": 75,
    "rank": null,
-   "positionRank": 105,
-   "stateRank": 180,
+   "positionRank": 106,
+   "stateRank": 183,
    "status": "Verbal"
   },
   {
@@ -122,7 +109,7 @@
    "grade": 75,
    "rank": null,
    "positionRank": 115,
-   "stateRank": 173,
+   "stateRank": 176,
    "status": "Verbal"
   },
   {
@@ -135,7 +122,7 @@
    "grade": 75,
    "rank": null,
    "positionRank": 42,
-   "stateRank": 171,
+   "stateRank": 174,
    "status": "Verbal"
   },
   {
@@ -160,7 +147,7 @@
    "state": "LA",
    "grade": 75,
    "rank": null,
-   "positionRank": 139,
+   "positionRank": 140,
    "stateRank": 38,
    "status": "Verbal"
   },
@@ -173,8 +160,21 @@
    "state": "TX",
    "grade": 74,
    "rank": null,
-   "positionRank": 152,
-   "stateRank": 210,
+   "positionRank": 154,
+   "stateRank": 214,
+   "status": "Verbal"
+  },
+  {
+   "id": "273309",
+   "name": "Jacobie Wilkerson",
+   "position": "DE",
+   "highSchool": "Allen High School",
+   "city": "Allen",
+   "state": "TX",
+   "grade": 74,
+   "rank": null,
+   "positionRank": 150,
+   "stateRank": 209,
    "status": "Verbal"
   },
   {
@@ -187,7 +187,7 @@
    "grade": 73,
    "rank": null,
    "positionRank": 162,
-   "stateRank": 256,
+   "stateRank": 262,
    "status": "Verbal"
   },
   {
@@ -199,8 +199,8 @@
    "state": "TX",
    "grade": 72,
    "rank": null,
-   "positionRank": 144,
-   "stateRank": 272,
+   "positionRank": 150,
+   "stateRank": 278,
    "status": "Verbal"
   },
   {
@@ -212,8 +212,8 @@
    "state": "TX",
    "grade": 72,
    "rank": null,
-   "positionRank": 196,
-   "stateRank": 273,
+   "positionRank": 201,
+   "stateRank": 279,
    "status": "Verbal"
   },
   {
@@ -225,23 +225,10 @@
    "state": "EUR",
    "grade": 70,
    "rank": null,
-   "positionRank": 206,
+   "positionRank": 211,
    "stateRank": 7,
-   "status": "Verbal"
-  },
-  {
-   "id": "273309",
-   "name": "Jacobie Wilkerson",
-   "position": "DE",
-   "highSchool": "Allen High School",
-   "city": "Allen",
-   "state": "TX",
-   "grade": 44,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-01T15:44Z"
+ "fetchedAt": "2026-12-02T12:15Z"
 }

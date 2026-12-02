@@ -18,7 +18,7 @@
    "grade": 75,
    "rank": null,
    "positionRank": 128,
-   "stateRank": 40,
+   "stateRank": 41,
    "status": "Verbal"
   },
   {
@@ -30,21 +30,8 @@
    "state": "MD",
    "grade": 75,
    "rank": null,
-   "positionRank": 140,
-   "stateRank": 36,
-   "status": "Verbal"
-  },
-  {
-   "id": "273062",
-   "name": "Deonte Fielder",
-   "position": "S",
-   "highSchool": "Lake Gibson High School",
-   "city": "Lakeland",
-   "state": "FL",
-   "grade": 75,
-   "rank": null,
-   "positionRank": 151,
-   "stateRank": 142,
+   "positionRank": 141,
+   "stateRank": 35,
    "status": "Verbal"
   },
   {
@@ -56,8 +43,8 @@
    "state": "FL",
    "grade": 74,
    "rank": null,
-   "positionRank": 228,
-   "stateRank": 182,
+   "positionRank": 231,
+   "stateRank": 184,
    "status": "Verbal"
   },
   {
@@ -70,7 +57,7 @@
    "grade": 74,
    "rank": null,
    "positionRank": 25,
-   "stateRank": 48,
+   "stateRank": 49,
    "status": "Verbal"
   },
   {
@@ -82,7 +69,7 @@
    "state": "KY",
    "grade": 74,
    "rank": null,
-   "positionRank": 99,
+   "positionRank": 100,
    "stateRank": 21,
    "status": "Verbal"
   },
@@ -95,8 +82,8 @@
    "state": "FL",
    "grade": 73,
    "rank": null,
-   "positionRank": 202,
-   "stateRank": 217,
+   "positionRank": 205,
+   "stateRank": 220,
    "status": "Verbal"
   },
   {
@@ -121,7 +108,7 @@
    "state": "DC",
    "grade": 72,
    "rank": null,
-   "positionRank": 150,
+   "positionRank": 151,
    "stateRank": 4,
    "status": "Verbal"
   },
@@ -132,6 +119,19 @@
    "highSchool": "Berkeley Prep",
    "city": "Tampa",
    "state": "FL",
+   "grade": 43,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Verbal"
+  },
+  {
+   "id": "275044",
+   "name": "Cameren Jenko",
+   "position": "OLB",
+   "highSchool": "Belle Vernon High School",
+   "city": "Belle Vernon",
+   "state": "PA",
    "grade": 43,
    "rank": null,
    "positionRank": null,
@@ -168,7 +168,7 @@
    "id": "272785",
    "name": "Jackson Conner",
    "position": "ILB",
-   "highSchool": "Fort Mill High School",
+   "highSchool": "Indian Land High School",
    "city": "Fort Mill",
    "state": "SC",
    "grade": 43,
@@ -246,7 +246,7 @@
    "id": "274526",
    "name": "Vinnie Hill",
    "position": "WR",
-   "highSchool": "Loudoun County High School",
+   "highSchool": "The St. James Performance Academy",
    "city": "Leesburg",
    "state": "VA",
    "grade": 43,
@@ -269,5 +269,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-01T15:41Z"
+ "fetchedAt": "2026-12-02T12:12Z"
 }

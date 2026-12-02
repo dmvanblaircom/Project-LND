@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "265",
  "classYear": 2027,
- "listed": 21,
+ "listed": 22,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -22,6 +22,19 @@
    "status": "Verbal"
   },
   {
+   "id": "268314",
+   "name": "Broncs Baker",
+   "position": "ILB",
+   "highSchool": "Stansbury High School",
+   "city": "Tooele",
+   "state": "UT",
+   "grade": 78,
+   "rank": null,
+   "positionRank": 16,
+   "stateRank": 7,
+   "status": "Verbal"
+  },
+  {
    "id": "268482",
    "name": "Gianni Haynes",
    "position": "CB",
@@ -31,7 +44,7 @@
    "grade": 75,
    "rank": null,
    "positionRank": 132,
-   "stateRank": 112,
+   "stateRank": 111,
    "status": "Verbal"
   },
   {
@@ -43,8 +56,8 @@
    "state": "CA",
    "grade": 75,
    "rank": null,
-   "positionRank": 174,
-   "stateRank": 106,
+   "positionRank": 176,
+   "stateRank": 105,
    "status": "Verbal"
   },
   {
@@ -56,7 +69,7 @@
    "state": "CA",
    "grade": 74,
    "rank": null,
-   "positionRank": 217,
+   "positionRank": 220,
    "stateRank": 136,
    "status": "Verbal"
   },
@@ -69,7 +82,7 @@
    "state": "CA",
    "grade": 74,
    "rank": null,
-   "positionRank": 176,
+   "positionRank": 178,
    "stateRank": 142,
    "status": "Verbal"
   },
@@ -95,7 +108,7 @@
    "state": "WA",
    "grade": 74,
    "rank": null,
-   "positionRank": 211,
+   "positionRank": 215,
    "stateRank": 15,
    "status": "Verbal"
   },
@@ -108,7 +121,7 @@
    "state": "CA",
    "grade": 73,
    "rank": null,
-   "positionRank": 110,
+   "positionRank": 112,
    "stateRank": 156,
    "status": "Verbal"
   },
@@ -134,7 +147,7 @@
    "state": "CA",
    "grade": 73,
    "rank": null,
-   "positionRank": 129,
+   "positionRank": 131,
    "stateRank": 178,
    "status": "Verbal"
   },
@@ -147,7 +160,7 @@
    "state": "WA",
    "grade": 73,
    "rank": null,
-   "positionRank": 113,
+   "positionRank": 115,
    "stateRank": 17,
    "status": "Verbal"
   },
@@ -160,7 +173,7 @@
    "state": "CA",
    "grade": 73,
    "rank": null,
-   "positionRank": 176,
+   "positionRank": 178,
    "stateRank": 163,
    "status": "Verbal"
   },
@@ -186,8 +199,8 @@
    "state": "WA",
    "grade": 73,
    "rank": null,
-   "positionRank": 85,
-   "stateRank": 21,
+   "positionRank": 86,
+   "stateRank": 22,
    "status": "Verbal"
   },
   {
@@ -199,7 +212,7 @@
    "state": "CA",
    "grade": 73,
    "rank": null,
-   "positionRank": 170,
+   "positionRank": 172,
    "stateRank": 168,
    "status": "Verbal"
   },
@@ -212,7 +225,7 @@
    "state": "UT",
    "grade": 73,
    "rank": null,
-   "positionRank": 171,
+   "positionRank": 173,
    "stateRank": 39,
    "status": "Verbal"
   },
@@ -225,7 +238,7 @@
    "state": "AZ",
    "grade": 72,
    "rank": null,
-   "positionRank": 189,
+   "positionRank": 194,
    "stateRank": 45,
    "status": "Verbal"
   },
@@ -233,13 +246,13 @@
    "id": "273080",
    "name": "Randolph Santiago",
    "position": "OT",
-   "highSchool": "Valdosta High School",
-   "city": "Valdosta",
-   "state": "GA",
+   "highSchool": "Kailua High School",
+   "city": "Kailua",
+   "state": "HI",
    "grade": 72,
    "rank": null,
-   "positionRank": 177,
-   "stateRank": 233,
+   "positionRank": 179,
+   "stateRank": 6,
    "status": "Verbal"
   },
   {
@@ -251,8 +264,8 @@
    "state": "CA",
    "grade": 72,
    "rank": null,
-   "positionRank": 143,
-   "stateRank": 185,
+   "positionRank": 149,
+   "stateRank": 186,
    "status": "Verbal"
   },
   {
@@ -265,7 +278,7 @@
    "grade": 68,
    "rank": null,
    "positionRank": 12,
-   "stateRank": 22,
+   "stateRank": 23,
    "status": "Verbal"
   },
   {
@@ -282,5 +295,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-01T15:46Z"
+ "fetchedAt": "2026-12-02T12:17Z"
 }

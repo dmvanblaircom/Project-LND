@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "6",
  "classYear": 2027,
- "listed": 27,
+ "listed": 28,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -35,6 +35,19 @@
    "status": "Verbal"
   },
   {
+   "id": "274904",
+   "name": "Ivin Clark",
+   "position": "CB",
+   "highSchool": null,
+   "city": "New Orleans",
+   "state": "LA",
+   "grade": 74,
+   "rank": 98,
+   "positionRank": 24,
+   "stateRank": 3,
+   "status": "Verbal"
+  },
+  {
    "id": "274985",
    "name": "Brandon White",
    "position": "OT",
@@ -42,9 +55,9 @@
    "city": "Hattiesburg",
    "state": "MS",
    "grade": 74,
-   "rank": 154,
+   "rank": 159,
    "positionRank": 12,
-   "stateRank": 22,
+   "stateRank": 23,
    "status": "Verbal"
   },
   {
@@ -55,9 +68,9 @@
    "city": "Pearl",
    "state": "MS",
    "grade": 73,
-   "rank": 196,
-   "positionRank": 13,
-   "stateRank": 30,
+   "rank": 205,
+   "positionRank": 15,
+   "stateRank": 33,
    "status": "Verbal"
   },
   {
@@ -69,8 +82,8 @@
    "state": "AL",
    "grade": 73,
    "rank": null,
-   "positionRank": 252,
-   "stateRank": 86,
+   "positionRank": 255,
+   "stateRank": 87,
    "status": "Verbal"
   },
   {
@@ -82,8 +95,8 @@
    "state": "FL",
    "grade": 73,
    "rank": null,
-   "positionRank": 140,
-   "stateRank": 208,
+   "positionRank": 141,
+   "stateRank": 211,
    "status": "Verbal"
   },
   {
@@ -95,7 +108,7 @@
    "state": "LA",
    "grade": 73,
    "rank": null,
-   "positionRank": 250,
+   "positionRank": 253,
    "stateRank": 57,
    "status": "Verbal"
   },
@@ -108,8 +121,8 @@
    "state": "AL",
    "grade": 73,
    "rank": null,
-   "positionRank": 125,
-   "stateRank": 84,
+   "positionRank": 127,
+   "stateRank": 85,
    "status": "Verbal"
   },
   {
@@ -121,8 +134,8 @@
    "state": "AL",
    "grade": 72,
    "rank": null,
-   "positionRank": 254,
-   "stateRank": 87,
+   "positionRank": 257,
+   "stateRank": 88,
    "status": "Verbal"
   },
   {
@@ -134,21 +147,21 @@
    "state": "AL",
    "grade": 72,
    "rank": null,
-   "positionRank": 97,
-   "stateRank": 90,
+   "positionRank": 99,
+   "stateRank": 92,
    "status": "Verbal"
   },
   {
    "id": "272403",
    "name": "Kamren McMillan",
    "position": "RB",
-   "highSchool": "Lincoln High School",
+   "highSchool": "Godby High School",
    "city": "Tallahassee",
    "state": "FL",
    "grade": 72,
    "rank": null,
-   "positionRank": 151,
-   "stateRank": 230,
+   "positionRank": 152,
+   "stateRank": 233,
    "status": "Verbal"
   },
   {
@@ -160,7 +173,7 @@
    "state": "LA",
    "grade": 71,
    "rank": null,
-   "positionRank": 192,
+   "positionRank": 195,
    "stateRank": 62,
    "status": "Verbal"
   },
@@ -173,8 +186,8 @@
    "state": "GA",
    "grade": 71,
    "rank": null,
-   "positionRank": 202,
-   "stateRank": 241,
+   "positionRank": 207,
+   "stateRank": 242,
    "status": "Verbal"
   },
   {
@@ -360,5 +373,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-01T15:44Z"
+ "fetchedAt": "2026-12-02T12:15Z"
 }

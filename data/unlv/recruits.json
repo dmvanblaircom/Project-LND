@@ -30,7 +30,7 @@
    "state": "AZ",
    "grade": 76,
    "rank": null,
-   "positionRank": 150,
+   "positionRank": 151,
    "stateRank": 24,
    "status": "Verbal"
   },
@@ -44,7 +44,7 @@
    "grade": 76,
    "rank": null,
    "positionRank": 79,
-   "stateRank": 101,
+   "stateRank": 100,
    "status": "Verbal"
   },
   {
@@ -95,8 +95,8 @@
    "state": "TX",
    "grade": 75,
    "rank": null,
-   "positionRank": 89,
-   "stateRank": 179,
+   "positionRank": 90,
+   "stateRank": 182,
    "status": "Verbal"
   },
   {
@@ -108,7 +108,7 @@
    "state": "LA",
    "grade": 75,
    "rank": null,
-   "positionRank": 141,
+   "positionRank": 142,
    "stateRank": 39,
    "status": "Verbal"
   },
@@ -121,7 +121,7 @@
    "state": "CA",
    "grade": 74,
    "rank": null,
-   "positionRank": 157,
+   "positionRank": 159,
    "stateRank": 146,
    "status": "Verbal"
   },
@@ -134,8 +134,8 @@
    "state": "FL",
    "grade": 74,
    "rank": null,
-   "positionRank": 183,
-   "stateRank": 180,
+   "positionRank": 185,
+   "stateRank": 182,
    "status": "Verbal"
   },
   {
@@ -148,7 +148,7 @@
    "grade": 74,
    "rank": null,
    "positionRank": 63,
-   "stateRank": 15,
+   "stateRank": 16,
    "status": "Verbal"
   },
   {
@@ -160,7 +160,7 @@
    "state": "CA",
    "grade": 74,
    "rank": null,
-   "positionRank": 111,
+   "positionRank": 113,
    "stateRank": 148,
    "status": "Verbal"
   },
@@ -174,12 +174,12 @@
    "grade": 74,
    "rank": null,
    "positionRank": 141,
-   "stateRank": 37,
+   "stateRank": 38,
    "status": "Verbal"
   },
   {
    "id": "271771",
-   "name": "Braydenn Mercerr",
+   "name": "Braydenn Mercer",
    "position": "OG",
    "highSchool": "Sierra Canyon High School",
    "city": "Chatsworth",
@@ -199,7 +199,7 @@
    "state": "CA",
    "grade": 73,
    "rank": null,
-   "positionRank": 173,
+   "positionRank": 175,
    "stateRank": 157,
    "status": "Verbal"
   },
@@ -212,8 +212,8 @@
    "state": "OK",
    "grade": 73,
    "rank": null,
-   "positionRank": 136,
-   "stateRank": 25,
+   "positionRank": 137,
+   "stateRank": 26,
    "status": "Verbal"
   },
   {
@@ -225,8 +225,8 @@
    "state": "WA",
    "grade": 73,
    "rank": null,
-   "positionRank": 177,
-   "stateRank": 20,
+   "positionRank": 181,
+   "stateRank": 21,
    "status": "Verbal"
   },
   {
@@ -238,7 +238,7 @@
    "state": "NV",
    "grade": 73,
    "rank": null,
-   "positionRank": 99,
+   "positionRank": 102,
    "stateRank": 15,
    "status": "Verbal"
   },
@@ -251,7 +251,7 @@
    "state": "NV",
    "grade": 73,
    "rank": null,
-   "positionRank": 252,
+   "positionRank": 255,
    "stateRank": 16,
    "status": "Verbal"
   },
@@ -264,7 +264,7 @@
    "state": "NV",
    "grade": 73,
    "rank": null,
-   "positionRank": 167,
+   "positionRank": 169,
    "stateRank": 14,
    "status": "Verbal"
   },
@@ -277,7 +277,7 @@
    "state": "CA",
    "grade": 73,
    "rank": null,
-   "positionRank": 83,
+   "positionRank": 85,
    "stateRank": 176,
    "status": "Verbal"
   },
@@ -290,7 +290,7 @@
    "state": "CA",
    "grade": 73,
    "rank": null,
-   "positionRank": 173,
+   "positionRank": 176,
    "stateRank": 170,
    "status": "Verbal"
   },
@@ -316,8 +316,8 @@
    "state": "CA",
    "grade": 72,
    "rank": null,
-   "positionRank": 151,
-   "stateRank": 190,
+   "positionRank": 152,
+   "stateRank": 191,
    "status": "Verbal"
   },
   {
@@ -329,21 +329,21 @@
    "state": "CA",
    "grade": 72,
    "rank": null,
-   "positionRank": 155,
-   "stateRank": 187,
+   "positionRank": 156,
+   "stateRank": 188,
    "status": "Verbal"
   },
   {
    "id": "271641",
    "name": "Cooper Cook",
    "position": "DE",
-   "highSchool": "Tustin High School",
-   "city": "Tustin",
+   "highSchool": "Sierra Canyon High School",
+   "city": "Chatsworth",
    "state": "CA",
    "grade": 72,
    "rank": null,
-   "positionRank": 196,
-   "stateRank": 186,
+   "positionRank": 201,
+   "stateRank": 187,
    "status": "Verbal"
   },
   {
@@ -376,15 +376,15 @@
    "id": "272997",
    "name": "Hudson Ploog",
    "position": "TE-H",
-   "highSchool": "Troy High School",
-   "city": "Fullerton",
+   "highSchool": "Orange Lutheran High School",
+   "city": "Orange",
    "state": "CA",
    "grade": 71,
    "rank": null,
    "positionRank": 89,
-   "stateRank": 194,
+   "stateRank": 195,
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-01T15:45Z"
+ "fetchedAt": "2026-12-02T12:16Z"
 }

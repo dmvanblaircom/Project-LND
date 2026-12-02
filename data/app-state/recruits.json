@@ -12,13 +12,13 @@
    "id": "264692",
    "name": "Ben Musser",
    "position": "QB-DT",
-   "highSchool": "Prince Avenue Christian School",
-   "city": "Bogart",
+   "highSchool": "Jackson County High School",
+   "city": "Jefferson",
    "state": "GA",
    "grade": 79,
    "rank": null,
    "positionRank": 7,
-   "stateRank": 59,
+   "stateRank": 58,
    "status": "Verbal"
   },
   {
@@ -31,7 +31,7 @@
    "grade": 78,
    "rank": null,
    "positionRank": 58,
-   "stateRank": 87,
+   "stateRank": 86,
    "status": "Verbal"
   },
   {
@@ -44,7 +44,7 @@
    "grade": 76,
    "rank": null,
    "positionRank": 80,
-   "stateRank": 103,
+   "stateRank": 105,
    "status": "Verbal"
   },
   {
@@ -56,8 +56,8 @@
    "state": "SC",
    "grade": 76,
    "rank": null,
-   "positionRank": 170,
-   "stateRank": 27,
+   "positionRank": 172,
+   "stateRank": 28,
    "status": "Verbal"
   },
   {
@@ -70,7 +70,7 @@
    "grade": 76,
    "rank": null,
    "positionRank": 105,
-   "stateRank": 111,
+   "stateRank": 113,
    "status": "Verbal"
   },
   {
@@ -83,7 +83,7 @@
    "grade": 75,
    "rank": null,
    "positionRank": 134,
-   "stateRank": 151,
+   "stateRank": 152,
    "status": "Verbal"
   },
   {
@@ -95,7 +95,7 @@
    "state": "AL",
    "grade": 75,
    "rank": null,
-   "positionRank": 199,
+   "positionRank": 201,
    "stateRank": 62,
    "status": "Verbal"
   },
@@ -108,7 +108,7 @@
    "state": "AR",
    "grade": 75,
    "rank": null,
-   "positionRank": 107,
+   "positionRank": 108,
    "stateRank": 9,
    "status": "Verbal"
   },
@@ -120,9 +120,9 @@
    "city": "Lewisville",
    "state": "TX",
    "grade": 74,
-   "rank": 145,
-   "positionRank": 10,
-   "stateRank": 9,
+   "rank": 149,
+   "positionRank": 12,
+   "stateRank": 11,
    "status": "Verbal"
   },
   {
@@ -134,8 +134,8 @@
    "state": "FL",
    "grade": 74,
    "rank": null,
-   "positionRank": 229,
-   "stateRank": 184,
+   "positionRank": 232,
+   "stateRank": 186,
    "status": "Verbal"
   },
   {
@@ -147,8 +147,8 @@
    "state": "GA",
    "grade": 74,
    "rank": null,
-   "positionRank": 160,
-   "stateRank": 181,
+   "positionRank": 162,
+   "stateRank": 182,
    "status": "Verbal"
   },
   {
@@ -160,8 +160,8 @@
    "state": "GA",
    "grade": 73,
    "rank": null,
-   "positionRank": 135,
-   "stateRank": 210,
+   "positionRank": 140,
+   "stateRank": 212,
    "status": "Verbal"
   },
   {
@@ -173,7 +173,7 @@
    "state": "PA",
    "grade": 73,
    "rank": null,
-   "positionRank": 128,
+   "positionRank": 130,
    "stateRank": 45,
    "status": "Verbal"
   },
@@ -187,7 +187,7 @@
    "grade": 73,
    "rank": null,
    "positionRank": 74,
-   "stateRank": 37,
+   "stateRank": 38,
    "status": "Verbal"
   },
   {
@@ -199,8 +199,8 @@
    "state": "AL",
    "grade": 73,
    "rank": null,
-   "positionRank": 80,
-   "stateRank": 81,
+   "positionRank": 81,
+   "stateRank": 82,
    "status": "Verbal"
   },
   {
@@ -212,8 +212,8 @@
    "state": "SC",
    "grade": 72,
    "rank": null,
-   "positionRank": 212,
-   "stateRank": 40,
+   "positionRank": 215,
+   "stateRank": 41,
    "status": "Verbal"
   },
   {
@@ -226,7 +226,7 @@
    "grade": 72,
    "rank": null,
    "positionRank": 145,
-   "stateRank": 61,
+   "stateRank": 63,
    "status": "Verbal"
   },
   {
@@ -243,5 +243,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-01T15:38Z"
+ "fetchedAt": "2026-12-02T12:09Z"
 }

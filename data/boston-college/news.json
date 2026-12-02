@@ -1,7 +1,16 @@
 {
  "team": "boston-college",
- "updated": "2026-12-02T11:37:56.531801+00:00",
+ "updated": "2026-12-02T12:07:56.712365+00:00",
  "items": [
+  {
+   "title": "Boston College Football 2026 Early Signing Day Tracker",
+   "link": "https://www.si.com/college/bostoncollege/football/boston-college-football-2026-early-signing-day-tracker?utm_source=RSS",
+   "source": "Boston College On SI",
+   "summary": "Multiple members of the Eagles\u2019 class of 2027 will sign their NLI for the program on Wednesday.",
+   "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_5752,h_3235,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/bc_bulletin/01m8t90g5rw0fs7z3tws.jpg",
+   "sourceLogo": "https://images2.minutemediacdn.com/image/upload/v1720431406/SI/ON_SI-Favicon_B_96x96_3.ico",
+   "published": "2026-12-02T12:04:05+00:00"
+  },
   {
    "title": "Grading Every Boston College Football Defensive Position Group From the 2026 Season",
    "link": "https://www.si.com/college/bostoncollege/football/grading-every-boston-college-football-defensive-position-group-2026?utm_source=RSS",
@@ -255,15 +264,6 @@
    "published": "2026-11-20T02:45:19+00:00"
   },
   {
-   "title": "Game Details for Boston College Football vs. Syracuse: How to Watch, Listen and Series History",
-   "link": "https://www.si.com/college/bostoncollege/football/game-details-boston-college-football-vs-syracuse-watch-listen-series-history?utm_source=RSS",
-   "source": "Boston College On SI",
-   "summary": "BC virtually needs to win out the rest of this season to be bowl-eligible, while the Orange need just one victory over the final two weeks.",
-   "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4046,h_2275,x_0,y_36/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/bc_bulletin/01m7rahpxsxj66p2b0gj.jpg",
-   "sourceLogo": "https://images2.minutemediacdn.com/image/upload/v1720431406/SI/ON_SI-Favicon_B_96x96_3.ico",
-   "published": "2026-11-18T22:02:47+00:00"
-  },
-  {
    "title": "Week 12 Media: BC vs. Syracuse",
    "link": "https://bceagles.com/news/2026/11/17/football-week-12-media-bc-vs-syracuse",
    "source": "Boston College Athletics",
@@ -322,7 +322,7 @@
    "link": "https://bcheights.com/234264/sports/bc-seeks-bounce-back-win-against-florida-state/",
    "source": "The Heights",
    "summary": "<p>Boston College football will host Florida State looking for a bounce-back win after getting blown out by Duke.</p>\n<p>The post <a href=\"https://bcheights.com/234264/sports/bc-seeks-bounce-back-win-against-florida-state/\">BC Seeks Bounce-Back Win Against Florida State</a> appeared first on <a href=\"https://bcheights.com\">The Heights</a>.</p>",
-   "image": null,
+   "image": "https://bcheights.com/wp-content/uploads/2026/11/BC-Offensive-Line.jpg",
    "sourceLogo": "https://bcheights.com/wp-content/uploads/2025/08/cropped-blacklogo-copy-32x32.webp",
    "published": "2026-11-06T03:57:14+00:00"
   }

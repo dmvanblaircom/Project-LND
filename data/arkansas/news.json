@@ -1,7 +1,16 @@
 {
  "team": "arkansas",
- "updated": "2026-12-02T07:37:55.192364+00:00",
+ "updated": "2026-12-02T12:07:53.918974+00:00",
  "items": [
+  {
+   "title": "LIVE UPDATES: Arkansas 2026 National Signing Day",
+   "link": "https://on3.com/sites/hawg-beat/news/live-updates-arkansas-2026-national-signing-day/",
+   "source": "HawgBeat",
+   "summary": "Follow HawgBeat for live updates as 2027 Arkansas commitments send in their National Letters of Intent.",
+   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/01215841/HB-NSD-AFI.png",
+   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
+   "published": "2026-12-02T12:00:00+00:00"
+  },
   {
    "title": "Arkansas Punter Gavin Rush To Enter Transfer Portal",
    "link": "https://www.si.com/college/arkansas/football/arkansas-punter-gavin-rush-to-enter-transfer-portal-?utm_source=RSS",
@@ -280,15 +289,6 @@
    "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/11/27101900/Arkansas-football.jpg",
    "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
    "published": "2026-11-28T12:30:00+00:00"
-  },
-  {
-   "title": "Arkansas Football Availability Report: LSU week (Friday)",
-   "link": "https://on3.com/sites/hawg-beat/news/arkansas-football-availability-report-lsu-week-friday/",
-   "source": "HawgBeat",
-   "summary": "The third SEC Availability Report for Arkansas versus LSU was released on Friday.",
-   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/09/16185304/Silv-1.jpg",
-   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
-   "published": "2026-11-28T01:11:26+00:00"
   }
  ]
 }

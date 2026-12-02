@@ -18,7 +18,7 @@
    "grade": 78,
    "rank": null,
    "positionRank": 77,
-   "stateRank": 80,
+   "stateRank": 79,
    "status": "Verbal"
   },
   {
@@ -56,7 +56,7 @@
    "state": "TN",
    "grade": 75,
    "rank": null,
-   "positionRank": 124,
+   "positionRank": 125,
    "stateRank": 43,
    "status": "Verbal"
   },
@@ -69,8 +69,8 @@
    "state": "TN",
    "grade": 74,
    "rank": null,
-   "positionRank": 218,
-   "stateRank": 58,
+   "positionRank": 221,
+   "stateRank": 59,
    "status": "Verbal"
   },
   {
@@ -83,7 +83,20 @@
    "grade": 73,
    "rank": null,
    "positionRank": 123,
-   "stateRank": 75,
+   "stateRank": 77,
+   "status": "Verbal"
+  },
+  {
+   "id": "274971",
+   "name": "Jason Armbruster",
+   "position": "DE",
+   "highSchool": "Mount Si High School",
+   "city": "Snoqualmie",
+   "state": "WA",
+   "grade": 73,
+   "rank": null,
+   "positionRank": 177,
+   "stateRank": 19,
    "status": "Verbal"
   },
   {
@@ -95,8 +108,8 @@
    "state": "VA",
    "grade": 73,
    "rank": null,
-   "positionRank": 197,
-   "stateRank": 44,
+   "positionRank": 199,
+   "stateRank": 45,
    "status": "Verbal"
   },
   {
@@ -108,8 +121,8 @@
    "state": "FL",
    "grade": 72,
    "rank": null,
-   "positionRank": 152,
-   "stateRank": 233,
+   "positionRank": 153,
+   "stateRank": 236,
    "status": "Verbal"
   },
   {
@@ -121,8 +134,21 @@
    "state": "TN",
    "grade": 72,
    "rank": null,
-   "positionRank": 95,
-   "stateRank": 76,
+   "positionRank": 97,
+   "stateRank": 77,
+   "status": "Verbal"
+  },
+  {
+   "id": "266524",
+   "name": "Sebastian Waddell",
+   "position": "OT",
+   "highSchool": "Roman Catholic High School",
+   "city": "Philadelphia",
+   "state": "PA",
+   "grade": 72,
+   "rank": null,
+   "positionRank": 174,
+   "stateRank": 47,
    "status": "Verbal"
   },
   {
@@ -134,34 +160,8 @@
    "state": "FL",
    "grade": 72,
    "rank": null,
-   "positionRank": 154,
-   "stateRank": 241,
-   "status": "Verbal"
-  },
-  {
-   "id": "274971",
-   "name": "Jason Armbruster",
-   "position": "DE",
-   "highSchool": "Mount Si High School",
-   "city": "Snoqualmie",
-   "state": "WA",
-   "grade": 44,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Verbal"
-  },
-  {
-   "id": "266524",
-   "name": "Sebastian Waddell",
-   "position": "OT",
-   "highSchool": "Roman Catholic High School",
-   "city": "Philadelphia",
-   "state": "PA",
-   "grade": 44,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
+   "positionRank": 155,
+   "stateRank": 244,
    "status": "Verbal"
   },
   {
@@ -194,8 +194,8 @@
    "id": "273417",
    "name": "Andrew Kratee",
    "position": "CB",
-   "highSchool": "Timber Creek Regional High School",
-   "city": "Erial",
+   "highSchool": "Winslow Township High School",
+   "city": "Atco",
    "state": "NJ",
    "grade": 43,
    "rank": null,
@@ -298,7 +298,7 @@
    "id": "274973",
    "name": "Landon Dean",
    "position": "TE-H",
-   "highSchool": "Cardinal Gibbons High School",
+   "highSchool": "Cardinal Mooney High School",
    "city": "Sarasota",
    "state": "FL",
    "grade": 43,
@@ -334,5 +334,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-01T15:45Z"
+ "fetchedAt": "2026-12-02T12:16Z"
 }

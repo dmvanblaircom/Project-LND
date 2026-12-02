@@ -17,8 +17,8 @@
    "state": "SC",
    "grade": 76,
    "rank": null,
-   "positionRank": 153,
-   "stateRank": 24,
+   "positionRank": 154,
+   "stateRank": 25,
    "status": "Verbal"
   },
   {
@@ -43,8 +43,8 @@
    "state": "SC",
    "grade": 75,
    "rank": null,
-   "positionRank": 185,
-   "stateRank": 32,
+   "positionRank": 187,
+   "stateRank": 33,
    "status": "Verbal"
   },
   {
@@ -56,8 +56,8 @@
    "state": "GA",
    "grade": 74,
    "rank": null,
-   "positionRank": 83,
-   "stateRank": 164,
+   "positionRank": 86,
+   "stateRank": 165,
    "status": "Verbal"
   },
   {
@@ -69,8 +69,8 @@
    "state": "GA",
    "grade": 74,
    "rank": null,
-   "positionRank": 97,
-   "stateRank": 174,
+   "positionRank": 98,
+   "stateRank": 175,
    "status": "Verbal"
   },
   {
@@ -82,7 +82,7 @@
    "state": "MA",
    "grade": 73,
    "rank": null,
-   "positionRank": 246,
+   "positionRank": 249,
    "stateRank": 14,
    "status": "Verbal"
   },
@@ -90,13 +90,13 @@
    "id": "264907",
    "name": "Luke Gaither",
    "position": "QB-PP",
-   "highSchool": "Radford High School",
-   "city": "Radford",
+   "highSchool": "Liberty Christian Academy",
+   "city": "Lynchburg",
    "state": "VA",
    "grade": 73,
    "rank": null,
-   "positionRank": 85,
-   "stateRank": 46,
+   "positionRank": 86,
+   "stateRank": 47,
    "status": "Verbal"
   },
   {
@@ -108,8 +108,8 @@
    "state": "GA",
    "grade": 73,
    "rank": null,
-   "positionRank": 126,
-   "stateRank": 194,
+   "positionRank": 129,
+   "stateRank": 195,
    "status": "Verbal"
   },
   {
@@ -122,20 +122,20 @@
    "grade": 73,
    "rank": null,
    "positionRank": 120,
-   "stateRank": 201,
+   "stateRank": 204,
    "status": "Verbal"
   },
   {
    "id": "261876",
    "name": "JoNavan Bryant",
    "position": "CB",
-   "highSchool": "Grayson High School",
-   "city": "Loganville",
-   "state": "GA",
-   "grade": 44,
+   "highSchool": "Robertsdale High School",
+   "city": "Robertsdale",
+   "state": "AL",
+   "grade": 72,
    "rank": null,
-   "positionRank": null,
-   "stateRank": null,
+   "positionRank": 191,
+   "stateRank": 90,
    "status": "Verbal"
   },
   {
@@ -168,8 +168,8 @@
    "id": "264988",
    "name": "Darius Carter",
    "position": "WR",
-   "highSchool": "Ridge View High School",
-   "city": "Columbia",
+   "highSchool": "River Bluff High School",
+   "city": "Lexington",
    "state": "SC",
    "grade": 43,
    "rank": null,
@@ -217,5 +217,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-01T15:39Z"
+ "fetchedAt": "2026-12-02T12:10Z"
 }

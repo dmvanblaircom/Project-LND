@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "25",
  "classYear": 2027,
- "listed": 22,
+ "listed": 19,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -87,19 +87,6 @@
    "status": "Verbal"
   },
   {
-   "id": "266362",
-   "name": "Troy Bowens",
-   "position": "DE",
-   "highSchool": "Sutter Union High School",
-   "city": "Sutter",
-   "state": "CA",
-   "grade": 80,
-   "rank": null,
-   "positionRank": 39,
-   "stateRank": 32,
-   "status": "Verbal"
-  },
-  {
    "id": "266423",
    "name": "DaJohn Yarborough",
    "position": "OG",
@@ -121,7 +108,7 @@
    "state": "CA",
    "grade": 79,
    "rank": null,
-   "positionRank": 63,
+   "positionRank": 61,
    "stateRank": 42,
    "status": "Verbal"
   },
@@ -173,21 +160,8 @@
    "state": "CA",
    "grade": 78,
    "rank": null,
-   "positionRank": 53,
+   "positionRank": 52,
    "stateRank": 47,
-   "status": "Verbal"
-  },
-  {
-   "id": "271711",
-   "name": "Blake Gunter",
-   "position": "WR",
-   "highSchool": "Carroll High School",
-   "city": "Southlake",
-   "state": "TX",
-   "grade": 77,
-   "rank": null,
-   "positionRank": 103,
-   "stateRank": 102,
    "status": "Verbal"
   },
   {
@@ -204,19 +178,6 @@
    "status": "Verbal"
   },
   {
-   "id": "267363",
-   "name": "Miles Schirmer",
-   "position": "DE",
-   "highSchool": "Centennial High School",
-   "city": "Corona",
-   "state": "CA",
-   "grade": 77,
-   "rank": null,
-   "positionRank": 97,
-   "stateRank": 69,
-   "status": "Verbal"
-  },
-  {
    "id": "266472",
    "name": "Brody Rudnicki",
    "position": "QB-PP",
@@ -226,7 +187,20 @@
    "grade": 75,
    "rank": null,
    "positionRank": 55,
-   "stateRank": 115,
+   "stateRank": 114,
+   "status": "Verbal"
+  },
+  {
+   "id": "273062",
+   "name": "Deonte Fielder",
+   "position": "S",
+   "highSchool": "Lakeland High School",
+   "city": "Lakeland",
+   "state": "FL",
+   "grade": 75,
+   "rank": null,
+   "positionRank": 153,
+   "stateRank": 144,
    "status": "Verbal"
   },
   {
@@ -239,7 +213,7 @@
    "grade": 75,
    "rank": null,
    "positionRank": 44,
-   "stateRank": 116,
+   "stateRank": 115,
    "status": "Verbal"
   },
   {
@@ -252,20 +226,7 @@
    "grade": 75,
    "rank": null,
    "positionRank": 103,
-   "stateRank": 103,
-   "status": "Verbal"
-  },
-  {
-   "id": "273154",
-   "name": "Ace Herman-Dawson",
-   "position": "DT",
-   "highSchool": "Crean Lutheran High School",
-   "city": "Irvine",
-   "state": "CA",
-   "grade": 73,
-   "rank": null,
-   "positionRank": 117,
-   "stateRank": 154,
+   "stateRank": 102,
    "status": "Verbal"
   },
   {
@@ -277,7 +238,7 @@
    "state": "AZ",
    "grade": 73,
    "rank": null,
-   "positionRank": 78,
+   "positionRank": 79,
    "stateRank": 41,
    "status": "Verbal"
   },
@@ -291,9 +252,9 @@
    "grade": 73,
    "rank": null,
    "positionRank": 17,
-   "stateRank": 216,
+   "stateRank": 219,
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-01T15:39Z"
+ "fetchedAt": "2026-12-02T12:10Z"
 }

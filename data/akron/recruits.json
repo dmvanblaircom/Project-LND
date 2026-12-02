@@ -17,8 +17,8 @@
    "state": "OH",
    "grade": 71,
    "rank": null,
-   "positionRank": 159,
-   "stateRank": 88,
+   "positionRank": 160,
+   "stateRank": 92,
    "status": "Verbal"
   },
   {
@@ -87,5 +87,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-01T15:38Z"
+ "fetchedAt": "2026-12-02T12:09Z"
 }

@@ -30,7 +30,7 @@
    "state": "CA",
    "grade": 76,
    "rank": null,
-   "positionRank": 127,
+   "positionRank": 128,
    "stateRank": 97,
    "status": "Verbal"
   },
@@ -43,7 +43,7 @@
    "state": "CA",
    "grade": 76,
    "rank": null,
-   "positionRank": 77,
+   "positionRank": 78,
    "stateRank": 88,
    "status": "Verbal"
   },
@@ -56,7 +56,7 @@
    "state": "CA",
    "grade": 76,
    "rank": null,
-   "positionRank": 55,
+   "positionRank": 56,
    "stateRank": 84,
    "status": "Verbal"
   },
@@ -69,7 +69,7 @@
    "state": "NV",
    "grade": 75,
    "rank": null,
-   "positionRank": 87,
+   "positionRank": 88,
    "stateRank": 10,
    "status": "Verbal"
   },
@@ -83,7 +83,7 @@
    "grade": 75,
    "rank": null,
    "positionRank": 18,
-   "stateRank": 187,
+   "stateRank": 190,
    "status": "Verbal"
   },
   {
@@ -95,8 +95,8 @@
    "state": "AZ",
    "grade": 74,
    "rank": null,
-   "positionRank": 219,
-   "stateRank": 36,
+   "positionRank": 222,
+   "stateRank": 37,
    "status": "Verbal"
   },
   {
@@ -108,7 +108,7 @@
    "state": "CA",
    "grade": 74,
    "rank": null,
-   "positionRank": 58,
+   "positionRank": 59,
    "stateRank": 129,
    "status": "Verbal"
   },
@@ -134,8 +134,8 @@
    "state": "TX",
    "grade": 74,
    "rank": null,
-   "positionRank": 119,
-   "stateRank": 214,
+   "positionRank": 120,
+   "stateRank": 218,
    "status": "Verbal"
   },
   {
@@ -147,7 +147,7 @@
    "state": "CA",
    "grade": 74,
    "rank": null,
-   "positionRank": 112,
+   "positionRank": 113,
    "stateRank": 133,
    "status": "Verbal"
   },
@@ -160,7 +160,7 @@
    "state": "UT",
    "grade": 74,
    "rank": null,
-   "positionRank": 154,
+   "positionRank": 156,
    "stateRank": 30,
    "status": "Verbal"
   },
@@ -173,7 +173,7 @@
    "state": "CO",
    "grade": 73,
    "rank": null,
-   "positionRank": 100,
+   "positionRank": 103,
    "stateRank": 12,
    "status": "Verbal"
   },
@@ -186,7 +186,7 @@
    "state": "WA",
    "grade": 73,
    "rank": null,
-   "positionRank": 120,
+   "positionRank": 122,
    "stateRank": 18,
    "status": "Verbal"
   },
@@ -199,7 +199,7 @@
    "state": "CA",
    "grade": 73,
    "rank": null,
-   "positionRank": 235,
+   "positionRank": 238,
    "stateRank": 153,
    "status": "Verbal"
   },
@@ -212,7 +212,7 @@
    "state": "CA",
    "grade": 73,
    "rank": null,
-   "positionRank": 91,
+   "positionRank": 94,
    "stateRank": 152,
    "status": "Verbal"
   },
@@ -225,8 +225,8 @@
    "state": "TX",
    "grade": 73,
    "rank": null,
-   "positionRank": 195,
-   "stateRank": 249,
+   "positionRank": 197,
+   "stateRank": 253,
    "status": "Verbal"
   },
   {
@@ -238,7 +238,7 @@
    "state": "CA",
    "grade": 73,
    "rank": null,
-   "positionRank": 194,
+   "positionRank": 196,
    "stateRank": 164,
    "status": "Verbal"
   },
@@ -251,7 +251,7 @@
    "state": "CA",
    "grade": 73,
    "rank": null,
-   "positionRank": 124,
+   "positionRank": 127,
    "stateRank": 160,
    "status": "Verbal"
   },
@@ -264,7 +264,7 @@
    "state": "NV",
    "grade": 73,
    "rank": null,
-   "positionRank": 115,
+   "positionRank": 117,
    "stateRank": 13,
    "status": "Verbal"
   },
@@ -290,7 +290,7 @@
    "state": "CA",
    "grade": 73,
    "rank": null,
-   "positionRank": 242,
+   "positionRank": 245,
    "stateRank": 159,
    "status": "Verbal"
   },
@@ -311,12 +311,12 @@
    "id": "265989",
    "name": "Carlos Rios",
    "position": "OG",
-   "highSchool": "DePaul College Prep",
+   "highSchool": "Brother Rice High School",
    "city": "Chicago",
    "state": "IL",
    "grade": 72,
    "rank": null,
-   "positionRank": 146,
+   "positionRank": 147,
    "stateRank": 59,
    "status": "Verbal"
   },
@@ -334,6 +334,19 @@
    "status": "Verbal"
   },
   {
+   "id": "274515",
+   "name": "Logan Nelson",
+   "position": "DT",
+   "highSchool": "Madison High School",
+   "city": "San Diego",
+   "state": "CA",
+   "grade": 72,
+   "rank": null,
+   "positionRank": 145,
+   "stateRank": 184,
+   "status": "Verbal"
+  },
+  {
    "id": "274514",
    "name": "Vince Santucci",
    "position": "K",
@@ -343,22 +356,9 @@
    "grade": 72,
    "rank": null,
    "positionRank": 41,
-   "stateRank": 191,
-   "status": "Verbal"
-  },
-  {
-   "id": "274515",
-   "name": "Logan Nelson",
-   "position": "DT",
-   "highSchool": "Madison High School",
-   "city": "San Diego",
-   "state": "CA",
-   "grade": 44,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
+   "stateRank": 192,
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-01T15:44Z"
+ "fetchedAt": "2026-12-02T12:15Z"
 }

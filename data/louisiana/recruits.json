@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "309",
  "classYear": 2027,
- "listed": 17,
+ "listed": 16,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -17,7 +17,7 @@
    "state": "LA",
    "grade": 76,
    "rank": null,
-   "positionRank": 83,
+   "positionRank": 84,
    "stateRank": 33,
    "status": "Verbal"
   },
@@ -31,7 +31,7 @@
    "grade": 74,
    "rank": null,
    "positionRank": 57,
-   "stateRank": 202,
+   "stateRank": 205,
    "status": "Verbal"
   },
   {
@@ -43,7 +43,7 @@
    "state": "LA",
    "grade": 74,
    "rank": null,
-   "positionRank": 203,
+   "positionRank": 205,
    "stateRank": 48,
    "status": "Verbal"
   },
@@ -56,7 +56,7 @@
    "state": "LA",
    "grade": 73,
    "rank": null,
-   "positionRank": 181,
+   "positionRank": 185,
    "stateRank": 56,
    "status": "Verbal"
   },
@@ -70,7 +70,7 @@
    "grade": 73,
    "rank": null,
    "positionRank": 34,
-   "stateRank": 265,
+   "stateRank": 271,
    "status": "Verbal"
   },
   {
@@ -82,8 +82,8 @@
    "state": "MS",
    "grade": 73,
    "rank": null,
-   "positionRank": 118,
-   "stateRank": 41,
+   "positionRank": 120,
+   "stateRank": 44,
    "status": "Verbal"
   },
   {
@@ -96,7 +96,7 @@
    "grade": 73,
    "rank": null,
    "positionRank": 31,
-   "stateRank": 251,
+   "stateRank": 255,
    "status": "Verbal"
   },
   {
@@ -108,16 +108,16 @@
    "state": "TX",
    "grade": 72,
    "rank": null,
-   "positionRank": 189,
-   "stateRank": 270,
+   "positionRank": 192,
+   "stateRank": 276,
    "status": "Verbal"
   },
   {
    "id": "271552",
    "name": "Adarius Hines",
    "position": "OT",
-   "highSchool": "Hendrickson High School",
-   "city": "Pflugerville",
+   "highSchool": "East View High School",
+   "city": "Georgetown",
    "state": "TX",
    "grade": 43,
    "rank": null,
@@ -179,23 +179,10 @@
   },
   {
    "id": "274521",
-   "name": "Noah Ernest",
+   "name": "Noah Ernst",
    "position": "OG",
    "highSchool": "Angleton High School",
    "city": "Angleton",
-   "state": "TX",
-   "grade": 43,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Verbal"
-  },
-  {
-   "id": "273481",
-   "name": "Omosefe Ayemere",
-   "position": "OLB",
-   "highSchool": "Elkins High School",
-   "city": "Fort Bend",
    "state": "TX",
    "grade": 43,
    "rank": null,
@@ -230,5 +217,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-01T15:41Z"
+ "fetchedAt": "2026-12-02T12:12Z"
 }

@@ -5,9 +5,22 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "55",
  "classYear": 2027,
- "listed": 25,
+ "listed": 26,
  "committedElsewhere": 0,
  "recruits": [
+  {
+   "id": "273246",
+   "name": "Rashad Bobo",
+   "position": "ILB",
+   "highSchool": "Lake Cormorant High School",
+   "city": "Lake Cormorant",
+   "state": "MS",
+   "grade": 77,
+   "rank": null,
+   "positionRank": 39,
+   "stateRank": 24,
+   "status": "Verbal"
+  },
   {
    "id": "265016",
    "name": "Avier Jordan",
@@ -18,7 +31,7 @@
    "grade": 75,
    "rank": null,
    "positionRank": 144,
-   "stateRank": 145,
+   "stateRank": 147,
    "status": "Verbal"
   },
   {
@@ -30,8 +43,8 @@
    "state": "MS",
    "grade": 75,
    "rank": null,
-   "positionRank": 90,
-   "stateRank": 34,
+   "positionRank": 91,
+   "stateRank": 35,
    "status": "Verbal"
   },
   {
@@ -43,8 +56,34 @@
    "state": "FL",
    "grade": 75,
    "rank": null,
-   "positionRank": 52,
-   "stateRank": 140,
+   "positionRank": 53,
+   "stateRank": 142,
+   "status": "Verbal"
+  },
+  {
+   "id": "273190",
+   "name": "Elijah Malone",
+   "position": "CB",
+   "highSchool": "Gulf Shores High School",
+   "city": "Gulf Shores",
+   "state": "AL",
+   "grade": 74,
+   "rank": null,
+   "positionRank": 148,
+   "stateRank": 63,
+   "status": "Verbal"
+  },
+  {
+   "id": "272629",
+   "name": "JaMarkius Smith",
+   "position": "QB-PP",
+   "highSchool": "Reeltown High School",
+   "city": "Notasulga",
+   "state": "AL",
+   "grade": 74,
+   "rank": null,
+   "positionRank": 73,
+   "stateRank": 69,
    "status": "Verbal"
   },
   {
@@ -57,7 +96,7 @@
    "grade": 74,
    "rank": null,
    "positionRank": 107,
-   "stateRank": 176,
+   "stateRank": 178,
    "status": "Verbal"
   },
   {
@@ -69,21 +108,8 @@
    "state": "FL",
    "grade": 74,
    "rank": null,
-   "positionRank": 172,
-   "stateRank": 172,
-   "status": "Verbal"
-  },
-  {
-   "id": "272629",
-   "name": "Jemarkius Smith",
-   "position": "QB-PP",
-   "highSchool": "Reeltown High School",
-   "city": "Notasulga",
-   "state": "AL",
-   "grade": 74,
-   "rank": null,
-   "positionRank": 73,
-   "stateRank": 68,
+   "positionRank": 174,
+   "stateRank": 174,
    "status": "Verbal"
   },
   {
@@ -96,7 +122,7 @@
    "grade": 74,
    "rank": null,
    "positionRank": 58,
-   "stateRank": 63,
+   "stateRank": 64,
    "status": "Verbal"
   },
   {
@@ -108,21 +134,21 @@
    "state": "AL",
    "grade": 74,
    "rank": null,
-   "positionRank": 225,
-   "stateRank": 69,
+   "positionRank": 228,
+   "stateRank": 70,
    "status": "Verbal"
   },
   {
    "id": "264745",
    "name": "Brayden Stoker",
    "position": "WR",
-   "highSchool": "Gordon Lee High School",
-   "city": "Chickamauga",
+   "highSchool": "Heritage High School",
+   "city": "Ringgold",
    "state": "GA",
    "grade": 73,
    "rank": null,
-   "positionRank": 249,
-   "stateRank": 212,
+   "positionRank": 252,
+   "stateRank": 214,
    "status": "Verbal"
   },
   {
@@ -134,8 +160,8 @@
    "state": "TN",
    "grade": 71,
    "rank": null,
-   "positionRank": 265,
-   "stateRank": 80,
+   "positionRank": 268,
+   "stateRank": 81,
    "status": "Verbal"
   },
   {
@@ -147,8 +173,8 @@
    "state": "TN",
    "grade": 71,
    "rank": null,
-   "positionRank": 38,
-   "stateRank": 79,
+   "positionRank": 39,
+   "stateRank": 80,
    "status": "Verbal"
   },
   {
@@ -158,19 +184,6 @@
    "highSchool": "Winterboro High School",
    "city": "Alpine",
    "state": "AL",
-   "grade": 43,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Verbal"
-  },
-  {
-   "id": "273228",
-   "name": "Chiaka Sanogo",
-   "position": "DE",
-   "highSchool": "Putnam Science Academy",
-   "city": "Putnam",
-   "state": "CT",
    "grade": 43,
    "rank": null,
    "positionRank": null,
@@ -197,19 +210,6 @@
    "highSchool": "Trinity Christian School",
    "city": "Dublin",
    "state": "GA",
-   "grade": 43,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Verbal"
-  },
-  {
-   "id": "273190",
-   "name": "Elijah Malone",
-   "position": "CB",
-   "highSchool": "Gulf Shores High School",
-   "city": "Gulf Shores",
-   "state": "AL",
    "grade": 43,
    "rank": null,
    "positionRank": null,
@@ -295,6 +295,19 @@
    "status": "Verbal"
   },
   {
+   "id": "273499",
+   "name": "Kamron Smith",
+   "position": "RB",
+   "highSchool": "Mary G. Montgomery High School",
+   "city": "Semmes",
+   "state": "AL",
+   "grade": 43,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Verbal"
+  },
+  {
    "id": "274492",
    "name": "Malik Laurent",
    "position": "DT",
@@ -334,5 +347,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-01T15:41Z"
+ "fetchedAt": "2026-12-02T12:11Z"
 }

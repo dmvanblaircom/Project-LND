@@ -12,13 +12,13 @@
    "id": "271313",
    "name": "Alan Blackshere",
    "position": "CB",
-   "highSchool": "Miami Norland High School",
+   "highSchool": "Carol City High School",
    "city": "Miami",
    "state": "FL",
    "grade": 78,
    "rank": null,
    "positionRank": 60,
-   "stateRank": 54,
+   "stateRank": 55,
    "status": "Verbal"
   },
   {
@@ -31,7 +31,7 @@
    "grade": 78,
    "rank": null,
    "positionRank": 92,
-   "stateRank": 63,
+   "stateRank": 64,
    "status": "Verbal"
   },
   {
@@ -69,7 +69,7 @@
    "state": "PA",
    "grade": 78,
    "rank": null,
-   "positionRank": 79,
+   "positionRank": 78,
    "stateRank": 21,
    "status": "Verbal"
   },
@@ -121,7 +121,7 @@
    "state": "CT",
    "grade": 76,
    "rank": null,
-   "positionRank": 146,
+   "positionRank": 147,
    "stateRank": 5,
    "status": "Verbal"
   },
@@ -135,7 +135,7 @@
    "grade": 76,
    "rank": null,
    "positionRank": 115,
-   "stateRank": 125,
+   "stateRank": 127,
    "status": "Verbal"
   },
   {
@@ -148,7 +148,7 @@
    "grade": 75,
    "rank": null,
    "positionRank": 57,
-   "stateRank": 144,
+   "stateRank": 146,
    "status": "Verbal"
   },
   {
@@ -174,7 +174,7 @@
    "grade": 75,
    "rank": null,
    "positionRank": 122,
-   "stateRank": 26,
+   "stateRank": 25,
    "status": "Verbal"
   },
   {
@@ -186,8 +186,8 @@
    "state": "FL",
    "grade": 75,
    "rank": null,
-   "positionRank": 76,
-   "stateRank": 139,
+   "positionRank": 77,
+   "stateRank": 141,
    "status": "Verbal"
   },
   {
@@ -200,7 +200,7 @@
    "grade": 75,
    "rank": null,
    "positionRank": 90,
-   "stateRank": 156,
+   "stateRank": 157,
    "status": "Verbal"
   },
   {
@@ -226,7 +226,7 @@
    "grade": 74,
    "rank": null,
    "positionRank": 60,
-   "stateRank": 51,
+   "stateRank": 52,
    "status": "Verbal"
   },
   {
@@ -238,8 +238,8 @@
    "state": "VA",
    "grade": 74,
    "rank": null,
-   "positionRank": 182,
-   "stateRank": 41,
+   "positionRank": 184,
+   "stateRank": 42,
    "status": "Verbal"
   },
   {
@@ -251,8 +251,8 @@
    "state": "VA",
    "grade": 74,
    "rank": null,
-   "positionRank": 102,
-   "stateRank": 37,
+   "positionRank": 103,
+   "stateRank": 38,
    "status": "Verbal"
   },
   {
@@ -265,7 +265,7 @@
    "grade": 73,
    "rank": null,
    "positionRank": 168,
-   "stateRank": 79,
+   "stateRank": 81,
    "status": "Verbal"
   },
   {
@@ -277,8 +277,8 @@
    "state": "GA",
    "grade": 73,
    "rank": null,
-   "positionRank": 188,
-   "stateRank": 190,
+   "positionRank": 190,
+   "stateRank": 191,
    "status": "Verbal"
   },
   {
@@ -290,7 +290,7 @@
    "state": "NJ",
    "grade": 73,
    "rank": null,
-   "positionRank": 161,
+   "positionRank": 163,
    "stateRank": 45,
    "status": "Verbal"
   },
@@ -298,13 +298,13 @@
    "id": "272825",
    "name": "Jaydon Rawls",
    "position": "WR",
-   "highSchool": "Desert Edge High School",
-   "city": "Goodyear",
-   "state": "AZ",
+   "highSchool": "East Marion High School",
+   "city": "Columbia",
+   "state": "MS",
    "grade": 73,
    "rank": null,
-   "positionRank": 238,
-   "stateRank": 38,
+   "positionRank": 241,
+   "stateRank": 43,
    "status": "Verbal"
   },
   {
@@ -317,7 +317,7 @@
    "grade": 73,
    "rank": null,
    "positionRank": 69,
-   "stateRank": 68,
+   "stateRank": 69,
    "status": "Verbal"
   },
   {
@@ -329,8 +329,8 @@
    "state": "FL",
    "grade": 73,
    "rank": null,
-   "positionRank": 232,
-   "stateRank": 189,
+   "positionRank": 235,
+   "stateRank": 192,
    "status": "Verbal"
   },
   {
@@ -342,8 +342,34 @@
    "state": "MI",
    "grade": 73,
    "rank": null,
-   "positionRank": 134,
+   "positionRank": 139,
    "stateRank": 29,
+   "status": "Verbal"
+  },
+  {
+   "id": "274606",
+   "name": "Xavier Floyd",
+   "position": "OLB",
+   "highSchool": "Eau Gallie High School",
+   "city": "Melbourne",
+   "state": "FL",
+   "grade": 73,
+   "rank": null,
+   "positionRank": 104,
+   "stateRank": 190,
+   "status": "Verbal"
+  },
+  {
+   "id": "275006",
+   "name": "Evan Murfield",
+   "position": "TE-Y",
+   "highSchool": "New Albany High School",
+   "city": "New Albany",
+   "state": "OH",
+   "grade": 72,
+   "rank": null,
+   "positionRank": 33,
+   "stateRank": 86,
    "status": "Verbal"
   },
   {
@@ -358,33 +384,7 @@
    "positionRank": 173,
    "stateRank": 16,
    "status": "Verbal"
-  },
-  {
-   "id": "275006",
-   "name": "Evan Murfield",
-   "position": "TE-Y",
-   "highSchool": "New Albany High School",
-   "city": "New Albany",
-   "state": "OH",
-   "grade": 44,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Verbal"
-  },
-  {
-   "id": "274606",
-   "name": "Xavier Floyd",
-   "position": "OLB",
-   "highSchool": "Eau Gallie High School",
-   "city": "Melbourne",
-   "state": "FL",
-   "grade": 44,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-01T15:45Z"
+ "fetchedAt": "2026-12-02T12:16Z"
 }

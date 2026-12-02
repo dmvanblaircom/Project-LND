@@ -18,7 +18,7 @@
    "grade": 79,
    "rank": null,
    "positionRank": 61,
-   "stateRank": 16,
+   "stateRank": 15,
    "status": "Verbal"
   },
   {
@@ -121,7 +121,7 @@
    "state": "TX",
    "grade": 78,
    "rank": null,
-   "positionRank": 70,
+   "positionRank": 69,
    "stateRank": 81,
    "status": "Verbal"
   },
@@ -135,7 +135,7 @@
    "grade": 77,
    "rank": null,
    "positionRank": 36,
-   "stateRank": 17,
+   "stateRank": 18,
    "status": "Verbal"
   },
   {
@@ -147,21 +147,21 @@
    "state": "FL",
    "grade": 77,
    "rank": null,
-   "positionRank": 44,
-   "stateRank": 83,
+   "positionRank": 45,
+   "stateRank": 84,
    "status": "Verbal"
   },
   {
    "id": "268517",
    "name": "Dawayne Jones",
    "position": "DE",
-   "highSchool": "Booker T. Washington High School",
-   "city": "Tulsa",
+   "highSchool": "Owasso High School",
+   "city": "Owasso",
    "state": "OK",
    "grade": 77,
    "rank": null,
    "positionRank": 88,
-   "stateRank": 15,
+   "stateRank": 16,
    "status": "Verbal"
   },
   {
@@ -174,7 +174,7 @@
    "grade": 77,
    "rank": null,
    "positionRank": 33,
-   "stateRank": 84,
+   "stateRank": 85,
    "status": "Verbal"
   },
   {
@@ -199,7 +199,7 @@
    "state": "LA",
    "grade": 76,
    "rank": null,
-   "positionRank": 54,
+   "positionRank": 55,
    "stateRank": 29,
    "status": "Verbal"
   },
@@ -212,8 +212,8 @@
    "state": "TX",
    "grade": 76,
    "rank": null,
-   "positionRank": 118,
-   "stateRank": 142,
+   "positionRank": 119,
+   "stateRank": 143,
    "status": "Verbal"
   },
   {
@@ -226,7 +226,7 @@
    "grade": 76,
    "rank": null,
    "positionRank": 77,
-   "stateRank": 124,
+   "stateRank": 125,
    "status": "Verbal"
   },
   {
@@ -239,7 +239,7 @@
    "grade": 76,
    "rank": null,
    "positionRank": 69,
-   "stateRank": 149,
+   "stateRank": 150,
    "status": "Verbal"
   },
   {
@@ -251,9 +251,9 @@
    "state": "GA",
    "grade": 76,
    "rank": null,
-   "positionRank": 119,
-   "stateRank": 130,
-   "status": "Verbal"
+   "positionRank": 120,
+   "stateRank": 131,
+   "status": "Signed"
   },
   {
    "id": "271843",
@@ -278,7 +278,7 @@
    "grade": 75,
    "rank": null,
    "positionRank": 78,
-   "stateRank": 168,
+   "stateRank": 171,
    "status": "Verbal"
   },
   {
@@ -290,8 +290,8 @@
    "state": "OK",
    "grade": 75,
    "rank": null,
-   "positionRank": 86,
-   "stateRank": 20,
+   "positionRank": 87,
+   "stateRank": 21,
    "status": "Verbal"
   },
   {
@@ -304,7 +304,7 @@
    "grade": 75,
    "rank": null,
    "positionRank": 137,
-   "stateRank": 176,
+   "stateRank": 179,
    "status": "Verbal"
   },
   {
@@ -315,7 +315,7 @@
    "city": "Topeka",
    "state": "KS",
    "grade": 74,
-   "rank": 113,
+   "rank": 117,
    "positionRank": 6,
    "stateRank": 1,
    "status": "Verbal"
@@ -330,7 +330,7 @@
    "grade": 74,
    "rank": null,
    "positionRank": 147,
-   "stateRank": 159,
+   "stateRank": 160,
    "status": "Verbal"
   },
   {
@@ -342,8 +342,8 @@
    "state": "TX",
    "grade": 74,
    "rank": null,
-   "positionRank": 155,
-   "stateRank": 216,
+   "positionRank": 157,
+   "stateRank": 220,
    "status": "Verbal"
   },
   {
@@ -355,7 +355,7 @@
    "state": "MO",
    "grade": 74,
    "rank": null,
-   "positionRank": 87,
+   "positionRank": 90,
    "stateRank": 18,
    "status": "Verbal"
   },
@@ -367,8 +367,8 @@
    "city": "Miami",
    "state": "OK",
    "grade": 73,
-   "rank": 159,
-   "positionRank": 13,
+   "rank": 165,
+   "positionRank": 14,
    "stateRank": 6,
    "status": "Verbal"
   },
@@ -381,10 +381,10 @@
    "state": "TX",
    "grade": 73,
    "rank": null,
-   "positionRank": 165,
-   "stateRank": 235,
+   "positionRank": 167,
+   "stateRank": 239,
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-01T15:41Z"
+ "fetchedAt": "2026-12-02T12:12Z"
 }

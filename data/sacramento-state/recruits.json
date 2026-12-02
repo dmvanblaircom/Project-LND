@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "16",
  "classYear": 2027,
- "listed": 20,
+ "listed": 18,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -30,8 +30,8 @@
    "state": "CA",
    "grade": 75,
    "rank": null,
-   "positionRank": 183,
-   "stateRank": 110,
+   "positionRank": 185,
+   "stateRank": 109,
    "status": "Verbal"
   },
   {
@@ -43,7 +43,7 @@
    "state": "CA",
    "grade": 74,
    "rank": null,
-   "positionRank": 175,
+   "positionRank": 177,
    "stateRank": 140,
    "status": "Verbal"
   },
@@ -56,7 +56,7 @@
    "state": "CA",
    "grade": 74,
    "rank": null,
-   "positionRank": 148,
+   "positionRank": 149,
    "stateRank": 122,
    "status": "Verbal"
   },
@@ -69,7 +69,7 @@
    "state": "AZ",
    "grade": 73,
    "rank": null,
-   "positionRank": 239,
+   "positionRank": 242,
    "stateRank": 39,
    "status": "Verbal"
   },
@@ -82,8 +82,8 @@
    "state": "CA",
    "grade": 72,
    "rank": null,
-   "positionRank": 102,
-   "stateRank": 191,
+   "positionRank": 105,
+   "stateRank": 192,
    "status": "Verbal"
   },
   {
@@ -145,32 +145,6 @@
    "highSchool": "Eleanor Roosevelt High School",
    "city": "Corona",
    "state": "CA",
-   "grade": 43,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Verbal"
-  },
-  {
-   "id": "273422",
-   "name": "Jaylin Jones",
-   "position": "DE",
-   "highSchool": "Westfield High School",
-   "city": "Houston",
-   "state": "TX",
-   "grade": 43,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Verbal"
-  },
-  {
-   "id": "273421",
-   "name": "Jordin Jones",
-   "position": "OLB",
-   "highSchool": "Westfield High School",
-   "city": "Houston",
-   "state": "TX",
    "grade": 43,
    "rank": null,
    "positionRank": null,
@@ -269,5 +243,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-01T15:44Z"
+ "fetchedAt": "2026-12-02T12:15Z"
 }

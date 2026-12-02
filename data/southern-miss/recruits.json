@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2572",
  "classYear": 2027,
- "listed": 25,
+ "listed": 29,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -48,6 +48,45 @@
    "status": "Verbal"
   },
   {
+   "id": "268416",
+   "name": "Waymond Jenerette Jr.",
+   "position": "WR",
+   "highSchool": null,
+   "city": "Rock Hill",
+   "state": "SC",
+   "grade": 75,
+   "rank": 49,
+   "positionRank": 6,
+   "stateRank": 2,
+   "status": "Verbal"
+  },
+  {
+   "id": "275029",
+   "name": "Nathaniel Stanley",
+   "position": "RB",
+   "highSchool": null,
+   "city": "San Antonio",
+   "state": "TX",
+   "grade": 74,
+   "rank": 105,
+   "positionRank": 7,
+   "stateRank": 6,
+   "status": "Verbal"
+  },
+  {
+   "id": "275028",
+   "name": "Chad Gasper",
+   "position": "RB",
+   "highSchool": null,
+   "city": "Katy",
+   "state": "TX",
+   "grade": 74,
+   "rank": 106,
+   "positionRank": 8,
+   "stateRank": 7,
+   "status": "Verbal"
+  },
+  {
    "id": "274820",
    "name": "Jaylon Ruffin",
    "position": "QB-DT",
@@ -55,9 +94,9 @@
    "city": "Starkville",
    "state": "MS",
    "grade": 74,
-   "rank": 111,
+   "rank": 115,
    "positionRank": 2,
-   "stateRank": 12,
+   "stateRank": 13,
    "status": "Verbal"
   },
   {
@@ -68,9 +107,9 @@
    "city": "Carriere",
    "state": "MS",
    "grade": 74,
-   "rank": 123,
+   "rank": 127,
    "positionRank": 10,
-   "stateRank": 14,
+   "stateRank": 15,
    "status": "Verbal"
   },
   {
@@ -81,22 +120,48 @@
    "city": "New Orleans",
    "state": "LA",
    "grade": 74,
-   "rank": 126,
+   "rank": 130,
    "positionRank": 8,
    "stateRank": 6,
    "status": "Verbal"
   },
   {
+   "id": "275022",
+   "name": "Braylon Key",
+   "position": "CB",
+   "highSchool": "South Panola High School",
+   "city": "Batesville",
+   "state": "MS",
+   "grade": 74,
+   "rank": null,
+   "positionRank": 154,
+   "stateRank": 39,
+   "status": "Verbal"
+  },
+  {
+   "id": "275027",
+   "name": "Jacob Rosenstiel",
+   "position": "TE-H",
+   "highSchool": null,
+   "city": "Napa",
+   "state": "CA",
+   "grade": 73,
+   "rank": 172,
+   "positionRank": 8,
+   "stateRank": 33,
+   "status": "Verbal"
+  },
+  {
    "id": "274991",
-   "name": "Julian Jakoke",
+   "name": "Julian Jakobe",
    "position": "OG",
    "highSchool": null,
    "city": "Tupelo",
    "state": "MS",
    "grade": 73,
-   "rank": 167,
+   "rank": 174,
    "positionRank": 7,
-   "stateRank": 26,
+   "stateRank": 28,
    "status": "Verbal"
   },
   {
@@ -107,9 +172,9 @@
    "city": "Pearl",
    "state": "MS",
    "grade": 73,
-   "rank": 180,
+   "rank": 187,
    "positionRank": 9,
-   "stateRank": 28,
+   "stateRank": 30,
    "status": "Verbal"
   },
   {
@@ -120,9 +185,22 @@
    "city": "New Iberia",
    "state": "LA",
    "grade": 73,
-   "rank": 182,
+   "rank": 189,
    "positionRank": 13,
    "stateRank": 9,
+   "status": "Verbal"
+  },
+  {
+   "id": "275045",
+   "name": "Jer'Kel Ivy",
+   "position": "WR",
+   "highSchool": null,
+   "city": "Maben",
+   "state": "MS",
+   "grade": 73,
+   "rank": 204,
+   "positionRank": 21,
+   "stateRank": 32,
    "status": "Verbal"
   },
   {
@@ -133,9 +211,9 @@
    "city": "Philadelphia",
    "state": "MS",
    "grade": 73,
-   "rank": 209,
+   "rank": 218,
    "positionRank": 10,
-   "stateRank": 33,
+   "stateRank": 36,
    "status": "Verbal"
   },
   {
@@ -146,9 +224,9 @@
    "city": "Summit",
    "state": "MS",
    "grade": 73,
-   "rank": 212,
+   "rank": 222,
    "positionRank": 12,
-   "stateRank": 34,
+   "stateRank": 37,
    "status": "Verbal"
   },
   {
@@ -160,7 +238,7 @@
    "state": "LA",
    "grade": 73,
    "rank": null,
-   "positionRank": 193,
+   "positionRank": 195,
    "stateRank": 54,
    "status": "Verbal"
   },
@@ -172,9 +250,9 @@
    "city": "Ackerman",
    "state": "MS",
    "grade": 72,
-   "rank": 214,
+   "rank": 224,
    "positionRank": 14,
-   "stateRank": 35,
+   "stateRank": 38,
    "status": "Verbal"
   },
   {
@@ -186,7 +264,7 @@
    "state": "LA",
    "grade": 72,
    "rank": null,
-   "positionRank": 185,
+   "positionRank": 189,
    "stateRank": 58,
    "status": "Verbal"
   },
@@ -199,8 +277,8 @@
    "state": "MS",
    "grade": 72,
    "rank": null,
-   "positionRank": 201,
-   "stateRank": 47,
+   "positionRank": 206,
+   "stateRank": 50,
    "status": "Verbal"
   },
   {
@@ -212,8 +290,8 @@
    "state": "MS",
    "grade": 71,
    "rank": null,
-   "positionRank": 105,
-   "stateRank": 49,
+   "positionRank": 108,
+   "stateRank": 52,
    "status": "Verbal"
   },
   {
@@ -225,8 +303,8 @@
    "state": "MS",
    "grade": 71,
    "rank": null,
-   "positionRank": 154,
-   "stateRank": 48,
+   "positionRank": 155,
+   "stateRank": 51,
    "status": "Verbal"
   },
   {
@@ -238,16 +316,16 @@
    "state": "TX",
    "grade": 71,
    "rank": null,
-   "positionRank": 107,
-   "stateRank": 281,
+   "positionRank": 110,
+   "stateRank": 288,
    "status": "Verbal"
   },
   {
-   "id": "275022",
-   "name": "Braylon Key",
-   "position": "CB",
-   "highSchool": "South Panola High School",
-   "city": "Batesville",
+   "id": "275038",
+   "name": "Ethan Elliott",
+   "position": "QB-PP",
+   "highSchool": "Hartfield Academy",
+   "city": "Flowood",
    "state": "MS",
    "grade": 44,
    "rank": null,
@@ -272,8 +350,8 @@
    "id": "265128",
    "name": "Chase Gathings",
    "position": "TE-H",
-   "highSchool": "West Lauderdale High School",
-   "city": "Collinsville",
+   "highSchool": "Meridian High School",
+   "city": "Meridian",
    "state": "MS",
    "grade": 43,
    "rank": null,
@@ -306,33 +384,7 @@
    "positionRank": null,
    "stateRank": null,
    "status": "Verbal"
-  },
-  {
-   "id": "275028",
-   "name": "Chad Gasper",
-   "position": "RB",
-   "highSchool": null,
-   "city": "Katy",
-   "state": "TX",
-   "grade": 4,
-   "rank": 218,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Verbal"
-  },
-  {
-   "id": "275027",
-   "name": "Jacob Rosenstiel",
-   "position": "TE-H",
-   "highSchool": null,
-   "city": "Napa",
-   "state": "CA",
-   "grade": 4,
-   "rank": 218,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-01T15:44Z"
+ "fetchedAt": "2026-12-02T12:15Z"
 }

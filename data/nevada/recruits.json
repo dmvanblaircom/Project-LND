@@ -30,7 +30,7 @@
    "state": "AZ",
    "grade": 73,
    "rank": null,
-   "positionRank": 180,
+   "positionRank": 182,
    "stateRank": 43,
    "status": "Verbal"
   },
@@ -43,7 +43,7 @@
    "state": "AZ",
    "grade": 72,
    "rank": null,
-   "positionRank": 191,
+   "positionRank": 196,
    "stateRank": 47,
    "status": "Verbal"
   },
@@ -56,8 +56,8 @@
    "state": "CA",
    "grade": 72,
    "rank": null,
-   "positionRank": 148,
-   "stateRank": 189,
+   "positionRank": 149,
+   "stateRank": 190,
    "status": "Verbal"
   },
   {
@@ -82,7 +82,7 @@
    "state": "OR",
    "grade": 72,
    "rank": null,
-   "positionRank": 259,
+   "positionRank": 262,
    "stateRank": 9,
    "status": "Verbal"
   },
@@ -191,5 +191,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-01T15:42Z"
+ "fetchedAt": "2026-12-02T12:13Z"
 }

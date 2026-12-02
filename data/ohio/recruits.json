@@ -17,7 +17,7 @@
    "state": "IL",
    "grade": 76,
    "rank": null,
-   "positionRank": 119,
+   "positionRank": 120,
    "stateRank": 36,
    "status": "Verbal"
   },
@@ -41,10 +41,23 @@
    "highSchool": "Cannon School",
    "city": "Concord",
    "state": "NC",
+   "grade": 76,
+   "rank": null,
+   "positionRank": 156,
+   "stateRank": 38,
+   "status": "Verbal"
+  },
+  {
+   "id": "273447",
+   "name": "Kaden Legando",
+   "position": "ATH",
+   "highSchool": "Perkins High School",
+   "city": "Sandusky",
+   "state": "OH",
    "grade": 74,
    "rank": null,
-   "positionRank": 214,
-   "stateRank": 45,
+   "positionRank": 82,
+   "stateRank": 58,
    "status": "Verbal"
   },
   {
@@ -56,7 +69,7 @@
    "state": "KY",
    "grade": 73,
    "rank": null,
-   "positionRank": 172,
+   "positionRank": 175,
    "stateRank": 26,
    "status": "Verbal"
   },
@@ -69,8 +82,8 @@
    "state": "OH",
    "grade": 73,
    "rank": null,
-   "positionRank": 168,
-   "stateRank": 69,
+   "positionRank": 170,
+   "stateRank": 70,
    "status": "Verbal"
   },
   {
@@ -145,19 +158,6 @@
    "highSchool": "Zion-Benton High School",
    "city": "Zion",
    "state": "IL",
-   "grade": 43,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Verbal"
-  },
-  {
-   "id": "273447",
-   "name": "Kaden Legando",
-   "position": "ATH",
-   "highSchool": "Perkins High School",
-   "city": "Sandusky",
-   "state": "OH",
    "grade": 43,
    "rank": null,
    "positionRank": null,
@@ -243,5 +243,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-01T15:43Z"
+ "fetchedAt": "2026-12-02T12:14Z"
 }

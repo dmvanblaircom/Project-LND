@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2653",
  "classYear": 2027,
- "listed": 23,
+ "listed": 25,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -18,7 +18,7 @@
    "grade": 76,
    "rank": null,
    "positionRank": 46,
-   "stateRank": 136,
+   "stateRank": 137,
    "status": "Verbal"
   },
   {
@@ -48,6 +48,19 @@
    "status": "Verbal"
   },
   {
+   "id": "274907",
+   "name": "Elijah Jones-Crosby",
+   "position": "RB",
+   "highSchool": null,
+   "city": "Laurel",
+   "state": "MS",
+   "grade": 74,
+   "rank": 101,
+   "positionRank": 5,
+   "stateRank": 11,
+   "status": "Verbal"
+  },
+  {
    "id": "274537",
    "name": "Jevarion Glover",
    "position": "QB-PP",
@@ -55,9 +68,9 @@
    "city": "Greenwood",
    "state": "MS",
    "grade": 74,
-   "rank": 117,
+   "rank": 121,
    "positionRank": 2,
-   "stateRank": 13,
+   "stateRank": 14,
    "status": "Verbal"
   },
   {
@@ -68,9 +81,9 @@
    "city": "Ellisville",
    "state": "MS",
    "grade": 74,
-   "rank": 125,
+   "rank": 129,
    "positionRank": 7,
-   "stateRank": 15,
+   "stateRank": 16,
    "status": "Verbal"
   },
   {
@@ -83,7 +96,7 @@
    "grade": 74,
    "rank": null,
    "positionRank": 108,
-   "stateRank": 70,
+   "stateRank": 71,
    "status": "Verbal"
   },
   {
@@ -95,8 +108,8 @@
    "state": "GA",
    "grade": 74,
    "rank": null,
-   "positionRank": 62,
-   "stateRank": 165,
+   "positionRank": 63,
+   "stateRank": 166,
    "status": "Verbal"
   },
   {
@@ -108,8 +121,8 @@
    "state": "MS",
    "grade": 74,
    "rank": null,
-   "positionRank": 156,
-   "stateRank": 37,
+   "positionRank": 158,
+   "stateRank": 38,
    "status": "Verbal"
   },
   {
@@ -120,7 +133,7 @@
    "city": "Mobile",
    "state": "AL",
    "grade": 73,
-   "rank": 184,
+   "rank": 191,
    "positionRank": 14,
    "stateRank": 9,
    "status": "Verbal"
@@ -133,9 +146,22 @@
    "city": "Tuscaloosa",
    "state": "AL",
    "grade": 73,
-   "rank": 203,
+   "rank": 212,
    "positionRank": 18,
    "stateRank": 12,
+   "status": "Verbal"
+  },
+  {
+   "id": "274966",
+   "name": "Josiah Vaughn",
+   "position": "CB",
+   "highSchool": null,
+   "city": "Gulfport",
+   "state": "MS",
+   "grade": 73,
+   "rank": 215,
+   "positionRank": 38,
+   "stateRank": 35,
    "status": "Verbal"
   },
   {
@@ -147,8 +173,8 @@
    "state": "AL",
    "grade": 73,
    "rank": null,
-   "positionRank": 122,
-   "stateRank": 77,
+   "positionRank": 125,
+   "stateRank": 78,
    "status": "Verbal"
   },
   {
@@ -161,7 +187,7 @@
    "grade": 72,
    "rank": null,
    "positionRank": 30,
-   "stateRank": 228,
+   "stateRank": 230,
    "status": "Verbal"
   },
   {
@@ -173,8 +199,8 @@
    "state": "AL",
    "grade": 71,
    "rank": null,
-   "positionRank": 203,
-   "stateRank": 91,
+   "positionRank": 208,
+   "stateRank": 93,
    "status": "Verbal"
   },
   {
@@ -272,7 +298,7 @@
    "id": "274540",
    "name": "Knox Boutwell",
    "position": "DE",
-   "highSchool": "Vanguard High School",
+   "highSchool": "Forest High School",
    "city": "Ocala",
    "state": "FL",
    "grade": 43,
@@ -308,5 +334,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-01T15:45Z"
+ "fetchedAt": "2026-12-02T12:16Z"
 }
