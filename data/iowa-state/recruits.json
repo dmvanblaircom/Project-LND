@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "66",
  "classYear": 2027,
- "listed": 22,
+ "listed": 23,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -56,21 +56,8 @@
    "state": "WA",
    "grade": 78,
    "rank": null,
-   "positionRank": 76,
-   "stateRank": 8,
-   "status": "Verbal"
-  },
-  {
-   "id": "272768",
-   "name": "Leslie Woodson",
-   "position": "DE",
-   "highSchool": "North Side High School",
-   "city": "Fort Wayne",
-   "state": "IN",
-   "grade": 77,
-   "rank": null,
-   "positionRank": 92,
-   "stateRank": 15,
+   "positionRank": 75,
+   "stateRank": 9,
    "status": "Verbal"
   },
   {
@@ -95,8 +82,8 @@
    "state": "TX",
    "grade": 76,
    "rank": null,
-   "positionRank": 154,
-   "stateRank": 143,
+   "positionRank": 157,
+   "stateRank": 146,
    "status": "Verbal"
   },
   {
@@ -121,7 +108,7 @@
    "state": "OH",
    "grade": 76,
    "rank": null,
-   "positionRank": 128,
+   "positionRank": 129,
    "stateRank": 41,
    "status": "Verbal"
   },
@@ -134,8 +121,8 @@
    "state": "FL",
    "grade": 76,
    "rank": null,
-   "positionRank": 108,
-   "stateRank": 116,
+   "positionRank": 110,
+   "stateRank": 119,
    "status": "Verbal"
   },
   {
@@ -148,8 +135,8 @@
    "grade": 76,
    "rank": null,
    "positionRank": 98,
-   "stateRank": 16,
-   "status": "Verbal"
+   "stateRank": 17,
+   "status": "Signed"
   },
   {
    "id": "272792",
@@ -160,8 +147,34 @@
    "state": "IL",
    "grade": 75,
    "rank": null,
-   "positionRank": 132,
+   "positionRank": 133,
    "stateRank": 37,
+   "status": "Verbal"
+  },
+  {
+   "id": "273286",
+   "name": "Robenson Duclona",
+   "position": "S",
+   "highSchool": "Bishop Verot High School",
+   "city": "Fort Meade",
+   "state": "FL",
+   "grade": 75,
+   "rank": null,
+   "positionRank": 149,
+   "stateRank": 138,
+   "status": "Verbal"
+  },
+  {
+   "id": "274553",
+   "name": "Eddie Robinson Jr.",
+   "position": "DE",
+   "highSchool": null,
+   "city": "Austin",
+   "state": "TX",
+   "grade": 74,
+   "rank": 108,
+   "positionRank": 8,
+   "stateRank": 9,
    "status": "Verbal"
   },
   {
@@ -174,7 +187,7 @@
    "grade": 74,
    "rank": null,
    "positionRank": 20,
-   "stateRank": 13,
+   "stateRank": 14,
    "status": "Verbal"
   },
   {
@@ -186,7 +199,7 @@
    "state": "IA",
    "grade": 74,
    "rank": null,
-   "positionRank": 61,
+   "positionRank": 64,
    "stateRank": 17,
    "status": "Verbal"
   },
@@ -199,7 +212,7 @@
    "state": "IA",
    "grade": 74,
    "rank": null,
-   "positionRank": 57,
+   "positionRank": 62,
    "stateRank": 18,
    "status": "Verbal"
   },
@@ -212,8 +225,8 @@
    "state": "MO",
    "grade": 74,
    "rank": null,
-   "positionRank": 65,
-   "stateRank": 15,
+   "positionRank": 68,
+   "stateRank": 17,
    "status": "Verbal"
   },
   {
@@ -226,7 +239,7 @@
    "grade": 74,
    "rank": null,
    "positionRank": 10,
-   "stateRank": 59,
+   "stateRank": 62,
    "status": "Verbal"
   },
   {
@@ -238,8 +251,8 @@
    "state": "MN",
    "grade": 74,
    "rank": null,
-   "positionRank": 104,
-   "stateRank": 12,
+   "positionRank": 106,
+   "stateRank": 15,
    "status": "Verbal"
   },
   {
@@ -251,21 +264,21 @@
    "state": "MI",
    "grade": 73,
    "rank": null,
-   "positionRank": 129,
-   "stateRank": 25,
+   "positionRank": 136,
+   "stateRank": 28,
    "status": "Verbal"
   },
   {
    "id": "272788",
    "name": "Jaxen Proden",
    "position": "S",
-   "highSchool": "Liberty High School",
+   "highSchool": "Liberty North High School",
    "city": "Liberty",
    "state": "MO",
    "grade": 73,
    "rank": null,
-   "positionRank": 179,
-   "stateRank": 17,
+   "positionRank": 186,
+   "stateRank": 19,
    "status": "Verbal"
   },
   {
@@ -277,23 +290,23 @@
    "state": "WI",
    "grade": 73,
    "rank": null,
-   "positionRank": 65,
+   "positionRank": 70,
    "stateRank": 17,
    "status": "Verbal"
   },
   {
-   "id": "274819",
-   "name": "Phillip Moita",
+   "id": "272781",
+   "name": "Zade Brown",
    "position": "DE",
-   "highSchool": "Eden Prairie High",
-   "city": "Eden Prairie",
-   "state": "MN",
+   "highSchool": "Valley Vista High School",
+   "city": "Surprise",
+   "state": "AZ",
    "grade": 72,
    "rank": null,
-   "positionRank": 191,
-   "stateRank": 15,
+   "positionRank": 195,
+   "stateRank": 46,
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-25T15:11Z"
+ "fetchedAt": "2026-12-02T12:11Z"
 }

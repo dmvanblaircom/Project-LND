@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "252",
  "classYear": 2027,
- "listed": 16,
+ "listed": 19,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -56,7 +56,7 @@
    "state": "CA",
    "grade": 77,
    "rank": null,
-   "positionRank": 50,
+   "positionRank": 51,
    "stateRank": 82,
    "status": "Verbal"
   },
@@ -69,7 +69,7 @@
    "state": "GA",
    "grade": 77,
    "rank": null,
-   "positionRank": 84,
+   "positionRank": 86,
    "stateRank": 114,
    "status": "Verbal"
   },
@@ -82,7 +82,7 @@
    "state": "UT",
    "grade": 76,
    "rank": null,
-   "positionRank": 68,
+   "positionRank": 70,
    "stateRank": 20,
    "status": "Verbal"
   },
@@ -95,7 +95,7 @@
    "state": "UT",
    "grade": 76,
    "rank": null,
-   "positionRank": 80,
+   "positionRank": 81,
    "stateRank": 22,
    "status": "Verbal"
   },
@@ -108,7 +108,7 @@
    "state": "UT",
    "grade": 76,
    "rank": null,
-   "positionRank": 37,
+   "positionRank": 39,
    "stateRank": 24,
    "status": "Verbal"
   },
@@ -116,12 +116,12 @@
    "id": "271663",
    "name": "Demichael Burks",
    "position": "ATH",
-   "highSchool": "Desert Pines High School",
+   "highSchool": "Mater Academy East Las Vegas",
    "city": "Las Vegas",
    "state": "NV",
    "grade": 75,
    "rank": null,
-   "positionRank": 73,
+   "positionRank": 74,
    "stateRank": 9,
    "status": "Verbal"
   },
@@ -135,7 +135,7 @@
    "grade": 75,
    "rank": null,
    "positionRank": 117,
-   "stateRank": 46,
+   "stateRank": 49,
    "status": "Verbal"
   },
   {
@@ -147,7 +147,7 @@
    "state": "NJ",
    "grade": 75,
    "rank": null,
-   "positionRank": 117,
+   "positionRank": 119,
    "stateRank": 37,
    "status": "Verbal"
   },
@@ -160,8 +160,8 @@
    "state": "UT",
    "grade": 74,
    "rank": null,
-   "positionRank": 88,
-   "stateRank": 28,
+   "positionRank": 92,
+   "stateRank": 31,
    "status": "Verbal"
   },
   {
@@ -173,8 +173,8 @@
    "state": "UT",
    "grade": 74,
    "rank": null,
-   "positionRank": 84,
-   "stateRank": 26,
+   "positionRank": 88,
+   "stateRank": 29,
    "status": "Verbal"
   },
   {
@@ -186,8 +186,21 @@
    "state": "NV",
    "grade": 73,
    "rank": null,
-   "positionRank": 122,
+   "positionRank": 129,
    "stateRank": 12,
+   "status": "Verbal"
+  },
+  {
+   "id": "275000",
+   "name": "Filisi Filipe",
+   "position": "RB",
+   "highSchool": "Herriman High School",
+   "city": "Herriman",
+   "state": "UT",
+   "grade": 73,
+   "rank": null,
+   "positionRank": 131,
+   "stateRank": 33,
    "status": "Verbal"
   },
   {
@@ -199,8 +212,8 @@
    "state": "UT",
    "grade": 73,
    "rank": null,
-   "positionRank": 230,
-   "stateRank": 30,
+   "positionRank": 240,
+   "stateRank": 34,
    "status": "Verbal"
   },
   {
@@ -215,7 +228,33 @@
    "positionRank": 27,
    "stateRank": 49,
    "status": "Verbal"
+  },
+  {
+   "id": "275049",
+   "name": "Motekiai Mounga",
+   "position": "DT",
+   "highSchool": null,
+   "city": "Orem",
+   "state": "UT",
+   "grade": 4,
+   "rank": 228,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Verbal"
+  },
+  {
+   "id": "275048",
+   "name": "Wesley Valgardson",
+   "position": "S",
+   "highSchool": null,
+   "city": "Highland",
+   "state": "UT",
+   "grade": 4,
+   "rank": 228,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-25T15:10Z"
+ "fetchedAt": "2026-12-02T12:10Z"
 }

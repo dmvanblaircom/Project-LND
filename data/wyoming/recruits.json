@@ -5,9 +5,61 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2751",
  "classYear": 2027,
- "listed": 20,
+ "listed": 19,
  "committedElsewhere": 0,
  "recruits": [
+  {
+   "id": "273321",
+   "name": "Chase Garber",
+   "position": "OG",
+   "highSchool": "Big Horn High School",
+   "city": "Buffalo",
+   "state": "WY",
+   "grade": 77,
+   "rank": null,
+   "positionRank": 53,
+   "stateRank": 1,
+   "status": "Verbal"
+  },
+  {
+   "id": "273505",
+   "name": "Drew Benassi",
+   "position": "ILB",
+   "highSchool": "Lee's Summit High School",
+   "city": "Lee's Summit",
+   "state": "MO",
+   "grade": 76,
+   "rank": null,
+   "positionRank": 46,
+   "stateRank": 13,
+   "status": "Verbal"
+  },
+  {
+   "id": "273729",
+   "name": "Damarious Johnson",
+   "position": "S",
+   "highSchool": "Independence High School",
+   "city": "Bakersfield",
+   "state": "CA",
+   "grade": 75,
+   "rank": null,
+   "positionRank": 144,
+   "stateRank": 108,
+   "status": "Verbal"
+  },
+  {
+   "id": "274998",
+   "name": "Tavaris Deans",
+   "position": "WR",
+   "highSchool": null,
+   "city": "Lawton",
+   "state": "OK",
+   "grade": 74,
+   "rank": 144,
+   "positionRank": 17,
+   "stateRank": 5,
+   "status": "Verbal"
+  },
   {
    "id": "266482",
    "name": "Alijah Landrum-Hamilton",
@@ -17,8 +69,21 @@
    "state": "CO",
    "grade": 74,
    "rank": null,
-   "positionRank": 222,
+   "positionRank": 232,
    "stateRank": 8,
+   "status": "Verbal"
+  },
+  {
+   "id": "271522",
+   "name": "Jimmel Champion",
+   "position": "S",
+   "highSchool": "Huntington Beach High School",
+   "city": "Huntington Beach",
+   "state": "CA",
+   "grade": 74,
+   "rank": null,
+   "positionRank": 165,
+   "stateRank": 121,
    "status": "Verbal"
   },
   {
@@ -31,7 +96,7 @@
    "grade": 74,
    "rank": null,
    "positionRank": 72,
-   "stateRank": 47,
+   "stateRank": 50,
    "status": "Verbal"
   },
   {
@@ -43,8 +108,8 @@
    "state": "TX",
    "grade": 73,
    "rank": null,
-   "positionRank": 127,
-   "stateRank": 250,
+   "positionRank": 133,
+   "stateRank": 261,
    "status": "Verbal"
   },
   {
@@ -56,7 +121,7 @@
    "state": "CO",
    "grade": 72,
    "rank": null,
-   "positionRank": 96,
+   "positionRank": 100,
    "stateRank": 14,
    "status": "Verbal"
   },
@@ -67,19 +132,6 @@
    "highSchool": "Sierra Canyon High School",
    "city": "Chatsworth",
    "state": "CA",
-   "grade": 43,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Verbal"
-  },
-  {
-   "id": "273478",
-   "name": "Brett Singler",
-   "position": "TE-Y",
-   "highSchool": "Shiocton High School",
-   "city": "Shiocton",
-   "state": "WI",
    "grade": 43,
    "rank": null,
    "positionRank": null,
@@ -100,51 +152,12 @@
    "status": "Verbal"
   },
   {
-   "id": "273321",
-   "name": "Chase Garber",
-   "position": "OT",
-   "highSchool": "Big Horn High School",
-   "city": "Buffalo",
-   "state": "WY",
-   "grade": 43,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Verbal"
-  },
-  {
-   "id": "273729",
-   "name": "Damarious Johnson",
-   "position": "CB",
-   "highSchool": "Independence High School",
-   "city": "Bakersfield",
-   "state": "CA",
-   "grade": 43,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Verbal"
-  },
-  {
    "id": "274984",
    "name": "Diego Taylor",
    "position": "OG",
    "highSchool": "Christian Brothers High School",
    "city": "Sacramento",
    "state": "CA",
-   "grade": 43,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Verbal"
-  },
-  {
-   "id": "273505",
-   "name": "Drew Benassi",
-   "position": "ILB",
-   "highSchool": "Lee's Summit High School",
-   "city": "Lee's Summit",
-   "state": "MO",
    "grade": 43,
    "rank": null,
    "positionRank": null,
@@ -170,19 +183,6 @@
    "position": "DE",
    "highSchool": "Cypress High School",
    "city": "Cypress",
-   "state": "CA",
-   "grade": 43,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Verbal"
-  },
-  {
-   "id": "271522",
-   "name": "Jimmel Champion",
-   "position": "ATH",
-   "highSchool": "Huntington Beach High School",
-   "city": "Huntington Beach",
    "state": "CA",
    "grade": 43,
    "rank": null,
@@ -254,20 +254,7 @@
    "positionRank": null,
    "stateRank": null,
    "status": "Verbal"
-  },
-  {
-   "id": "274998",
-   "name": "Tavaris Deans",
-   "position": "WR",
-   "highSchool": null,
-   "city": "Lawton",
-   "state": "OK",
-   "grade": 4,
-   "rank": 208,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-27T08:13Z"
+ "fetchedAt": "2026-12-02T12:17Z"
 }

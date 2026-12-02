@@ -5,22 +5,9 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2348",
  "classYear": 2027,
- "listed": 11,
+ "listed": 12,
  "committedElsewhere": 0,
  "recruits": [
-  {
-   "id": "274842",
-   "name": "Ashford Landheart",
-   "position": "WR",
-   "highSchool": null,
-   "city": "Fresno",
-   "state": "TX",
-   "grade": 76,
-   "rank": 23,
-   "positionRank": 1,
-   "stateRank": 2,
-   "status": "Verbal"
-  },
   {
    "id": "274833",
    "name": "Jaydn Wood",
@@ -35,6 +22,32 @@
    "status": "Verbal"
   },
   {
+   "id": "274561",
+   "name": "Raymon McKneeley",
+   "position": "CB",
+   "highSchool": null,
+   "city": "Baton Rouge",
+   "state": "LA",
+   "grade": 74,
+   "rank": 84,
+   "positionRank": 21,
+   "stateRank": 2,
+   "status": "Verbal"
+  },
+  {
+   "id": "275040",
+   "name": "Caleb Thomas",
+   "position": "DE",
+   "highSchool": null,
+   "city": "Sparks",
+   "state": "NV",
+   "grade": 74,
+   "rank": 109,
+   "positionRank": 9,
+   "stateRank": 5,
+   "status": "Verbal"
+  },
+  {
    "id": "274525",
    "name": "Zachais Ratliff",
    "position": "OG",
@@ -43,8 +56,8 @@
    "state": "TN",
    "grade": 73,
    "rank": null,
-   "positionRank": 116,
-   "stateRank": 65,
+   "positionRank": 117,
+   "stateRank": 68,
    "status": "Verbal"
   },
   {
@@ -55,9 +68,9 @@
    "city": "Ackerman",
    "state": "MS",
    "grade": 72,
-   "rank": 205,
-   "positionRank": 11,
-   "stateRank": 33,
+   "rank": 225,
+   "positionRank": 15,
+   "stateRank": 39,
    "status": "Verbal"
   },
   {
@@ -69,8 +82,8 @@
    "state": "TX",
    "grade": 72,
    "rank": null,
-   "positionRank": 256,
-   "stateRank": 268,
+   "positionRank": 266,
+   "stateRank": 279,
    "status": "Verbal"
   },
   {
@@ -82,8 +95,8 @@
    "state": "LA",
    "grade": 71,
    "rank": null,
-   "positionRank": 39,
-   "stateRank": 62,
+   "positionRank": 40,
+   "stateRank": 63,
    "status": "Verbal"
   },
   {
@@ -152,5 +165,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-25T15:12Z"
+ "fetchedAt": "2026-12-02T12:12Z"
 }

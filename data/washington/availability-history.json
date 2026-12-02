@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "team": "washington",
- "updated": "2026-11-28T01:08:53.498540+00:00",
+ "updated": "2026-11-28T23:38:44.623511+00:00",
  "reports": [
   {
    "schema": 1,
@@ -577,20 +577,13 @@
    "sourceLabel": "BigTen.org",
    "pdf": null,
    "parser": 1,
-   "fetchedAt": "2026-11-28T01:08:53.498540+00:00",
+   "fetchedAt": "2026-11-28T23:38:44.623511+00:00",
    "reported": true,
-   "effectiveAt": "2026-11-27",
-   "heading": "Update 2",
+   "effectiveAt": "2026-11-28",
+   "heading": "Game Day",
    "kickoffDate": "2026-11-28",
    "game": "at Oregon",
    "players": [
-    {
-     "pos": "WR",
-     "no": "2",
-     "name": "Dezmen Roebuck",
-     "status": "probable",
-     "detail": ""
-    },
     {
      "pos": "RB",
      "no": "4",
@@ -606,20 +599,6 @@
      "detail": ""
     },
     {
-     "pos": "WR",
-     "no": "8",
-     "name": "Chris Lawson",
-     "status": "probable",
-     "detail": ""
-    },
-    {
-     "pos": "EDG",
-     "no": "12",
-     "name": "Logan George",
-     "status": "probable",
-     "detail": ""
-    },
-    {
      "pos": "RB",
      "no": "21",
      "name": "Quaid Carr",
@@ -631,13 +610,6 @@
      "no": "22",
      "name": "Trey Cooley",
      "status": "out-game",
-     "detail": ""
-    },
-    {
-     "pos": "DL",
-     "no": "33",
-     "name": "Darin Conley",
-     "status": "probable",
      "detail": ""
     },
     {
@@ -659,13 +631,6 @@
      "no": "66",
      "name": "Landen Hatchett",
      "status": "out-game",
-     "detail": ""
-    },
-    {
-     "pos": "OL",
-     "no": "72",
-     "name": "John Mills",
-     "status": "probable",
      "detail": ""
     },
     {

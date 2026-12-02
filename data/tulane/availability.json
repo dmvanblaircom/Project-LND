@@ -7,18 +7,18 @@
  "sourceLabel": "TheAmerican.org",
  "pdf": null,
  "parser": 1,
- "fetchedAt": "2026-11-22T11:38:43.016070+00:00",
+ "fetchedAt": "2026-11-29T11:38:35.029344+00:00",
  "reported": true,
- "effectiveAt": "2026-11-21",
+ "effectiveAt": "2026-11-28",
  "heading": "Game Day",
- "kickoffDate": "2026-11-21",
- "game": "vs. North Texas",
+ "kickoffDate": "2026-11-28",
+ "game": "at South Florida",
  "players": [
   {
    "pos": "S",
    "no": "1",
    "name": "Jack Tchienchou",
-   "status": "out-game",
+   "status": "questionable",
    "detail": ""
   },
   {
@@ -32,7 +32,7 @@
    "pos": "S",
    "no": "7",
    "name": "Kevin Adams III",
-   "status": "out-game",
+   "status": "questionable",
    "detail": ""
   },
   {
@@ -71,10 +71,17 @@
    "detail": ""
   },
   {
-   "pos": "DB",
-   "no": "23",
-   "name": "Orion Saunders",
-   "status": "questionable",
+   "pos": "RB",
+   "no": "25",
+   "name": "Jamauri McClure",
+   "status": "out-game",
+   "detail": ""
+  },
+  {
+   "pos": "WR",
+   "no": "26",
+   "name": "Walker Davis",
+   "status": "out-game",
    "detail": ""
   },
   {
@@ -85,17 +92,24 @@
    "detail": ""
   },
   {
+   "pos": "BAN",
+   "no": "40",
+   "name": "Warren Roberts, Jr.",
+   "status": "questionable",
+   "detail": ""
+  },
+  {
    "pos": "LB",
    "no": "43",
    "name": "Grayson McPherson",
-   "status": "out-game",
+   "status": "questionable",
    "detail": ""
   },
   {
    "pos": "OL",
    "no": "51",
    "name": "John Bock II",
-   "status": "out-game",
+   "status": "questionable",
    "detail": ""
   },
   {
@@ -113,16 +127,16 @@
    "detail": ""
   },
   {
-   "pos": "OL",
-   "no": "71",
-   "name": "Riley Rushing",
-   "status": "out-game",
-   "detail": ""
-  },
-  {
    "pos": "WR",
    "no": "81",
    "name": "Deuce Hadley Jr.",
+   "status": "questionable",
+   "detail": ""
+  },
+  {
+   "pos": "TE",
+   "no": "86",
+   "name": "Gabe Lovorn",
    "status": "out-game",
    "detail": ""
   },

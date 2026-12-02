@@ -1,105 +1,465 @@
 {
  "team": "ohio-state",
- "updated": "2026-11-28T16:08:04.686359+00:00",
+ "updated": "2026-12-02T16:38:09.246789+00:00",
  "items": [
   {
-   "title": "Ohio State Receives Injury Update on Two Key Defensive Players Ahead of Michigan Game",
-   "link": "https://www.si.com/college/ohiostate/football/ohio-state-receives-injury-update-on-two-key-defensive-players-ahead-of-michigan-game-01m8hbct0fxp?utm_source=RSS",
-   "source": "Ohio State On SI",
-   "summary": "After putting together one of the program's more strugglesome campaigns in recent memory, the program's trajectory moving forward potentially rests on the result of the season-finale against the Michigan Wolverines.",
-   "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_2925,h_1645,x_0,y_184/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/buckeyes_now/01m8hbewnp5knaaj1ess.jpg",
-   "sourceLogo": "https://images2.minutemediacdn.com/image/upload/v1720431406/SI/ON_SI-Favicon_B_96x96_3.ico",
-   "published": "2026-11-28T15:31:19+00:00"
-  },
-  {
-   "title": "Ohio State On SI Week 13 Picks: Can Buckeyes Win 'The Game' vs. Michigan?",
-   "link": "https://www.si.com/college/ohiostate/football/ohio-state-on-si-week-13-picks-can-buckeyes-win-the-game-vs-michigan-01m876nqn6eg?utm_source=RSS",
-   "source": "Ohio State On SI",
-   "summary": "Ohio State attempts to win its eighth game in the regular-season finale Saturday.",
-   "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_3508,h_1973,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/buckeyes_now/01m8fkdbkkzsp7qykf65.jpg",
-   "sourceLogo": "https://images2.minutemediacdn.com/image/upload/v1720431406/SI/ON_SI-Favicon_B_96x96_3.ico",
-   "published": "2026-11-28T15:30:00+00:00"
-  },
-  {
-   "title": "Pair of Ohio State DBs listed as game-time decision for Michigan game",
-   "link": "https://on3.com/teams/ohio-state-buckeyes/news/pair-of-ohio-state-dbs-listed-as-game-time-decision-for-michigan-game/",
+   "title": "Signed: Ohio State holds onto five-star Marcus Fakatou",
+   "link": "https://on3.com/teams/ohio-state-buckeyes/news/ohio-state-footbal-recruiting-buckeyes-signed-marcus-fakatou-five-star-larry-johnson-ryan-day/",
    "source": "On3",
-   "summary": "Ohio State DBs Jay Timmons, a star freshman nickel, and starting outside CB Jermaine Mathews are both game-time decisions for the Buckeyes.",
-   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/10/18002920/Jay-Timmons-4-by-Lettermen-Row.jpg",
+   "summary": "Ohio State has officially welcomed five-star defensive lineman Marcus Fakatou into the program as he has signed his letter of intent.",
+   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/01174500/Marcus-Fakatou-by-Lettermen-Row.jpg",
    "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
-   "published": "2026-11-28T15:01:48+00:00"
+   "published": "2026-12-02T16:16:57+00:00"
   },
   {
-   "title": "3 Michigan Players Ohio State Must Account for to Avoid Another Upset",
-   "link": "https://www.si.com/college/ohiostate/football/3-michigan-players-ohio-state-must-account-for-to-avoid-another-upset-01m8fgnqkk09?utm_source=RSS",
+   "title": "Signed: Deontay Malone next up in Massillon to Ohio State pipeline",
+   "link": "https://on3.com/teams/ohio-state-buckeyes/news/ohio-state-football-recruiting-buckeyes-signed-deontay-malone-cornerback-tim-walton-ryan-day/",
+   "source": "On3",
+   "summary": "Ohio State has officially welcomed four-star cornerback Deontay Malone into the program as he has signed his letter of intent.",
+   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/11/29231226/OSUvTTUN-24.jpg",
+   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
+   "published": "2026-12-02T16:03:16+00:00"
+  },
+  {
+   "title": "Signed: Quinton Cypher sticks with James Laurinaitis, Ohio State",
+   "link": "https://on3.com/teams/ohio-state-buckeyes/news/ohio-state-footbal-recruiting-buckeyes-quinton-cypher-signed-james-laurinaitis-ryan-day/",
+   "source": "On3",
+   "summary": "Ohio State has officially welcomed four-star linebacker Quinton Cypher into the program as he has signed his letter of intent.",
+   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/11/07230738/OSUvsOU-53.jpg",
+   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
+   "published": "2026-12-02T16:01:15+00:00"
+  },
+  {
+   "title": "Signed: Elite defensive end Wyatt Smith headed to Ohio State",
+   "link": "https://on3.com/teams/ohio-state-buckeyes/news/ohio-state-footbal-recruiting-buckeyes-signed-wyatt-smith-larry-johnson-ryan-day/",
+   "source": "On3",
+   "summary": "Ohio State has officially welcomed four-star defensive end Wyatt Smith into the program as he has signed his letter of intent.",
+   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/11/07230323/OSUvsOU-82.jpg",
+   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
+   "published": "2026-12-02T15:51:59+00:00"
+  },
+  {
+   "title": "Marcus Fakatou will sign with Ohio State on Wednesday",
+   "link": "https://on3.com/teams/ohio-state-buckeyes/news/ohio-state-buckeyes-football-recruiting-marcus-fakatou-will-sign-2027-class/",
+   "source": "On3",
+   "summary": "Ohio State is positioned to sign a top prospect who had been reportedly considering other schools leading up to the early signing period.",
+   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/01174500/Marcus-Fakatou-by-Lettermen-Row.jpg",
+   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
+   "published": "2026-12-02T15:45:00+00:00"
+  },
+  {
+   "title": "Signed: Prince Goldsby gives the Buckeyes more star potential at linebacker",
+   "link": "https://on3.com/teams/ohio-state-buckeyes/news/ohio-state-footbal-recruiting-buckeyes-signed-prince-goldsby-james-laurinaitis-ryan-day/",
+   "source": "On3",
+   "summary": "Ohio State has officially welcomed four-star linebacker Prince Goldsby into the program as he has signed his letter of intent.",
+   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/11/29230536/OSUvTTUN-59.jpg",
+   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
+   "published": "2026-12-02T15:17:41+00:00"
+  },
+  {
+   "title": "Signed: Brady Edmunds fulfills lifelong Ohio State dream",
+   "link": "https://on3.com/teams/ohio-state-buckeyes/news/brady-edmunds-quarterback-ohio-sate-football-recruiting-signing-day-2027-class/",
+   "source": "On3",
+   "summary": "Ohio State has officially welcomed four-star quarterback Brady Edmunds into the program as he has signed his letter of intent.",
+   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/11/30152601/Brady-Edmunds-2-by-Lettermen-Row.jpg",
+   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
+   "published": "2026-12-02T15:13:36+00:00"
+  },
+  {
+   "title": "Signed: Caden Moss chooses Ohio State over staying home in SEC country",
+   "link": "https://on3.com/teams/ohio-state-buckeyes/news/caden-moss-ohio-state-buckeyes-football-recruiting-signing-day-2027/",
+   "source": "On3",
+   "summary": "Ohio State has officially welcomed four-star offensive lineman Caden Moss into the program as he has signed his letter of intent.",
+   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/01170716/Caden-Moss-signed-by-Lettermen-Row.jpg",
+   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
+   "published": "2026-12-02T13:42:43+00:00"
+  },
+  {
+   "title": "Where Every Ohio State Recruiting Decommitment and Flip Ended Up Signing",
+   "link": "https://www.si.com/college/ohiostate/recruiting/where-every-ohio-state-recruiting-decommitment-and-flip-ended-up-signing-01m8s1ftd5rv?utm_source=RSS",
    "source": "Ohio State On SI",
-   "summary": "The Ohio State Buckeyes have their biggest challenge yet of the season against the Michigan Wolverines.",
-   "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4640,h_2610,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/buckeyes_now/01m8fgvsmatcd2t3dqvp.jpg",
+   "summary": "The early signing day period is here. On Wednesday, Dec. 2, players will be allowed to sign their letters of intent on where they are planning to go to school. Here is where every Ohio State decommitment and flip ends up.",
+   "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4500,h_2531,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/buckeyes_now/01m8s1pbhbh52ph4xryp.jpg",
    "sourceLogo": "https://images2.minutemediacdn.com/image/upload/v1720431406/SI/ON_SI-Favicon_B_96x96_3.ico",
-   "published": "2026-11-28T14:30:00+00:00"
+   "published": "2026-12-02T13:30:00+00:00"
   },
   {
-   "title": "The Ohio State-Michigan Rivalry Has a New Quarterback Storyline Nobody Expected",
-   "link": "https://www.si.com/college/ohiostate/football/the-ohio-state-michigan-rivalry-has-a-new-quarterback-storyline-nobody-expected-01m8fatp4yv6?utm_source=RSS",
+   "title": "Signed: Ohio State adds elite prospect in Evan Via following late flip",
+   "link": "https://on3.com/teams/ohio-state-buckeyes/news/ohio-state-football-recruiting-buckeyes-signed-evan-via-cornerback-tim-walton-ryan-day/",
+   "source": "On3",
+   "summary": "Ohio State has officially welcomed four-star cornerback Evan Via into the program as he has signed his letter of intent.",
+   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/11/29231030/OSUvTTUN-37.jpg",
+   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
+   "published": "2026-12-02T13:28:44+00:00"
+  },
+  {
+   "title": "Signed: Ohio State officially pulls Karlos May out of Alabama",
+   "link": "https://on3.com/teams/ohio-state-buckeyes/news/ohio-state-footbal-recruiting-buckeyes-signed-karlos-may-larry-johnson-ryan-day/",
+   "source": "On3",
+   "summary": "Ohio State has officially welcomed four-star defensive lineman Karlos May into the program as he has signed his letter of intent.",
+   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/10/10232048/OSUvsM-8.jpg",
+   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
+   "published": "2026-12-02T13:25:22+00:00"
+  },
+  {
+   "title": "Signed: Daylon Gordon gives Ohio State rising star at running back",
+   "link": "https://on3.com/teams/ohio-state-buckeyes/news/daylon-gordon-ohio-state-buckeyes-football-signing-day-2027/",
+   "source": "On3",
+   "summary": "Ohio State has officially welcomed four-star running back Daylon Gordon into the program as he has signed his letter of intent.",
+   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/01172531/Daylon-Gordon-signed-by-Lettermen-Row.jpg",
+   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
+   "published": "2026-12-02T13:21:35+00:00"
+  },
+  {
+   "title": "Signed: Eli Johnson completes drama free recruitment with Ohio State",
+   "link": "https://on3.com/teams/ohio-state-buckeyes/news/ohio-state-football-recruiting-buckeyes-eli-johnson-signed-matt-guerrieri-ryan-day/",
+   "source": "On3",
+   "summary": "Ohio State has officially welcomed four-star safety Eli Johnson into the program as he has signed his letter of intent.",
+   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/11/29231159/OSUvTTUN-27.jpg",
+   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
+   "published": "2026-12-02T13:16:56+00:00"
+  },
+  {
+   "title": "Signed: Four-star lineman Jimmy Kalis is in with Ohio State",
+   "link": "https://on3.com/teams/ohio-state-buckeyes/news/jimmy-kalis-ohio-state-buckeyes-2027-signing-class-recruiting-football/",
+   "source": "On3",
+   "summary": "Ohio State has officially welcomed four-star offensive lineman Jimmy Kalis into the program as he has signed his letter of intent.",
+   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/01154100/Jimmy-Kalis-signed-by-Lettermen-Row.jpg",
+   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
+   "published": "2026-12-02T12:35:53+00:00"
+  },
+  {
+   "title": "Signed: Nigel Newkirk completes long journey to Ohio State",
+   "link": "https://on3.com/teams/ohio-state-buckeyes/news/ohio-state-football-recruiting-buckeyes-nigel-newkirk-running-back-carlos-locklyn-ryan-day/",
+   "source": "On3",
+   "summary": "Ohio State has officially welcomed four-star running back Nigel Newkirk into the program as he has signed his letter of intent.",
+   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/11/29230706/OSUvTTUN-49.jpg",
+   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
+   "published": "2026-12-02T12:14:49+00:00"
+  },
+  {
+   "title": "Signed: Kellen Wymer finds best fit at Ohio State, signs with Buckeyes",
+   "link": "https://on3.com/teams/ohio-state-buckeyes/news/kellen-wymer-ohio-state-buckeyes-football-2027-signing-day-recruiting-class/",
+   "source": "On3",
+   "summary": "Ohio State has officially welcomed four-star offensive lineman Kellen Wymer into the program as he has signed his letter of intent.",
+   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/01163548/Kellen-Wymer-signed-by-Lettermen-Row.jpg",
+   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
+   "published": "2026-12-02T12:13:17+00:00"
+  },
+  {
+   "title": "Ohio State Buckeyes 2027 Signing Day Tracker: Who Signed, Who Flipped, What\u2019s Next",
+   "link": "https://www.si.com/college/ohiostate/recruiting/ohio-state-buckeyes-2027-signing-day-tracker-who-signed-who-flipped-what-s-next-01m8r5vthhpy?utm_source=RSS",
    "source": "Ohio State On SI",
-   "summary": "Two young quarterbacks get their opportunity to play in The Game. Now everyone will be watching the play of these two young quarterbacks in this year's rivalry game.",
-   "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_7802,h_4388,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/buckeyes_now/01m8faygjksjbk9c34j4.jpg",
+   "summary": "Get the latest intel from Ohio State On SI throughout Early National Signing Day in Columbus.",
+   "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4500,h_2531,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/buckeyes_now/01m8t60v1jj700af535h.jpg",
    "sourceLogo": "https://images2.minutemediacdn.com/image/upload/v1720431406/SI/ON_SI-Favicon_B_96x96_3.ico",
-   "published": "2026-11-28T12:00:01+00:00"
+   "published": "2026-12-02T12:00:04+00:00"
   },
   {
-   "title": "Friends, Buckeyes, Lunatic Fringe, it\u2019s time to beat That Team Up North",
-   "link": "https://www.landgrantholyland.com/ohio-state-football/127074/friends-buckeyes-lunatic-fringe-its-time-to-beat-that-team-up-north",
+   "title": "After Ohio State\u2019s 45-0 win over Michigan, I\u2019m still wondering where this team was all season",
+   "link": "https://www.landgrantholyland.com/ohio-state-football-basketball-recruiting-news/127343/im-still-wondering-where-this-ohio-state-team-was-hiding-osu-buckeyes-vs-michigan-wolverines",
    "source": "Land-Grant Holy Land",
-   "summary": "Friends, Buckeyes, Lunatic Fringe, lend me your ears. I come neither to praise Ryan Day nor to bury him. In fact, for the next few hours, I would prefer not to discuss the merits of his continued employment at all, because we have far more pressing business to attend to: beating That Team Up North. [&#8230;]",
-   "image": "https://platform.landgrantholyland.com/wp-content/uploads/sites/96/2026/11/gettyimages-2296809104.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "summary": "Any day in which the Buckeyes prevail over the Wolverines is a good one, and after this particularly rough season, a good, old-fashioned, 45-0 shutout of Michigan brought a level of catharsis that players, coaches and fans all needed. But for as much as I will continue to enjoy every bit of Saturday\u2019s victory until [&#8230;]",
+   "image": "https://platform.landgrantholyland.com/wp-content/uploads/sites/96/2026/12/gettyimages-2306748658.jpg?quality=90&strip=all&crop=0,0,100,100",
    "sourceLogo": "https://platform.sbnation.com/wp-content/uploads/sites/2/team-logos/logo-landgrantholyland.png?w=180",
-   "published": "2026-11-28T02:40:18+00:00"
+   "published": "2026-12-02T03:46:36+00:00"
   },
   {
-   "title": "A win over TTUN would help fans deal with disappointing season",
-   "link": "https://www.landgrantholyland.com/ask-lghl/127069/a-win-over-ttun-would-help-fans-deal-with-disappointing-season",
+   "title": "It\u2019s football Signing Day and the OSU men open Big Ten play",
+   "link": "https://www.landgrantholyland.com/ohio-state-news/127348/its-football-signing-day-and-the-osu-men-open-big-ten-play",
    "source": "Land-Grant Holy Land",
-   "summary": "Throughout the year, we will be asking and answering questions about various&#160;Ohio State&#160;teams, the players, and anything else on our collective minds of varying degrees of importance. If you have a question that you would like to ask, you can tweet us&#160;@LandGrant33,&#160;or if you need more than 280 characters, send an email&#160;HERE. Friends, Buckeyes, lunatic [&#8230;]",
-   "image": "https://platform.landgrantholyland.com/wp-content/uploads/sites/96/2026/11/reuters-tagreuters.com2026newsml_MT1USATODAY296254281468632836.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "summary": "We know that your life is busy, but that doesn\u2019t mean you want to miss any news about your favorite team. So, we are rounding up all of the most important news, analysis, and commentary from LGHL and the rest of the Buckeye beat. On the recruiting trail Everything you need to know about Ohio [&#8230;]",
+   "image": "https://platform.landgrantholyland.com/wp-content/uploads/sites/96/2026/12/reuters-tagreuters.com2026newsml_MT1USATODAY30474062330749929.jpg?quality=90&strip=all&crop=0,0,100,100",
    "sourceLogo": "https://platform.sbnation.com/wp-content/uploads/sites/2/team-logos/logo-landgrantholyland.png?w=180",
-   "published": "2026-11-28T02:06:09+00:00"
+   "published": "2026-12-02T03:36:25+00:00"
   },
   {
-   "title": "Ohio State Icon Archie Griffin on 'The Game', Big Ten \u2018We Give Blood Drive\u2019",
-   "link": "https://www.si.com/college/ohiostate/football/ohio-state-icon-archie-griffin-on-the-game-big-ten-we-give-blood-drive-01m876nv7dtd?utm_source=RSS",
+   "title": "Where Ohio State Football is in CFP Rankings After Week 14, Michigan Rivalry Win",
+   "link": "https://www.si.com/college/ohiostate/football/where-ohio-state-football-is-in-cfp-rankings-after-week-14-michigan-rivalry-win-01m8t34pyn9d?utm_source=RSS",
    "source": "Ohio State On SI",
-   "summary": "The former Ohio State star is supporting his school in a different way this season.",
-   "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_1920,h_1080,x_0,y_190/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/voltaxMediaLibrary/mmsport/buckeyes_now/01m8f0s48hrq3992egq4.jpg",
+   "summary": "The Buckeyes still gained respect from the CFP deciders Tuesday night.",
+   "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_3273,h_1841,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/buckeyes_now/01m8t3gjp0wjwspmex5e.jpg",
    "sourceLogo": "https://images2.minutemediacdn.com/image/upload/v1720431406/SI/ON_SI-Favicon_B_96x96_3.ico",
-   "published": "2026-11-28T02:00:00+00:00"
+   "published": "2026-12-02T03:08:48+00:00"
   },
   {
-   "title": "Land-Grant\u2019s experts make Ohio State-TTUN predictions",
-   "link": "https://www.landgrantholyland.com/ohio-state-football/127059/ohio-state-michigan-expert-score-predictions",
+   "title": "Everything you need to know about Ohio State\u2019s 2027 recruiting class",
+   "link": "https://www.landgrantholyland.com/ohio-state-football/127334/everything-you-need-to-know-about-ohio-states-2027-recruiting-class",
    "source": "Land-Grant Holy Land",
-   "summary": "Being the Buckeye beat\u2019s black sheep blog, we here at Land-Grant Holy Land like to pat ourselves on the back. So, throughout the season, members of our staff will be making predictions about that day\u2019s game. They will go on the record with what they think the final score will be, who the game\u2019s MVP [&#8230;]",
-   "image": "https://platform.landgrantholyland.com/wp-content/uploads/sites/96/2025/08/gettyimages-2232873209.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "summary": "With the regular season in the books, attention now turns to the future of the Ohio State football program as the early signing period for the 2027 recruiting class begins today and runs through Friday, Dec. 4. The vast majority of signings \u2014 and any drama that might be associated with them \u2014 will happen [&#8230;]",
+   "image": "https://platform.landgrantholyland.com/wp-content/uploads/sites/96/2026/11/gettyimages-2212595505.jpg?quality=90&strip=all&crop=0,0,100,100",
    "sourceLogo": "https://platform.sbnation.com/wp-content/uploads/sites/2/team-logos/logo-landgrantholyland.png?w=180",
-   "published": "2026-11-28T01:51:40+00:00"
+   "published": "2026-12-02T02:53:48+00:00"
   },
   {
-   "title": "OHIO STATE GA*EDAY: It\u2019s a bad day to be a *ichigan Wolverine",
-   "link": "https://www.landgrantholyland.com/ohio-state-football/127056/ohio-state-gaeday-its-a-bad-day-to-be-a-ichigan-wolverine",
+   "title": "Ohio State is No. 20 in latest CFP rankings, as playoff picture is essentially set",
+   "link": "https://www.landgrantholyland.com/ohio-state-football/127339/ohio-state-is-no-20-in-latest-cfp-rankings-as-playoff-picture-is-essentially-set",
    "source": "Land-Grant Holy Land",
-   "summary": "Wake up, everyone. It\u2019s Ohio State game day! The Buckeyes have failed to win the Big Ten and will not earn a spot in the College Football Playoff, but the one thing they can still do to salvage a terrible 2026 campaign is beat Michigan. Ryan Day is still looking for his first ever win [&#8230;]",
-   "image": "https://platform.landgrantholyland.com/wp-content/uploads/sites/96/2026/11/gettyimages-2306542803.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "summary": "Apparently, delivering the most lopsided victory that Ohio State has ever recorded in college football&#8217;s greatest rivalry is worth exactly one spot in the College Football Playoff rankings. Following Saturday&#8217;s 45-0 dismantling of That Team Up North, the Ohio State Buckeyes moved up from No. 21 to No. 20 in the penultimate CFP rankings of [&#8230;]",
+   "image": "https://platform.landgrantholyland.com/wp-content/uploads/sites/96/2026/12/gettyimages-2307374277.jpg?quality=90&strip=all&crop=0,0,100,100",
    "sourceLogo": "https://platform.sbnation.com/wp-content/uploads/sites/2/team-logos/logo-landgrantholyland.png?w=180",
-   "published": "2026-11-28T01:30:55+00:00"
+   "published": "2026-12-02T01:54:54+00:00"
   },
   {
-   "title": "College Football Writer Makes His Stance on Ryan Day's Ohio State Future Clear",
-   "link": "https://www.si.com/college/ohiostate/college-football-writer-makes-his-stance-on-ryan-day-s-ohio-state-future-clear-01m83esp1ts8?utm_source=RSS",
+   "title": "Ohio State\u2019s club football team offers another path for players who turn down Division II and III offers",
+   "link": "https://www.thelantern.com/2026/12/ohio-states-club-football-team-offers-another-path-for-players-who-turn-down-division-ii-and-iii-offers/",
+   "source": "The Lantern",
+   "summary": "Despite receiving interest from Division I college football programs and offers from Division II and Division III programs, Luca Licata opted for a different route.\u00a0 Licata wanted to join the military and play college football at the United States Naval Academy in Maryland, but after his plans did not work out, he was left with [&#8230;]",
+   "image": "https://www.thelantern.com/files/2026/11/DEN01328-1-530x355.jpg",
+   "sourceLogo": "https://bpb-us-e1.wpmucdn.com/www.thelantern.com/dist/c/1/files/2023/08/cropped-cropped-cropped-NEW-LOGO-2grhniz-192x192.png",
+   "published": "2026-12-02T01:40:14+00:00"
+  },
+  {
+   "title": "5 Ohio State Transfer Portal Predictions That May Surprise Buckeyes Fans",
+   "link": "https://www.si.com/college/ohiostate/football/5-ohio-state-transfer-portal-predictions-that-may-surprise-buckeyes-fans-01m8str8k6r8?utm_source=RSS",
    "source": "Ohio State On SI",
-   "summary": "After a 31-28 loss to Nebraska, Lindy's Cole Shelton argues it's time for Ohio State to move on from Ryan Day.",
-   "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_7453,h_4192,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/buckeyes_now/01m83faen0mh9r6kg81f.jpg",
+   "summary": "Ohio State\u2019s 2027 recruiting class could push four Buckeyes to look elsewhere for playing time. One veteran receiver may have good reason to stay in Columbus.",
+   "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4512,h_2538,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/buckeyes_now/01m8stw5mncfypzp5dtf.jpg",
    "sourceLogo": "https://images2.minutemediacdn.com/image/upload/v1720431406/SI/ON_SI-Favicon_B_96x96_3.ico",
-   "published": "2026-11-28T01:00:00+00:00"
+   "published": "2026-12-01T23:41:07+00:00"
+  },
+  {
+   "title": "Buckeyes Set to Welcome #THE27 Signing Class",
+   "link": "https://ohiostatebuckeyes.com/news/2026/12/1/football-buckeyes-set-to-welcome-the27-signing-class",
+   "source": "Ohio State Athletics",
+   "summary": "<img alt=\"The27 Signing Class\" src=\"https://ohiostatebuckeyes.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/1/WebCover.jpg\" /><br /><br />Ohio State head coach Ryan Day will sign part of his ninth Buckeyes recruiting class on Wednesday.",
+   "image": "https://ohiostatebuckeyes.com/images/2026/12/1/WebCover.jpg?width=800",
+   "sourceLogo": "https://ohiostatebuckeyes.com/favicon.ico",
+   "published": "2026-12-01T22:05:00+00:00"
+  },
+  {
+   "title": "Ohio State Football Lands Massive 2027 Flip Before Early National Signing Day",
+   "link": "https://www.si.com/college/ohiostate/recruiting/ohio-state-football-lands-massive-2027-flip-before-early-national-signing-day-01m8qpmsapgz?utm_source=RSS",
+   "source": "Ohio State On SI",
+   "summary": "The Ohio State Buckeyes quickly went to work, according to reports ahead of their early signing period.",
+   "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_2392,h_1345,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/buckeyes_now/01m8qps6k9mxavcremn0.jpg",
+   "sourceLogo": "https://images2.minutemediacdn.com/image/upload/v1720431406/SI/ON_SI-Favicon_B_96x96_3.ico",
+   "published": "2026-12-01T16:00:00+00:00"
+  },
+  {
+   "title": "Why do you think Jeremiah Smith should win the Heisman?",
+   "link": "https://www.landgrantholyland.com/ohio-state-football/127314/why-should-jeremiah-smith-win-the-heisman-trophy",
+   "source": "Land-Grant Holy Land",
+   "summary": "Throughout the year, we will be asking and answering questions about various&#160;Ohio State&#160;teams, the players, and anything else on our collective minds of varying degrees of importance. We\u2019ve known it all along, but this past Saturday, Jeremiah Smith left no doubt that he was the best player in college football, and arguably the best wide [&#8230;]",
+   "image": "https://platform.landgrantholyland.com/wp-content/uploads/sites/96/2026/11/reuters-tagreuters.com2026newsml_MT1USATODAY304688812122362159.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "sourceLogo": "https://platform.sbnation.com/wp-content/uploads/sites/2/team-logos/logo-landgrantholyland.png?w=180",
+   "published": "2026-12-01T15:42:36+00:00"
+  },
+  {
+   "title": "You\u2019re Nuts: Which Ohio State Buckeye should have won the Heisman Trophy?",
+   "link": "https://www.landgrantholyland.com/youre-nuts/127276/youre-nuts-ohio-state-buckeyes-should-have-won-heisman-trophy-college-football-cj-stroud-jeremiah-smith",
+   "source": "Land-Grant Holy Land",
+   "summary": "Ohio State football closed out their 2026 regular season with a 45-0 win on Saturday. In what was likely the final game of his college football career, Jeremiah Smith caught eight passes for 90 yards, scoring three touchdowns in the rout of the Wolverines. For the season, Smith has 94 catches for 1,572 yards, with [&#8230;]",
+   "image": "https://platform.landgrantholyland.com/wp-content/uploads/sites/96/2026/11/gettyimages-1441023997.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "sourceLogo": "https://platform.sbnation.com/wp-content/uploads/sites/2/team-logos/logo-landgrantholyland.png?w=180",
+   "published": "2026-12-01T14:20:17+00:00"
+  },
+  {
+   "title": "These Major Areas Are Where Buckeyes Went Wrong This Season",
+   "link": "https://www.si.com/college/ohiostate/football/these-major-areas-are-where-buckeyes-went-wrong-this-season-01m81wecfs93?utm_source=RSS",
+   "source": "Ohio State On SI",
+   "summary": "Ohio State may be going to a bowl game, but not all is well in Columbus.",
+   "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4500,h_2531,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/buckeyes_now/01m8q77wkq978g98w9f2.jpg",
+   "sourceLogo": "https://images2.minutemediacdn.com/image/upload/v1720431406/SI/ON_SI-Favicon_B_96x96_3.ico",
+   "published": "2026-12-01T13:00:02+00:00"
+  },
+  {
+   "title": "Khary Wilder was finally unleashed against Michigan; why did it take so long?",
+   "link": "https://www.landgrantholyland.com/ohio-state-football/127230/khary-wilder-was-finally-unleashed-against-michigan-why-did-it-take-so-long",
+   "source": "Land-Grant Holy Land",
+   "summary": "All season long, Joey and I have said the same thing on Off-Script Ohio. Khary Wilder is the best pure pass rusher on this Ohio State team. For most of the season, fans had been calling for it, but the coaching staff never seemed willing to make it happen. Wilder bounced in and out of [&#8230;]",
+   "image": "https://platform.landgrantholyland.com/wp-content/uploads/sites/96/2026/11/reuters-tagreuters.com2026newsml_MT1USATODAY304662811809007377.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "sourceLogo": "https://platform.sbnation.com/wp-content/uploads/sites/2/team-logos/logo-landgrantholyland.png?w=180",
+   "published": "2026-12-01T03:42:00+00:00"
+  },
+  {
+   "title": "Buckeyes get lots of exciting recruiting news ahead of Signing Day",
+   "link": "https://www.landgrantholyland.com/ohio-state-news/127289/ohio-state-post-michigan-recruiting-news",
+   "source": "Land-Grant Holy Land",
+   "summary": "We know that your life is busy, but that doesn\u2019t mean you want to miss any news about your favorite team. So, we are rounding up all of the most important news, analysis, and commentary from LGHL and the rest of the Buckeye beat. On the recruiting trail BOOM!!! Ohio State opens week with multiple [&#8230;]",
+   "image": "https://platform.landgrantholyland.com/wp-content/uploads/sites/96/2026/11/reuters-tagreuters.com2026newsml_MT1USATODAY304740991551952883.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "sourceLogo": "https://platform.sbnation.com/wp-content/uploads/sites/2/team-logos/logo-landgrantholyland.png?w=180",
+   "published": "2026-12-01T03:10:10+00:00"
+  },
+  {
+   "title": "Redefining greatness: Jeremiah Smith\u2019s lasting legacy at Ohio State",
+   "link": "https://www.thelantern.com/2026/11/redefining-greatness-jeremiah-smiths-lasting-legacy-at-ohio-state/",
+   "source": "The Lantern",
+   "summary": "Jeremiah Smith sat at Big Ten Media Days in July and expressed his goal for the 2026 season: &#8220;I&#8217;m trying to make everybody around me better. That&#8217;s what all the greats did &#8211; Tom Brady, Kobe Bryant, that\u2019s what LeBron James is doing &#8211; so that&#8217;s what I&#8217;m trying to do. I&#8217;m trying to leave [&#8230;]",
+   "image": "https://www.thelantern.com/files/2026/11/G6A0479-530x353.jpg",
+   "sourceLogo": "https://bpb-us-e1.wpmucdn.com/www.thelantern.com/dist/c/1/files/2023/08/cropped-cropped-cropped-NEW-LOGO-2grhniz-192x192.png",
+   "published": "2026-12-01T02:20:50+00:00"
+  },
+  {
+   "title": "Frames from November",
+   "link": "https://www.thelantern.com/2026/11/frames-from-november/",
+   "source": "The Lantern",
+   "summary": "The Lantern&#8217;s photographers covered events across multiple areas in November, including games, concerts and breaking news. Here is a gallery from the month.",
+   "image": "https://www.thelantern.com/files/2026/11/3H9A4423.jpg",
+   "sourceLogo": "https://bpb-us-e1.wpmucdn.com/www.thelantern.com/dist/c/1/files/2023/08/cropped-cropped-cropped-NEW-LOGO-2grhniz-192x192.png",
+   "published": "2026-12-01T02:14:17+00:00"
+  },
+  {
+   "title": "Dalton Riggs Named Finalist for Mannelly Award",
+   "link": "https://ohiostatebuckeyes.com/news/2026/11/30/football-dalton-riggs-named-finalist-for-mannelly-award",
+   "source": "Ohio State Athletics",
+   "summary": "<img alt=\"Dalton Riggs\" src=\"https://ohiostatebuckeyes.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/30/DaltonMannelly-Finalist-web.jpg\" /><br /><br />Fifth year long snapper Dalton Riggs has had clean snaps all season and had a key fumble recovery in the victory over Northwestern.",
+   "image": "https://ohiostatebuckeyes.com/images/2026/11/30/DaltonMannelly-Finalist-web.jpg?width=800",
+   "sourceLogo": "https://ohiostatebuckeyes.com/favicon.ico",
+   "published": "2026-12-01T00:58:00+00:00"
+  },
+  {
+   "title": "Smith Earns Big Ten Player of the Week Honors",
+   "link": "https://ohiostatebuckeyes.com/news/2026/11/30/football-smith-earns-big-ten-player-of-the-week-honors",
+   "source": "Ohio State Athletics",
+   "summary": "<img alt=\"Jeremiah Smith\" src=\"https://ohiostatebuckeyes.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/30/Website__14_.jpg\" /><br /><br />Smith concluded his Heisman Trophy caliber regular season on Saturday with eight receptions for 90 yards and three touchdowns against Michigan.",
+   "image": "https://ohiostatebuckeyes.com/images/2026/11/30/Website__14_.jpg?width=800",
+   "sourceLogo": "https://ohiostatebuckeyes.com/favicon.ico",
+   "published": "2026-11-30T20:58:00+00:00"
+  },
+  {
+   "title": "Wilder Earns Big Ten Freshman of the Week Honors",
+   "link": "https://ohiostatebuckeyes.com/news/2026/11/30/football-wilder-earns-big-ten-freshman-of-the-week-honors",
+   "source": "Ohio State Athletics",
+   "summary": "<img alt=\"Khardy Wilder\" src=\"https://ohiostatebuckeyes.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/30/Website__13_.jpg\" /><br /><br />In Saturday's game vs. Michigan, Wilder finished the game with 3.0 sacks which tied the most by a Buckeye against the Wolverines.",
+   "image": "https://ohiostatebuckeyes.com/images/2026/11/30/Website__13_.jpg?width=800",
+   "sourceLogo": "https://ohiostatebuckeyes.com/favicon.ico",
+   "published": "2026-11-30T20:55:00+00:00"
+  },
+  {
+   "title": "JJ 4 It All",
+   "link": "https://ohiostatebuckeyes.com/news/2026/11/30/football-jj-4-it-all",
+   "source": "Ohio State Athletics",
+   "summary": "<img alt=\"JJ 4 It All\" src=\"https://ohiostatebuckeyes.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/11/Website__9_.jpg\" /><br /><br />",
+   "image": "https://ohiostatebuckeyes.com/images/2026/11/11/Website__9_.jpg?width=800",
+   "sourceLogo": "https://ohiostatebuckeyes.com/favicon.ico",
+   "published": "2026-11-30T20:42:00+00:00"
+  },
+  {
+   "title": "This Ohio State Heisman-Worthy Performance Has Somehow Flown Under the Radar",
+   "link": "https://www.si.com/college/ohiostate/football/this-ohio-state-heisman-worthy-performance-has-somehow-flown-under-the-radar-01m8pfgtpvxj?utm_source=RSS",
+   "source": "Ohio State On SI",
+   "summary": "With all the great performances that Ohio State had this Saturday, one of them is really not being talked about enough.",
+   "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4104,h_2308,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/buckeyes_now/01m8pfma2fw8g94hhjcc.jpg",
+   "sourceLogo": "https://images2.minutemediacdn.com/image/upload/v1720431406/SI/ON_SI-Favicon_B_96x96_3.ico",
+   "published": "2026-11-30T20:00:01+00:00"
+  },
+  {
+   "title": "3 Teams On Ohio State\u2019s Level Who Also Missed CFP in 2026",
+   "link": "https://www.si.com/college/ohiostate/football/3-teams-on-ohio-state-s-level-who-also-missed-cfp-in-2026-01m876nmbv5x?utm_source=RSS",
+   "source": "Ohio State On SI",
+   "summary": "Ohio State played a challenging schedule, but the SEC has a team that is sure to miss the CFP following Week 13 results.",
+   "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_2878,h_1618,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/buckeyes_now/01m8mppgbsekwwx07pbq.jpg",
+   "sourceLogo": "https://images2.minutemediacdn.com/image/upload/v1720431406/SI/ON_SI-Favicon_B_96x96_3.ico",
+   "published": "2026-11-30T17:00:00+00:00"
+  },
+  {
+   "title": "2 Moments Stood Out in Ohio State\u2019s Historic Shutout Win vs. Michigan",
+   "link": "https://www.si.com/college/ohiostate/football/2-moments-stood-out-in-ohio-state-s-historic-shutout-win-vs-michigan-01m81weff9b5?utm_source=RSS",
+   "source": "Ohio State On SI",
+   "summary": "Why Ohio State's blowout loss vs. Michigan meant more.",
+   "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4500,h_2531,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/buckeyes_now/01m8mq29bcj7te0dqanp.jpg",
+   "sourceLogo": "https://images2.minutemediacdn.com/image/upload/v1720431406/SI/ON_SI-Favicon_B_96x96_3.ico",
+   "published": "2026-11-30T12:00:04+00:00"
+  },
+  {
+   "title": "One Saturday, One Rivalry, A Whole Lot of Healing for Ohio State",
+   "link": "https://www.si.com/college/ohiostate/football/one-saturday-one-rivalry-a-whole-lot-of-healing-for-ohio-state-01m8mddpx3t0?utm_source=RSS",
+   "source": "Ohio State On SI",
+   "summary": "This wasn't the season anyone in Columbus, and probably the college football world, envisioned for Ohio State. Most especially, Ohio State head coach Ryan Day.",
+   "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_3870,h_2176,x_316,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/buckeyes_now/01m8mpn0arv33es6mbvm.jpg",
+   "sourceLogo": "https://images2.minutemediacdn.com/image/upload/v1720431406/SI/ON_SI-Favicon_B_96x96_3.ico",
+   "published": "2026-11-29T22:27:31+00:00"
+  },
+  {
+   "title": "Jeremiah Smith Enjoys 21st Birthday After Making Ohio State History Against Michigan",
+   "link": "https://www.si.com/college/ohiostate/football/jeremiah-smith-enjoys-21st-birthday-after-making-ohio-state-history-against-michigan-01m8m3dxb150?utm_source=RSS",
+   "source": "Ohio State On SI",
+   "summary": "One of the greatest Buckeyes of all time turns 21 a day after scoring three touchdowns against Michigan and breaking Ohio State and Big Ten records.",
+   "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4213,h_2369,x_280,y_394/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/buckeyes_now/01m8m3hg6j6w22tjdcm5.jpg",
+   "sourceLogo": "https://images2.minutemediacdn.com/image/upload/v1720431406/SI/ON_SI-Favicon_B_96x96_3.ico",
+   "published": "2026-11-29T19:00:01+00:00"
+  },
+  {
+   "title": "Frames from The Game: Ohio State shuts out Michigan",
+   "link": "https://www.thelantern.com/2026/11/frames-from-the-game-ohio-state-shuts-out-michigan/",
+   "source": "The Lantern",
+   "summary": "Ohio State defeated Michigan 45-0 on Saturday for its largest win in program history against the Wolverines. After the game, Ohio State fans rushed the field. Here is a gallery from the game.",
+   "image": "https://www.thelantern.com/files/2026/11/IMG_3518.jpg",
+   "sourceLogo": "https://bpb-us-e1.wpmucdn.com/www.thelantern.com/dist/c/1/files/2023/08/cropped-cropped-cropped-NEW-LOGO-2grhniz-192x192.png",
+   "published": "2026-11-29T18:25:08+00:00"
+  },
+  {
+   "title": "Kyle Whittingham Offers High Praise To Jeremiah Smith Following The Game",
+   "link": "https://www.si.com/college/ohiostate/football/kyle-whittingham-offers-high-praise-to-jeremiah-smith-following-the-game-01m8j69376yz?utm_source=RSS",
+   "source": "Ohio State On SI",
+   "summary": "Michigan coach Kyle Whittingham called Jeremiah Smith a 'generational talent' after the Ohio State star set Big Ten records.",
+   "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4500,h_2531,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/buckeyes_now/01m8j6snqz87ckcp68b5.jpg",
+   "sourceLogo": "https://images2.minutemediacdn.com/image/upload/v1720431406/SI/ON_SI-Favicon_B_96x96_3.ico",
+   "published": "2026-11-29T17:00:00+00:00"
+  },
+  {
+   "title": "4 Potential Bowl Game Matchups for Ohio State After the Buckeyes Blowout Michigan",
+   "link": "https://www.si.com/college/ohiostate/news/4-potential-bowl-game-matchups-for-ohio-state-after-the-buckeyes-blowout-michigan-01m8jzdajbmy?utm_source=RSS",
+   "source": "Ohio State On SI",
+   "summary": "Ohio State closed the regular season with a historic win over Michigan. Now the Buckeyes are likely headed to Florida, where Oklahoma or Ole Miss could be waiting.",
+   "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_3429,h_1928,x_0,y_244/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/buckeyes_now/01m8jzm9p6a21y965207.jpg",
+   "sourceLogo": "https://images2.minutemediacdn.com/image/upload/v1720431406/SI/ON_SI-Favicon_B_96x96_3.ico",
+   "published": "2026-11-29T15:00:21+00:00"
+  },
+  {
+   "title": "Buckeyes DE Khary Wilder Emerges as Surprise Standout in The Game vs. Michigan",
+   "link": "https://www.si.com/college/ohiostate/football/buckeyes-de-khary-wilder-emerges-as-surprise-standout-in-the-game-vs-michigan-01m8hqyyg822?utm_source=RSS",
+   "source": "Ohio State On SI",
+   "summary": "The Ohio State Buckeyes saw countless stellar performances on Saturday, Nov. 28, during The Game against the Michigan Wolverines. However, one player defensively stood out more than the rest, as Khary Wilder dominated Bryce Underwood.",
+   "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_3306,h_1859,x_0,y_59/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/buckeyes_now/01m8hr1mp3st4ptm87a2.jpg",
+   "sourceLogo": "https://images2.minutemediacdn.com/image/upload/v1720431406/SI/ON_SI-Favicon_B_96x96_3.ico",
+   "published": "2026-11-29T12:00:03+00:00"
+  },
+  {
+   "title": "Ohio State Makes Unexpected History in Record-Breaking Blowout of Michigan",
+   "link": "https://www.si.com/college/ohiostate/football/ohio-state-makes-unexpected-history-in-record-breaking-blowout-of-michigan-01m8jbk4gdw4?utm_source=RSS",
+   "source": "Ohio State On SI",
+   "summary": "Jeremiah Smith and Luke Fahey made history in Ohio State\u2019s 45-0 rout of Michigan, while several young Buckeyes offered an encouraging glimpse into the program\u2019s future.",
+   "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4376,h_2461,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/buckeyes_now/01m8jbr5jfrw374sqkb5.jpg",
+   "sourceLogo": "https://images2.minutemediacdn.com/image/upload/v1720431406/SI/ON_SI-Favicon_B_96x96_3.ico",
+   "published": "2026-11-29T02:00:00+00:00"
+  },
+  {
+   "title": "Bo Jackson\u2019s career day pushes Buckeyes to historic win over Michigan",
+   "link": "https://www.thelantern.com/2026/11/bo-jacksons-career-day-pushes-buckeyes-to-historic-win-over-michigan/",
+   "source": "The Lantern",
+   "summary": "Wide receiver Jeremiah Smith bolstered his Heisman Trophy candidacy with three touchdown receptions Saturday in what was likely his last game in an Ohio State uniform. The other three Ohio State touchdowns were scored Saturday were by a player who still has much to show Buckeye Nation: Bo Jackson. Jackson, who set his career high [&#8230;]",
+   "image": "https://www.thelantern.com/files/2026/11/IMG_2876-530x353.jpg",
+   "sourceLogo": "https://bpb-us-e1.wpmucdn.com/www.thelantern.com/dist/c/1/files/2023/08/cropped-cropped-cropped-NEW-LOGO-2grhniz-192x192.png",
+   "published": "2026-11-29T00:42:37+00:00"
+  },
+  {
+   "title": "Ohio State\u2019s defense bounces back in 45-0 shutout win over Michigan",
+   "link": "https://www.thelantern.com/2026/11/ohio-state-defense-bounces-back-in-45-0-shutout-win-over-michigan/",
+   "source": "The Lantern",
+   "summary": "For much of the season, the Ohio State defense gave up third-down conversions, struggled to get off the field, keep opponents out of the end zone and generate turnovers.\u00a0 Against Michigan, the Buckeyes did all of that\u2013and more. After surrendering 121 points over its past four games, the Buckeyes held Michigan to 150 total yards [&#8230;]",
+   "image": "https://www.thelantern.com/files/2026/11/G6A9661-530x353.jpg",
+   "sourceLogo": "https://bpb-us-e1.wpmucdn.com/www.thelantern.com/dist/c/1/files/2023/08/cropped-cropped-cropped-NEW-LOGO-2grhniz-192x192.png",
+   "published": "2026-11-28T23:44:02+00:00"
+  },
+  {
+   "title": "Ohio State obliterates Michigan 45-0 for largest win in program history against the Wolverines",
+   "link": "https://www.thelantern.com/2026/11/ohio-state-obliterates-michigan-45-0-for-largest-win-in-program-history-against-the-wolverines/",
+   "source": "The Lantern",
+   "summary": "Wide receiver Jeremiah Smith was a featured speaker during Skull Session before \u201cThe Game&#8221;. He had a simple message for Buckeye Nation: \u201cI promise you we&#8217;re walking off that field victorious with another pair of Gold Pants.\u201d Smith was, as usual, a man of his word. The star wide receiver caught three touchdown passes to [&#8230;]",
+   "image": "https://www.thelantern.com/files/2026/11/G6A0630-530x353.jpg",
+   "sourceLogo": "https://bpb-us-e1.wpmucdn.com/www.thelantern.com/dist/c/1/files/2023/08/cropped-cropped-cropped-NEW-LOGO-2grhniz-192x192.png",
+   "published": "2026-11-28T23:36:26+00:00"
+  },
+  {
+   "title": "No. 21 Buckeyes Capture Second Straight Win Over Michigan; Jeremiah Smith Strengthens Heisman Case After Standout Performance",
+   "link": "https://ohiostatebuckeyes.com/news/2026/11/28/football-no-21-buckeyes-capture-second-straight-win-over-michigan-jeremiah-smith-strengthens-heisman-case-after-standout-performance",
+   "source": "Ohio State Athletics",
+   "summary": "<img alt=\"Wide receiver Jeremiah Smith celebrating a touchdown reception doing the Heisman pose.\" src=\"https://ohiostatebuckeyes.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/28/DSC06178.jpg\" /><br /><br />Smith caught eight passes for 90 yards and three touchdowns to cap a historic regular season, and his performance gave Coach Ryan Day and Ohio State another huge victory in college football's biggest rivalry.",
+   "image": "https://ohiostatebuckeyes.com/images/2026/11/28/DSC06178.jpg?width=800",
+   "sourceLogo": "https://ohiostatebuckeyes.com/favicon.ico",
+   "published": "2026-11-28T22:46:00+00:00"
   },
   {
    "title": "Behind Enemy Lines: The Michigan Daily previews \u201cThe Game\u201d",
@@ -120,258 +480,6 @@
    "published": "2026-11-27T21:19:00+00:00"
   },
   {
-   "title": "Ohio State\u2019s Freshman Quarterback Is Facing a Defining Moment in The Game",
-   "link": "https://www.si.com/college/ohiostate/football/ohio-state-s-freshman-quarterback-is-facing-a-defining-moment-in-the-game-01m8f3mntbh2?utm_source=RSS",
-   "source": "Ohio State On SI",
-   "summary": "Luke Fahey has a chance to etch himself into Buckeyes history with a win against Michigan.",
-   "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_1896,h_1066,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/buckeyes_now/01m8f3qebqz3d39s1d20.jpg",
-   "sourceLogo": "https://images2.minutemediacdn.com/image/upload/v1720431406/SI/ON_SI-Favicon_B_96x96_3.ico",
-   "published": "2026-11-27T20:51:43+00:00"
-  },
-  {
-   "title": "The 3-2-1: Legacy-defining moments arrive, young defender in spotlight and more",
-   "link": "https://on3.com/teams/ohio-state-buckeyes/news/the-3-2-1-legacy-defining-moments-arrive-young-defender-in-spotlight-and-more/",
-   "source": "On3",
-   "summary": "Ohio State will face Michigan in a rivalry clash on Saturday afternoon. It's another edition of The Game, and it has major stakes.",
-   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/11/14185200/Bo-Jackson-Photo-by-Lettermen-Row.jpg",
-   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
-   "published": "2026-11-27T20:00:00+00:00"
-  },
-  {
-   "title": "Ohio State War Room: Which commits are visiting for the Michigan game?",
-   "link": "https://on3.com/teams/ohio-state-buckeyes/news/ohio-state-football-recruiting-buckeyes-war-room-intel-commits-caden-moss-ryan-day/",
-   "source": "On3",
-   "summary": "Lettermen Row has the latest on the Buckeyes\u2019 visitors list ahead of the Michigan game in this edition of the Ohio State War Room.",
-   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/11/22003325/The-LR-War-Room-Graphic.jpeg",
-   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
-   "published": "2026-11-27T18:09:18+00:00"
-  },
-  {
-   "title": "Scarlet Spreadsheet: What the analytics say about Ohio State vs. Michigan",
-   "link": "https://www.landgrantholyland.com/ohio-state-football/127033/scarlet-spreadsheet-what-the-analytics-say-about-ohio-state-vs-michigan",
-   "source": "Land-Grant Holy Land",
-   "summary": "College football has evolved so rapidly over the last several years, and there are an increasing variety of ways to break down any given Saturday. Here on Scarlet Spreadsheet, we are going to compile all of the various analytical models to get the best possible preview of each of Ohio State\u2019s matchups throughout the 2026 [&#8230;]",
-   "image": "https://platform.landgrantholyland.com/wp-content/uploads/sites/96/2026/11/gettyimages-2306393433.jpg?quality=90&strip=all&crop=0,0,100,100",
-   "sourceLogo": "https://platform.sbnation.com/wp-content/uploads/sites/2/team-logos/logo-landgrantholyland.png?w=180",
-   "published": "2026-11-27T16:22:22+00:00"
-  },
-  {
-   "title": "The ultimate Ohio State visitors list for the Michigan game",
-   "link": "https://on3.com/teams/ohio-state-buckeyes/news/the-ultimate-ohio-state-visitors-list-for-the-michigan-game/",
-   "source": "On3",
-   "summary": "Ohio State hosts Michigan on Saturday in its final home game of the season. Lettermen Row has the ultimate visitors list.",
-   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/03/28212040/SP5Recruits-9.jpg",
-   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
-   "published": "2026-11-27T15:00:00+00:00"
-  },
-  {
-   "title": "Ohio State suffers major blow to 2027 recruiting class as 5-star defensive end flips to Miami",
-   "link": "https://www.landgrantholyland.com/ohio-state-recruiting/127037/ohio-state-suffers-major-blow-to-2027-recruiting-class-as-5-star-defensive-end-flips-to-miami",
-   "source": "Land-Grant Holy Land",
-   "summary": "Not much to be thankful for on the recruiting front yesterday, as Ohio State lost the highest-ranked member of its 2027 class in five-star defensive end, DJ Jacobs. Committed to the Buckeyes since December of last year, Jacobs was the crown jewel of this class and a player talented enough to make an impact early [&#8230;]",
-   "image": "https://platform.landgrantholyland.com/wp-content/uploads/sites/96/2025/11/imagn-23579184.jpg?quality=90&strip=all&crop=0,0,100,100",
-   "sourceLogo": "https://platform.sbnation.com/wp-content/uploads/sites/2/team-logos/logo-landgrantholyland.png?w=180",
-   "published": "2026-11-27T13:19:44+00:00"
-  },
-  {
-   "title": "3 & Out: Ohio State seeks a win over Michigan in a lost season",
-   "link": "https://www.landgrantholyland.com/ohio-state-football/126908/3-and-out-ohio-state-buckeyes-michigan-wolverines-players-to-watch-keys-prediction-big-ten-college-football",
-   "source": "Land-Grant Holy Land",
-   "summary": "First Down Players to watch for Michigan 1) John Henry Daley By the end of The Game, Ohio State quarterback Luke Fahey will likely be sick of seeing John Henry Daley. The defensive end has 11 tackles for loss and eight sacks in his first season with Michigan. After starting his career with BYU, Daley [&#8230;]",
-   "image": "https://platform.landgrantholyland.com/wp-content/uploads/sites/96/2026/11/reuters-tagreuters.com2026newsml_MT1USATODAY304261611089825739.jpg?quality=90&strip=all&crop=0,0,100,100",
-   "sourceLogo": "https://platform.sbnation.com/wp-content/uploads/sites/2/team-logos/logo-landgrantholyland.png?w=180",
-   "published": "2026-11-27T13:17:26+00:00"
-  },
-  {
-   "title": "Staff picks: Ohio State meets Michigan in ugly edition of rivalry",
-   "link": "https://on3.com/teams/ohio-state-buckeyes/news/ohio-state-buckeyes-michigan-wolverines-expert-picks-game-predictions/",
-   "source": "On3",
-   "summary": "Lettermen Row has its staff picks of what it believes will happen between Ohio State and Michigan in the Horseshoe on Saturday afternoon.",
-   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/11/14185646/Jeremiah-Smith-11-Photo-by-Lettermen-Row-1.jpg",
-   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
-   "published": "2026-11-27T13:00:00+00:00"
-  },
-  {
-   "title": "Why the Michigan Game Matters More Than Ever for Ohio State and Ryan Day",
-   "link": "https://www.si.com/college/ohiostate/football/why-the-michigan-game-matters-more-than-ever-for-ohio-state-and-ryan-day-01m8azc54esh?utm_source=RSS",
-   "source": "Ohio State On SI",
-   "summary": "Ohio State looks to salvage a disappointing regular season and end its eight-year home win drought against Michigan as pressure mounts on Ryan Day.",
-   "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4500,h_2531,x_0,y_118/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/buckeyes_now/01m8aze5133x5ezy76d5.jpg",
-   "sourceLogo": "https://images2.minutemediacdn.com/image/upload/v1720431406/SI/ON_SI-Favicon_B_96x96_3.ico",
-   "published": "2026-11-27T12:00:00+00:00"
-  },
-  {
-   "title": "Ohio State lost the best recruit in the country to Miami",
-   "link": "https://www.landgrantholyland.com/ohio-state-news/127027/ohio-state-lost-the-best-recruit-in-the-country-to-miami",
-   "source": "Land-Grant Holy Land",
-   "summary": "We know that your life is busy, but that doesn\u2019t mean you want to miss any news about your favorite team. So, we are rounding up all of the most important news, analysis, and commentary from LGHL and the rest of the Buckeye beat. On the gridiron 5 things to know about TTUNJustin Golba, Land-Grant [&#8230;]",
-   "image": "https://platform.landgrantholyland.com/wp-content/uploads/sites/96/2026/11/reuters-tagreuters.com2021newsml_MT1USATODAY16164696947660355.jpg?quality=90&strip=all&crop=0,0,100,100",
-   "sourceLogo": "https://platform.sbnation.com/wp-content/uploads/sites/2/team-logos/logo-landgrantholyland.png?w=180",
-   "published": "2026-11-27T05:13:57+00:00"
-  },
-  {
-   "title": "BLACK FRIDAY SALE: Ohio State coverage for just $30 a year at Lettermen Row",
-   "link": "https://on3.com/teams/ohio-state-buckeyes/news/ohio-state-buckeyes-football-lettermen-row-sale-75-percent-off-black-friday-sale-transfer-portal-coaching-carousel/",
-   "source": "On3",
-   "summary": "Ohio State fans: NOW is time to join Lettermen Row. Premium coverage of the Buckeyes for less than $2.50 per month.",
-   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/11/26213114/on3-promo-b1bf520abc722eff.png",
-   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
-   "published": "2026-11-27T05:01:00+00:00"
-  },
-  {
-   "title": "Ohio State\u2019s entire football program needs a reset, and it needs to start on Sunday",
-   "link": "https://www.landgrantholyland.com/ohio-state-football/127025/ohio-states-entire-football-program-needs-a-reset-and-it-needs-to-start-on-sunday",
-   "source": "Land-Grant Holy Land",
-   "summary": "I love Ohio State football, I love Ohio State basketball, I love Buckeye Donuts, I love Mirror Lake, I love Orton Hall, I love \u201cCarmen Ohio,\u201d I love the Skull Session, I love TBDBITL, I love The Ohio State University. Being a Buckeye is not something I chose; it is who I am. My parents [&#8230;]",
-   "image": "https://platform.landgrantholyland.com/wp-content/uploads/sites/96/2026/11/gettyimages-2303177358.jpg?quality=90&strip=all&crop=0,0,100,100",
-   "sourceLogo": "https://platform.sbnation.com/wp-content/uploads/sites/2/team-logos/logo-landgrantholyland.png?w=180",
-   "published": "2026-11-27T04:43:15+00:00"
-  },
-  {
-   "title": "How to watch No. 21 Ohio State vs. M*ch*g*n for free",
-   "link": "https://www.landgrantholyland.com/ohio-state-football/127023/how-to-watch-ohio-state-vs-michigan-for-free",
-   "source": "Land-Grant Holy Land",
-   "summary": "If you are the type of cord-cutter and TV viewer who cancels your streaming subscriptions after the football season is over and waits to sign back up until games are back on the air, a lot can change in between seasons. It can be incredibly confusing to find the best way to watch a game [&#8230;]",
-   "image": "https://platform.landgrantholyland.com/wp-content/uploads/sites/96/2026/09/ChatGPT-Image-Sep-4-2026-04_44_14-PM.png?quality=90&strip=all&crop=0,0,100,100",
-   "sourceLogo": "https://platform.sbnation.com/wp-content/uploads/sites/2/team-logos/logo-landgrantholyland.png?w=180",
-   "published": "2026-11-27T02:21:20+00:00"
-  },
-  {
-   "title": "2 Things Must Go Right For Ohio State Buckeyes to Beat Michigan Wolverines",
-   "link": "https://www.si.com/college/ohiostate/football/2-things-must-go-right-for-ohio-state-buckeyes-to-beat-michigan-wolverines-01m876ny259t?utm_source=RSS",
-   "source": "Ohio State On SI",
-   "summary": "If these things don't happen, disaster could be brewing in Columbus",
-   "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4561,h_2565,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/buckeyes_now/01m8ahma4r3ktenqwxnv.jpg",
-   "sourceLogo": "https://images2.minutemediacdn.com/image/upload/v1720431406/SI/ON_SI-Favicon_B_96x96_3.ico",
-   "published": "2026-11-26T23:30:00+00:00"
-  },
-  {
-   "title": "Ohio State Recruiting Takes Big Hit As DJ Jacobs Withdraws Commitment",
-   "link": "https://www.si.com/college/ohiostate/recruiting/ohio-state-recruiting-takes-big-hit-as-dj-jacobs-withdraws-commitment-01m8cr0prj62?utm_source=RSS",
-   "source": "Ohio State On SI",
-   "summary": "Five-star EDGE DJ Jacobs announced his decision to back off his commitment from Ohio State just days before signing day.",
-   "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_5496,h_3091,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/buckeyes_now/01m8cv8deer3aw1dvm6h.jpg",
-   "sourceLogo": "https://images2.minutemediacdn.com/image/upload/v1720431406/SI/ON_SI-Favicon_B_96x96_3.ico",
-   "published": "2026-11-26T21:56:49+00:00"
-  },
-  {
-   "title": "Ohio State uncertainty, Buckeyes direction won't make for easy signing period",
-   "link": "https://on3.com/teams/ohio-state-buckeyes/news/ohio-state-buckeyes-football-recruiting-david-jacobs-decommitment-signing-day-woes/",
-   "source": "On3",
-   "summary": "This is premium content.",
-   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/11/26144251/Ryan-Day-by-Lettermen-Row-2.jpg",
-   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
-   "published": "2026-11-26T21:23:54+00:00"
-  },
-  {
-   "title": "Keys To the Game For Ohio State Against Michigan in Rival Matchup",
-   "link": "https://www.si.com/college/ohiostate/football/keys-to-the-game-for-ohio-state-against-michigan-in-rival-matchup-01m89vp37mha?utm_source=RSS",
-   "source": "Ohio State On SI",
-   "summary": "It\u2019s the game everyone stands up for as the Ohio State Buckeyes host their rival, the Michigan Wolverines.",
-   "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_2176,h_1224,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/buckeyes_now/01m89w6pc35ajexr09av.jpg",
-   "sourceLogo": "https://images2.minutemediacdn.com/image/upload/v1720431406/SI/ON_SI-Favicon_B_96x96_3.ico",
-   "published": "2026-11-26T20:00:01+00:00"
-  },
-  {
-   "title": "Three keys for Buckeyes to earn rivalry win over Michigan",
-   "link": "https://on3.com/teams/ohio-state-buckeyes/news/three-keys-for-buckeyes-to-earn-rivalry-win-over-michigan/",
-   "source": "On3",
-   "summary": "Lettermen Row has three keys for the Buckeyes to earn a critical rivalry win and make the sting of this season disappear for one day.",
-   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/10/18002958/Ryan-Day-4-by-Lettermen-Row.jpg",
-   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
-   "published": "2026-11-26T20:00:00+00:00"
-  },
-  {
-   "title": "Five-Star Plus+ defensive end David Jacobs decommits from Ohio State",
-   "link": "https://on3.com/teams/ohio-state-buckeyes/news/ohio-state-football-recruiting-five-star-david-jacobs-decomitment-buckeyes/",
-   "source": "On3",
-   "summary": "Ohio State has lost its top commit in the 2027 class. Five-star David Jacobs has decommitted from the Buckeyes.",
-   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/10/05164610/DJ-Jacobs-by-Lettermen-Row.jpg",
-   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
-   "published": "2026-11-26T19:59:54+00:00"
-  },
-  {
-   "title": "Predicting Ohio State\u2019s Quarterback Room for 2027",
-   "link": "https://www.si.com/college/ohiostate/football/predicting-ohio-state-s-quarterback-room-for-2027-01m8aqhyxyny?utm_source=RSS",
-   "source": "Ohio State On SI",
-   "summary": "Luke Fahey has earned a role in 2027, but Julian Sayin\u2019s decision could send Ohio State to the transfer portal for a starter.",
-   "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_1738,h_977,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/buckeyes_now/01m8armknevbm0vc0p4v.jpg",
-   "sourceLogo": "https://images2.minutemediacdn.com/image/upload/v1720431406/SI/ON_SI-Favicon_B_96x96_3.ico",
-   "published": "2026-11-26T17:00:02+00:00"
-  },
-  {
-   "title": "Five best Ohio State wins over Michigan in last 30 years",
-   "link": "https://on3.com/teams/ohio-state-buckeyes/news/five-best-ohio-state-wins-over-michigan-in-last-30-years/",
-   "source": "On3",
-   "summary": "Ohio State has beaten Michigan 19 times in the last 30 years. Which five of those were the best wins in The Game for the Buckeyes?",
-   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/11/25134104/Troy.jpg",
-   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
-   "published": "2026-11-26T16:00:00+00:00"
-  },
-  {
-   "title": "Ohio State recruiting intel: Flip target schedules return trip to Columbus",
-   "link": "https://on3.com/teams/ohio-state-buckeyes/news/ohio-state-football-recruiting-buckeyes-flip-target-schedules-return-visit-cortez-hankton-ryan-day/",
-   "source": "On3",
-   "summary": "Lettermen Row has the latest on a potential flip target scheduling a return trip to Ohio State for the Michigan game.",
-   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/09/26182502/Cortez-Hankton-by-Lettermen-Row-3.jpg",
-   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
-   "published": "2026-11-26T15:00:00+00:00"
-  },
-  {
-   "title": "Three most important defensive recruits visiting Ohio State for the Michigan game",
-   "link": "https://on3.com/teams/ohio-state-buckeyes/news/ohio-state-football-recruiting-buckeyes-most-important-defensive-recruits-michigan-game-evan-via-five-star/",
-   "source": "On3",
-   "summary": "Lettermen Row highlights the three most important defensive recruits visiting Ohio State for its rivalry game against Michigan.",
-   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/06/11142052/Gaige-Weddle-by-Birm-LR.jpg",
-   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
-   "published": "2026-11-26T13:00:00+00:00"
-  },
-  {
-   "title": "The 3 Best Editions of \u201cThe Game\u201d in the 21st Century: Ohio State vs. Michigan",
-   "link": "https://www.si.com/college/ohiostate/football/the-3-best-editions-of-the-game-in-the-21st-century-ohio-state-vs-michigan-01m887hy6d3s?utm_source=RSS",
-   "source": "Ohio State On SI",
-   "summary": "Ohio State and Michigan have met 121 times ahead of this Saturday's edition of \"The Game.\" Here are the top three meetings of the 21st century.",
-   "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_3280,h_1845,x_138,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/buckeyes_now/01m887v937v5b0k1jhjf.jpg",
-   "sourceLogo": "https://images2.minutemediacdn.com/image/upload/v1720431406/SI/ON_SI-Favicon_B_96x96_3.ico",
-   "published": "2026-11-26T12:00:02+00:00"
-  },
-  {
-   "title": "Ohio State LB Christian Alliegro out for The Game",
-   "link": "https://on3.com/teams/ohio-state-buckeyes/news/ohio-state-lb-christian-alliegro-out-for-the-game/",
-   "source": "On3",
-   "summary": "The Ohio State Buckeyes defensive starting lineup will be without starting linebacker and team leader Christian Alliegro.",
-   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/11/14190234/Christian-Alliegro-Photo-by-Lettermen-Row-2.jpg",
-   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
-   "published": "2026-11-26T01:03:53+00:00"
-  },
-  {
-   "title": "Ohio State Should Keep Tabs on Division II's Leading Passer in Transfer Portal",
-   "link": "https://www.si.com/college/ohiostate/football/ohio-state-should-keep-tabs-on-division-ii-s-leading-passer-in-transfer-portal-01m8a6jt5kwv?utm_source=RSS",
-   "source": "Ohio State On SI",
-   "summary": "The Ohio State Buckeyes may not be looking to add a transfer portal quarterback to the team for the 2027 season, but that doesn't mean they should stop monitoring the market. Highly touted Division II QB Gunnar Hensley is drawing some national attention.",
-   "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4500,h_2531,x_0,y_311/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/buckeyes_now/01m8a6vsm9tr6kf87rsa.jpg",
-   "sourceLogo": "https://images2.minutemediacdn.com/image/upload/v1720431406/SI/ON_SI-Favicon_B_96x96_3.ico",
-   "published": "2026-11-26T00:00:00+00:00"
-  },
-  {
-   "title": "Former Buckeye\u2019s Breakout Season Raises Questions About Ohio State\u2019s Roster Decisions",
-   "link": "https://www.si.com/college/ohiostate/football/former-buckeye-s-breakout-season-raises-questions-about-ohio-state-s-roster-decisions-01m89x5wa178?utm_source=RSS",
-   "source": "Ohio State On SI",
-   "summary": "Jelani Thurman\u2019s breakout season at North Carolina has earned him a spot as a John Mackey Award finalist while raising questions about Ohio State head coach Ryan Day\u2019s transfer portal strategy and how the Buckeyes utilized the 6-foot-6 tight end during hi",
-   "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_3591,h_2019,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/buckeyes_now/01m89xar8v63vy3dkctp.jpg",
-   "sourceLogo": "https://images2.minutemediacdn.com/image/upload/v1720431406/SI/ON_SI-Favicon_B_96x96_3.ico",
-   "published": "2026-11-25T22:00:00+00:00"
-  },
-  {
-   "title": "Inside look at Michigan with The Wolverine's Clayton Sayfie",
-   "link": "https://on3.com/teams/ohio-state-buckeyes/news/inside-look-at-michigan-with-the-wolverines-clayton-sayfie/",
-   "source": "On3",
-   "summary": "Lettermen Row wanted an inside look at the 6-5 Michigan Wolverines, so we asked The Wolverine's Clayton Sayfie for his take on things.",
-   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/11/14195249/Copy-of-Michigan-Thumbnail-2026-11-14T175116.997.png",
-   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
-   "published": "2026-11-25T21:00:00+00:00"
-  },
-  {
    "title": "Heyward Selected for Dungy-Thompson Humanitarian Award",
    "link": "https://ohiostatebuckeyes.com/news/2026/11/25/football-heyward-selected-for-dungy-thompson-humanitarian-award",
    "source": "Ohio State Athletics",
@@ -379,15 +487,6 @@
    "image": "https://ohiostatebuckeyes.com/images/2026/11/24/CamHeywardHumanitarianWebsite.jpg?width=800",
    "sourceLogo": "https://ohiostatebuckeyes.com/favicon.ico",
    "published": "2026-11-25T20:30:00+00:00"
-  },
-  {
-   "title": "Over 20 blue-chip recruits now confirmed for Ohio State vs. Michigan",
-   "link": "https://on3.com/teams/ohio-state-buckeyes/news/ohio-state-football-recruiting-over-20-blue-chips-confirmed-for-ohio-state-michigan-ryan-day-buckeyes/",
-   "source": "On3",
-   "summary": "Lettermen Row has confirmed over 20 blue-chip visitors for Ohio State's rivalry game against Michigan on Saturday.",
-   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/06/09155442/IMG_6920.jpg",
-   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
-   "published": "2026-11-25T20:00:00+00:00"
   },
   {
    "title": "Day, Patricia, Smith speak on the Buckeyes\u2019 recent struggles, approach toward final regular-season game against Michigan",
@@ -417,15 +516,6 @@
    "published": "2026-11-24T16:58:00+00:00"
   },
   {
-   "title": "Troy Smith to Serve as Bell Ringer Against Michigan",
-   "link": "https://ohiostatebuckeyes.com/news/2026/11/24/football-troy-smith-to-serve-as-bell-ringer-against-michigan",
-   "source": "Ohio State Athletics",
-   "summary": "<img alt=\"Troy Smith Bell Ringer\" src=\"https://ohiostatebuckeyes.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/23/Website__11_.jpg\" /><br /><br />Troy Smith, the 2006 Heiman Trophy winner and 2014 Ohio State Hall of Fame inductee, is set to serve as the final Bell Ringer of the 2026 season.",
-   "image": "https://ohiostatebuckeyes.com/images/2026/11/23/Website__11_.jpg?width=800",
-   "sourceLogo": "https://ohiostatebuckeyes.com/favicon.ico",
-   "published": "2026-11-24T15:08:00+00:00"
-  },
-  {
    "title": "Ohio State\u2019s defense has unraveled when the Buckeyes needed it the most, costing Fahey, Smith",
    "link": "https://www.thelantern.com/2026/11/ohio-states-defense-has-unraveled-when-the-buckeyes-needed-it-the-most-costing-fahey-smith/",
    "source": "The Lantern",
@@ -444,15 +534,6 @@
    "published": "2026-11-23T02:20:35+00:00"
   },
   {
-   "title": "Buckeyes Ready for The Game on Saturday",
-   "link": "https://ohiostatebuckeyes.com/news/2026/11/22/football-buckeyes-ready-for-the-game-on-saturday",
-   "source": "Ohio State Athletics",
-   "summary": "<img alt=\"Austin Seireveld\" src=\"https://ohiostatebuckeyes.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/22/251129_OSUFB_GAMEDAY_TUN_SM_0667.jpg\" /><br /><br />Ohio State closes the regular season, playing host to Michigan. Kickoff is scheduled for Noon ET.",
-   "image": "https://ohiostatebuckeyes.com/images/2026/11/22/251129_OSUFB_GAMEDAY_TUN_SM_0667.jpg?width=800",
-   "sourceLogo": "https://ohiostatebuckeyes.com/favicon.ico",
-   "published": "2026-11-22T23:31:00+00:00"
-  },
-  {
    "title": "No. 14 Ohio State\u2019s woes continue, CFP hopes diminished with crushing loss to Nebraska",
    "link": "https://www.thelantern.com/2026/11/no-14-ohio-states-woes-continue-cfp-hopes-diminished-with-crushing-loss-to-nebraska/",
    "source": "The Lantern",
@@ -460,87 +541,6 @@
    "image": "https://www.thelantern.com/files/2026/11/21Nov2026-OSUvsNEBRASKA-4.jpg",
    "sourceLogo": "https://bpb-us-e1.wpmucdn.com/www.thelantern.com/dist/c/1/files/2023/08/cropped-cropped-cropped-NEW-LOGO-2grhniz-192x192.png",
    "published": "2026-11-21T22:51:32+00:00"
-  },
-  {
-   "title": "Third downs plague No. 14 Buckeyes in a 31-28 crumbling loss to Nebraska",
-   "link": "https://www.thelantern.com/2026/11/third-downs-plague-no-14-buckeyes-in-a-31-28-crumbling-loss-to-nebraska/",
-   "source": "The Lantern",
-   "summary": "Ohio State needed one stop. It just could not get the job done. Trailing Nebraska by three points late in the fourth quarter, the Buckeyes watched quarterback Anthony Colandrea convert two third downs on the Cornhuskers&#8217; final possession, draining the clock and eliminating any hope of an Ohio State comeback.\u00a0 \u201cWe just gotta do better [&#8230;]",
-   "image": "https://www.thelantern.com/files/2026/11/2E5A7035.jpg",
-   "sourceLogo": "https://bpb-us-e1.wpmucdn.com/www.thelantern.com/dist/c/1/files/2023/08/cropped-cropped-cropped-NEW-LOGO-2grhniz-192x192.png",
-   "published": "2026-11-21T22:51:31+00:00"
-  },
-  {
-   "title": "Buckeyes Drop Tightly Contested Game at Nebraska",
-   "link": "https://ohiostatebuckeyes.com/news/2026/11/21/football-buckeyes-drop-tightly-contested-game-at-nebraska",
-   "source": "Ohio State Athletics",
-   "summary": "<img alt=\"Ohio State Football at Nebraska\" src=\"https://ohiostatebuckeyes.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/21/FBALL_NBSKA_GAme173.JPG\" /><br /><br />The Buckeyes close out its road schedule at Nebraska on Saturday, Nov. 21.",
-   "image": "https://ohiostatebuckeyes.com/images/2026/11/21/FBALL_NBSKA_GAme173.JPG?width=800",
-   "sourceLogo": "https://ohiostatebuckeyes.com/favicon.ico",
-   "published": "2026-11-21T21:27:00+00:00"
-  },
-  {
-   "title": "BROADCAST INFORMATION: No. 16 Ohio State vs. Nebraska",
-   "link": "https://ohiostatebuckeyes.com/news/2026/11/20/football-broadcast-information-no-16-ohio-state-vs-nebraska",
-   "source": "Ohio State Athletics",
-   "summary": "<img alt=\"Ohio State offense in a huddle on the field vs. Northwestern.\" src=\"https://ohiostatebuckeyes.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/20/DSC08312.jpg\" /><br /><br />COLUMBUS, Ohio \u2013 No. 16 Ohio State will travel to Nebraska for the team's week 12 match up and final road trip of the regular season.",
-   "image": "https://ohiostatebuckeyes.com/images/2026/11/20/DSC08312.jpg?width=800",
-   "sourceLogo": "https://ohiostatebuckeyes.com/favicon.ico",
-   "published": "2026-11-20T19:18:00+00:00"
-  },
-  {
-   "title": "Buckeyes Speak to the Media Following Wednesday's Practice",
-   "link": "https://ohiostatebuckeyes.com/news/2026/11/18/football-buckeyes-speak-to-the-media-following-wednesdays-practice",
-   "source": "Ohio State Athletics",
-   "summary": "<img alt=\"Head Coach Ryan Day Speaks to Media After Wednesday Practice\" src=\"https://ohiostatebuckeyes.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/18/20250123MGWBBvsArkansas-4326.jpg\" /><br /><br />",
-   "image": "https://ohiostatebuckeyes.com/images/2026/11/18/20250123MGWBBvsArkansas-4326.jpg?width=800",
-   "sourceLogo": "https://ohiostatebuckeyes.com/favicon.ico",
-   "published": "2026-11-19T01:42:00+00:00"
-  },
-  {
-   "title": "UpDAYtes: Ryan Day speaks on Ohio State\u2019s postseason pursuit, freshmen playing time ahead of final road game against Nebraska",
-   "link": "https://www.thelantern.com/2026/11/updaytes-ryan-day-speaks-on-ohio-states-postseason-pursuit-freshmen-playing-time-ahead-of-final-road-game-against-nebraska/",
-   "source": "The Lantern",
-   "summary": "Ohio State is set to play its final road game of the season. Coming off an 28-19 victory against Northwestern, Ohio State head coach Ryan Day spoke with the media Tuesday afternoon at the Woody Hayes Athletic Center ahead of the Buckeyes\u2019 matchup against Nebraska Saturday. The Buckeyes have not lost to the Cornhuskers since [&#8230;]",
-   "image": "https://www.thelantern.com/files/2026/11/2E5A2737-530x353.jpg",
-   "sourceLogo": "https://bpb-us-e1.wpmucdn.com/www.thelantern.com/dist/c/1/files/2023/08/cropped-cropped-cropped-NEW-LOGO-2grhniz-192x192.png",
-   "published": "2026-11-18T04:09:25+00:00"
-  },
-  {
-   "title": "Pro Bucks: Week 10",
-   "link": "https://ohiostatebuckeyes.com/news/2026/11/17/football-pro-bucks-week-10",
-   "source": "Ohio State Athletics",
-   "summary": "<img alt=\"Jaxon Smith-Njigba\" src=\"https://ohiostatebuckeyes.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/17/ap25278775077569.jpg\" /><br /><br />COLUMBUS, Ohio \u2013 Many Ohio State standouts notched impressive performances across the NFL in Week 10, highlighted by Jaxon Smith-Njigba's 171 receiving yards, Quinshon Judkins' game-winning touchdown and another 100-yard receiving performance from Garrett Wilson. On the defensive side of the ball, rookies Arvell Reese, Sonny Styles and Caleb Downs each led their respective teams in tackles, continuing their",
-   "image": "https://ohiostatebuckeyes.com/images/2026/11/17/ap25278775077569.jpg?width=800",
-   "sourceLogo": "https://ohiostatebuckeyes.com/favicon.ico",
-   "published": "2026-11-17T14:50:00+00:00"
-  },
-  {
-   "title": "Script Ohio\u2019s beginnings remain a source of rivalry bragging rights",
-   "link": "https://www.thelantern.com/2026/11/script-ohios-beginnings-remain-a-source-of-rivalry-bragging-rights/",
-   "source": "The Lantern",
-   "summary": "For nearly 90 years, the Ohio State University Marching Band has formed one of the most recognized traditions in college football.\u00a0 With each choreographed step, the band spells out \u201cOhio\u201d in cursive, bringing four letters to life across the field at Ohio Stadium. Before Script Ohio belonged to the Buckeyes, a version of its letters [&#8230;]",
-   "image": "https://www.thelantern.com/files/2026/11/ohio-v-ohio-530x353.jpg",
-   "sourceLogo": "https://bpb-us-e1.wpmucdn.com/www.thelantern.com/dist/c/1/files/2023/08/cropped-cropped-cropped-NEW-LOGO-2grhniz-192x192.png",
-   "published": "2026-11-16T01:55:30+00:00"
-  },
-  {
-   "title": "The crossed out \u201cM\u201d seen around the nation: Former Brutus recounts the day he cemented himself in mascot history",
-   "link": "https://www.thelantern.com/2026/11/the-crossed-out-m-seen-around-the-nation-former-brutus-recounts-the-day-he-cemented-himself-in-mascot-history/",
-   "source": "The Lantern",
-   "summary": "With snow covering the Michigan Stadium turf and Ohio State leading its biggest rival, Brutus Buckeye saw an opportunity too good to pass up. During a third-quarter timeout in the Buckeyes&#8217; 2025 win over Michigan, Brutus shuffled across the Wolverines&#8217; end zone, dragging his feet through the snow to cross out the block \u201cM\u201d painted [&#8230;]",
-   "image": "https://www.thelantern.com/files/2026/11/flat-side-by-side-530x353.jpg",
-   "sourceLogo": "https://bpb-us-e1.wpmucdn.com/www.thelantern.com/dist/c/1/files/2023/08/cropped-cropped-cropped-NEW-LOGO-2grhniz-192x192.png",
-   "published": "2026-11-16T01:32:32+00:00"
-  },
-  {
-   "title": "Three-star recruit to three-time All-American: James Laurinaitis to enter College Football Hall of Fame",
-   "link": "https://www.thelantern.com/2026/11/three-star-recruit-to-three-time-all-american-james-laurinaitis-enters-college-football-hall-of-fame/",
-   "source": "The Lantern",
-   "summary": "In 2005, James Laurinaitis walked into the Woody Hayes Athletic Center as an out-of-state three-star recruit with clear goals. He wanted to become an All-American. He wanted to win the Butkus Award as the nation\u2019s best linebacker. One goal never crossed his mind. On Dec. 8, Laurinaitis, Ohio State\u2019s current linebackers coach, will enter the [&#8230;]",
-   "image": "https://www.thelantern.com/files/2026/11/IMG_8761-530x353.jpg",
-   "sourceLogo": "https://bpb-us-e1.wpmucdn.com/www.thelantern.com/dist/c/1/files/2023/08/cropped-cropped-cropped-NEW-LOGO-2grhniz-192x192.png",
-   "published": "2026-11-16T00:58:08+00:00"
   }
  ]
 }

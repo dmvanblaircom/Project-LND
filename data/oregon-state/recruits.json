@@ -30,7 +30,7 @@
    "state": "CA",
    "grade": 77,
    "rank": null,
-   "positionRank": 57,
+   "positionRank": 58,
    "stateRank": 61,
    "status": "Verbal"
   },
@@ -56,7 +56,7 @@
    "state": "AZ",
    "grade": 76,
    "rank": null,
-   "positionRank": 121,
+   "positionRank": 122,
    "stateRank": 25,
    "status": "Verbal"
   },
@@ -82,7 +82,7 @@
    "state": "OR",
    "grade": 75,
    "rank": null,
-   "positionRank": 83,
+   "positionRank": 85,
    "stateRank": 4,
    "status": "Verbal"
   },
@@ -95,8 +95,8 @@
    "state": "CA",
    "grade": 74,
    "rank": null,
-   "positionRank": 81,
-   "stateRank": 125,
+   "positionRank": 84,
+   "stateRank": 127,
    "status": "Verbal"
   },
   {
@@ -108,8 +108,8 @@
    "state": "CA",
    "grade": 74,
    "rank": null,
-   "positionRank": 142,
-   "stateRank": 124,
+   "positionRank": 150,
+   "stateRank": 126,
    "status": "Verbal"
   },
   {
@@ -121,7 +121,7 @@
    "state": "KY",
    "grade": 74,
    "rank": null,
-   "positionRank": 145,
+   "positionRank": 146,
    "stateRank": 19,
    "status": "Verbal"
   },
@@ -134,8 +134,8 @@
    "state": "WA",
    "grade": 74,
    "rank": null,
-   "positionRank": 108,
-   "stateRank": 15,
+   "positionRank": 110,
+   "stateRank": 16,
    "status": "Verbal"
   },
   {
@@ -147,8 +147,8 @@
    "state": "CA",
    "grade": 74,
    "rank": null,
-   "positionRank": 143,
-   "stateRank": 129,
+   "positionRank": 151,
+   "stateRank": 131,
    "status": "Verbal"
   },
   {
@@ -160,8 +160,8 @@
    "state": "FL",
    "grade": 73,
    "rank": null,
-   "positionRank": 155,
-   "stateRank": 182,
+   "positionRank": 166,
+   "stateRank": 188,
    "status": "Verbal"
   },
   {
@@ -173,8 +173,8 @@
    "state": "UT",
    "grade": 73,
    "rank": null,
-   "positionRank": 112,
-   "stateRank": 33,
+   "positionRank": 117,
+   "stateRank": 37,
    "status": "Verbal"
   },
   {
@@ -186,8 +186,8 @@
    "state": "GA",
    "grade": 73,
    "rank": null,
-   "positionRank": 130,
-   "stateRank": 192,
+   "positionRank": 141,
+   "stateRank": 197,
    "status": "Verbal"
   },
   {
@@ -199,8 +199,34 @@
    "state": "UT",
    "grade": 73,
    "rank": null,
-   "positionRank": 116,
-   "stateRank": 34,
+   "positionRank": 121,
+   "stateRank": 38,
+   "status": "Verbal"
+  },
+  {
+   "id": "274826",
+   "name": "Darren Goodman",
+   "position": "TE-H",
+   "highSchool": "Redding Christian School",
+   "city": "Redding",
+   "state": "CA",
+   "grade": 72,
+   "rank": null,
+   "positionRank": 85,
+   "stateRank": 185,
+   "status": "Verbal"
+  },
+  {
+   "id": "274786",
+   "name": "Derek Earl",
+   "position": "CB",
+   "highSchool": "Willamette High School",
+   "city": "Eugene",
+   "state": "OR",
+   "grade": 72,
+   "rank": null,
+   "positionRank": 189,
+   "stateRank": 8,
    "status": "Verbal"
   },
   {
@@ -212,8 +238,8 @@
    "state": "CA",
    "grade": 72,
    "rank": null,
-   "positionRank": 100,
-   "stateRank": 179,
+   "positionRank": 104,
+   "stateRank": 182,
    "status": "Verbal"
   },
   {
@@ -225,8 +251,8 @@
    "state": "TX",
    "grade": 72,
    "rank": null,
-   "positionRank": 147,
-   "stateRank": 271,
+   "positionRank": 155,
+   "stateRank": 282,
    "status": "Verbal"
   },
   {
@@ -238,36 +264,10 @@
    "state": "OR",
    "grade": 71,
    "rank": null,
-   "positionRank": 151,
-   "stateRank": 9,
-   "status": "Verbal"
-  },
-  {
-   "id": "274826",
-   "name": "Darren Goodman",
-   "position": "TE-H",
-   "highSchool": "Redding Christian School",
-   "city": "Redding",
-   "state": "CA",
-   "grade": 43,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Verbal"
-  },
-  {
-   "id": "274786",
-   "name": "Derek Earl",
-   "position": "CB",
-   "highSchool": "Willamette High School",
-   "city": "Eugene",
-   "state": "OR",
-   "grade": 43,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
+   "positionRank": 154,
+   "stateRank": 10,
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-28T04:42Z"
+ "fetchedAt": "2026-12-02T12:14Z"
 }

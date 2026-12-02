@@ -7,20 +7,13 @@
  "sourceLabel": "BigTen.org",
  "pdf": null,
  "parser": 1,
- "fetchedAt": "2026-11-28T01:08:49.732694+00:00",
+ "fetchedAt": "2026-11-28T23:38:40.282567+00:00",
  "reported": true,
- "effectiveAt": "2026-11-27",
- "heading": "Update 2",
+ "effectiveAt": "2026-11-28",
+ "heading": "Game Day",
  "kickoffDate": "2026-11-28",
  "game": "vs. Michigan State",
  "players": [
-  {
-   "pos": "WR",
-   "no": "0",
-   "name": "Dyzier Carter",
-   "status": "probable",
-   "detail": ""
-  },
   {
    "pos": "DB",
    "no": "1",
@@ -32,7 +25,7 @@
    "pos": "RB",
    "no": "3",
    "name": "Antwan Raymond",
-   "status": "questionable",
+   "status": "gtd",
    "detail": ""
   },
   {
@@ -67,7 +60,7 @@
    "pos": "QB",
    "no": "10",
    "name": "AJ Surace",
-   "status": "questionable",
+   "status": "gtd",
    "detail": ""
   },
   {
@@ -78,31 +71,10 @@
    "detail": ""
   },
   {
-   "pos": "QB",
-   "no": "12",
-   "name": "Dylan Lonergan",
-   "status": "probable",
-   "detail": ""
-  },
-  {
    "pos": "DB",
    "no": "20",
    "name": "Chris Joines",
    "status": "out-game",
-   "detail": ""
-  },
-  {
-   "pos": "DB",
-   "no": "27",
-   "name": "Sage Clawges",
-   "status": "probable",
-   "detail": ""
-  },
-  {
-   "pos": "LB",
-   "no": "38",
-   "name": "Joey Kopec",
-   "status": "probable",
    "detail": ""
   },
   {

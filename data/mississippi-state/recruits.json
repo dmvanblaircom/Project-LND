@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "344",
  "classYear": 2027,
- "listed": 15,
+ "listed": 14,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -48,19 +48,6 @@
    "status": "Verbal"
   },
   {
-   "id": "268518",
-   "name": "Jaden Bayonne",
-   "position": "DT",
-   "highSchool": "Alexandria Senior High School",
-   "city": "Alexandria",
-   "state": "LA",
-   "grade": 79,
-   "rank": null,
-   "positionRank": 41,
-   "stateRank": 18,
-   "status": "Verbal"
-  },
-  {
    "id": "271919",
    "name": "Gavin Hampton",
    "position": "QB-PP",
@@ -82,7 +69,7 @@
    "state": "GA",
    "grade": 77,
    "rank": null,
-   "positionRank": 65,
+   "positionRank": 66,
    "stateRank": 103,
    "status": "Verbal"
   },
@@ -90,8 +77,8 @@
    "id": "266297",
    "name": "Trae'kerrion Collins",
    "position": "S",
-   "highSchool": "Ridgeland High School",
-   "city": "Hazlehurst",
+   "highSchool": "Terry High School",
+   "city": "Terry",
    "state": "MS",
    "grade": 77,
    "rank": null,
@@ -121,8 +108,8 @@
    "state": "MS",
    "grade": 76,
    "rank": null,
-   "positionRank": 60,
-   "stateRank": 25,
+   "positionRank": 62,
+   "stateRank": 26,
    "status": "Verbal"
   },
   {
@@ -134,7 +121,7 @@
    "state": "MS",
    "grade": 76,
    "rank": null,
-   "positionRank": 158,
+   "positionRank": 161,
    "stateRank": 30,
    "status": "Verbal"
   },
@@ -147,8 +134,8 @@
    "state": "TN",
    "grade": 75,
    "rank": null,
-   "positionRank": 129,
-   "stateRank": 45,
+   "positionRank": 135,
+   "stateRank": 48,
    "status": "Verbal"
   },
   {
@@ -160,8 +147,8 @@
    "state": "TN",
    "grade": 75,
    "rank": null,
-   "positionRank": 42,
-   "stateRank": 48,
+   "positionRank": 44,
+   "stateRank": 51,
    "status": "Verbal"
   },
   {
@@ -173,21 +160,8 @@
    "state": "LA",
    "grade": 75,
    "rank": null,
-   "positionRank": 90,
+   "positionRank": 91,
    "stateRank": 43,
-   "status": "Verbal"
-  },
-  {
-   "id": "274812",
-   "name": "Jourdan Butler",
-   "position": "TE-Y",
-   "highSchool": null,
-   "city": "Pearl",
-   "state": "MS",
-   "grade": 74,
-   "rank": 148,
-   "positionRank": 6,
-   "stateRank": 21,
    "status": "Verbal"
   },
   {
@@ -202,7 +176,20 @@
    "positionRank": 19,
    "stateRank": 37,
    "status": "Verbal"
+  },
+  {
+   "id": "275002",
+   "name": "Noah Gillon",
+   "position": "QB-PP",
+   "highSchool": null,
+   "city": "Booneville",
+   "state": "MS",
+   "grade": 73,
+   "rank": 169,
+   "positionRank": 5,
+   "stateRank": 26,
+   "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-25T15:12Z"
+ "fetchedAt": "2026-12-02T12:13Z"
 }

@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "258",
  "classYear": 2027,
- "listed": 15,
+ "listed": 14,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -30,8 +30,8 @@
    "state": "FL",
    "grade": 77,
    "rank": null,
-   "positionRank": 77,
-   "stateRank": 91,
+   "positionRank": 79,
+   "stateRank": 92,
    "status": "Verbal"
   },
   {
@@ -43,8 +43,8 @@
    "state": "VA",
    "grade": 76,
    "rank": null,
-   "positionRank": 108,
-   "stateRank": 22,
+   "positionRank": 109,
+   "stateRank": 23,
    "status": "Verbal"
   },
   {
@@ -82,8 +82,8 @@
    "state": "VA",
    "grade": 76,
    "rank": null,
-   "positionRank": 163,
-   "stateRank": 29,
+   "positionRank": 166,
+   "stateRank": 30,
    "status": "Verbal"
   },
   {
@@ -108,8 +108,8 @@
    "state": "GA",
    "grade": 76,
    "rank": null,
-   "positionRank": 36,
-   "stateRank": 137,
+   "positionRank": 38,
+   "stateRank": 138,
    "status": "Verbal"
   },
   {
@@ -121,15 +121,15 @@
    "state": "VA",
    "grade": 76,
    "rank": null,
-   "positionRank": 112,
-   "stateRank": 28,
+   "positionRank": 114,
+   "stateRank": 29,
    "status": "Verbal"
   },
   {
    "id": "268715",
    "name": "Tajeh Watson-Martin",
    "position": "WR",
-   "highSchool": "Belton-Honea Path High School",
+   "highSchool": "Westside High School",
    "city": "Honea Path",
    "state": "SC",
    "grade": 76,
@@ -147,8 +147,8 @@
    "state": "VA",
    "grade": 76,
    "rank": null,
-   "positionRank": 123,
-   "stateRank": 26,
+   "positionRank": 124,
+   "stateRank": 27,
    "status": "Verbal"
   },
   {
@@ -160,7 +160,7 @@
    "state": "CT",
    "grade": 75,
    "rank": null,
-   "positionRank": 133,
+   "positionRank": 134,
    "stateRank": 7,
    "status": "Verbal"
   },
@@ -173,21 +173,8 @@
    "state": "MD",
    "grade": 75,
    "rank": null,
-   "positionRank": 18,
+   "positionRank": 19,
    "stateRank": 34,
-   "status": "Verbal"
-  },
-  {
-   "id": "274813",
-   "name": "Alvin Holland",
-   "position": "OG",
-   "highSchool": "King's Fork High School",
-   "city": "Suffolk",
-   "state": "VA",
-   "grade": 74,
-   "rank": null,
-   "positionRank": 99,
-   "stateRank": 38,
    "status": "Verbal"
   },
   {
@@ -199,10 +186,10 @@
    "state": "VA",
    "grade": 74,
    "rank": null,
-   "positionRank": 202,
-   "stateRank": 36,
+   "positionRank": 209,
+   "stateRank": 37,
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-25T15:16Z"
+ "fetchedAt": "2026-12-02T12:17Z"
 }

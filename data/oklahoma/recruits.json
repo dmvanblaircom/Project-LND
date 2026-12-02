@@ -173,8 +173,8 @@
    "state": "TX",
    "grade": 80,
    "rank": null,
-   "positionRank": 27,
-   "stateRank": 48,
+   "positionRank": 28,
+   "stateRank": 49,
    "status": "Verbal"
   },
   {
@@ -212,7 +212,7 @@
    "state": "OK",
    "grade": 79,
    "rank": null,
-   "positionRank": 25,
+   "positionRank": 24,
    "stateRank": 10,
    "status": "Verbal"
   },
@@ -226,7 +226,7 @@
    "grade": 79,
    "rank": null,
    "positionRank": 48,
-   "stateRank": 63,
+   "stateRank": 64,
    "status": "Verbal"
   },
   {
@@ -238,8 +238,8 @@
    "state": "TX",
    "grade": 79,
    "rank": null,
-   "positionRank": 41,
-   "stateRank": 55,
+   "positionRank": 42,
+   "stateRank": 56,
    "status": "Verbal"
   },
   {
@@ -251,7 +251,7 @@
    "state": "AZ",
    "grade": 79,
    "rank": null,
-   "positionRank": 47,
+   "positionRank": 48,
    "stateRank": 10,
    "status": "Verbal"
   },
@@ -264,8 +264,8 @@
    "state": "TX",
    "grade": 79,
    "rank": null,
-   "positionRank": 52,
-   "stateRank": 72,
+   "positionRank": 53,
+   "stateRank": 73,
    "status": "Verbal"
   },
   {
@@ -278,7 +278,7 @@
    "grade": 78,
    "rank": null,
    "positionRank": 31,
-   "stateRank": 75,
+   "stateRank": 76,
    "status": "Verbal"
   },
   {
@@ -303,8 +303,8 @@
    "state": "TX",
    "grade": 77,
    "rank": null,
-   "positionRank": 46,
-   "stateRank": 111,
+   "positionRank": 47,
+   "stateRank": 113,
    "status": "Verbal"
   },
   {
@@ -317,7 +317,7 @@
    "grade": 77,
    "rank": null,
    "positionRank": 51,
-   "stateRank": 112,
+   "stateRank": 114,
    "status": "Verbal"
   },
   {
@@ -347,6 +347,19 @@
    "status": "Verbal"
   },
   {
+   "id": "274846",
+   "name": "Ben Rogers",
+   "position": "RB",
+   "highSchool": "Newcastle High School",
+   "city": "Newcastle",
+   "state": "OK",
+   "grade": 75,
+   "rank": null,
+   "positionRank": 104,
+   "stateRank": 23,
+   "status": "Verbal"
+  },
+  {
    "id": "273046",
    "name": "Noah Smith",
    "position": "QB-PP",
@@ -356,22 +369,9 @@
    "grade": 75,
    "rank": null,
    "positionRank": 56,
-   "stateRank": 21,
-   "status": "Verbal"
-  },
-  {
-   "id": "274846",
-   "name": "Ben Rogers",
-   "position": "RB",
-   "highSchool": "Newcastle High School",
-   "city": "Newcastle",
-   "state": "OK",
-   "grade": 44,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
+   "stateRank": 24,
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-23T21:40Z"
+ "fetchedAt": "2026-12-02T12:14Z"
 }

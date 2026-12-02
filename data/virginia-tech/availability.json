@@ -7,10 +7,10 @@
  "sourceLabel": "TheACC.com",
  "pdf": null,
  "parser": 1,
- "fetchedAt": "2026-11-28T01:08:53.225123+00:00",
+ "fetchedAt": "2026-11-28T23:38:44.346630+00:00",
  "reported": true,
- "effectiveAt": "2026-11-27",
- "heading": "Update 2",
+ "effectiveAt": "2026-11-28",
+ "heading": "Game Day",
  "kickoffDate": "2026-11-28",
  "game": "vs. Virginia",
  "players": [
@@ -32,7 +32,7 @@
    "pos": "RB",
    "no": "27",
    "name": "Marcellous Hawkins",
-   "status": "questionable",
+   "status": "out-game",
    "detail": ""
   },
   {
@@ -53,14 +53,14 @@
    "pos": "OL",
    "no": "66",
    "name": "Montavious Cunningham",
-   "status": "doubtful",
+   "status": "out-game",
    "detail": ""
   },
   {
    "pos": "OL",
    "no": "72",
    "name": "Justin Terry",
-   "status": "questionable",
+   "status": "out-game",
    "detail": ""
   },
   {
@@ -74,14 +74,14 @@
    "pos": "WR",
    "no": "83",
    "name": "Luke Stuewe",
-   "status": "doubtful",
+   "status": "out-game",
    "detail": ""
   },
   {
    "pos": "DL",
    "no": "99",
    "name": "Emmett Laws",
-   "status": "doubtful",
+   "status": "out-game",
    "detail": ""
   }
  ],

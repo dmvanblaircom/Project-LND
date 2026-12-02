@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "77",
  "classYear": 2027,
- "listed": 23,
+ "listed": 24,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -31,7 +31,7 @@
    "grade": 79,
    "rank": null,
    "positionRank": 54,
-   "stateRank": 69,
+   "stateRank": 70,
    "status": "Verbal"
   },
   {
@@ -43,7 +43,7 @@
    "state": "OH",
    "grade": 79,
    "rank": null,
-   "positionRank": 35,
+   "positionRank": 36,
    "stateRank": 16,
    "status": "Verbal"
   },
@@ -56,8 +56,8 @@
    "state": "TX",
    "grade": 78,
    "rank": null,
-   "positionRank": 69,
-   "stateRank": 91,
+   "positionRank": 68,
+   "stateRank": 92,
    "status": "Verbal"
   },
   {
@@ -69,7 +69,7 @@
    "state": "OH",
    "grade": 78,
    "rank": null,
-   "positionRank": 35,
+   "positionRank": 34,
    "stateRank": 24,
    "status": "Verbal"
   },
@@ -82,7 +82,7 @@
    "state": "CO",
    "grade": 77,
    "rank": null,
-   "positionRank": 69,
+   "positionRank": 71,
    "stateRank": 5,
    "status": "Verbal"
   },
@@ -108,8 +108,8 @@
    "state": "MD",
    "grade": 77,
    "rank": null,
-   "positionRank": 92,
-   "stateRank": 24,
+   "positionRank": 91,
+   "stateRank": 25,
    "status": "Verbal"
   },
   {
@@ -129,13 +129,26 @@
    "id": "272685",
    "name": "Kyle Davis",
    "position": "OLB",
-   "highSchool": "Georgetown Prep",
+   "highSchool": "The St. James Performance Academy",
    "city": "North Bethesda",
-   "state": "MD",
+   "state": "VA",
    "grade": 76,
    "rank": null,
-   "positionRank": 64,
-   "stateRank": 27,
+   "positionRank": 66,
+   "stateRank": 22,
+   "status": "Verbal"
+  },
+  {
+   "id": "271710",
+   "name": "Trent Buttles",
+   "position": "S",
+   "highSchool": "Saint Francis High",
+   "city": "Athol Springs",
+   "state": "NY",
+   "grade": 76,
+   "rank": null,
+   "positionRank": 117,
+   "stateRank": 5,
    "status": "Verbal"
   },
   {
@@ -160,8 +173,8 @@
    "state": "OH",
    "grade": 75,
    "rank": null,
-   "positionRank": 126,
-   "stateRank": 48,
+   "positionRank": 127,
+   "stateRank": 49,
    "status": "Verbal"
   },
   {
@@ -186,7 +199,7 @@
    "state": "DC",
    "grade": 75,
    "rank": null,
-   "positionRank": 94,
+   "positionRank": 95,
    "stateRank": 3,
    "status": "Verbal"
   },
@@ -199,7 +212,7 @@
    "state": "NJ",
    "grade": 74,
    "rank": null,
-   "positionRank": 210,
+   "positionRank": 219,
    "stateRank": 43,
    "status": "Verbal"
   },
@@ -213,7 +226,7 @@
    "grade": 74,
    "rank": null,
    "positionRank": 130,
-   "stateRank": 56,
+   "stateRank": 57,
    "status": "Verbal"
   },
   {
@@ -225,7 +238,7 @@
    "state": "NJ",
    "grade": 74,
    "rank": null,
-   "positionRank": 55,
+   "positionRank": 58,
    "stateRank": 40,
    "status": "Verbal"
   },
@@ -238,8 +251,8 @@
    "state": "FL",
    "grade": 74,
    "rank": null,
-   "positionRank": 141,
-   "stateRank": 151,
+   "positionRank": 142,
+   "stateRank": 155,
    "status": "Verbal"
   },
   {
@@ -251,8 +264,8 @@
    "state": "FL",
    "grade": 74,
    "rank": null,
-   "positionRank": 203,
-   "stateRank": 157,
+   "positionRank": 211,
+   "stateRank": 162,
    "status": "Verbal"
   },
   {
@@ -264,7 +277,7 @@
    "state": "NE",
    "grade": 74,
    "rank": null,
-   "positionRank": 56,
+   "positionRank": 61,
    "stateRank": 10,
    "status": "Verbal"
   },
@@ -277,8 +290,8 @@
    "state": "MN",
    "grade": 73,
    "rank": null,
-   "positionRank": 73,
-   "stateRank": 14,
+   "positionRank": 76,
+   "stateRank": 17,
    "status": "Verbal"
   },
   {
@@ -290,8 +303,8 @@
    "state": "IL",
    "grade": 73,
    "rank": null,
-   "positionRank": 60,
-   "stateRank": 50,
+   "positionRank": 65,
+   "stateRank": 53,
    "status": "Verbal"
   },
   {
@@ -304,9 +317,9 @@
    "grade": 73,
    "rank": null,
    "positionRank": 83,
-   "stateRank": 75,
-   "status": "Verbal"
+   "stateRank": 78,
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-11-25T15:13Z"
+ "fetchedAt": "2026-12-02T12:14Z"
 }

@@ -5,20 +5,20 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "68",
  "classYear": 2027,
- "listed": 16,
+ "listed": 18,
  "committedElsewhere": 0,
  "recruits": [
   {
-   "id": "273025",
-   "name": "Ryce Palepoi",
-   "position": "OLB",
-   "highSchool": "Corner Canyon High School",
-   "city": "Draper",
-   "state": "UT",
-   "grade": 78,
-   "rank": null,
-   "positionRank": 46,
-   "stateRank": 9,
+   "id": "274544",
+   "name": "Winner Ndjibu",
+   "position": "OT",
+   "highSchool": null,
+   "city": "Iowa City",
+   "state": "IA",
+   "grade": 79,
+   "rank": 6,
+   "positionRank": 2,
+   "stateRank": 1,
    "status": "Verbal"
   },
   {
@@ -31,7 +31,7 @@
    "grade": 77,
    "rank": null,
    "positionRank": 87,
-   "stateRank": 10,
+   "stateRank": 11,
    "status": "Verbal"
   },
   {
@@ -43,7 +43,7 @@
    "state": "OR",
    "grade": 77,
    "rank": null,
-   "positionRank": 98,
+   "positionRank": 97,
    "stateRank": 2,
    "status": "Verbal"
   },
@@ -56,8 +56,8 @@
    "state": "WA",
    "grade": 77,
    "rank": null,
-   "positionRank": 48,
-   "stateRank": 9,
+   "positionRank": 49,
+   "stateRank": 10,
    "status": "Verbal"
   },
   {
@@ -95,7 +95,7 @@
    "state": "CA",
    "grade": 76,
    "rank": null,
-   "positionRank": 111,
+   "positionRank": 112,
    "stateRank": 90,
    "status": "Verbal"
   },
@@ -121,7 +121,7 @@
    "state": "CA",
    "grade": 76,
    "rank": null,
-   "positionRank": 85,
+   "positionRank": 86,
    "stateRank": 90,
    "status": "Verbal"
   },
@@ -134,8 +134,21 @@
    "state": "AZ",
    "grade": 75,
    "rank": null,
-   "positionRank": 119,
-   "stateRank": 26,
+   "positionRank": 122,
+   "stateRank": 27,
+   "status": "Verbal"
+  },
+  {
+   "id": "275014",
+   "name": "Kealii Sione",
+   "position": "ILB",
+   "highSchool": null,
+   "city": "Waianae",
+   "state": "HI",
+   "grade": 74,
+   "rank": 93,
+   "positionRank": 4,
+   "stateRank": 2,
    "status": "Verbal"
   },
   {
@@ -147,8 +160,34 @@
    "state": "GA",
    "grade": 74,
    "rank": null,
-   "positionRank": 147,
-   "stateRank": 171,
+   "positionRank": 156,
+   "stateRank": 173,
+   "status": "Verbal"
+  },
+  {
+   "id": "273057",
+   "name": "Linkin Apana",
+   "position": "OLB",
+   "highSchool": "Kamehameha Schools",
+   "city": "Honolulu",
+   "state": "HI",
+   "grade": 74,
+   "rank": null,
+   "positionRank": 94,
+   "stateRank": 4,
+   "status": "Verbal"
+  },
+  {
+   "id": "273532",
+   "name": "Vuk Strbac",
+   "position": "OT",
+   "highSchool": "Maine Township South High School",
+   "city": "Park Ridge",
+   "state": "IL",
+   "grade": 74,
+   "rank": null,
+   "positionRank": 133,
+   "stateRank": 45,
    "status": "Verbal"
   },
   {
@@ -160,7 +199,7 @@
    "state": "IA",
    "grade": 73,
    "rank": null,
-   "positionRank": 73,
+   "positionRank": 79,
    "stateRank": 20,
    "status": "Verbal"
   },
@@ -173,7 +212,7 @@
    "state": "CO",
    "grade": 73,
    "rank": null,
-   "positionRank": 184,
+   "positionRank": 191,
    "stateRank": 10,
    "status": "Verbal"
   },
@@ -187,7 +226,7 @@
    "grade": 73,
    "rank": null,
    "positionRank": 21,
-   "stateRank": 18,
+   "stateRank": 20,
    "status": "Verbal"
   },
   {
@@ -199,23 +238,10 @@
    "state": "ID",
    "grade": 72,
    "rank": null,
-   "positionRank": 168,
+   "positionRank": 170,
    "stateRank": 4,
-   "status": "Verbal"
-  },
-  {
-   "id": "273532",
-   "name": "Vuk Strbac",
-   "position": "OT",
-   "highSchool": "Maine Township South High School",
-   "city": "Park Ridge",
-   "state": "IL",
-   "grade": 44,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-25T15:09Z"
+ "fetchedAt": "2026-12-02T12:09Z"
 }

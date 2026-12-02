@@ -5,22 +5,9 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "24",
  "classYear": 2027,
- "listed": 17,
+ "listed": 15,
  "committedElsewhere": 0,
  "recruits": [
-  {
-   "id": "271592",
-   "name": "Evan Via",
-   "position": "CB",
-   "highSchool": "Ladue Horton Watkins High School",
-   "city": "Saint Louis",
-   "state": "MO",
-   "grade": 81,
-   "rank": 242,
-   "positionRank": 27,
-   "stateRank": 4,
-   "status": "Verbal"
-  },
   {
    "id": "268487",
    "name": "Ben Kolar",
@@ -69,7 +56,7 @@
    "state": "CO",
    "grade": 78,
    "rank": null,
-   "positionRank": 73,
+   "positionRank": 72,
    "stateRank": 4,
    "status": "Verbal"
   },
@@ -82,7 +69,7 @@
    "state": "CA",
    "grade": 77,
    "rank": null,
-   "positionRank": 62,
+   "positionRank": 63,
    "stateRank": 64,
    "status": "Verbal"
   },
@@ -100,19 +87,6 @@
    "status": "Verbal"
   },
   {
-   "id": "273546",
-   "name": "Paisios Polamalu",
-   "position": "S",
-   "highSchool": "Saint Augustine High School",
-   "city": "San Diego",
-   "state": "CA",
-   "grade": 77,
-   "rank": null,
-   "positionRank": 87,
-   "stateRank": 71,
-   "status": "Verbal"
-  },
-  {
    "id": "272523",
    "name": "Brayden White",
    "position": "DT",
@@ -121,8 +95,8 @@
    "state": "TX",
    "grade": 76,
    "rank": null,
-   "positionRank": 78,
-   "stateRank": 129,
+   "positionRank": 79,
+   "stateRank": 131,
    "status": "Verbal"
   },
   {
@@ -147,7 +121,7 @@
    "state": "LA",
    "grade": 76,
    "rank": null,
-   "positionRank": 124,
+   "positionRank": 125,
    "stateRank": 35,
    "status": "Verbal"
   },
@@ -160,8 +134,8 @@
    "state": "FL",
    "grade": 75,
    "rank": null,
-   "positionRank": 127,
-   "stateRank": 135,
+   "positionRank": 128,
+   "stateRank": 139,
    "status": "Verbal"
   },
   {
@@ -187,7 +161,7 @@
    "grade": 74,
    "rank": null,
    "positionRank": 9,
-   "stateRank": 139,
+   "stateRank": 141,
    "status": "Verbal"
   },
   {
@@ -199,7 +173,7 @@
    "state": "LA",
    "grade": 74,
    "rank": null,
-   "positionRank": 20,
+   "positionRank": 21,
    "stateRank": 46,
    "status": "Verbal"
   },
@@ -212,8 +186,8 @@
    "state": "AZ",
    "grade": 74,
    "rank": null,
-   "positionRank": 91,
-   "stateRank": 33,
+   "positionRank": 92,
+   "stateRank": 35,
    "status": "Verbal"
   },
   {
@@ -230,5 +204,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-25T15:14Z"
+ "fetchedAt": "2026-12-02T12:15Z"
 }

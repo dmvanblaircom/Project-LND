@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "202",
  "classYear": 2027,
- "listed": 15,
+ "listed": 17,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -17,7 +17,7 @@
    "state": "TN",
    "grade": 76,
    "rank": null,
-   "positionRank": 104,
+   "positionRank": 106,
    "stateRank": 34,
    "status": "Verbal"
   },
@@ -30,21 +30,8 @@
    "state": "TX",
    "grade": 76,
    "rank": null,
-   "positionRank": 142,
-   "stateRank": 134,
-   "status": "Verbal"
-  },
-  {
-   "id": "273526",
-   "name": "Josiah Robinson",
-   "position": "ATH",
-   "highSchool": "Lee's Summit North High School",
-   "city": "Lee's Summit",
-   "state": "MO",
-   "grade": 74,
-   "rank": null,
-   "positionRank": 86,
-   "stateRank": 16,
+   "positionRank": 143,
+   "stateRank": 136,
    "status": "Verbal"
   },
   {
@@ -56,8 +43,8 @@
    "state": "TX",
    "grade": 74,
    "rank": null,
-   "positionRank": 66,
-   "stateRank": 212,
+   "positionRank": 69,
+   "stateRank": 221,
    "status": "Verbal"
   },
   {
@@ -69,8 +56,21 @@
    "state": "TX",
    "grade": 73,
    "rank": null,
-   "positionRank": 237,
-   "stateRank": 242,
+   "positionRank": 247,
+   "stateRank": 251,
+   "status": "Verbal"
+  },
+  {
+   "id": "275024",
+   "name": "Hudson Chadwick",
+   "position": "ILB",
+   "highSchool": "Calhoun High School",
+   "city": "Calhoun",
+   "state": "GA",
+   "grade": 73,
+   "rank": null,
+   "positionRank": 83,
+   "stateRank": 204,
    "status": "Verbal"
   },
   {
@@ -82,8 +82,8 @@
    "state": "LA",
    "grade": 73,
    "rank": null,
-   "positionRank": 134,
-   "stateRank": 54,
+   "positionRank": 141,
+   "stateRank": 55,
    "status": "Verbal"
   },
   {
@@ -95,8 +95,34 @@
    "state": "OK",
    "grade": 73,
    "rank": null,
-   "positionRank": 179,
-   "stateRank": 24,
+   "positionRank": 185,
+   "stateRank": 28,
+   "status": "Verbal"
+  },
+  {
+   "id": "274019",
+   "name": "Shamar Banner",
+   "position": "QB-PP",
+   "highSchool": "Broken Arrow High School",
+   "city": "Broken Arrow",
+   "state": "OK",
+   "grade": 73,
+   "rank": null,
+   "positionRank": 85,
+   "stateRank": 27,
+   "status": "Verbal"
+  },
+  {
+   "id": "274690",
+   "name": "Reign Illian",
+   "position": "QB-PP",
+   "highSchool": "Maize South High School",
+   "city": "Wichita",
+   "state": "KS",
+   "grade": 72,
+   "rank": null,
+   "positionRank": 95,
+   "stateRank": 10,
    "status": "Verbal"
   },
   {
@@ -108,21 +134,8 @@
    "state": "MO",
    "grade": 72,
    "rank": null,
-   "positionRank": 138,
-   "stateRank": 22,
-   "status": "Verbal"
-  },
-  {
-   "id": "274690",
-   "name": "Reign Illian",
-   "position": "QB-PP",
-   "highSchool": "Maize South High School",
-   "city": "Wichita",
-   "state": "KS",
-   "grade": 44,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
+   "positionRank": 139,
+   "stateRank": 24,
    "status": "Verbal"
   },
   {
@@ -165,6 +178,32 @@
    "status": "Verbal"
   },
   {
+   "id": "275025",
+   "name": "Michael Rowe",
+   "position": "TE-H",
+   "highSchool": "Kell High School",
+   "city": "Marietta",
+   "state": "GA",
+   "grade": 43,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Verbal"
+  },
+  {
+   "id": "275034",
+   "name": "Omarion Cherif",
+   "position": "OT",
+   "highSchool": "Etowah High School",
+   "city": "Attalla",
+   "state": "AL",
+   "grade": 43,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Verbal"
+  },
+  {
    "id": "273533",
    "name": "Ryan Powers",
    "position": "DE",
@@ -189,20 +228,7 @@
    "positionRank": null,
    "stateRank": null,
    "status": "Verbal"
-  },
-  {
-   "id": "274019",
-   "name": "Shamar Banner",
-   "position": "QB-PP",
-   "highSchool": "Broken Arrow High School",
-   "city": "Broken Arrow",
-   "state": "OK",
-   "grade": 43,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-25T15:15Z"
+ "fetchedAt": "2026-12-02T12:16Z"
 }

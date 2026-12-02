@@ -7,10 +7,10 @@
  "sourceLabel": "Big12Sports.com",
  "pdf": null,
  "parser": 1,
- "fetchedAt": "2026-11-28T03:08:46.519448+00:00",
+ "fetchedAt": "2026-11-28T23:38:35.506384+00:00",
  "reported": true,
- "effectiveAt": "2026-11-27",
- "heading": "Update 2",
+ "effectiveAt": "2026-11-28",
+ "heading": "Game Day",
  "kickoffDate": "2026-11-28",
  "game": "at Iowa State",
  "players": [
@@ -25,14 +25,14 @@
    "pos": "QB",
    "no": "10",
    "name": "Dillon Duff",
-   "status": "doubtful",
+   "status": "out-game",
    "detail": ""
   },
   {
    "pos": "CB",
    "no": "25",
    "name": "Zashon Rich",
-   "status": "doubtful",
+   "status": "out-game",
    "detail": ""
   },
   {
@@ -46,14 +46,14 @@
    "pos": "CB",
    "no": "47",
    "name": "Ben Osueke",
-   "status": "doubtful",
+   "status": "out-game",
    "detail": ""
   },
   {
    "pos": "DT",
    "no": "75",
    "name": "Holden Bass",
-   "status": "doubtful",
+   "status": "out-game",
    "detail": ""
   },
   {

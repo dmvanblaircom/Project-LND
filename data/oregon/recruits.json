@@ -212,7 +212,7 @@
    "state": "OR",
    "grade": 80,
    "rank": null,
-   "positionRank": 35,
+   "positionRank": 36,
    "stateRank": 1,
    "status": "Verbal"
   },
@@ -251,8 +251,8 @@
    "state": "WA",
    "grade": 78,
    "rank": null,
-   "positionRank": 75,
-   "stateRank": 7,
+   "positionRank": 74,
+   "stateRank": 8,
    "status": "Verbal"
   },
   {
@@ -264,8 +264,8 @@
    "state": "TX",
    "grade": 78,
    "rank": null,
-   "positionRank": 42,
-   "stateRank": 77,
+   "positionRank": 43,
+   "stateRank": 78,
    "status": "Verbal"
   },
   {
@@ -290,7 +290,7 @@
    "state": "CA",
    "grade": 78,
    "rank": null,
-   "positionRank": 51,
+   "positionRank": 50,
    "stateRank": 44,
    "status": "Verbal"
   },
@@ -316,7 +316,7 @@
    "state": "OR",
    "grade": 76,
    "rank": null,
-   "positionRank": 157,
+   "positionRank": 160,
    "stateRank": 3,
    "status": "Verbal"
   },
@@ -329,7 +329,7 @@
    "state": "CA",
    "grade": 76,
    "rank": null,
-   "positionRank": 161,
+   "positionRank": 164,
    "stateRank": 96,
    "status": "Verbal"
   },
@@ -342,7 +342,7 @@
    "state": "OR",
    "grade": 75,
    "rank": null,
-   "positionRank": 135,
+   "positionRank": 136,
    "stateRank": 5,
    "status": "Verbal"
   },
@@ -355,10 +355,10 @@
    "state": "OR",
    "grade": 74,
    "rank": null,
-   "positionRank": 19,
+   "positionRank": 20,
    "stateRank": 6,
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-27T08:11Z"
+ "fetchedAt": "2026-12-02T12:14Z"
 }

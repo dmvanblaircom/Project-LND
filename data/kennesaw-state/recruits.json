@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "338",
  "classYear": 2027,
- "listed": 15,
+ "listed": 17,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -18,20 +18,20 @@
    "grade": 77,
    "rank": null,
    "positionRank": 8,
-   "stateRank": 42,
+   "stateRank": 43,
    "status": "Verbal"
   },
   {
-   "id": "274560",
-   "name": "Tyran Mosley",
-   "position": "WR",
+   "id": "274908",
+   "name": "Russell Richmond",
+   "position": "S",
    "highSchool": null,
-   "city": "Kosciusko",
-   "state": "MS",
-   "grade": 75,
-   "rank": 43,
-   "positionRank": 4,
-   "stateRank": 3,
+   "city": "Lawrenceville",
+   "state": "GA",
+   "grade": 74,
+   "rank": 103,
+   "positionRank": 14,
+   "stateRank": 9,
    "status": "Verbal"
   },
   {
@@ -42,9 +42,22 @@
    "city": "Powder Springs",
    "state": "GA",
    "grade": 74,
-   "rank": 129,
-   "positionRank": 9,
+   "rank": 135,
+   "positionRank": 11,
    "stateRank": 12,
+   "status": "Verbal"
+  },
+  {
+   "id": "275039",
+   "name": "Tristan Anderson",
+   "position": "CB",
+   "highSchool": null,
+   "city": "Rockmart",
+   "state": "GA",
+   "grade": 74,
+   "rank": 158,
+   "positionRank": 31,
+   "stateRank": 14,
    "status": "Verbal"
   },
   {
@@ -56,8 +69,8 @@
    "state": "AL",
    "grade": 74,
    "rank": null,
-   "positionRank": 153,
-   "stateRank": 69,
+   "positionRank": 164,
+   "stateRank": 72,
    "status": "Verbal"
   },
   {
@@ -70,7 +83,20 @@
    "grade": 73,
    "rank": null,
    "positionRank": 82,
-   "stateRank": 196,
+   "stateRank": 201,
+   "status": "Verbal"
+  },
+  {
+   "id": "273245",
+   "name": "Firass Ibrahim",
+   "position": "S",
+   "highSchool": "Brookwood High School",
+   "city": "Snellville",
+   "state": "GA",
+   "grade": 73,
+   "rank": null,
+   "positionRank": 198,
+   "stateRank": 198,
    "status": "Verbal"
   },
   {
@@ -82,8 +108,8 @@
    "state": "GA",
    "grade": 73,
    "rank": null,
-   "positionRank": 77,
-   "stateRank": 195,
+   "positionRank": 80,
+   "stateRank": 200,
    "status": "Verbal"
   },
   {
@@ -94,8 +120,8 @@
    "city": "Mobile",
    "state": "AL",
    "grade": 72,
-   "rank": 206,
-   "positionRank": 17,
+   "rank": 226,
+   "positionRank": 19,
    "stateRank": 14,
    "status": "Verbal"
   },
@@ -108,8 +134,8 @@
    "state": "GA",
    "grade": 72,
    "rank": null,
-   "positionRank": 185,
-   "stateRank": 217,
+   "positionRank": 192,
+   "stateRank": 223,
    "status": "Verbal"
   },
   {
@@ -121,8 +147,8 @@
    "state": "MS",
    "grade": 72,
    "rank": null,
-   "positionRank": 249,
-   "stateRank": 46,
+   "positionRank": 259,
+   "stateRank": 48,
    "status": "Verbal"
   },
   {
@@ -134,8 +160,8 @@
    "state": "GA",
    "grade": 72,
    "rank": null,
-   "positionRank": 140,
-   "stateRank": 218,
+   "positionRank": 148,
+   "stateRank": 224,
    "status": "Verbal"
   },
   {
@@ -204,5 +230,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-25T15:12Z"
+ "fetchedAt": "2026-12-02T12:12Z"
 }

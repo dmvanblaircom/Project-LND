@@ -7,10 +7,10 @@
  "sourceLabel": "Big12Sports.com",
  "pdf": null,
  "parser": 1,
- "fetchedAt": "2026-11-28T03:08:41.215187+00:00",
+ "fetchedAt": "2026-11-29T01:08:28.539827+00:00",
  "reported": true,
- "effectiveAt": "2026-11-27",
- "heading": "Update 2",
+ "effectiveAt": "2026-11-28",
+ "heading": "Game Day",
  "kickoffDate": "2026-11-28",
  "game": "at Houston",
  "players": [
@@ -22,13 +22,6 @@
    "detail": ""
   },
   {
-   "pos": "LB",
-   "no": "10",
-   "name": "Kyland Reed",
-   "status": "probable",
-   "detail": ""
-  },
-  {
    "pos": "QB",
    "no": "13",
    "name": "Quinn Murphy",
@@ -37,16 +30,9 @@
   },
   {
    "pos": "S",
-   "no": "14",
-   "name": "Daniel Cobbs",
-   "status": "probable",
-   "detail": ""
-  },
-  {
-   "pos": "S",
    "no": "26",
    "name": "Colin Peacock",
-   "status": "doubtful",
+   "status": "gtd",
    "detail": ""
   },
   {

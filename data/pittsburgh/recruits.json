@@ -30,9 +30,9 @@
    "state": "OH",
    "grade": 79,
    "rank": null,
-   "positionRank": 54,
+   "positionRank": 53,
    "stateRank": 18,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271485",
@@ -43,7 +43,7 @@
    "state": "GA",
    "grade": 79,
    "rank": null,
-   "positionRank": 39,
+   "positionRank": 40,
    "stateRank": 51,
    "status": "Verbal"
   },
@@ -51,8 +51,8 @@
    "id": "265008",
    "name": "Jacob Thomas",
    "position": "WR",
-   "highSchool": "Flanagan High School",
-   "city": "Pembroke Pines",
+   "highSchool": "Miami Senior High School",
+   "city": "Miami",
    "state": "FL",
    "grade": 78,
    "rank": null,
@@ -70,7 +70,7 @@
    "grade": 78,
    "rank": null,
    "positionRank": 53,
-   "stateRank": 16,
+   "stateRank": 17,
    "status": "Verbal"
   },
   {
@@ -82,8 +82,8 @@
    "state": "GA",
    "grade": 78,
    "rank": null,
-   "positionRank": 55,
-   "stateRank": 79,
+   "positionRank": 56,
+   "stateRank": 78,
    "status": "Verbal"
   },
   {
@@ -96,7 +96,7 @@
    "grade": 78,
    "rank": null,
    "positionRank": 36,
-   "stateRank": 82,
+   "stateRank": 81,
    "status": "Verbal"
   },
   {
@@ -108,7 +108,7 @@
    "state": "FL",
    "grade": 78,
    "rank": null,
-   "positionRank": 50,
+   "positionRank": 51,
    "stateRank": 65,
    "status": "Verbal"
   },
@@ -160,7 +160,7 @@
    "state": "PA",
    "grade": 77,
    "rank": null,
-   "positionRank": 37,
+   "positionRank": 38,
    "stateRank": 29,
    "status": "Verbal"
   },
@@ -173,8 +173,8 @@
    "state": "FL",
    "grade": 76,
    "rank": null,
-   "positionRank": 131,
-   "stateRank": 124,
+   "positionRank": 132,
+   "stateRank": 127,
    "status": "Verbal"
   },
   {
@@ -187,7 +187,7 @@
    "grade": 76,
    "rank": null,
    "positionRank": 100,
-   "stateRank": 134,
+   "stateRank": 135,
    "status": "Verbal"
   },
   {
@@ -199,7 +199,7 @@
    "state": "OH",
    "grade": 76,
    "rank": null,
-   "positionRank": 81,
+   "positionRank": 82,
    "stateRank": 39,
    "status": "Verbal"
   },
@@ -212,8 +212,8 @@
    "state": "FL",
    "grade": 76,
    "rank": null,
-   "positionRank": 115,
-   "stateRank": 126,
+   "positionRank": 117,
+   "stateRank": 129,
    "status": "Verbal"
   },
   {
@@ -225,8 +225,8 @@
    "state": "GA",
    "grade": 76,
    "rank": null,
-   "positionRank": 77,
-   "stateRank": 138,
+   "positionRank": 78,
+   "stateRank": 139,
    "status": "Verbal"
   },
   {
@@ -239,8 +239,8 @@
    "grade": 75,
    "rank": null,
    "positionRank": 50,
-   "stateRank": 128,
-   "status": "Verbal"
+   "stateRank": 131,
+   "status": "Signed"
   },
   {
    "id": "272714",
@@ -251,8 +251,8 @@
    "state": "GA",
    "grade": 75,
    "rank": null,
-   "positionRank": 125,
-   "stateRank": 150,
+   "positionRank": 130,
+   "stateRank": 151,
    "status": "Verbal"
   },
   {
@@ -264,8 +264,8 @@
    "state": "FL",
    "grade": 75,
    "rank": null,
-   "positionRank": 140,
-   "stateRank": 131,
+   "positionRank": 141,
+   "stateRank": 134,
    "status": "Verbal"
   },
   {
@@ -278,7 +278,7 @@
    "grade": 74,
    "rank": null,
    "positionRank": 9,
-   "stateRank": 148,
+   "stateRank": 152,
    "status": "Verbal"
   },
   {
@@ -290,8 +290,8 @@
    "state": "TX",
    "grade": 74,
    "rank": null,
-   "positionRank": 49,
-   "stateRank": 194,
+   "positionRank": 51,
+   "stateRank": 199,
    "status": "Verbal"
   },
   {
@@ -303,8 +303,8 @@
    "state": "MI",
    "grade": 73,
    "rank": null,
-   "positionRank": 148,
-   "stateRank": 22,
+   "positionRank": 149,
+   "stateRank": 25,
    "status": "Verbal"
   },
   {
@@ -316,10 +316,10 @@
    "state": "GA",
    "grade": 73,
    "rank": null,
-   "positionRank": 117,
-   "stateRank": 189,
+   "positionRank": 118,
+   "stateRank": 193,
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-25T15:14Z"
+ "fetchedAt": "2026-12-02T12:14Z"
 }

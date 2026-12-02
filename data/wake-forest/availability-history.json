@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "team": "wake-forest",
- "updated": "2026-11-28T01:08:53.376602+00:00",
+ "updated": "2026-11-28T23:38:44.491830+00:00",
  "reports": [
   {
    "schema": 1,
@@ -402,10 +402,10 @@
    "sourceLabel": "TheACC.com",
    "pdf": null,
    "parser": 1,
-   "fetchedAt": "2026-11-28T01:08:53.376602+00:00",
+   "fetchedAt": "2026-11-28T23:38:44.491830+00:00",
    "reported": true,
-   "effectiveAt": "2026-11-27",
-   "heading": "Update 2",
+   "effectiveAt": "2026-11-28",
+   "heading": "Game Day",
    "kickoffDate": "2026-11-28",
    "game": "vs. Duke",
    "players": [
@@ -414,13 +414,6 @@
      "no": "4",
      "name": "Ty Clark III",
      "status": "out-game",
-     "detail": ""
-    },
-    {
-     "pos": "DL",
-     "no": "11",
-     "name": "Langston Hardy",
-     "status": "probable",
      "detail": ""
     },
     {
@@ -446,13 +439,6 @@
     },
     {
      "pos": "OL",
-     "no": "74",
-     "name": "John Ohnegian",
-     "status": "probable",
-     "detail": ""
-    },
-    {
-     "pos": "OL",
      "no": "77",
      "name": "Dylan Durbin",
      "status": "out-game",
@@ -463,13 +449,6 @@
      "no": "81",
      "name": "Landon Morris",
      "status": "out-game",
-     "detail": ""
-    },
-    {
-     "pos": "DL",
-     "no": "95",
-     "name": "Brandon Smiley",
-     "status": "probable",
      "detail": ""
     }
    ],

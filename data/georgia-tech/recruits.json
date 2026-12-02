@@ -58,7 +58,7 @@
    "rank": 256,
    "positionRank": 17,
    "stateRank": 30,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "266401",
@@ -109,7 +109,7 @@
    "grade": 79,
    "rank": null,
    "positionRank": 21,
-   "stateRank": 62,
+   "stateRank": 61,
    "status": "Verbal"
   },
   {
@@ -147,7 +147,7 @@
    "state": "AL",
    "grade": 78,
    "rank": null,
-   "positionRank": 74,
+   "positionRank": 73,
    "stateRank": 26,
    "status": "Verbal"
   },
@@ -160,8 +160,8 @@
    "state": "GA",
    "grade": 78,
    "rank": null,
-   "positionRank": 54,
-   "stateRank": 77,
+   "positionRank": 53,
+   "stateRank": 76,
    "status": "Verbal"
   },
   {
@@ -238,21 +238,21 @@
    "state": "GA",
    "grade": 77,
    "rank": null,
-   "positionRank": 76,
+   "positionRank": 75,
    "stateRank": 100,
    "status": "Verbal"
   },
   {
    "id": "265965",
-   "name": "Tristan Willis",
+   "name": "Triston Willis",
    "position": "RB",
-   "highSchool": "Shadow Creek High School",
-   "city": "Pearland",
+   "highSchool": "C. E. King High School",
+   "city": "Houston",
    "state": "TX",
    "grade": 77,
    "rank": null,
    "positionRank": 72,
-   "stateRank": 116,
+   "stateRank": 118,
    "status": "Verbal"
   },
   {
@@ -264,8 +264,8 @@
    "state": "GA",
    "grade": 76,
    "rank": null,
-   "positionRank": 153,
-   "stateRank": 131,
+   "positionRank": 155,
+   "stateRank": 132,
    "status": "Verbal"
   },
   {
@@ -277,7 +277,7 @@
    "state": "GA",
    "grade": 76,
    "rank": null,
-   "positionRank": 32,
+   "positionRank": 33,
    "stateRank": 118,
    "status": "Verbal"
   },
@@ -290,8 +290,8 @@
    "state": "FL",
    "grade": 76,
    "rank": null,
-   "positionRank": 60,
-   "stateRank": 115,
+   "positionRank": 61,
+   "stateRank": 118,
    "status": "Verbal"
   },
   {
@@ -304,9 +304,9 @@
    "grade": 73,
    "rank": null,
    "positionRank": 24,
-   "stateRank": 211,
+   "stateRank": 217,
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-28T04:40Z"
+ "fetchedAt": "2026-12-02T12:11Z"
 }

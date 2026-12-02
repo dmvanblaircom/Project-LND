@@ -18,7 +18,7 @@
    "grade": 80,
    "rank": null,
    "positionRank": 37,
-   "stateRank": 37,
+   "stateRank": 36,
    "status": "Verbal"
   },
   {
@@ -30,7 +30,7 @@
    "state": "OH",
    "grade": 77,
    "rank": null,
-   "positionRank": 78,
+   "positionRank": 77,
    "stateRank": 29,
    "status": "Verbal"
   },
@@ -43,7 +43,7 @@
    "state": "PA",
    "grade": 76,
    "rank": null,
-   "positionRank": 93,
+   "positionRank": 95,
    "stateRank": 33,
    "status": "Verbal"
   },
@@ -56,8 +56,8 @@
    "state": "VA",
    "grade": 75,
    "rank": null,
-   "positionRank": 188,
-   "stateRank": 34,
+   "positionRank": 193,
+   "stateRank": 35,
    "status": "Verbal"
   },
   {
@@ -68,7 +68,7 @@
    "city": "Gretna",
    "state": "LA",
    "grade": 74,
-   "rank": 120,
+   "rank": 126,
    "positionRank": 9,
    "stateRank": 5,
    "status": "Verbal"
@@ -82,8 +82,21 @@
    "state": "NJ",
    "grade": 74,
    "rank": null,
-   "positionRank": 58,
+   "positionRank": 61,
    "stateRank": 42,
+   "status": "Verbal"
+  },
+  {
+   "id": "271875",
+   "name": "Ta'kiesse Barnes",
+   "position": "RB",
+   "highSchool": "Pleasantville High School",
+   "city": "Pleasantville",
+   "state": "NJ",
+   "grade": 74,
+   "rank": null,
+   "positionRank": 116,
+   "stateRank": 44,
    "status": "Verbal"
   },
   {
@@ -108,8 +121,21 @@
    "state": "NJ",
    "grade": 73,
    "rank": null,
-   "positionRank": 95,
-   "stateRank": 45,
+   "positionRank": 99,
+   "stateRank": 46,
+   "status": "Verbal"
+  },
+  {
+   "id": "272637",
+   "name": "Keegan Gray-Wyckoff",
+   "position": "DT",
+   "highSchool": "Antwerp High School",
+   "city": "Antwerp",
+   "state": "OH",
+   "grade": 73,
+   "rank": null,
+   "positionRank": 123,
+   "stateRank": 75,
    "status": "Verbal"
   },
   {
@@ -121,8 +147,21 @@
    "state": "NJ",
    "grade": 72,
    "rank": null,
-   "positionRank": 31,
-   "stateRank": 46,
+   "positionRank": 32,
+   "stateRank": 48,
+   "status": "Verbal"
+  },
+  {
+   "id": "273624",
+   "name": "Londyn Johnson",
+   "position": "OLB",
+   "highSchool": "Burlington Township High School",
+   "city": "Burlington",
+   "state": "NJ",
+   "grade": 72,
+   "rank": null,
+   "positionRank": 134,
+   "stateRank": 47,
    "status": "Verbal"
   },
   {
@@ -134,7 +173,7 @@
    "state": "MA",
    "grade": 72,
    "rank": null,
-   "positionRank": 83,
+   "positionRank": 87,
    "stateRank": 16,
    "status": "Verbal"
   },
@@ -147,7 +186,7 @@
    "state": "NY",
    "grade": 72,
    "rank": null,
-   "positionRank": 128,
+   "positionRank": 133,
    "stateRank": 15,
    "status": "Verbal"
   },
@@ -178,38 +217,12 @@
    "status": "Verbal"
   },
   {
-   "id": "272637",
-   "name": "Keegan Gray-Wyckoff",
-   "position": "DE",
-   "highSchool": "Antwerp High School",
-   "city": "Antwerp",
-   "state": "OH",
-   "grade": 43,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Verbal"
-  },
-  {
    "id": "266720",
    "name": "Kevin Nesbitt",
    "position": "OT",
    "highSchool": "DeMatha Catholic High School",
    "city": "Hyattsville",
    "state": "MD",
-   "grade": 43,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Verbal"
-  },
-  {
-   "id": "273624",
-   "name": "Londyn Johnson",
-   "position": "OLB",
-   "highSchool": "Burlington Township High School",
-   "city": "Burlington",
-   "state": "NJ",
    "grade": 43,
    "rank": null,
    "positionRank": null,
@@ -241,20 +254,7 @@
    "positionRank": null,
    "stateRank": null,
    "status": "Verbal"
-  },
-  {
-   "id": "271875",
-   "name": "Ta'kiesse Barnes",
-   "position": "RB",
-   "highSchool": "Pleasantville High School",
-   "city": "Pleasantville",
-   "state": "NJ",
-   "grade": 43,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-25T15:15Z"
+ "fetchedAt": "2026-12-02T12:15Z"
 }

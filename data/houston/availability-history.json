@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "team": "houston",
- "updated": "2026-11-28T03:08:45.476790+00:00",
+ "updated": "2026-11-29T01:08:31.100132+00:00",
  "reports": [
   {
    "schema": 1,
@@ -331,20 +331,13 @@
    "sourceLabel": "Big12Sports.com",
    "pdf": null,
    "parser": 1,
-   "fetchedAt": "2026-11-28T03:08:45.476790+00:00",
+   "fetchedAt": "2026-11-29T01:08:31.100132+00:00",
    "reported": true,
-   "effectiveAt": "2026-11-27",
-   "heading": "Update 2",
+   "effectiveAt": "2026-11-28",
+   "heading": "Game Day",
    "kickoffDate": "2026-11-28",
    "game": "vs. Baylor",
    "players": [
-    {
-     "pos": "QB",
-     "no": "1",
-     "name": "Conner Weigman",
-     "status": "probable",
-     "detail": ""
-    },
     {
      "pos": "WR",
      "no": "3",
@@ -363,14 +356,7 @@
      "pos": "OL",
      "no": "50",
      "name": "Aaron Wolford",
-     "status": "probable",
-     "detail": ""
-    },
-    {
-     "pos": "DL",
-     "no": "90",
-     "name": "De'Marion Thomas",
-     "status": "probable",
+     "status": "gtd",
      "detail": ""
     }
    ],

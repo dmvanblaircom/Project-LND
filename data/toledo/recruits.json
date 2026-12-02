@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2649",
  "classYear": 2027,
- "listed": 24,
+ "listed": 25,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -18,7 +18,7 @@
    "grade": 78,
    "rank": null,
    "positionRank": 77,
-   "stateRank": 80,
+   "stateRank": 79,
    "status": "Verbal"
   },
   {
@@ -43,8 +43,21 @@
    "state": "OH",
    "grade": 75,
    "rank": null,
-   "positionRank": 48,
-   "stateRank": 45,
+   "positionRank": 50,
+   "stateRank": 46,
+   "status": "Verbal"
+  },
+  {
+   "id": "272775",
+   "name": "Zeke Walkup",
+   "position": "DE",
+   "highSchool": "Cannon County High School",
+   "city": "Woodbury",
+   "state": "TN",
+   "grade": 75,
+   "rank": null,
+   "positionRank": 125,
+   "stateRank": 43,
    "status": "Verbal"
   },
   {
@@ -56,8 +69,8 @@
    "state": "TN",
    "grade": 74,
    "rank": null,
-   "positionRank": 212,
-   "stateRank": 56,
+   "positionRank": 221,
+   "stateRank": 59,
    "status": "Verbal"
   },
   {
@@ -69,8 +82,21 @@
    "state": "OH",
    "grade": 73,
    "rank": null,
-   "positionRank": 122,
-   "stateRank": 74,
+   "positionRank": 123,
+   "stateRank": 77,
+   "status": "Verbal"
+  },
+  {
+   "id": "274971",
+   "name": "Jason Armbruster",
+   "position": "DE",
+   "highSchool": "Mount Si High School",
+   "city": "Snoqualmie",
+   "state": "WA",
+   "grade": 73,
+   "rank": null,
+   "positionRank": 177,
+   "stateRank": 19,
    "status": "Verbal"
   },
   {
@@ -82,7 +108,7 @@
    "state": "VA",
    "grade": 73,
    "rank": null,
-   "positionRank": 191,
+   "positionRank": 199,
    "stateRank": 45,
    "status": "Verbal"
   },
@@ -95,8 +121,8 @@
    "state": "FL",
    "grade": 72,
    "rank": null,
-   "positionRank": 142,
-   "stateRank": 226,
+   "positionRank": 153,
+   "stateRank": 236,
    "status": "Verbal"
   },
   {
@@ -108,8 +134,21 @@
    "state": "TN",
    "grade": 72,
    "rank": null,
-   "positionRank": 93,
-   "stateRank": 74,
+   "positionRank": 97,
+   "stateRank": 77,
+   "status": "Verbal"
+  },
+  {
+   "id": "266524",
+   "name": "Sebastian Waddell",
+   "position": "OT",
+   "highSchool": "Roman Catholic High School",
+   "city": "Philadelphia",
+   "state": "PA",
+   "grade": 72,
+   "rank": null,
+   "positionRank": 174,
+   "stateRank": 47,
    "status": "Verbal"
   },
   {
@@ -121,34 +160,8 @@
    "state": "FL",
    "grade": 72,
    "rank": null,
-   "positionRank": 144,
-   "stateRank": 234,
-   "status": "Verbal"
-  },
-  {
-   "id": "274971",
-   "name": "Jason Armbruster",
-   "position": "DE",
-   "highSchool": "Mount Si High School",
-   "city": "Snoqualmie",
-   "state": "WA",
-   "grade": 44,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Verbal"
-  },
-  {
-   "id": "266524",
-   "name": "Sebastian Waddell",
-   "position": "OT",
-   "highSchool": "Roman Catholic High School",
-   "city": "Philadelphia",
-   "state": "PA",
-   "grade": 44,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
+   "positionRank": 155,
+   "stateRank": 244,
    "status": "Verbal"
   },
   {
@@ -181,8 +194,8 @@
    "id": "273417",
    "name": "Andrew Kratee",
    "position": "CB",
-   "highSchool": "Timber Creek Regional High School",
-   "city": "Erial",
+   "highSchool": "Winslow Township High School",
+   "city": "Atco",
    "state": "NJ",
    "grade": 43,
    "rank": null,
@@ -285,7 +298,7 @@
    "id": "274973",
    "name": "Landon Dean",
    "position": "TE-H",
-   "highSchool": "Cardinal Gibbons High School",
+   "highSchool": "Cardinal Mooney High School",
    "city": "Sarasota",
    "state": "FL",
    "grade": 43,
@@ -321,5 +334,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-27T08:12Z"
+ "fetchedAt": "2026-12-02T12:16Z"
 }

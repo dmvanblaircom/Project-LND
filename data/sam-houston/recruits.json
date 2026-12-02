@@ -17,8 +17,8 @@
    "state": "TX",
    "grade": 73,
    "rank": null,
-   "positionRank": 61,
-   "stateRank": 220,
+   "positionRank": 66,
+   "stateRank": 229,
    "status": "Verbal"
   },
   {
@@ -30,8 +30,21 @@
    "state": "TX",
    "grade": 71,
    "rank": null,
-   "positionRank": 208,
-   "stateRank": 274,
+   "positionRank": 217,
+   "stateRank": 285,
+   "status": "Verbal"
+  },
+  {
+   "id": "274617",
+   "name": "Trevor Golightly",
+   "position": "QB-PP",
+   "highSchool": "Edgewood High School",
+   "city": "Edgewood",
+   "state": "TX",
+   "grade": 71,
+   "rank": null,
+   "positionRank": 105,
+   "stateRank": 287,
    "status": "Verbal"
   },
   {
@@ -152,19 +165,6 @@
    "status": "Verbal"
   },
   {
-   "id": "274617",
-   "name": "Trevor Golightly",
-   "position": "QB-PP",
-   "highSchool": "Edgewood High School",
-   "city": "Edgewood",
-   "state": "TX",
-   "grade": 43,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Verbal"
-  },
-  {
    "id": "273602",
    "name": "Wesley Williams",
    "position": "OT",
@@ -178,5 +178,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-25T15:14Z"
+ "fetchedAt": "2026-12-02T12:15Z"
 }

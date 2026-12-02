@@ -5,22 +5,9 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "276",
  "classYear": 2027,
- "listed": 21,
+ "listed": 20,
  "committedElsewhere": 0,
  "recruits": [
-  {
-   "id": "273138",
-   "name": "Jackson Failla",
-   "position": "QB-DT",
-   "highSchool": "Phillips Exeter Academy",
-   "city": "Exeter",
-   "state": "NH",
-   "grade": 76,
-   "rank": null,
-   "positionRank": 16,
-   "stateRank": 1,
-   "status": "Verbal"
-  },
   {
    "id": "271936",
    "name": "Ace Clements",
@@ -30,8 +17,8 @@
    "state": "NC",
    "grade": 75,
    "rank": null,
-   "positionRank": 123,
-   "stateRank": 39,
+   "positionRank": 128,
+   "stateRank": 41,
    "status": "Verbal"
   },
   {
@@ -43,21 +30,8 @@
    "state": "MD",
    "grade": 75,
    "rank": null,
-   "positionRank": 140,
+   "positionRank": 141,
    "stateRank": 35,
-   "status": "Verbal"
-  },
-  {
-   "id": "273062",
-   "name": "Deonte Fielder",
-   "position": "S",
-   "highSchool": "Lake Gibson High School",
-   "city": "Lakeland",
-   "state": "FL",
-   "grade": 75,
-   "rank": null,
-   "positionRank": 149,
-   "stateRank": 140,
    "status": "Verbal"
   },
   {
@@ -69,8 +43,8 @@
    "state": "FL",
    "grade": 74,
    "rank": null,
-   "positionRank": 221,
-   "stateRank": 178,
+   "positionRank": 231,
+   "stateRank": 184,
    "status": "Verbal"
   },
   {
@@ -83,7 +57,7 @@
    "grade": 74,
    "rank": null,
    "positionRank": 25,
-   "stateRank": 45,
+   "stateRank": 49,
    "status": "Verbal"
   },
   {
@@ -95,7 +69,7 @@
    "state": "KY",
    "grade": 74,
    "rank": null,
-   "positionRank": 96,
+   "positionRank": 100,
    "stateRank": 21,
    "status": "Verbal"
   },
@@ -108,8 +82,8 @@
    "state": "FL",
    "grade": 73,
    "rank": null,
-   "positionRank": 196,
-   "stateRank": 211,
+   "positionRank": 205,
+   "stateRank": 220,
    "status": "Verbal"
   },
   {
@@ -121,7 +95,7 @@
    "state": "WV",
    "grade": 73,
    "rank": null,
-   "positionRank": 118,
+   "positionRank": 119,
    "stateRank": 2,
    "status": "Verbal"
   },
@@ -134,7 +108,7 @@
    "state": "DC",
    "grade": 72,
    "rank": null,
-   "positionRank": 140,
+   "positionRank": 151,
    "stateRank": 4,
    "status": "Verbal"
   },
@@ -145,6 +119,19 @@
    "highSchool": "Berkeley Prep",
    "city": "Tampa",
    "state": "FL",
+   "grade": 43,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Verbal"
+  },
+  {
+   "id": "275044",
+   "name": "Cameren Jenko",
+   "position": "OLB",
+   "highSchool": "Belle Vernon High School",
+   "city": "Belle Vernon",
+   "state": "PA",
    "grade": 43,
    "rank": null,
    "positionRank": null,
@@ -181,7 +168,7 @@
    "id": "272785",
    "name": "Jackson Conner",
    "position": "ILB",
-   "highSchool": "Fort Mill High School",
+   "highSchool": "Indian Land High School",
    "city": "Fort Mill",
    "state": "SC",
    "grade": 43,
@@ -259,7 +246,7 @@
    "id": "274526",
    "name": "Vinnie Hill",
    "position": "WR",
-   "highSchool": "Loudoun County High School",
+   "highSchool": "The St. James Performance Academy",
    "city": "Leesburg",
    "state": "VA",
    "grade": 43,
@@ -282,5 +269,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-25T15:12Z"
+ "fetchedAt": "2026-12-02T12:12Z"
 }

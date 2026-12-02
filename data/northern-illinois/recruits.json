@@ -5,9 +5,35 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2459",
  "classYear": 2027,
- "listed": 24,
+ "listed": 23,
  "committedElsewhere": 0,
  "recruits": [
+  {
+   "id": "272587",
+   "name": "Bryce Tolliver",
+   "position": "CB",
+   "highSchool": "Hobart Senior High School",
+   "city": "Hobart",
+   "state": "IN",
+   "grade": 75,
+   "rank": null,
+   "positionRank": 138,
+   "stateRank": 24,
+   "status": "Verbal"
+  },
+  {
+   "id": "273133",
+   "name": "Cashmere Coleman",
+   "position": "CB",
+   "highSchool": "Nazareth Academy",
+   "city": "La Grange Park",
+   "state": "IL",
+   "grade": 75,
+   "rank": null,
+   "positionRank": 124,
+   "stateRank": 40,
+   "status": "Verbal"
+  },
   {
    "id": "273498",
    "name": "Ziere Alston",
@@ -17,8 +43,8 @@
    "state": "OH",
    "grade": 75,
    "rank": null,
-   "positionRank": 138,
-   "stateRank": 53,
+   "positionRank": 145,
+   "stateRank": 54,
    "status": "Verbal"
   },
   {
@@ -30,8 +56,8 @@
    "state": "FL",
    "grade": 74,
    "rank": null,
-   "positionRank": 117,
-   "stateRank": 179,
+   "positionRank": 124,
+   "stateRank": 185,
    "status": "Verbal"
   },
   {
@@ -43,8 +69,21 @@
    "state": "IL",
    "grade": 74,
    "rank": null,
-   "positionRank": 113,
-   "stateRank": 49,
+   "positionRank": 116,
+   "stateRank": 52,
+   "status": "Verbal"
+  },
+  {
+   "id": "273494",
+   "name": "Lucas Matykiewicz",
+   "position": "TE-H",
+   "highSchool": "Carl Sandburg High School",
+   "city": "Orland Park",
+   "state": "IL",
+   "grade": 74,
+   "rank": null,
+   "positionRank": 56,
+   "stateRank": 46,
    "status": "Verbal"
   },
   {
@@ -57,7 +96,7 @@
    "grade": 73,
    "rank": null,
    "positionRank": 81,
-   "stateRank": 192,
+   "stateRank": 200,
    "status": "Verbal"
   },
   {
@@ -79,32 +118,6 @@
    "position": "WR",
    "highSchool": "Batavia High School",
    "city": "Batavia",
-   "state": "IL",
-   "grade": 43,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Verbal"
-  },
-  {
-   "id": "272587",
-   "name": "Bryce Tolliver",
-   "position": "CB",
-   "highSchool": "Hobart Senior High School",
-   "city": "Hobart",
-   "state": "IN",
-   "grade": 43,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Verbal"
-  },
-  {
-   "id": "273133",
-   "name": "Cashmere Coleman",
-   "position": "CB",
-   "highSchool": "Nazareth Academy",
-   "city": "La Grange Park",
    "state": "IL",
    "grade": 43,
    "rank": null,
@@ -217,19 +230,6 @@
    "status": "Verbal"
   },
   {
-   "id": "273494",
-   "name": "Lucas Matykiewicz",
-   "position": "TE-H",
-   "highSchool": "Carl Sandburg High School",
-   "city": "Orland Park",
-   "state": "IL",
-   "grade": 43,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Verbal"
-  },
-  {
    "id": "273491",
    "name": "Luke Potts",
    "position": "WR",
@@ -259,8 +259,8 @@
    "id": "273293",
    "name": "Mason Hitchcock",
    "position": "WR",
-   "highSchool": "Andover High School",
-   "city": "Bloomfield Hills",
+   "highSchool": "Saint Mary's Preparatory School",
+   "city": "Orchard Lake",
    "state": "MI",
    "grade": 43,
    "rank": null,
@@ -282,21 +282,8 @@
    "status": "Verbal"
   },
   {
-   "id": "273490",
-   "name": "Nick Milburn",
-   "position": "ILB",
-   "highSchool": "Newton Senior High School",
-   "city": "Newton",
-   "state": "IA",
-   "grade": 43,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Verbal"
-  },
-  {
    "id": "273173",
-   "name": "Riley Buddle",
+   "name": "Riley Budde",
    "position": "OT",
    "highSchool": "Brookfield Central High School",
    "city": "Brookfield",
@@ -321,5 +308,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-26T11:39Z"
+ "fetchedAt": "2026-12-02T12:13Z"
 }

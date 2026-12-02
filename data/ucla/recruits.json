@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "26",
  "classYear": 2027,
- "listed": 23,
+ "listed": 24,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -147,7 +147,7 @@
    "state": "CA",
    "grade": 79,
    "rank": null,
-   "positionRank": 42,
+   "positionRank": 41,
    "stateRank": 35,
    "status": "Verbal"
   },
@@ -173,8 +173,8 @@
    "state": "TX",
    "grade": 78,
    "rank": null,
-   "positionRank": 45,
-   "stateRank": 81,
+   "positionRank": 46,
+   "stateRank": 82,
    "status": "Verbal"
   },
   {
@@ -225,7 +225,7 @@
    "state": "CA",
    "grade": 77,
    "rank": null,
-   "positionRank": 64,
+   "positionRank": 65,
    "stateRank": 75,
    "status": "Verbal"
   },
@@ -240,6 +240,19 @@
    "rank": null,
    "positionRank": 121,
    "stateRank": 78,
+   "status": "Verbal"
+  },
+  {
+   "id": "267363",
+   "name": "Miles Schirmer",
+   "position": "DE",
+   "highSchool": "Centennial High School",
+   "city": "Corona",
+   "state": "CA",
+   "grade": 77,
+   "rank": null,
+   "positionRank": 97,
+   "stateRank": 69,
    "status": "Verbal"
   },
   {
@@ -264,7 +277,7 @@
    "state": "PA",
    "grade": 76,
    "rank": null,
-   "positionRank": 89,
+   "positionRank": 91,
    "stateRank": 30,
    "status": "Verbal"
   },
@@ -278,7 +291,7 @@
    "grade": 75,
    "rank": null,
    "positionRank": 118,
-   "stateRank": 172,
+   "stateRank": 177,
    "status": "Verbal"
   },
   {
@@ -290,23 +303,23 @@
    "state": "CA",
    "grade": 75,
    "rank": null,
-   "positionRank": 73,
-   "stateRank": 107,
+   "positionRank": 74,
+   "stateRank": 106,
    "status": "Verbal"
   },
   {
    "id": "271213",
-   "name": "Mike Davis",
+   "name": "Mike Davis Jr.",
    "position": "ILB",
    "highSchool": "Mater Dei High School",
    "city": "Santa Ana",
    "state": "CA",
    "grade": 74,
    "rank": null,
-   "positionRank": 54,
+   "positionRank": 57,
    "stateRank": 118,
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-25T15:15Z"
+ "fetchedAt": "2026-12-02T12:16Z"
 }

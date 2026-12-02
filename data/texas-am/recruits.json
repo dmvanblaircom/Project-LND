@@ -58,20 +58,7 @@
    "rank": 23,
    "positionRank": 2,
    "stateRank": 3,
-   "status": "Verbal"
-  },
-  {
-   "id": "261537",
-   "name": "Kaden Henderson",
-   "position": "OLB",
-   "highSchool": "Jesuit High School",
-   "city": "Tampa",
-   "state": "FL",
-   "grade": 89,
-   "rank": 26,
-   "positionRank": 1,
-   "stateRank": 5,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "265138",
@@ -226,7 +213,7 @@
    "grade": 80,
    "rank": null,
    "positionRank": 38,
-   "stateRank": 45,
+   "stateRank": 46,
    "status": "Verbal"
   },
   {
@@ -251,8 +238,8 @@
    "state": "TX",
    "grade": 79,
    "rank": null,
-   "positionRank": 28,
-   "stateRank": 61,
+   "positionRank": 27,
+   "stateRank": 62,
    "status": "Verbal"
   },
   {
@@ -278,7 +265,20 @@
    "grade": 75,
    "rank": null,
    "positionRank": 6,
-   "stateRank": 191,
+   "stateRank": 196,
+   "status": "Verbal"
+  },
+  {
+   "id": "272596",
+   "name": "Calvin Wofford",
+   "position": "RB",
+   "highSchool": "Crestwood High School",
+   "city": "Sumter",
+   "state": "SC",
+   "grade": 75,
+   "rank": null,
+   "positionRank": 100,
+   "stateRank": 31,
    "status": "Verbal"
   },
   {
@@ -290,8 +290,8 @@
    "state": "OH",
    "grade": 74,
    "rank": null,
-   "positionRank": 215,
-   "stateRank": 59,
+   "positionRank": 225,
+   "stateRank": 61,
    "status": "Verbal"
   },
   {
@@ -308,5 +308,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-25T15:15Z"
+ "fetchedAt": "2026-12-02T12:16Z"
 }

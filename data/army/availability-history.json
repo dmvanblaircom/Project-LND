@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "team": "army",
- "updated": "2026-11-22T11:38:30.163095+00:00",
+ "updated": "2026-11-29T11:38:26.029405+00:00",
  "reports": [
   {
    "schema": 1,
@@ -894,6 +894,130 @@
      "no": "91",
      "name": "Sean Donovan",
      "status": "out-game",
+     "detail": ""
+    }
+   ],
+   "current": true
+  },
+  {
+   "schema": 1,
+   "team": "army",
+   "capability": "availability",
+   "tier": "official",
+   "sourceUrl": "https://theamerican.org/sports/football",
+   "sourceLabel": "TheAmerican.org",
+   "pdf": null,
+   "parser": 1,
+   "fetchedAt": "2026-11-29T11:38:26.029405+00:00",
+   "reported": true,
+   "effectiveAt": "2026-11-28",
+   "heading": "Game Day",
+   "kickoffDate": "2026-11-28",
+   "game": "at Rice",
+   "players": [
+    {
+     "pos": "S",
+     "no": "11",
+     "name": "David Thom-Rogers",
+     "status": "questionable",
+     "detail": ""
+    },
+    {
+     "pos": "WR",
+     "no": "14",
+     "name": "Josh Milhollin",
+     "status": "out-game",
+     "detail": ""
+    },
+    {
+     "pos": "CB",
+     "no": "16",
+     "name": "Taps Hananda",
+     "status": "out-game",
+     "detail": ""
+    },
+    {
+     "pos": "SB",
+     "no": "18",
+     "name": "Brady Mott",
+     "status": "out-game",
+     "detail": ""
+    },
+    {
+     "pos": "S",
+     "no": "22",
+     "name": "Larry Pickett Jr.",
+     "status": "questionable",
+     "detail": ""
+    },
+    {
+     "pos": "ILB",
+     "no": "29",
+     "name": "Kai Woolfolk",
+     "status": "questionable",
+     "detail": ""
+    },
+    {
+     "pos": "OLB",
+     "no": "32",
+     "name": "Cameron Binkowski",
+     "status": "out-game",
+     "detail": ""
+    },
+    {
+     "pos": "OL",
+     "no": "51",
+     "name": "Brady Small",
+     "status": "out-game",
+     "detail": ""
+    },
+    {
+     "pos": "OL",
+     "no": "58",
+     "name": "Rhett VanBoening",
+     "status": "out-game",
+     "detail": ""
+    },
+    {
+     "pos": "OL",
+     "no": "69",
+     "name": "Miles Hagan",
+     "status": "out-game",
+     "detail": ""
+    },
+    {
+     "pos": "OL",
+     "no": "71",
+     "name": "Paolo Gennarelli",
+     "status": "out-game",
+     "detail": ""
+    },
+    {
+     "pos": "OL",
+     "no": "75",
+     "name": "Kyle Kloska",
+     "status": "out-game",
+     "detail": ""
+    },
+    {
+     "pos": "WR",
+     "no": "89",
+     "name": "Kavon Pointer",
+     "status": "questionable",
+     "detail": ""
+    },
+    {
+     "pos": "DL",
+     "no": "91",
+     "name": "Sean Donovan",
+     "status": "out-game",
+     "detail": ""
+    },
+    {
+     "pos": "DL",
+     "no": "95",
+     "name": "Matt Gemma",
+     "status": "questionable",
      "detail": ""
     }
    ],

@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "team": "texas-state",
- "updated": "2026-11-28T03:38:41.410033+00:00",
+ "updated": "2026-11-29T01:08:36.326753+00:00",
  "reports": [
   {
    "schema": 1,
@@ -277,10 +277,10 @@
    "sourceLabel": "Pac-12.com",
    "pdf": null,
    "parser": 1,
-   "fetchedAt": "2026-11-28T03:38:41.410033+00:00",
+   "fetchedAt": "2026-11-29T01:08:36.326753+00:00",
    "reported": true,
-   "effectiveAt": "2026-11-28",
-   "heading": "Update 2",
+   "effectiveAt": "2026-11-29",
+   "heading": "Game Day",
    "kickoffDate": "2026-11-28",
    "game": "at Utah State",
    "players": [
@@ -320,24 +320,10 @@
      "detail": ""
     },
     {
-     "pos": "OL",
+     "pos": "DL",
      "no": "",
-     "name": "Rasheed Jackson",
-     "status": "questionable",
-     "detail": ""
-    },
-    {
-     "pos": "OL",
-     "no": "",
-     "name": "Justin Deleon",
-     "status": "questionable",
-     "detail": ""
-    },
-    {
-     "pos": "DB",
-     "no": "",
-     "name": "Craig Royal",
-     "status": "probable",
+     "name": "Jonathan Davis",
+     "status": "out-game",
      "detail": ""
     },
     {

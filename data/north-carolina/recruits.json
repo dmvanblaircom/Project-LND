@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "153",
  "classYear": 2027,
- "listed": 19,
+ "listed": 20,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -35,6 +35,19 @@
    "status": "Verbal"
   },
   {
+   "id": "267636",
+   "name": "Blake Roskopf",
+   "position": "QB-PP",
+   "highSchool": "Desert Edge High School",
+   "city": "Goodyear",
+   "state": "AZ",
+   "grade": 81,
+   "rank": 223,
+   "positionRank": 15,
+   "stateRank": 5,
+   "status": "Verbal"
+  },
+  {
    "id": "268592",
    "name": "Kaiden Robinson-Vickers",
    "position": "DT",
@@ -44,7 +57,7 @@
    "grade": 80,
    "rank": null,
    "positionRank": 31,
-   "stateRank": 33,
+   "stateRank": 32,
    "status": "Verbal"
   },
   {
@@ -57,7 +70,7 @@
    "grade": 80,
    "rank": null,
    "positionRank": 22,
-   "stateRank": 35,
+   "stateRank": 34,
    "status": "Verbal"
   },
   {
@@ -70,7 +83,7 @@
    "grade": 79,
    "rank": null,
    "positionRank": 25,
-   "stateRank": 64,
+   "stateRank": 63,
    "status": "Verbal"
   },
   {
@@ -109,7 +122,7 @@
    "grade": 78,
    "rank": null,
    "positionRank": 41,
-   "stateRank": 17,
+   "stateRank": 18,
    "status": "Verbal"
   },
   {
@@ -122,7 +135,7 @@
    "grade": 77,
    "rank": null,
    "positionRank": 52,
-   "stateRank": 98,
+   "stateRank": 99,
    "status": "Verbal"
   },
   {
@@ -147,8 +160,8 @@
    "state": "TX",
    "grade": 77,
    "rank": null,
-   "positionRank": 81,
-   "stateRank": 102,
+   "positionRank": 80,
+   "stateRank": 103,
    "status": "Verbal"
   },
   {
@@ -173,8 +186,8 @@
    "state": "FL",
    "grade": 76,
    "rank": null,
-   "positionRank": 89,
-   "stateRank": 114,
+   "positionRank": 90,
+   "stateRank": 117,
    "status": "Verbal"
   },
   {
@@ -187,7 +200,7 @@
    "grade": 76,
    "rank": null,
    "positionRank": 43,
-   "stateRank": 145,
+   "stateRank": 148,
    "status": "Verbal"
   },
   {
@@ -199,7 +212,7 @@
    "state": "MS",
    "grade": 75,
    "rank": null,
-   "positionRank": 85,
+   "positionRank": 86,
    "stateRank": 34,
    "status": "Verbal"
   },
@@ -212,7 +225,7 @@
    "state": "AR",
    "grade": 74,
    "rank": null,
-   "positionRank": 106,
+   "positionRank": 111,
    "stateRank": 10,
    "status": "Verbal"
   },
@@ -225,8 +238,8 @@
    "state": "GA",
    "grade": 73,
    "rank": null,
-   "positionRank": 69,
-   "stateRank": 181,
+   "positionRank": 72,
+   "stateRank": 184,
    "status": "Verbal"
   },
   {
@@ -238,8 +251,8 @@
    "state": "GA",
    "grade": 73,
    "rank": null,
-   "positionRank": 173,
-   "stateRank": 207,
+   "positionRank": 184,
+   "stateRank": 213,
    "status": "Verbal"
   },
   {
@@ -252,9 +265,9 @@
    "grade": 68,
    "rank": null,
    "positionRank": 11,
-   "stateRank": 243,
+   "stateRank": 248,
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-25T15:13Z"
+ "fetchedAt": "2026-12-02T12:13Z"
 }

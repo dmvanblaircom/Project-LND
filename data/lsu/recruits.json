@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "99",
  "classYear": 2027,
- "listed": 18,
+ "listed": 19,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -109,7 +109,7 @@
    "grade": 80,
    "rank": null,
    "positionRank": 50,
-   "stateRank": 36,
+   "stateRank": 35,
    "status": "Verbal"
   },
   {
@@ -121,8 +121,8 @@
    "state": "LA",
    "grade": 79,
    "rank": null,
-   "positionRank": 41,
-   "stateRank": 17,
+   "positionRank": 40,
+   "stateRank": 16,
    "status": "Verbal"
   },
   {
@@ -134,8 +134,8 @@
    "state": "TX",
    "grade": 79,
    "rank": null,
-   "positionRank": 43,
-   "stateRank": 59,
+   "positionRank": 42,
+   "stateRank": 60,
    "status": "Verbal"
   },
   {
@@ -160,8 +160,8 @@
    "state": "LA",
    "grade": 77,
    "rank": null,
-   "positionRank": 43,
-   "stateRank": 24,
+   "positionRank": 42,
+   "stateRank": 23,
    "status": "Verbal"
   },
   {
@@ -186,8 +186,8 @@
    "state": "TX",
    "grade": 76,
    "rank": null,
-   "positionRank": 45,
-   "stateRank": 148,
+   "positionRank": 47,
+   "stateRank": 151,
    "status": "Verbal"
   },
   {
@@ -199,7 +199,7 @@
    "state": "LA",
    "grade": 76,
    "rank": null,
-   "positionRank": 156,
+   "positionRank": 159,
    "stateRank": 34,
    "status": "Verbal"
   },
@@ -212,8 +212,8 @@
    "state": "TX",
    "grade": 76,
    "rank": null,
-   "positionRank": 65,
-   "stateRank": 128,
+   "positionRank": 67,
+   "stateRank": 130,
    "status": "Verbal"
   },
   {
@@ -226,7 +226,7 @@
    "grade": 76,
    "rank": null,
    "positionRank": 108,
-   "stateRank": 32,
+   "stateRank": 33,
    "status": "Verbal"
   },
   {
@@ -238,10 +238,23 @@
    "state": "LA",
    "grade": 74,
    "rank": null,
-   "positionRank": 173,
-   "stateRank": 51,
+   "positionRank": 180,
+   "stateRank": 52,
+   "status": "Verbal"
+  },
+  {
+   "id": "272619",
+   "name": "Jackson Shaw",
+   "position": "OT",
+   "highSchool": "Catholic High School",
+   "city": "Baton Rouge",
+   "state": "LA",
+   "grade": 74,
+   "rank": null,
+   "positionRank": 125,
+   "stateRank": 45,
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-28T04:40Z"
+ "fetchedAt": "2026-12-02T12:12Z"
 }

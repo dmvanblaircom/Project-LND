@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "278",
  "classYear": 2027,
- "listed": 23,
+ "listed": 24,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -30,8 +30,8 @@
    "state": "CA",
    "grade": 76,
    "rank": null,
-   "positionRank": 64,
-   "stateRank": 99,
+   "positionRank": 65,
+   "stateRank": 98,
    "status": "Verbal"
   },
   {
@@ -43,8 +43,8 @@
    "state": "CA",
    "grade": 74,
    "rank": null,
-   "positionRank": 176,
-   "stateRank": 145,
+   "positionRank": 183,
+   "stateRank": 147,
    "status": "Verbal"
   },
   {
@@ -57,20 +57,7 @@
    "grade": 74,
    "rank": null,
    "positionRank": 71,
-   "stateRank": 137,
-   "status": "Verbal"
-  },
-  {
-   "id": "272987",
-   "name": "Grant Moser",
-   "position": "S",
-   "highSchool": "Buchanan High School",
-   "city": "Clovis",
-   "state": "CA",
-   "grade": 74,
-   "rank": null,
-   "positionRank": 163,
-   "stateRank": 135,
+   "stateRank": 139,
    "status": "Verbal"
   },
   {
@@ -82,8 +69,34 @@
    "state": "CA",
    "grade": 74,
    "rank": null,
-   "positionRank": 158,
-   "stateRank": 147,
+   "positionRank": 161,
+   "stateRank": 149,
+   "status": "Verbal"
+  },
+  {
+   "id": "272617",
+   "name": "Lamont McDonald",
+   "position": "ATH",
+   "highSchool": "Hayward High School",
+   "city": "Hayward",
+   "state": "CA",
+   "grade": 74,
+   "rank": null,
+   "positionRank": 83,
+   "stateRank": 120,
+   "status": "Verbal"
+  },
+  {
+   "id": "275026",
+   "name": "Aiden Donaville",
+   "position": "CB",
+   "highSchool": null,
+   "city": "Brentwood",
+   "state": "CA",
+   "grade": 73,
+   "rank": 203,
+   "positionRank": 37,
+   "stateRank": 40,
    "status": "Verbal"
   },
   {
@@ -95,8 +108,8 @@
    "state": "TX",
    "grade": 73,
    "rank": null,
-   "positionRank": 115,
-   "stateRank": 225,
+   "positionRank": 118,
+   "stateRank": 234,
    "status": "Verbal"
   },
   {
@@ -108,8 +121,8 @@
    "state": "CA",
    "grade": 73,
    "rank": null,
-   "positionRank": 132,
-   "stateRank": 162,
+   "positionRank": 143,
+   "stateRank": 165,
    "status": "Verbal"
   },
   {
@@ -121,8 +134,8 @@
    "state": "CA",
    "grade": 73,
    "rank": null,
-   "positionRank": 118,
-   "stateRank": 166,
+   "positionRank": 123,
+   "stateRank": 169,
    "status": "Verbal"
   },
   {
@@ -134,8 +147,8 @@
    "state": "CA",
    "grade": 73,
    "rank": null,
-   "positionRank": 146,
-   "stateRank": 149,
+   "positionRank": 147,
+   "stateRank": 151,
    "status": "Verbal"
   },
   {
@@ -147,8 +160,8 @@
    "state": "CA",
    "grade": 73,
    "rank": null,
-   "positionRank": 201,
-   "stateRank": 175,
+   "positionRank": 210,
+   "stateRank": 178,
    "status": "Verbal"
   },
   {
@@ -160,8 +173,8 @@
    "state": "CA",
    "grade": 73,
    "rank": null,
-   "positionRank": 182,
-   "stateRank": 172,
+   "positionRank": 188,
+   "stateRank": 175,
    "status": "Verbal"
   },
   {
@@ -174,7 +187,7 @@
    "grade": 72,
    "rank": null,
    "positionRank": 10,
-   "stateRank": 178,
+   "stateRank": 181,
    "status": "Verbal"
   },
   {
@@ -186,8 +199,21 @@
    "state": "CA",
    "grade": 71,
    "rank": null,
-   "positionRank": 157,
-   "stateRank": 192,
+   "positionRank": 160,
+   "stateRank": 198,
+   "status": "Verbal"
+  },
+  {
+   "id": "274849",
+   "name": "Jelani Dippel",
+   "position": "QB-DT",
+   "highSchool": "Central East High School",
+   "city": "Fresno",
+   "state": "CA",
+   "grade": 71,
+   "rank": null,
+   "positionRank": 38,
+   "stateRank": 197,
    "status": "Verbal"
   },
   {
@@ -199,8 +225,8 @@
    "state": "CA",
    "grade": 71,
    "rank": null,
-   "positionRank": 181,
-   "stateRank": 193,
+   "positionRank": 185,
+   "stateRank": 199,
    "status": "Verbal"
   },
   {
@@ -212,8 +238,8 @@
    "state": "CA",
    "grade": 71,
    "rank": null,
-   "positionRank": 34,
-   "stateRank": 189,
+   "positionRank": 36,
+   "stateRank": 194,
    "status": "Verbal"
   },
   {
@@ -225,21 +251,8 @@
    "state": "CA",
    "grade": 71,
    "rank": null,
-   "positionRank": 83,
-   "stateRank": 191,
-   "status": "Verbal"
-  },
-  {
-   "id": "272617",
-   "name": "Lamont McDonald",
-   "position": "ATH",
-   "highSchool": "Hayward High School",
-   "city": "Hayward",
-   "state": "CA",
-   "grade": 44,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
+   "positionRank": 90,
+   "stateRank": 196,
    "status": "Verbal"
   },
   {
@@ -248,19 +261,6 @@
    "position": "OG",
    "highSchool": "Clovis East High School",
    "city": "Clovis",
-   "state": "CA",
-   "grade": 43,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Verbal"
-  },
-  {
-   "id": "274849",
-   "name": "Jelani Dippel",
-   "position": "QB-DT",
-   "highSchool": "Central East High School",
-   "city": "Fresno",
    "state": "CA",
    "grade": 43,
    "rank": null,
@@ -306,7 +306,20 @@
    "positionRank": null,
    "stateRank": null,
    "status": "Verbal"
+  },
+  {
+   "id": "275046",
+   "name": "Craig Noble",
+   "position": "DT",
+   "highSchool": null,
+   "city": "Bakersfield",
+   "state": "CA",
+   "grade": 4,
+   "rank": 228,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-25T15:11Z"
+ "fetchedAt": "2026-12-02T12:11Z"
 }

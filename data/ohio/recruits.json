@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "195",
  "classYear": 2027,
- "listed": 16,
+ "listed": 18,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -17,8 +17,47 @@
    "state": "IL",
    "grade": 76,
    "rank": null,
-   "positionRank": 119,
+   "positionRank": 120,
    "stateRank": 36,
+   "status": "Verbal"
+  },
+  {
+   "id": "273138",
+   "name": "Jackson Failla",
+   "position": "QB-DT",
+   "highSchool": "Phillips Exeter Academy",
+   "city": "Exeter",
+   "state": "NH",
+   "grade": 76,
+   "rank": null,
+   "positionRank": 16,
+   "stateRank": 1,
+   "status": "Verbal"
+  },
+  {
+   "id": "260600",
+   "name": "Marcus Sales",
+   "position": "WR",
+   "highSchool": "Cannon School",
+   "city": "Concord",
+   "state": "NC",
+   "grade": 76,
+   "rank": null,
+   "positionRank": 156,
+   "stateRank": 38,
+   "status": "Verbal"
+  },
+  {
+   "id": "273447",
+   "name": "Kaden Legando",
+   "position": "ATH",
+   "highSchool": "Perkins High School",
+   "city": "Sandusky",
+   "state": "OH",
+   "grade": 74,
+   "rank": null,
+   "positionRank": 82,
+   "stateRank": 58,
    "status": "Verbal"
   },
   {
@@ -30,7 +69,7 @@
    "state": "KY",
    "grade": 73,
    "rank": null,
-   "positionRank": 170,
+   "positionRank": 175,
    "stateRank": 26,
    "status": "Verbal"
   },
@@ -43,21 +82,8 @@
    "state": "OH",
    "grade": 73,
    "rank": null,
-   "positionRank": 159,
-   "stateRank": 68,
-   "status": "Verbal"
-  },
-  {
-   "id": "260600",
-   "name": "Marcus Sales",
-   "position": "WR",
-   "highSchool": "Cannon School",
-   "city": "Concord",
-   "state": "NC",
-   "grade": 44,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
+   "positionRank": 170,
+   "stateRank": 70,
    "status": "Verbal"
   },
   {
@@ -139,19 +165,6 @@
    "status": "Verbal"
   },
   {
-   "id": "273447",
-   "name": "Kaden Legando",
-   "position": "ATH",
-   "highSchool": "Perkins High School",
-   "city": "Sandusky",
-   "state": "OH",
-   "grade": 43,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Verbal"
-  },
-  {
    "id": "272957",
    "name": "Logan Krooner",
    "position": "DE",
@@ -191,6 +204,19 @@
    "status": "Verbal"
   },
   {
+   "id": "275005",
+   "name": "ShaMar Chilton",
+   "position": "DE",
+   "highSchool": "Westland High School",
+   "city": "Galloway",
+   "state": "OH",
+   "grade": 43,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Verbal"
+  },
+  {
    "id": "274853",
    "name": "Sincere Daye",
    "position": "S",
@@ -217,5 +243,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-25T15:13Z"
+ "fetchedAt": "2026-12-02T12:14Z"
 }

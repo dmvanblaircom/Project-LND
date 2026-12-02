@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2247",
  "classYear": 2027,
- "listed": 25,
+ "listed": 26,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -36,15 +36,15 @@
   },
   {
    "id": "272953",
-   "name": "Larry Mosely",
+   "name": "Larry Mosley",
    "position": "OG",
    "highSchool": "Lee County High School",
    "city": "Leesburg",
    "state": "GA",
    "grade": 74,
    "rank": null,
-   "positionRank": 104,
-   "stateRank": 176,
+   "positionRank": 105,
+   "stateRank": 179,
    "status": "Verbal"
   },
   {
@@ -56,8 +56,8 @@
    "state": "GA",
    "grade": 73,
    "rank": null,
-   "positionRank": 130,
-   "stateRank": 202,
+   "positionRank": 137,
+   "stateRank": 208,
    "status": "Verbal"
   },
   {
@@ -69,8 +69,8 @@
    "state": "GA",
    "grade": 73,
    "rank": null,
-   "positionRank": 175,
-   "stateRank": 210,
+   "positionRank": 186,
+   "stateRank": 216,
    "status": "Verbal"
   },
   {
@@ -82,8 +82,8 @@
    "state": "GA",
    "grade": 73,
    "rank": null,
-   "positionRank": 80,
-   "stateRank": 199,
+   "positionRank": 84,
+   "stateRank": 205,
    "status": "Verbal"
   },
   {
@@ -95,8 +95,8 @@
    "state": "MD",
    "grade": 73,
    "rank": null,
-   "positionRank": 114,
-   "stateRank": 37,
+   "positionRank": 115,
+   "stateRank": 38,
    "status": "Verbal"
   },
   {
@@ -108,8 +108,8 @@
    "state": "GA",
    "grade": 73,
    "rank": null,
-   "positionRank": 131,
-   "stateRank": 203,
+   "positionRank": 138,
+   "stateRank": 209,
    "status": "Verbal"
   },
   {
@@ -121,8 +121,8 @@
    "state": "AL",
    "grade": 73,
    "rank": null,
-   "positionRank": 124,
-   "stateRank": 78,
+   "positionRank": 125,
+   "stateRank": 81,
    "status": "Verbal"
   },
   {
@@ -134,8 +134,8 @@
    "state": "GA",
    "grade": 73,
    "rank": null,
-   "positionRank": 120,
-   "stateRank": 200,
+   "positionRank": 125,
+   "stateRank": 206,
    "status": "Verbal"
   },
   {
@@ -147,8 +147,8 @@
    "state": "GA",
    "grade": 73,
    "rank": null,
-   "positionRank": 79,
-   "stateRank": 197,
+   "positionRank": 82,
+   "stateRank": 202,
    "status": "Verbal"
   },
   {
@@ -160,8 +160,8 @@
    "state": "GA",
    "grade": 72,
    "rank": null,
-   "positionRank": 145,
-   "stateRank": 226,
+   "positionRank": 148,
+   "stateRank": 232,
    "status": "Verbal"
   },
   {
@@ -173,8 +173,8 @@
    "state": "GA",
    "grade": 72,
    "rank": null,
-   "positionRank": 79,
-   "stateRank": 219,
+   "positionRank": 86,
+   "stateRank": 225,
    "status": "Verbal"
   },
   {
@@ -186,8 +186,8 @@
    "state": "GA",
    "grade": 72,
    "rank": null,
-   "positionRank": 176,
-   "stateRank": 233,
+   "positionRank": 180,
+   "stateRank": 238,
    "status": "Verbal"
   },
   {
@@ -199,8 +199,8 @@
    "state": "GA",
    "grade": 72,
    "rank": null,
-   "positionRank": 204,
-   "stateRank": 215,
+   "positionRank": 213,
+   "stateRank": 221,
    "status": "Verbal"
   },
   {
@@ -212,8 +212,8 @@
    "state": "FL",
    "grade": 72,
    "rank": null,
-   "positionRank": 203,
-   "stateRank": 221,
+   "positionRank": 212,
+   "stateRank": 230,
    "status": "Verbal"
   },
   {
@@ -225,8 +225,8 @@
    "state": "GA",
    "grade": 72,
    "rank": null,
-   "positionRank": 254,
-   "stateRank": 220,
+   "positionRank": 264,
+   "stateRank": 226,
    "status": "Verbal"
   },
   {
@@ -238,8 +238,8 @@
    "state": "GA",
    "grade": 72,
    "rank": null,
-   "positionRank": 150,
-   "stateRank": 231,
+   "positionRank": 153,
+   "stateRank": 236,
    "status": "Verbal"
   },
   {
@@ -251,8 +251,8 @@
    "state": "GA",
    "grade": 72,
    "rank": null,
-   "positionRank": 81,
-   "stateRank": 233,
+   "positionRank": 88,
+   "stateRank": 238,
    "status": "Verbal"
   },
   {
@@ -264,8 +264,8 @@
    "state": "GA",
    "grade": 72,
    "rank": null,
-   "positionRank": 207,
-   "stateRank": 227,
+   "positionRank": 216,
+   "stateRank": 233,
    "status": "Verbal"
   },
   {
@@ -277,8 +277,8 @@
    "state": "GA",
    "grade": 72,
    "rank": null,
-   "positionRank": 33,
-   "stateRank": 232,
+   "positionRank": 35,
+   "stateRank": 237,
    "status": "Verbal"
   },
   {
@@ -290,8 +290,8 @@
    "state": "FL",
    "grade": 72,
    "rank": null,
-   "positionRank": 148,
-   "stateRank": 241,
+   "positionRank": 151,
+   "stateRank": 252,
    "status": "Verbal"
   },
   {
@@ -303,8 +303,8 @@
    "state": "GA",
    "grade": 71,
    "rank": null,
-   "positionRank": 179,
-   "stateRank": 236,
+   "positionRank": 183,
+   "stateRank": 241,
    "status": "Verbal"
   },
   {
@@ -332,7 +332,20 @@
    "positionRank": null,
    "stateRank": null,
    "status": "Verbal"
+  },
+  {
+   "id": "275032",
+   "name": "Treveon Pegues",
+   "position": "OT",
+   "highSchool": "Hough High School",
+   "city": "Cornelius",
+   "state": "NC",
+   "grade": 43,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-25T15:11Z"
+ "fetchedAt": "2026-12-02T12:11Z"
 }

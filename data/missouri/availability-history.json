@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "team": "missouri",
- "updated": "2026-11-28T01:38:33.257412+00:00",
+ "updated": "2026-11-28T23:38:37.760833+00:00",
  "reports": [
   {
    "schema": 1,
@@ -451,10 +451,10 @@
    "sourceLabel": "SECsports.com",
    "pdf": null,
    "parser": 1,
-   "fetchedAt": "2026-11-28T01:38:33.257412+00:00",
+   "fetchedAt": "2026-11-28T23:38:37.760833+00:00",
    "reported": true,
-   "effectiveAt": "2026-11-27",
-   "heading": "Update 2",
+   "effectiveAt": "2026-11-28",
+   "heading": "Game Day",
    "kickoffDate": "2026-11-28",
    "game": "vs. Oklahoma",
    "players": [
@@ -483,7 +483,7 @@
      "pos": "LS",
      "no": "49",
      "name": "Brett Le Blanc",
-     "status": "questionable",
+     "status": "out-game",
      "detail": ""
     },
     {

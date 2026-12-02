@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "194",
  "classYear": 2027,
- "listed": 22,
+ "listed": 24,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -45,7 +45,7 @@
    "rank": 25,
    "positionRank": 6,
    "stateRank": 1,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "265014",
@@ -139,6 +139,19 @@
    "status": "Verbal"
   },
   {
+   "id": "271592",
+   "name": "Evan Via",
+   "position": "CB",
+   "highSchool": "Ladue Horton Watkins High School",
+   "city": "Saint Louis",
+   "state": "MO",
+   "grade": 81,
+   "rank": 242,
+   "positionRank": 27,
+   "stateRank": 4,
+   "status": "Verbal"
+  },
+  {
    "id": "262021",
    "name": "Jimmy Kalis",
    "position": "OT",
@@ -165,6 +178,19 @@
    "status": "Verbal"
   },
   {
+   "id": "272737",
+   "name": "Daylon Gordon",
+   "position": "RB",
+   "highSchool": "Wylie High School",
+   "city": "Wylie",
+   "state": "TX",
+   "grade": 80,
+   "rank": 294,
+   "positionRank": 21,
+   "stateRank": 39,
+   "status": "Verbal"
+  },
+  {
    "id": "267356",
    "name": "Brody McNeel",
    "position": "OT",
@@ -175,7 +201,7 @@
    "rank": null,
    "positionRank": 53,
    "stateRank": 11,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "268505",
@@ -212,21 +238,8 @@
    "state": "GA",
    "grade": 79,
    "rank": null,
-   "positionRank": 34,
-   "stateRank": 63,
-   "status": "Verbal"
-  },
-  {
-   "id": "272737",
-   "name": "Daylon Gordon",
-   "position": "RB",
-   "highSchool": "Wylie High School",
-   "city": "Wylie",
-   "state": "TX",
-   "grade": 77,
-   "rank": null,
-   "positionRank": 66,
-   "stateRank": 110,
+   "positionRank": 35,
+   "stateRank": 62,
    "status": "Verbal"
   },
   {
@@ -238,8 +251,8 @@
    "state": "FL",
    "grade": 77,
    "rank": null,
-   "positionRank": 76,
-   "stateRank": 89,
+   "positionRank": 78,
+   "stateRank": 90,
    "status": "Verbal"
   },
   {
@@ -252,8 +265,8 @@
    "grade": 77,
    "rank": null,
    "positionRank": 122,
-   "stateRank": 88,
-   "status": "Verbal"
+   "stateRank": 89,
+   "status": "Signed"
   },
   {
    "id": "256358",
@@ -264,8 +277,8 @@
    "state": "FL",
    "grade": 76,
    "rank": null,
-   "positionRank": 126,
-   "stateRank": 122,
+   "positionRank": 127,
+   "stateRank": 125,
    "status": "Verbal"
   },
   {
@@ -277,7 +290,7 @@
    "state": "OH",
    "grade": 76,
    "rank": null,
-   "positionRank": 115,
+   "positionRank": 116,
    "stateRank": 40,
    "status": "Verbal"
   },
@@ -290,10 +303,23 @@
    "state": "OH",
    "grade": 76,
    "rank": null,
-   "positionRank": 43,
+   "positionRank": 44,
    "stateRank": 37,
+   "status": "Verbal"
+  },
+  {
+   "id": "273028",
+   "name": "Gio Jackson Jr.",
+   "position": "WR",
+   "highSchool": "Washington High School",
+   "city": "Massillon",
+   "state": "OH",
+   "grade": 75,
+   "rank": null,
+   "positionRank": 178,
+   "stateRank": 43,
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-27T08:11Z"
+ "fetchedAt": "2026-12-02T12:14Z"
 }

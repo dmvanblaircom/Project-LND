@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "145",
  "classYear": 2027,
- "listed": 24,
+ "listed": 25,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -199,7 +199,7 @@
    "state": "IL",
    "grade": 79,
    "rank": null,
-   "positionRank": 48,
+   "positionRank": 47,
    "stateRank": 19,
    "status": "Verbal"
   },
@@ -212,8 +212,8 @@
    "state": "LA",
    "grade": 79,
    "rank": null,
-   "positionRank": 57,
-   "stateRank": 19,
+   "positionRank": 56,
+   "stateRank": 18,
    "status": "Verbal"
   },
   {
@@ -225,7 +225,7 @@
    "state": "CT",
    "grade": 79,
    "rank": null,
-   "positionRank": 62,
+   "positionRank": 60,
    "stateRank": 2,
    "status": "Verbal"
   },
@@ -239,7 +239,7 @@
    "grade": 78,
    "rank": null,
    "positionRank": 18,
-   "stateRank": 75,
+   "stateRank": 74,
    "status": "Verbal"
   },
   {
@@ -251,8 +251,8 @@
    "state": "GA",
    "grade": 78,
    "rank": null,
-   "positionRank": 72,
-   "stateRank": 85,
+   "positionRank": 71,
+   "stateRank": 84,
    "status": "Verbal"
   },
   {
@@ -269,6 +269,19 @@
    "status": "Verbal"
   },
   {
+   "id": "274549",
+   "name": "Coaleon Johnson",
+   "position": "CB",
+   "highSchool": null,
+   "city": "Chicago",
+   "state": "IL",
+   "grade": 77,
+   "rank": 12,
+   "positionRank": 2,
+   "stateRank": 1,
+   "status": "Verbal"
+  },
+  {
    "id": "271677",
    "name": "Colton Johnson",
    "position": "TE-Y",
@@ -277,7 +290,7 @@
    "state": "TN",
    "grade": 77,
    "rank": null,
-   "positionRank": 9,
+   "positionRank": 10,
    "stateRank": 27,
    "status": "Verbal"
   },
@@ -290,8 +303,8 @@
    "state": "MS",
    "grade": 76,
    "rank": null,
-   "positionRank": 59,
-   "stateRank": 26,
+   "positionRank": 60,
+   "stateRank": 27,
    "status": "Verbal"
   },
   {
@@ -303,7 +316,7 @@
    "state": "LA",
    "grade": 76,
    "rank": null,
-   "positionRank": 100,
+   "positionRank": 102,
    "stateRank": 31,
    "status": "Verbal"
   },
@@ -317,9 +330,9 @@
    "grade": 74,
    "rank": null,
    "positionRank": 63,
-   "stateRank": 50,
+   "stateRank": 53,
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-25T15:14Z"
+ "fetchedAt": "2026-12-02T12:14Z"
 }

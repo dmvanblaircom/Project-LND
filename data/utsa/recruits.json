@@ -5,35 +5,9 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2636",
  "classYear": 2027,
- "listed": 16,
+ "listed": 9,
  "committedElsewhere": 0,
  "recruits": [
-  {
-   "id": "271906",
-   "name": "Ryan Taylor",
-   "position": "WR",
-   "highSchool": "Harker Heights High School",
-   "city": "Harker Heights",
-   "state": "TX",
-   "grade": 78,
-   "rank": null,
-   "positionRank": 95,
-   "stateRank": 93,
-   "status": "Verbal"
-  },
-  {
-   "id": "273215",
-   "name": "Dylan Medlock",
-   "position": "WR",
-   "highSchool": "Robinson High School",
-   "city": "Waco",
-   "state": "TX",
-   "grade": 77,
-   "rank": null,
-   "positionRank": 115,
-   "stateRank": 107,
-   "status": "Verbal"
-  },
   {
    "id": "259426",
    "name": "Jordan Smith",
@@ -43,8 +17,8 @@
    "state": "TX",
    "grade": 76,
    "rank": null,
-   "positionRank": 66,
-   "stateRank": 156,
+   "positionRank": 67,
+   "stateRank": 159,
    "status": "Verbal"
   },
   {
@@ -56,8 +30,8 @@
    "state": "TX",
    "grade": 75,
    "rank": null,
-   "positionRank": 131,
-   "stateRank": 173,
+   "positionRank": 132,
+   "stateRank": 178,
    "status": "Verbal"
   },
   {
@@ -69,8 +43,8 @@
    "state": "TX",
    "grade": 74,
    "rank": null,
-   "positionRank": 98,
-   "stateRank": 214,
+   "positionRank": 102,
+   "stateRank": 223,
    "status": "Verbal"
   },
   {
@@ -82,8 +56,8 @@
    "state": "TX",
    "grade": 73,
    "rank": null,
-   "positionRank": 27,
-   "stateRank": 244,
+   "positionRank": 28,
+   "stateRank": 253,
    "status": "Verbal"
   },
   {
@@ -95,20 +69,7 @@
    "state": "TX",
    "grade": 73,
    "rank": null,
-   "positionRank": 124,
-   "stateRank": 228,
-   "status": "Verbal"
-  },
-  {
-   "id": "273118",
-   "name": "Cameron Grady",
-   "position": "RB",
-   "highSchool": "Sonia M. Sotomayor High School",
-   "city": "San Antonio",
-   "state": "TX",
-   "grade": 73,
-   "rank": null,
-   "positionRank": 127,
+   "positionRank": 133,
    "stateRank": 237,
    "status": "Verbal"
   },
@@ -121,21 +82,8 @@
    "state": "TX",
    "grade": 73,
    "rank": null,
-   "positionRank": 120,
-   "stateRank": 217,
-   "status": "Verbal"
-  },
-  {
-   "id": "272648",
-   "name": "Ethan Boyd",
-   "position": "OG",
-   "highSchool": "San Angelo Central High School",
-   "city": "San Angelo",
-   "state": "TX",
-   "grade": 73,
-   "rank": null,
    "positionRank": 127,
-   "stateRank": 249,
+   "stateRank": 226,
    "status": "Verbal"
   },
   {
@@ -148,33 +96,7 @@
    "grade": 73,
    "rank": null,
    "positionRank": 76,
-   "stateRank": 218,
-   "status": "Verbal"
-  },
-  {
-   "id": "271757",
-   "name": "Khylan Davis",
-   "position": "QB-DT",
-   "highSchool": "C. E. King High School",
-   "city": "Houston",
-   "state": "TX",
-   "grade": 73,
-   "rank": null,
-   "positionRank": 33,
-   "stateRank": 257,
-   "status": "Verbal"
-  },
-  {
-   "id": "265744",
-   "name": "Quincy Carter",
-   "position": "S",
-   "highSchool": "Klein Oak High School",
-   "city": "Spring",
-   "state": "TX",
-   "grade": 73,
-   "rank": null,
-   "positionRank": 182,
-   "stateRank": 232,
+   "stateRank": 227,
    "status": "Verbal"
   },
   {
@@ -186,21 +108,8 @@
    "state": "TX",
    "grade": 72,
    "rank": null,
-   "positionRank": 169,
-   "stateRank": 262,
-   "status": "Verbal"
-  },
-  {
-   "id": "274672",
-   "name": "Arshawn Spann",
-   "position": "WR",
-   "highSchool": "Harker Heights High School",
-   "city": "Harker Heights",
-   "state": "TX",
-   "grade": 43,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
+   "positionRank": 171,
+   "stateRank": 273,
    "status": "Verbal"
   },
   {
@@ -217,5 +126,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-25T15:16Z"
+ "fetchedAt": "2026-12-02T12:17Z"
 }

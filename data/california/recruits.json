@@ -5,22 +5,9 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "25",
  "classYear": 2027,
- "listed": 24,
+ "listed": 19,
  "committedElsewhere": 0,
  "recruits": [
-  {
-   "id": "268321",
-   "name": "Charles Davis",
-   "position": "WR",
-   "highSchool": "Westlake High School",
-   "city": "Westlake Village",
-   "state": "CA",
-   "grade": 85,
-   "rank": 46,
-   "positionRank": 11,
-   "stateRank": 5,
-   "status": "Verbal"
-  },
   {
    "id": "261603",
    "name": "Demare Dezeurn",
@@ -100,19 +87,6 @@
    "status": "Verbal"
   },
   {
-   "id": "266362",
-   "name": "Troy Bowens",
-   "position": "DE",
-   "highSchool": "Sutter Union High School",
-   "city": "Sutter",
-   "state": "CA",
-   "grade": 80,
-   "rank": null,
-   "positionRank": 39,
-   "stateRank": 32,
-   "status": "Verbal"
-  },
-  {
    "id": "266423",
    "name": "DaJohn Yarborough",
    "position": "OG",
@@ -134,7 +108,7 @@
    "state": "CA",
    "grade": 79,
    "rank": null,
-   "positionRank": 63,
+   "positionRank": 61,
    "stateRank": 42,
    "status": "Verbal"
   },
@@ -174,7 +148,7 @@
    "grade": 78,
    "rank": null,
    "positionRank": 52,
-   "stateRank": 84,
+   "stateRank": 85,
    "status": "Verbal"
   },
   {
@@ -186,21 +160,8 @@
    "state": "CA",
    "grade": 78,
    "rank": null,
-   "positionRank": 53,
+   "positionRank": 52,
    "stateRank": 47,
-   "status": "Verbal"
-  },
-  {
-   "id": "271711",
-   "name": "Blake Gunter",
-   "position": "WR",
-   "highSchool": "Carroll High School",
-   "city": "Southlake",
-   "state": "TX",
-   "grade": 77,
-   "rank": null,
-   "positionRank": 103,
-   "stateRank": 101,
    "status": "Verbal"
   },
   {
@@ -212,34 +173,8 @@
    "state": "CA",
    "grade": 77,
    "rank": null,
-   "positionRank": 60,
+   "positionRank": 61,
    "stateRank": 62,
-   "status": "Verbal"
-  },
-  {
-   "id": "267363",
-   "name": "Miles Schirmer",
-   "position": "DE",
-   "highSchool": "Centennial High School",
-   "city": "Corona",
-   "state": "CA",
-   "grade": 77,
-   "rank": null,
-   "positionRank": 97,
-   "stateRank": 69,
-   "status": "Verbal"
-  },
-  {
-   "id": "271714",
-   "name": "Antwon Sanders",
-   "position": "RB",
-   "highSchool": "C. E. King High School",
-   "city": "Houston",
-   "state": "TX",
-   "grade": 76,
-   "rank": null,
-   "positionRank": 88,
-   "stateRank": 142,
    "status": "Verbal"
   },
   {
@@ -256,15 +191,28 @@
    "status": "Verbal"
   },
   {
+   "id": "273062",
+   "name": "Deonte Fielder",
+   "position": "S",
+   "highSchool": "Lakeland High School",
+   "city": "Lakeland",
+   "state": "FL",
+   "grade": 75,
+   "rank": null,
+   "positionRank": 153,
+   "stateRank": 144,
+   "status": "Verbal"
+  },
+  {
    "id": "272973",
    "name": "Jamie Spurgeon",
    "position": "TE-H",
-   "highSchool": "Clovis East High School",
-   "city": "Clovis",
+   "highSchool": "Minarets High School",
+   "city": "O'Neals",
    "state": "CA",
    "grade": 75,
    "rank": null,
-   "positionRank": 42,
+   "positionRank": 44,
    "stateRank": 115,
    "status": "Verbal"
   },
@@ -278,20 +226,7 @@
    "grade": 75,
    "rank": null,
    "positionRank": 103,
-   "stateRank": 103,
-   "status": "Verbal"
-  },
-  {
-   "id": "273154",
-   "name": "Ace Herman-Dawson",
-   "position": "DT",
-   "highSchool": "Crean Lutheran High School",
-   "city": "Irvine",
-   "state": "CA",
-   "grade": 73,
-   "rank": null,
-   "positionRank": 116,
-   "stateRank": 152,
+   "stateRank": 102,
    "status": "Verbal"
   },
   {
@@ -303,8 +238,8 @@
    "state": "AZ",
    "grade": 73,
    "rank": null,
-   "positionRank": 76,
-   "stateRank": 40,
+   "positionRank": 79,
+   "stateRank": 41,
    "status": "Verbal"
   },
   {
@@ -317,9 +252,9 @@
    "grade": 73,
    "rank": null,
    "positionRank": 17,
-   "stateRank": 210,
+   "stateRank": 219,
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-27T08:09Z"
+ "fetchedAt": "2026-12-02T12:10Z"
 }
