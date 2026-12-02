@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "164",
  "classYear": 2027,
- "listed": 15,
+ "listed": 14,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -30,7 +30,7 @@
    "state": "SC",
    "grade": 78,
    "rank": null,
-   "positionRank": 44,
+   "positionRank": 45,
    "stateRank": 12,
    "status": "Verbal"
   },
@@ -61,6 +61,19 @@
    "status": "Verbal"
   },
   {
+   "id": "273074",
+   "name": "A.J. Fry",
+   "position": "S",
+   "highSchool": "State College High School",
+   "city": "State College",
+   "state": "PA",
+   "grade": 76,
+   "rank": null,
+   "positionRank": 115,
+   "stateRank": 32,
+   "status": "Verbal"
+  },
+  {
    "id": "266538",
    "name": "Alijah Jones",
    "position": "OG",
@@ -69,7 +82,7 @@
    "state": "NY",
    "grade": 76,
    "rank": null,
-   "positionRank": 67,
+   "positionRank": 68,
    "stateRank": 6,
    "status": "Verbal"
   },
@@ -95,34 +108,8 @@
    "state": "NY",
    "grade": 76,
    "rank": null,
-   "positionRank": 12,
+   "positionRank": 13,
    "stateRank": 4,
-   "status": "Verbal"
-  },
-  {
-   "id": "266532",
-   "name": "Sydney Padilla",
-   "position": "TE-H",
-   "highSchool": "West Orange High School",
-   "city": "West Orange",
-   "state": "NJ",
-   "grade": 76,
-   "rank": null,
-   "positionRank": 35,
-   "stateRank": 34,
-   "status": "Verbal"
-  },
-  {
-   "id": "271710",
-   "name": "Trent Buttles",
-   "position": "S",
-   "highSchool": "Saint Francis High",
-   "city": "Athol Springs",
-   "state": "NY",
-   "grade": 76,
-   "rank": null,
-   "positionRank": 116,
-   "stateRank": 5,
    "status": "Verbal"
   },
   {
@@ -134,8 +121,8 @@
    "state": "GA",
    "grade": 75,
    "rank": null,
-   "positionRank": 138,
-   "stateRank": 155,
+   "positionRank": 139,
+   "stateRank": 156,
    "status": "Verbal"
   },
   {
@@ -147,7 +134,7 @@
    "state": "PA",
    "grade": 75,
    "rank": null,
-   "positionRank": 80,
+   "positionRank": 81,
    "stateRank": 37,
    "status": "Verbal"
   },
@@ -160,8 +147,8 @@
    "state": "NC",
    "grade": 75,
    "rank": null,
-   "positionRank": 134,
-   "stateRank": 37,
+   "positionRank": 135,
+   "stateRank": 39,
    "status": "Verbal"
   },
   {
@@ -173,8 +160,8 @@
    "state": "FL",
    "grade": 75,
    "rank": null,
-   "positionRank": 152,
-   "stateRank": 145,
+   "positionRank": 156,
+   "stateRank": 149,
    "status": "Verbal"
   },
   {
@@ -186,7 +173,7 @@
    "state": "VA",
    "grade": 74,
    "rank": null,
-   "positionRank": 145,
+   "positionRank": 146,
    "stateRank": 43,
    "status": "Verbal"
   },
@@ -199,10 +186,10 @@
    "state": "PA",
    "grade": 73,
    "rank": null,
-   "positionRank": 109,
+   "positionRank": 110,
    "stateRank": 39,
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-28T04:42Z"
+ "fetchedAt": "2026-12-02T12:14Z"
 }

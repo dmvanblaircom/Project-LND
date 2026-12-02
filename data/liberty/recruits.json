@@ -18,20 +18,20 @@
    "grade": 78,
    "rank": null,
    "positionRank": 81,
-   "stateRank": 91,
+   "stateRank": 90,
    "status": "Verbal"
   },
   {
    "id": "261571",
    "name": "Damari Jerry",
    "position": "S",
-   "highSchool": "Somerset Academy",
-   "city": "Pembroke Park",
+   "highSchool": "West Boca Raton High School",
+   "city": "Boca Raton",
    "state": "FL",
    "grade": 76,
    "rank": null,
    "positionRank": 114,
-   "stateRank": 108,
+   "stateRank": 110,
    "status": "Verbal"
   },
   {
@@ -42,7 +42,7 @@
    "city": "Prichard",
    "state": "AL",
    "grade": 74,
-   "rank": 103,
+   "rank": 104,
    "positionRank": 6,
    "stateRank": 7,
    "status": "Verbal"
@@ -56,8 +56,21 @@
    "state": "FL",
    "grade": 74,
    "rank": null,
-   "positionRank": 145,
-   "stateRank": 159,
+   "positionRank": 146,
+   "stateRank": 164,
+   "status": "Verbal"
+  },
+  {
+   "id": "274993",
+   "name": "Izear Dampier",
+   "position": "OG",
+   "highSchool": null,
+   "city": "Seattle",
+   "state": "WA",
+   "grade": 73,
+   "rank": 175,
+   "positionRank": 8,
+   "stateRank": 2,
    "status": "Verbal"
   },
   {
@@ -68,9 +81,9 @@
    "city": "Atlanta",
    "state": "GA",
    "grade": 73,
-   "rank": 181,
-   "positionRank": 13,
-   "stateRank": 15,
+   "rank": 195,
+   "positionRank": 15,
+   "stateRank": 16,
    "status": "Verbal"
   },
   {
@@ -82,8 +95,8 @@
    "state": "FL",
    "grade": 73,
    "rank": null,
-   "positionRank": 114,
-   "stateRank": 200,
+   "positionRank": 119,
+   "stateRank": 208,
    "status": "Verbal"
   },
   {
@@ -95,8 +108,8 @@
    "state": "TN",
    "grade": 73,
    "rank": null,
-   "positionRank": 75,
-   "stateRank": 67,
+   "positionRank": 78,
+   "stateRank": 70,
    "status": "Verbal"
   },
   {
@@ -108,8 +121,8 @@
    "state": "FL",
    "grade": 73,
    "rank": null,
-   "positionRank": 159,
-   "stateRank": 182,
+   "positionRank": 162,
+   "stateRank": 188,
    "status": "Verbal"
   },
   {
@@ -121,8 +134,8 @@
    "state": "FL",
    "grade": 72,
    "rank": null,
-   "positionRank": 143,
-   "stateRank": 232,
+   "positionRank": 144,
+   "stateRank": 242,
    "status": "Verbal"
   },
   {
@@ -202,20 +215,7 @@
    "positionRank": null,
    "stateRank": null,
    "status": "Verbal"
-  },
-  {
-   "id": "274993",
-   "name": "Izear Dampier",
-   "position": "OG",
-   "highSchool": null,
-   "city": "Seattle",
-   "state": "WA",
-   "grade": 4,
-   "rank": 208,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-26T11:39Z"
+ "fetchedAt": "2026-12-02T12:12Z"
 }

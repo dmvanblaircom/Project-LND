@@ -9,16 +9,42 @@
  "committedElsewhere": 0,
  "recruits": [
   {
-   "id": "272943",
-   "name": "Charles Nance",
-   "position": "DT",
-   "highSchool": "Dooly County High School",
-   "city": "Vienna",
-   "state": "GA",
-   "grade": 74,
+   "id": "273358",
+   "name": "Kane Morris",
+   "position": "ATH",
+   "highSchool": "Portage Northern High School",
+   "city": "Portage",
+   "state": "MI",
+   "grade": 77,
    "rank": null,
-   "positionRank": 99,
-   "stateRank": 168,
+   "positionRank": 46,
+   "stateRank": 13,
+   "status": "Verbal"
+  },
+  {
+   "id": "274930",
+   "name": "Ananias Walker",
+   "position": "CB",
+   "highSchool": null,
+   "city": "Rohnert Park",
+   "state": "CA",
+   "grade": 74,
+   "rank": 132,
+   "positionRank": 25,
+   "stateRank": 23,
+   "status": "Verbal"
+  },
+  {
+   "id": "274558",
+   "name": "Braheem Battles",
+   "position": "DT",
+   "highSchool": null,
+   "city": "Allentown",
+   "state": "PA",
+   "grade": 73,
+   "rank": 186,
+   "positionRank": 11,
+   "stateRank": 4,
    "status": "Verbal"
   },
   {
@@ -30,8 +56,8 @@
    "state": "GA",
    "grade": 73,
    "rank": null,
-   "positionRank": 174,
-   "stateRank": 209,
+   "positionRank": 185,
+   "stateRank": 215,
    "status": "Verbal"
   },
   {
@@ -43,8 +69,8 @@
    "state": "GA",
    "grade": 73,
    "rank": null,
-   "positionRank": 176,
-   "stateRank": 213,
+   "positionRank": 187,
+   "stateRank": 219,
    "status": "Verbal"
   },
   {
@@ -56,21 +82,8 @@
    "state": "OH",
    "grade": 72,
    "rank": null,
-   "positionRank": 147,
-   "stateRank": 84,
-   "status": "Verbal"
-  },
-  {
-   "id": "273462",
-   "name": "Zechariah Wallace",
-   "position": "WR",
-   "highSchool": "Warren Central High School",
-   "city": "Indianapolis",
-   "state": "IN",
-   "grade": 44,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
+   "positionRank": 158,
+   "stateRank": 89,
    "status": "Verbal"
   },
   {
@@ -144,19 +157,6 @@
    "position": "OT",
    "highSchool": "Marshall High School",
    "city": "Marshall",
-   "state": "MI",
-   "grade": 43,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Verbal"
-  },
-  {
-   "id": "273358",
-   "name": "Kane Morris",
-   "position": "ATH",
-   "highSchool": "Portage Northern High School",
-   "city": "Portage",
    "state": "MI",
    "grade": 43,
    "rank": null,
@@ -256,5 +256,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-25T15:16Z"
+ "fetchedAt": "2026-12-02T12:17Z"
 }

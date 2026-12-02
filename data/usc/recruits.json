@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "30",
  "classYear": 2027,
- "listed": 15,
+ "listed": 16,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -161,7 +161,7 @@
    "grade": 78,
    "rank": null,
    "positionRank": 72,
-   "stateRank": 20,
+   "stateRank": 19,
    "status": "Verbal"
   },
   {
@@ -175,6 +175,19 @@
    "rank": null,
    "positionRank": 30,
    "stateRank": 60,
+   "status": "Verbal"
+  },
+  {
+   "id": "273546",
+   "name": "Paisios Polamalu",
+   "position": "S",
+   "highSchool": "Saint Augustine High School",
+   "city": "San Diego",
+   "state": "CA",
+   "grade": 77,
+   "rank": null,
+   "positionRank": 86,
+   "stateRank": 71,
    "status": "Verbal"
   },
   {
@@ -199,10 +212,10 @@
    "state": "CT",
    "grade": 73,
    "rank": null,
-   "positionRank": 71,
+   "positionRank": 74,
    "stateRank": 11,
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-21T07:15Z"
+ "fetchedAt": "2026-12-02T12:17Z"
 }

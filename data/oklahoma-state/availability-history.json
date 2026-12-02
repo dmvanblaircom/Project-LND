@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "team": "oklahoma-state",
- "updated": "2026-11-28T03:08:49.313496+00:00",
+ "updated": "2026-11-28T23:38:39.109514+00:00",
  "reports": [
   {
    "schema": 1,
@@ -416,10 +416,10 @@
    "sourceLabel": "Big12Sports.com",
    "pdf": null,
    "parser": 1,
-   "fetchedAt": "2026-11-28T03:08:49.313496+00:00",
+   "fetchedAt": "2026-11-28T23:38:39.109514+00:00",
    "reported": true,
-   "effectiveAt": "2026-11-27",
-   "heading": "Update 2",
+   "effectiveAt": "2026-11-28",
+   "heading": "Game Day",
    "kickoffDate": "2026-11-28",
    "game": "vs. Kansas",
    "players": [
@@ -427,7 +427,7 @@
      "pos": "LB",
      "no": "3",
      "name": "Tate Romney",
-     "status": "doubtful",
+     "status": "gtd",
      "detail": ""
     },
     {
@@ -441,14 +441,14 @@
      "pos": "S",
      "no": "47",
      "name": "Harrison Dempsey",
-     "status": "questionable",
+     "status": "gtd",
      "detail": ""
     },
     {
      "pos": "DT",
      "no": "88",
      "name": "Landon Dean",
-     "status": "questionable",
+     "status": "gtd",
      "detail": ""
     }
    ],

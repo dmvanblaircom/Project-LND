@@ -17,8 +17,8 @@
    "state": "FL",
    "grade": 72,
    "rank": null,
-   "positionRank": 146,
-   "stateRank": 240,
+   "positionRank": 154,
+   "stateRank": 251,
    "status": "Verbal"
   },
   {
@@ -30,10 +30,10 @@
    "state": "FL",
    "grade": 70,
    "rank": null,
-   "positionRank": 86,
-   "stateRank": 247,
+   "positionRank": 90,
+   "stateRank": 258,
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-25T15:09Z"
+ "fetchedAt": "2026-12-02T12:09Z"
 }

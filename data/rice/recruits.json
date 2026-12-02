@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "242",
  "classYear": 2027,
- "listed": 7,
+ "listed": 8,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -17,8 +17,21 @@
    "state": "TX",
    "grade": 75,
    "rank": null,
-   "positionRank": 87,
-   "stateRank": 175,
+   "positionRank": 88,
+   "stateRank": 180,
+   "status": "Verbal"
+  },
+  {
+   "id": "271574",
+   "name": "Kevin Jackson",
+   "position": "S",
+   "highSchool": "Shadow Creek High School",
+   "city": "Pearland",
+   "state": "TX",
+   "grade": 75,
+   "rank": null,
+   "positionRank": 139,
+   "stateRank": 163,
    "status": "Verbal"
   },
   {
@@ -30,8 +43,8 @@
    "state": "MS",
    "grade": 73,
    "rank": null,
-   "positionRank": 134,
-   "stateRank": 43,
+   "positionRank": 145,
+   "stateRank": 45,
    "status": "Verbal"
   },
   {
@@ -43,8 +56,8 @@
    "state": "TX",
    "grade": 73,
    "rank": null,
-   "positionRank": 131,
-   "stateRank": 259,
+   "positionRank": 132,
+   "stateRank": 270,
    "status": "Verbal"
   },
   {
@@ -56,8 +69,8 @@
    "state": "TX",
    "grade": 73,
    "rank": null,
-   "positionRank": 162,
-   "stateRank": 224,
+   "positionRank": 173,
+   "stateRank": 233,
    "status": "Verbal"
   },
   {
@@ -69,8 +82,8 @@
    "state": "FL",
    "grade": 72,
    "rank": null,
-   "positionRank": 82,
-   "stateRank": 235,
+   "positionRank": 86,
+   "stateRank": 245,
    "status": "Verbal"
   },
   {
@@ -100,5 +113,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-25T15:14Z"
+ "fetchedAt": "2026-12-02T12:14Z"
 }

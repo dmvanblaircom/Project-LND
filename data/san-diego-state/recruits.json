@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "21",
  "classYear": 2027,
- "listed": 28,
+ "listed": 27,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -30,7 +30,7 @@
    "state": "CA",
    "grade": 76,
    "rank": null,
-   "positionRank": 127,
+   "positionRank": 128,
    "stateRank": 97,
    "status": "Verbal"
   },
@@ -43,7 +43,7 @@
    "state": "CA",
    "grade": 76,
    "rank": null,
-   "positionRank": 77,
+   "positionRank": 78,
    "stateRank": 88,
    "status": "Verbal"
   },
@@ -56,7 +56,7 @@
    "state": "CA",
    "grade": 76,
    "rank": null,
-   "positionRank": 55,
+   "positionRank": 56,
    "stateRank": 84,
    "status": "Verbal"
   },
@@ -69,7 +69,7 @@
    "state": "NV",
    "grade": 75,
    "rank": null,
-   "positionRank": 86,
+   "positionRank": 88,
    "stateRank": 10,
    "status": "Verbal"
   },
@@ -83,7 +83,7 @@
    "grade": 75,
    "rank": null,
    "positionRank": 18,
-   "stateRank": 185,
+   "stateRank": 190,
    "status": "Verbal"
   },
   {
@@ -95,8 +95,8 @@
    "state": "AZ",
    "grade": 74,
    "rank": null,
-   "positionRank": 213,
-   "stateRank": 35,
+   "positionRank": 222,
+   "stateRank": 37,
    "status": "Verbal"
   },
   {
@@ -108,8 +108,8 @@
    "state": "CA",
    "grade": 74,
    "rank": null,
-   "positionRank": 56,
-   "stateRank": 127,
+   "positionRank": 59,
+   "stateRank": 129,
    "status": "Verbal"
   },
   {
@@ -121,8 +121,21 @@
    "state": "CA",
    "grade": 74,
    "rank": null,
-   "positionRank": 22,
-   "stateRank": 142,
+   "positionRank": 23,
+   "stateRank": 144,
+   "status": "Verbal"
+  },
+  {
+   "id": "272975",
+   "name": "Juelz Carter",
+   "position": "RB",
+   "highSchool": "Anna High School",
+   "city": "Anna",
+   "state": "TX",
+   "grade": 74,
+   "rank": null,
+   "positionRank": 120,
+   "stateRank": 218,
    "status": "Verbal"
   },
   {
@@ -134,8 +147,8 @@
    "state": "CA",
    "grade": 74,
    "rank": null,
-   "positionRank": 108,
-   "stateRank": 131,
+   "positionRank": 113,
+   "stateRank": 133,
    "status": "Verbal"
   },
   {
@@ -147,21 +160,8 @@
    "state": "UT",
    "grade": 74,
    "rank": null,
-   "positionRank": 153,
-   "stateRank": 27,
-   "status": "Verbal"
-  },
-  {
-   "id": "273136",
-   "name": "Augus Saunders",
-   "position": "CB",
-   "highSchool": "Centennial High School",
-   "city": "Corona",
-   "state": "CA",
-   "grade": 73,
-   "rank": null,
-   "positionRank": 177,
-   "stateRank": 173,
+   "positionRank": 156,
+   "stateRank": 30,
    "status": "Verbal"
   },
   {
@@ -173,7 +173,7 @@
    "state": "CO",
    "grade": 73,
    "rank": null,
-   "positionRank": 99,
+   "positionRank": 103,
    "stateRank": 12,
    "status": "Verbal"
   },
@@ -186,8 +186,8 @@
    "state": "WA",
    "grade": 73,
    "rank": null,
-   "positionRank": 117,
-   "stateRank": 17,
+   "positionRank": 122,
+   "stateRank": 18,
    "status": "Verbal"
   },
   {
@@ -199,8 +199,8 @@
    "state": "CA",
    "grade": 73,
    "rank": null,
-   "positionRank": 228,
-   "stateRank": 151,
+   "positionRank": 238,
+   "stateRank": 153,
    "status": "Verbal"
   },
   {
@@ -212,8 +212,8 @@
    "state": "CA",
    "grade": 73,
    "rank": null,
-   "positionRank": 90,
-   "stateRank": 150,
+   "positionRank": 94,
+   "stateRank": 152,
    "status": "Verbal"
   },
   {
@@ -225,8 +225,8 @@
    "state": "TX",
    "grade": 73,
    "rank": null,
-   "positionRank": 189,
-   "stateRank": 244,
+   "positionRank": 197,
+   "stateRank": 253,
    "status": "Verbal"
   },
   {
@@ -238,8 +238,8 @@
    "state": "CA",
    "grade": 73,
    "rank": null,
-   "positionRank": 188,
-   "stateRank": 161,
+   "positionRank": 196,
+   "stateRank": 164,
    "status": "Verbal"
   },
   {
@@ -251,8 +251,8 @@
    "state": "CA",
    "grade": 73,
    "rank": null,
-   "positionRank": 123,
-   "stateRank": 158,
+   "positionRank": 127,
+   "stateRank": 160,
    "status": "Verbal"
   },
   {
@@ -264,7 +264,7 @@
    "state": "NV",
    "grade": 73,
    "rank": null,
-   "positionRank": 114,
+   "positionRank": 117,
    "stateRank": 13,
    "status": "Verbal"
   },
@@ -277,8 +277,8 @@
    "state": "CA",
    "grade": 73,
    "rank": null,
-   "positionRank": 167,
-   "stateRank": 170,
+   "positionRank": 169,
+   "stateRank": 173,
    "status": "Verbal"
   },
   {
@@ -290,8 +290,8 @@
    "state": "CA",
    "grade": 73,
    "rank": null,
-   "positionRank": 235,
-   "stateRank": 157,
+   "positionRank": 245,
+   "stateRank": 159,
    "status": "Verbal"
   },
   {
@@ -303,8 +303,21 @@
    "state": "CA",
    "grade": 73,
    "rank": null,
-   "positionRank": 123,
-   "stateRank": 162,
+   "positionRank": 124,
+   "stateRank": 165,
+   "status": "Verbal"
+  },
+  {
+   "id": "265989",
+   "name": "Carlos Rios",
+   "position": "OG",
+   "highSchool": "Brother Rice High School",
+   "city": "Chicago",
+   "state": "IL",
+   "grade": 72,
+   "rank": null,
+   "positionRank": 147,
+   "stateRank": 59,
    "status": "Verbal"
   },
   {
@@ -316,8 +329,21 @@
    "state": "CA",
    "grade": 72,
    "rank": null,
-   "positionRank": 170,
-   "stateRank": 180,
+   "positionRank": 172,
+   "stateRank": 183,
+   "status": "Verbal"
+  },
+  {
+   "id": "274515",
+   "name": "Logan Nelson",
+   "position": "DT",
+   "highSchool": "Madison High School",
+   "city": "San Diego",
+   "state": "CA",
+   "grade": 72,
+   "rank": null,
+   "positionRank": 145,
+   "stateRank": 184,
    "status": "Verbal"
   },
   {
@@ -330,48 +356,9 @@
    "grade": 72,
    "rank": null,
    "positionRank": 41,
-   "stateRank": 187,
-   "status": "Verbal"
-  },
-  {
-   "id": "265989",
-   "name": "Carlos Rios",
-   "position": "OT",
-   "highSchool": "DePaul College Prep",
-   "city": "Chicago",
-   "state": "IL",
-   "grade": 43,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Verbal"
-  },
-  {
-   "id": "272975",
-   "name": "Juelz Carter",
-   "position": "RB",
-   "highSchool": "Anna High School",
-   "city": "Anna",
-   "state": "TX",
-   "grade": 43,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Verbal"
-  },
-  {
-   "id": "274515",
-   "name": "Logan Nelson",
-   "position": "DT",
-   "highSchool": "Madison High School",
-   "city": "San Diego",
-   "state": "CA",
-   "grade": 43,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
+   "stateRank": 192,
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-25T15:14Z"
+ "fetchedAt": "2026-12-02T12:15Z"
 }

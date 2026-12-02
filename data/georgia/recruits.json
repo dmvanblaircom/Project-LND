@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "61",
  "classYear": 2027,
- "listed": 25,
+ "listed": 27,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -113,6 +113,19 @@
    "status": "Verbal"
   },
   {
+   "id": "271286",
+   "name": "Isaac McNeil",
+   "position": "OLB",
+   "highSchool": "Vigor High School",
+   "city": "Prichard",
+   "state": "AL",
+   "grade": 82,
+   "rank": 158,
+   "positionRank": 12,
+   "stateRank": 6,
+   "status": "Verbal"
+  },
+  {
    "id": "261496",
    "name": "Adryan Cole",
    "position": "S",
@@ -152,6 +165,19 @@
    "status": "Verbal"
   },
   {
+   "id": "267487",
+   "name": "Langston Pridgeon",
+   "position": "CB",
+   "highSchool": "DeMatha Catholic High School",
+   "city": "Hyattsville",
+   "state": "MD",
+   "grade": 80,
+   "rank": null,
+   "positionRank": 30,
+   "stateRank": 6,
+   "status": "Verbal"
+  },
+  {
    "id": "271553",
    "name": "Seth Williams",
    "position": "S",
@@ -178,19 +204,6 @@
    "status": "Verbal"
   },
   {
-   "id": "268645",
-   "name": "Marcellus Young Casario",
-   "position": "DE",
-   "highSchool": "Rabun Gap Nacoochee School",
-   "city": "Rabun Gap",
-   "state": "GA",
-   "grade": 79,
-   "rank": null,
-   "positionRank": 49,
-   "stateRank": 57,
-   "status": "Verbal"
-  },
-  {
    "id": "271628",
    "name": "Miller Westerfield",
    "position": "OT",
@@ -200,7 +213,7 @@
    "grade": 79,
    "rank": null,
    "positionRank": 44,
-   "stateRank": 61,
+   "stateRank": 60,
    "status": "Verbal"
   },
   {
@@ -212,8 +225,8 @@
    "state": "GA",
    "grade": 79,
    "rank": null,
-   "positionRank": 49,
-   "stateRank": 67,
+   "positionRank": 50,
+   "stateRank": 66,
    "status": "Verbal"
   },
   {
@@ -239,7 +252,7 @@
    "grade": 78,
    "rank": null,
    "positionRank": 65,
-   "stateRank": 92,
+   "stateRank": 91,
    "status": "Verbal"
   },
   {
@@ -251,8 +264,8 @@
    "state": "GA",
    "grade": 78,
    "rank": null,
-   "positionRank": 56,
-   "stateRank": 84,
+   "positionRank": 55,
+   "stateRank": 83,
    "status": "Verbal"
   },
   {
@@ -264,8 +277,8 @@
    "state": "GA",
    "grade": 78,
    "rank": null,
-   "positionRank": 71,
-   "stateRank": 81,
+   "positionRank": 70,
+   "stateRank": 80,
    "status": "Verbal"
   },
   {
@@ -291,7 +304,7 @@
    "grade": 78,
    "rank": null,
    "positionRank": 46,
-   "stateRank": 72,
+   "stateRank": 71,
    "status": "Verbal"
   },
   {
@@ -316,7 +329,7 @@
    "state": "GA",
    "grade": 77,
    "rank": null,
-   "positionRank": 54,
+   "positionRank": 55,
    "stateRank": 98,
    "status": "Verbal"
   },
@@ -329,10 +342,23 @@
    "state": "TN",
    "grade": 70,
    "rank": null,
-   "positionRank": 107,
-   "stateRank": 81,
+   "positionRank": 112,
+   "stateRank": 84,
+   "status": "Verbal"
+  },
+  {
+   "id": "268645",
+   "name": "Marcellus Young Casario",
+   "position": "DE",
+   "highSchool": "Rabun Gap Nacoochee School",
+   "city": "Rabun Gap",
+   "state": "GA",
+   "grade": 44,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-25T15:11Z"
+ "fetchedAt": "2026-12-02T12:11Z"
 }

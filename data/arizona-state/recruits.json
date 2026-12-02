@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "9",
  "classYear": 2027,
- "listed": 16,
+ "listed": 18,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -44,7 +44,7 @@
    "grade": 79,
    "rank": null,
    "positionRank": 23,
-   "stateRank": 54,
+   "stateRank": 55,
    "status": "Verbal"
   },
   {
@@ -56,7 +56,7 @@
    "state": "AL",
    "grade": 78,
    "rank": null,
-   "positionRank": 51,
+   "positionRank": 52,
    "stateRank": 33,
    "status": "Verbal"
   },
@@ -69,8 +69,8 @@
    "state": "TX",
    "grade": 78,
    "rank": null,
-   "positionRank": 77,
-   "stateRank": 89,
+   "positionRank": 76,
+   "stateRank": 90,
    "status": "Verbal"
   },
   {
@@ -82,7 +82,7 @@
    "state": "AZ",
    "grade": 78,
    "rank": null,
-   "positionRank": 63,
+   "positionRank": 64,
    "stateRank": 16,
    "status": "Verbal"
   },
@@ -95,7 +95,7 @@
    "state": "CA",
    "grade": 77,
    "rank": null,
-   "positionRank": 67,
+   "positionRank": 68,
    "stateRank": 65,
    "status": "Verbal"
   },
@@ -116,13 +116,13 @@
    "id": "266270",
    "name": "Kingston Anetema",
    "position": "ATH",
-   "highSchool": "Bishop Montgomery High School",
-   "city": "Torrance",
-   "state": "CA",
+   "highSchool": "Mesa High School",
+   "city": "Mesa",
+   "state": "AZ",
    "grade": 76,
    "rank": null,
-   "positionRank": 62,
-   "stateRank": 98,
+   "positionRank": 63,
+   "stateRank": 26,
    "status": "Verbal"
   },
   {
@@ -134,7 +134,7 @@
    "state": "MO",
    "grade": 76,
    "rank": null,
-   "positionRank": 44,
+   "positionRank": 45,
    "stateRank": 12,
    "status": "Verbal"
   },
@@ -147,8 +147,21 @@
    "state": "TX",
    "grade": 76,
    "rank": null,
-   "positionRank": 42,
-   "stateRank": 132,
+   "positionRank": 43,
+   "stateRank": 134,
+   "status": "Verbal"
+  },
+  {
+   "id": "274869",
+   "name": "La'Zeric Johnson",
+   "position": "S",
+   "highSchool": null,
+   "city": "Mobile",
+   "state": "AL",
+   "grade": 75,
+   "rank": 46,
+   "positionRank": 4,
+   "stateRank": 2,
    "status": "Verbal"
   },
   {
@@ -160,7 +173,7 @@
    "state": "CO",
    "grade": 75,
    "rank": null,
-   "positionRank": 44,
+   "positionRank": 46,
    "stateRank": 6,
    "status": "Verbal"
   },
@@ -174,7 +187,7 @@
    "grade": 75,
    "rank": null,
    "positionRank": 4,
-   "stateRank": 31,
+   "stateRank": 33,
    "status": "Verbal"
   },
   {
@@ -199,8 +212,8 @@
    "state": "CA",
    "grade": 74,
    "rank": null,
-   "positionRank": 143,
-   "stateRank": 121,
+   "positionRank": 144,
+   "stateRank": 123,
    "status": "Verbal"
   },
   {
@@ -212,10 +225,23 @@
    "state": "TX",
    "grade": 73,
    "rank": null,
-   "positionRank": 161,
-   "stateRank": 225,
+   "positionRank": 164,
+   "stateRank": 234,
+   "status": "Verbal"
+  },
+  {
+   "id": "271762",
+   "name": "Jaden Jefferson",
+   "position": "QB-DT",
+   "highSchool": "Centennial High School",
+   "city": "Corona",
+   "state": "CA",
+   "grade": 70,
+   "rank": null,
+   "positionRank": 41,
+   "stateRank": 201,
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-25T15:09Z"
+ "fetchedAt": "2026-12-02T12:09Z"
 }

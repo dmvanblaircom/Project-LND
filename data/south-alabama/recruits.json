@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "6",
  "classYear": 2027,
- "listed": 27,
+ "listed": 28,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -22,6 +22,32 @@
    "status": "Verbal"
   },
   {
+   "id": "274888",
+   "name": "Daniel Watkins",
+   "position": "ILB",
+   "highSchool": null,
+   "city": "Brandon",
+   "state": "MS",
+   "grade": 74,
+   "rank": 78,
+   "positionRank": 2,
+   "stateRank": 8,
+   "status": "Verbal"
+  },
+  {
+   "id": "274904",
+   "name": "Ivin Clark",
+   "position": "CB",
+   "highSchool": null,
+   "city": "New Orleans",
+   "state": "LA",
+   "grade": 74,
+   "rank": 98,
+   "positionRank": 24,
+   "stateRank": 3,
+   "status": "Verbal"
+  },
+  {
    "id": "274985",
    "name": "Brandon White",
    "position": "OT",
@@ -29,9 +55,9 @@
    "city": "Hattiesburg",
    "state": "MS",
    "grade": 74,
-   "rank": 151,
+   "rank": 159,
    "positionRank": 12,
-   "stateRank": 22,
+   "stateRank": 23,
    "status": "Verbal"
   },
   {
@@ -42,9 +68,9 @@
    "city": "Pearl",
    "state": "MS",
    "grade": 73,
-   "rank": 189,
-   "positionRank": 13,
-   "stateRank": 28,
+   "rank": 205,
+   "positionRank": 15,
+   "stateRank": 33,
    "status": "Verbal"
   },
   {
@@ -56,8 +82,8 @@
    "state": "AL",
    "grade": 73,
    "rank": null,
-   "positionRank": 245,
-   "stateRank": 84,
+   "positionRank": 255,
+   "stateRank": 87,
    "status": "Verbal"
   },
   {
@@ -69,8 +95,8 @@
    "state": "FL",
    "grade": 73,
    "rank": null,
-   "positionRank": 130,
-   "stateRank": 203,
+   "positionRank": 141,
+   "stateRank": 211,
    "status": "Verbal"
   },
   {
@@ -82,8 +108,8 @@
    "state": "LA",
    "grade": 73,
    "rank": null,
-   "positionRank": 243,
-   "stateRank": 56,
+   "positionRank": 253,
+   "stateRank": 57,
    "status": "Verbal"
   },
   {
@@ -95,8 +121,8 @@
    "state": "AL",
    "grade": 73,
    "rank": null,
-   "positionRank": 122,
-   "stateRank": 82,
+   "positionRank": 127,
+   "stateRank": 85,
    "status": "Verbal"
   },
   {
@@ -108,8 +134,8 @@
    "state": "AL",
    "grade": 72,
    "rank": null,
-   "positionRank": 247,
-   "stateRank": 85,
+   "positionRank": 257,
+   "stateRank": 88,
    "status": "Verbal"
   },
   {
@@ -121,34 +147,21 @@
    "state": "AL",
    "grade": 72,
    "rank": null,
-   "positionRank": 95,
-   "stateRank": 88,
-   "status": "Verbal"
-  },
-  {
-   "id": "273181",
-   "name": "Josh Wilson",
-   "position": "OLB",
-   "highSchool": "Lafayette Christian Academy",
-   "city": "Lafayette",
-   "state": "LA",
-   "grade": 72,
-   "rank": null,
-   "positionRank": 129,
-   "stateRank": 59,
+   "positionRank": 99,
+   "stateRank": 92,
    "status": "Verbal"
   },
   {
    "id": "272403",
    "name": "Kamren McMillan",
    "position": "RB",
-   "highSchool": "Lincoln High School",
+   "highSchool": "Godby High School",
    "city": "Tallahassee",
    "state": "FL",
    "grade": 72,
    "rank": null,
-   "positionRank": 141,
-   "stateRank": 223,
+   "positionRank": 152,
+   "stateRank": 233,
    "status": "Verbal"
   },
   {
@@ -160,8 +173,8 @@
    "state": "LA",
    "grade": 71,
    "rank": null,
-   "positionRank": 182,
-   "stateRank": 61,
+   "positionRank": 195,
+   "stateRank": 62,
    "status": "Verbal"
   },
   {
@@ -173,8 +186,8 @@
    "state": "GA",
    "grade": 71,
    "rank": null,
-   "positionRank": 199,
-   "stateRank": 237,
+   "positionRank": 207,
+   "stateRank": 242,
    "status": "Verbal"
   },
   {
@@ -360,5 +373,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-25T15:14Z"
+ "fetchedAt": "2026-12-02T12:15Z"
 }

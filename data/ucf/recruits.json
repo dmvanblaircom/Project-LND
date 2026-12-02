@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2116",
  "classYear": 2027,
- "listed": 19,
+ "listed": 18,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -43,8 +43,8 @@
    "state": "FL",
    "grade": 76,
    "rank": null,
-   "positionRank": 56,
-   "stateRank": 104,
+   "positionRank": 57,
+   "stateRank": 106,
    "status": "Verbal"
   },
   {
@@ -56,21 +56,8 @@
    "state": "FL",
    "grade": 75,
    "rank": null,
-   "positionRank": 122,
-   "stateRank": 130,
-   "status": "Verbal"
-  },
-  {
-   "id": "265044",
-   "name": "Jamal Robinson Jr.",
-   "position": "WR",
-   "highSchool": "Mater Academy Charter High School",
-   "city": "Hialeah Gardens",
-   "state": "FL",
-   "grade": 75,
-   "rank": null,
-   "positionRank": 180,
-   "stateRank": 132,
+   "positionRank": 123,
+   "stateRank": 133,
    "status": "Verbal"
   },
   {
@@ -82,8 +69,8 @@
    "state": "TX",
    "grade": 75,
    "rank": null,
-   "positionRank": 79,
-   "stateRank": 184,
+   "positionRank": 80,
+   "stateRank": 189,
    "status": "Verbal"
   },
   {
@@ -95,35 +82,35 @@
    "state": "FL",
    "grade": 75,
    "rank": null,
-   "positionRank": 99,
-   "stateRank": 136,
+   "positionRank": 103,
+   "stateRank": 140,
    "status": "Verbal"
   },
   {
    "id": "273020",
    "name": "Ty MontsDeOca",
    "position": "OG",
-   "highSchool": "Fort Meade Senior High School",
-   "city": "Fort Meade",
+   "highSchool": "Lakeland Christian School",
+   "city": "Lakeland",
    "state": "FL",
    "grade": 75,
    "rank": null,
-   "positionRank": 86,
-   "stateRank": 139,
+   "positionRank": 87,
+   "stateRank": 143,
    "status": "Verbal"
   },
   {
    "id": "271350",
    "name": "Debonaire Johnson",
    "position": "ILB",
-   "highSchool": "McArthur High School",
-   "city": "Hollywood",
+   "highSchool": "Carol City High School",
+   "city": "Miami",
    "state": "FL",
    "grade": 74,
    "rank": null,
-   "positionRank": 59,
-   "stateRank": 163,
-   "status": "Verbal"
+   "positionRank": 62,
+   "stateRank": 168,
+   "status": "Signed"
   },
   {
    "id": "273104",
@@ -134,8 +121,8 @@
    "state": "OH",
    "grade": 74,
    "rank": null,
-   "positionRank": 97,
-   "stateRank": 61,
+   "positionRank": 101,
+   "stateRank": 63,
    "status": "Verbal"
   },
   {
@@ -147,8 +134,8 @@
    "state": "FL",
    "grade": 74,
    "rank": null,
-   "positionRank": 160,
-   "stateRank": 158,
+   "positionRank": 166,
+   "stateRank": 163,
    "status": "Verbal"
   },
   {
@@ -160,8 +147,21 @@
    "state": "FL",
    "grade": 74,
    "rank": null,
-   "positionRank": 148,
-   "stateRank": 171,
+   "positionRank": 159,
+   "stateRank": 177,
+   "status": "Signed"
+  },
+  {
+   "id": "274894",
+   "name": "C.J. Clemons",
+   "position": "OT",
+   "highSchool": "State College High School",
+   "city": "State College",
+   "state": "PA",
+   "grade": 73,
+   "rank": null,
+   "positionRank": 165,
+   "stateRank": 43,
    "status": "Verbal"
   },
   {
@@ -173,8 +173,8 @@
    "state": "FL",
    "grade": 73,
    "rank": null,
-   "positionRank": 177,
-   "stateRank": 213,
+   "positionRank": 183,
+   "stateRank": 222,
    "status": "Verbal"
   },
   {
@@ -186,21 +186,21 @@
    "state": "FL",
    "grade": 73,
    "rank": null,
-   "positionRank": 226,
-   "stateRank": 188,
+   "positionRank": 236,
+   "stateRank": 195,
    "status": "Verbal"
   },
   {
    "id": "272457",
    "name": "Noah Robinson",
    "position": "DE",
-   "highSchool": "Vanguard High School",
-   "city": "Ocala",
+   "highSchool": "Jones High School",
+   "city": "Orlando",
    "state": "FL",
    "grade": 73,
    "rank": null,
-   "positionRank": 166,
-   "stateRank": 199,
+   "positionRank": 170,
+   "stateRank": 207,
    "status": "Verbal"
   },
   {
@@ -212,8 +212,8 @@
    "state": "AL",
    "grade": 73,
    "rank": null,
-   "positionRank": 66,
-   "stateRank": 74,
+   "positionRank": 71,
+   "stateRank": 77,
    "status": "Verbal"
   },
   {
@@ -225,8 +225,8 @@
    "state": "FL",
    "grade": 73,
    "rank": null,
-   "positionRank": 151,
-   "stateRank": 187,
+   "positionRank": 152,
+   "stateRank": 194,
    "status": "Verbal"
   },
   {
@@ -239,22 +239,9 @@
    "grade": 72,
    "rank": null,
    "positionRank": 29,
-   "stateRank": 236,
-   "status": "Verbal"
-  },
-  {
-   "id": "274894",
-   "name": "C.J. Clemons",
-   "position": "OT",
-   "highSchool": "State College High School",
-   "city": "State College",
-   "state": "PA",
-   "grade": 44,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
+   "stateRank": 247,
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-28T04:42Z"
+ "fetchedAt": "2026-12-02T12:16Z"
 }

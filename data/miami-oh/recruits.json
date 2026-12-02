@@ -5,9 +5,22 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "193",
  "classYear": 2027,
- "listed": 23,
+ "listed": 22,
  "committedElsewhere": 0,
  "recruits": [
+  {
+   "id": "273382",
+   "name": "Nigel Gardner",
+   "position": "RB",
+   "highSchool": "Brunswick High School",
+   "city": "Brunswick",
+   "state": "GA",
+   "grade": 76,
+   "rank": null,
+   "positionRank": 82,
+   "stateRank": 123,
+   "status": "Verbal"
+  },
   {
    "id": "272506",
    "name": "D.J. Mitchell",
@@ -17,8 +30,8 @@
    "state": "IN",
    "grade": 75,
    "rank": null,
-   "positionRank": 121,
-   "stateRank": 22,
+   "positionRank": 126,
+   "stateRank": 21,
    "status": "Verbal"
   },
   {
@@ -30,8 +43,8 @@
    "state": "OH",
    "grade": 74,
    "rank": null,
-   "positionRank": 102,
-   "stateRank": 60,
+   "positionRank": 103,
+   "stateRank": 62,
    "status": "Verbal"
   },
   {
@@ -43,8 +56,8 @@
    "state": "OH",
    "grade": 73,
    "rank": null,
-   "positionRank": 162,
-   "stateRank": 69,
+   "positionRank": 165,
+   "stateRank": 71,
    "status": "Verbal"
   },
   {
@@ -56,8 +69,8 @@
    "state": "OH",
    "grade": 73,
    "rank": null,
-   "positionRank": 196,
-   "stateRank": 79,
+   "positionRank": 205,
+   "stateRank": 82,
    "status": "Verbal"
   },
   {
@@ -69,8 +82,8 @@
    "state": "IL",
    "grade": 73,
    "rank": null,
-   "positionRank": 68,
-   "stateRank": 52,
+   "positionRank": 73,
+   "stateRank": 55,
    "status": "Verbal"
   },
   {
@@ -82,7 +95,7 @@
    "state": "PA",
    "grade": 73,
    "rank": null,
-   "positionRank": 102,
+   "positionRank": 107,
    "stateRank": 40,
    "status": "Verbal"
   },
@@ -95,8 +108,8 @@
    "state": "IL",
    "grade": 72,
    "rank": null,
-   "positionRank": 147,
-   "stateRank": 56,
+   "positionRank": 150,
+   "stateRank": 60,
    "status": "Verbal"
   },
   {
@@ -108,8 +121,8 @@
    "state": "PA",
    "grade": 72,
    "rank": null,
-   "positionRank": 131,
-   "stateRank": 49,
+   "positionRank": 137,
+   "stateRank": 51,
    "status": "Verbal"
   },
   {
@@ -178,19 +191,6 @@
    "status": "Verbal"
   },
   {
-   "id": "273028",
-   "name": "Gio Jackson Jr.",
-   "position": "WR",
-   "highSchool": "Washington High School",
-   "city": "Massillon",
-   "state": "OH",
-   "grade": 43,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Verbal"
-  },
-  {
    "id": "273370",
    "name": "Kekeilan Henderson",
    "position": "WR",
@@ -236,19 +236,6 @@
    "highSchool": "Shelby Senior High School",
    "city": "Shelby",
    "state": "OH",
-   "grade": 43,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Verbal"
-  },
-  {
-   "id": "273382",
-   "name": "Nigel Gardner",
-   "position": "RB",
-   "highSchool": "Brunswick High School",
-   "city": "Brunswick",
-   "state": "GA",
    "grade": 43,
    "rank": null,
    "positionRank": null,
@@ -308,5 +295,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-28T04:41Z"
+ "fetchedAt": "2026-12-02T12:12Z"
 }

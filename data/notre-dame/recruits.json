@@ -5,9 +5,22 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "87",
  "classYear": 2027,
- "listed": 25,
+ "listed": 26,
  "committedElsewhere": 0,
  "recruits": [
+  {
+   "id": "261537",
+   "name": "Kaden Henderson",
+   "position": "OLB",
+   "highSchool": "Jesuit High School",
+   "city": "Tampa",
+   "state": "FL",
+   "grade": 89,
+   "rank": 26,
+   "positionRank": 1,
+   "stateRank": 5,
+   "status": "Signed"
+  },
   {
    "id": "265141",
    "name": "Albert Simien",
@@ -238,7 +251,7 @@
    "state": "MA",
    "grade": 80,
    "rank": null,
-   "positionRank": 22,
+   "positionRank": 23,
    "stateRank": 3,
    "status": "Verbal"
   },
@@ -303,7 +316,7 @@
    "state": "FL",
    "grade": 77,
    "rank": null,
-   "positionRank": 80,
+   "positionRank": 79,
    "stateRank": 71,
    "status": "Verbal"
   },
@@ -316,8 +329,8 @@
    "state": "IN",
    "grade": 75,
    "rank": null,
-   "positionRank": 147,
-   "stateRank": 24,
+   "positionRank": 151,
+   "stateRank": 23,
    "status": "Verbal"
   },
   {
@@ -330,9 +343,9 @@
    "grade": 69,
    "rank": null,
    "positionRank": 1,
-   "stateRank": 62,
+   "stateRank": 67,
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-25T15:13Z"
+ "fetchedAt": "2026-12-02T12:14Z"
 }

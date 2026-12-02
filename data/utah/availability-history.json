@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "team": "utah",
- "updated": "2026-11-28T00:38:49.879155+00:00",
+ "updated": "2026-12-02T11:08:42.008996+00:00",
  "reports": [
   {
    "schema": 1,
@@ -295,6 +295,39 @@
      "no": "65",
      "name": "Logan Castor",
      "status": "gtd",
+     "detail": ""
+    }
+   ],
+   "current": true
+  },
+  {
+   "schema": 1,
+   "team": "utah",
+   "capability": "availability",
+   "tier": "official",
+   "sourceUrl": "https://big12sports.com/sports/football",
+   "sourceLabel": "Big12Sports.com",
+   "pdf": null,
+   "parser": 1,
+   "fetchedAt": "2026-12-02T11:08:42.008996+00:00",
+   "reported": true,
+   "effectiveAt": "2026-12-01",
+   "heading": "Initial",
+   "kickoffDate": "2026-12-04",
+   "game": "vs. Texas Tech",
+   "players": [
+    {
+     "pos": "DT",
+     "no": "51",
+     "name": "Karson Kaufusi",
+     "status": "doubtful",
+     "detail": ""
+    },
+    {
+     "pos": "LS",
+     "no": "65",
+     "name": "Logan Castor",
+     "status": "questionable",
      "detail": ""
     }
    ],

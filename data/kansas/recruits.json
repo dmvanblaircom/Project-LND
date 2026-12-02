@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2305",
  "classYear": 2027,
- "listed": 16,
+ "listed": 18,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -30,7 +30,7 @@
    "state": "MN",
    "grade": 79,
    "rank": null,
-   "positionRank": 59,
+   "positionRank": 57,
    "stateRank": 3,
    "status": "Verbal"
   },
@@ -43,7 +43,7 @@
    "state": "IN",
    "grade": 79,
    "rank": null,
-   "positionRank": 23,
+   "positionRank": 22,
    "stateRank": 9,
    "status": "Verbal"
   },
@@ -56,8 +56,8 @@
    "state": "TX",
    "grade": 78,
    "rank": null,
-   "positionRank": 55,
-   "stateRank": 79,
+   "positionRank": 54,
+   "stateRank": 80,
    "status": "Verbal"
   },
   {
@@ -83,7 +83,7 @@
    "grade": 76,
    "rank": null,
    "positionRank": 44,
-   "stateRank": 27,
+   "stateRank": 28,
    "status": "Verbal"
   },
   {
@@ -95,8 +95,8 @@
    "state": "TX",
    "grade": 76,
    "rank": null,
-   "positionRank": 154,
-   "stateRank": 143,
+   "positionRank": 157,
+   "stateRank": 146,
    "status": "Verbal"
   },
   {
@@ -108,8 +108,8 @@
    "state": "FL",
    "grade": 76,
    "rank": null,
-   "positionRank": 162,
-   "stateRank": 120,
+   "positionRank": 165,
+   "stateRank": 123,
    "status": "Verbal"
   },
   {
@@ -121,8 +121,21 @@
    "state": "AR",
    "grade": 76,
    "rank": null,
-   "positionRank": 61,
+   "positionRank": 62,
    "stateRank": 6,
+   "status": "Verbal"
+  },
+  {
+   "id": "273545",
+   "name": "Derion Gould",
+   "position": "DE",
+   "highSchool": null,
+   "city": "Pensacola",
+   "state": "FL",
+   "grade": 75,
+   "rank": 71,
+   "positionRank": 7,
+   "stateRank": 8,
    "status": "Verbal"
   },
   {
@@ -147,7 +160,7 @@
    "state": "CA",
    "grade": 75,
    "rank": null,
-   "positionRank": 133,
+   "positionRank": 140,
    "stateRank": 116,
    "status": "Verbal"
   },
@@ -160,8 +173,8 @@
    "state": "CA",
    "grade": 75,
    "rank": null,
-   "positionRank": 17,
-   "stateRank": 105,
+   "positionRank": 18,
+   "stateRank": 104,
    "status": "Verbal"
   },
   {
@@ -174,7 +187,20 @@
    "grade": 75,
    "rank": null,
    "positionRank": 113,
-   "stateRank": 28,
+   "stateRank": 30,
+   "status": "Verbal"
+  },
+  {
+   "id": "275001",
+   "name": "Malik Brooks",
+   "position": "DT",
+   "highSchool": null,
+   "city": "Long Beach",
+   "state": "CA",
+   "grade": 74,
+   "rank": 118,
+   "positionRank": 7,
+   "stateRank": 19,
    "status": "Verbal"
   },
   {
@@ -186,7 +212,7 @@
    "state": "CO",
    "grade": 74,
    "rank": null,
-   "positionRank": 150,
+   "positionRank": 153,
    "stateRank": 7,
    "status": "Verbal"
   },
@@ -199,8 +225,8 @@
    "state": "IN",
    "grade": 73,
    "rank": null,
-   "positionRank": 110,
-   "stateRank": 27,
+   "positionRank": 111,
+   "stateRank": 28,
    "status": "Verbal"
   },
   {
@@ -212,10 +238,10 @@
    "state": "MI",
    "grade": 71,
    "rank": null,
-   "positionRank": 132,
-   "stateRank": 28,
+   "positionRank": 138,
+   "stateRank": 31,
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-25T15:11Z"
+ "fetchedAt": "2026-12-02T12:12Z"
 }

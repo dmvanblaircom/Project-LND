@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2439",
  "classYear": 2027,
- "listed": 30,
+ "listed": 29,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -17,7 +17,7 @@
    "state": "CA",
    "grade": 79,
    "rank": null,
-   "positionRank": 32,
+   "positionRank": 31,
    "stateRank": 41,
    "status": "Verbal"
   },
@@ -30,7 +30,7 @@
    "state": "AZ",
    "grade": 76,
    "rank": null,
-   "positionRank": 149,
+   "positionRank": 151,
    "stateRank": 24,
    "status": "Verbal"
   },
@@ -43,8 +43,8 @@
    "state": "CA",
    "grade": 76,
    "rank": null,
-   "positionRank": 78,
-   "stateRank": 101,
+   "positionRank": 79,
+   "stateRank": 100,
    "status": "Verbal"
   },
   {
@@ -69,7 +69,7 @@
    "state": "CA",
    "grade": 76,
    "rank": null,
-   "positionRank": 97,
+   "positionRank": 99,
    "stateRank": 88,
    "status": "Verbal"
   },
@@ -82,7 +82,7 @@
    "state": "NV",
    "grade": 75,
    "rank": null,
-   "positionRank": 122,
+   "positionRank": 127,
    "stateRank": 8,
    "status": "Verbal"
   },
@@ -95,8 +95,8 @@
    "state": "TX",
    "grade": 75,
    "rank": null,
-   "positionRank": 88,
-   "stateRank": 177,
+   "positionRank": 90,
+   "stateRank": 182,
    "status": "Verbal"
   },
   {
@@ -108,7 +108,7 @@
    "state": "LA",
    "grade": 75,
    "rank": null,
-   "positionRank": 141,
+   "positionRank": 142,
    "stateRank": 39,
    "status": "Verbal"
   },
@@ -121,8 +121,8 @@
    "state": "CA",
    "grade": 74,
    "rank": null,
-   "positionRank": 156,
-   "stateRank": 144,
+   "positionRank": 159,
+   "stateRank": 146,
    "status": "Verbal"
   },
   {
@@ -134,8 +134,8 @@
    "state": "FL",
    "grade": 74,
    "rank": null,
-   "positionRank": 178,
-   "stateRank": 176,
+   "positionRank": 185,
+   "stateRank": 182,
    "status": "Verbal"
   },
   {
@@ -147,8 +147,8 @@
    "state": "MN",
    "grade": 74,
    "rank": null,
-   "positionRank": 58,
-   "stateRank": 13,
+   "positionRank": 63,
+   "stateRank": 16,
    "status": "Verbal"
   },
   {
@@ -160,8 +160,8 @@
    "state": "CA",
    "grade": 74,
    "rank": null,
-   "positionRank": 110,
-   "stateRank": 146,
+   "positionRank": 113,
+   "stateRank": 148,
    "status": "Verbal"
   },
   {
@@ -173,21 +173,21 @@
    "state": "AZ",
    "grade": 74,
    "rank": null,
-   "positionRank": 140,
-   "stateRank": 36,
+   "positionRank": 141,
+   "stateRank": 38,
    "status": "Verbal"
   },
   {
    "id": "271771",
-   "name": "Braydenn Mercerr",
+   "name": "Braydenn Mercer",
    "position": "OG",
    "highSchool": "Sierra Canyon High School",
    "city": "Chatsworth",
    "state": "CA",
    "grade": 73,
    "rank": null,
-   "positionRank": 125,
-   "stateRank": 164,
+   "positionRank": 126,
+   "stateRank": 167,
    "status": "Verbal"
   },
   {
@@ -199,8 +199,8 @@
    "state": "CA",
    "grade": 73,
    "rank": null,
-   "positionRank": 164,
-   "stateRank": 155,
+   "positionRank": 175,
+   "stateRank": 157,
    "status": "Verbal"
   },
   {
@@ -212,8 +212,8 @@
    "state": "OK",
    "grade": 73,
    "rank": null,
-   "positionRank": 126,
-   "stateRank": 23,
+   "positionRank": 137,
+   "stateRank": 26,
    "status": "Verbal"
   },
   {
@@ -225,8 +225,8 @@
    "state": "WA",
    "grade": 73,
    "rank": null,
-   "positionRank": 175,
-   "stateRank": 19,
+   "positionRank": 181,
+   "stateRank": 21,
    "status": "Verbal"
   },
   {
@@ -238,8 +238,8 @@
    "state": "NV",
    "grade": 73,
    "rank": null,
-   "positionRank": 98,
-   "stateRank": 14,
+   "positionRank": 102,
+   "stateRank": 15,
    "status": "Verbal"
   },
   {
@@ -251,21 +251,21 @@
    "state": "NV",
    "grade": 73,
    "rank": null,
-   "positionRank": 245,
-   "stateRank": 15,
+   "positionRank": 255,
+   "stateRank": 16,
    "status": "Verbal"
   },
   {
-   "id": "273425",
-   "name": "Kash Schwab",
-   "position": "RB",
-   "highSchool": "Bridgeland High School",
-   "city": "Cypress",
-   "state": "TX",
+   "id": "274838",
+   "name": "Ladarian Bell",
+   "position": "DE",
+   "highSchool": "Las Vegas High School",
+   "city": "Las Vegas",
+   "state": "NV",
    "grade": 73,
    "rank": null,
-   "positionRank": 136,
-   "stateRank": 254,
+   "positionRank": 169,
+   "stateRank": 14,
    "status": "Verbal"
   },
   {
@@ -277,8 +277,8 @@
    "state": "CA",
    "grade": 73,
    "rank": null,
-   "positionRank": 81,
-   "stateRank": 173,
+   "positionRank": 85,
+   "stateRank": 176,
    "status": "Verbal"
   },
   {
@@ -290,8 +290,8 @@
    "state": "CA",
    "grade": 73,
    "rank": null,
-   "positionRank": 171,
-   "stateRank": 167,
+   "positionRank": 176,
+   "stateRank": 170,
    "status": "Verbal"
   },
   {
@@ -303,8 +303,8 @@
    "state": "AZ",
    "grade": 73,
    "rank": null,
-   "positionRank": 128,
-   "stateRank": 41,
+   "positionRank": 129,
+   "stateRank": 42,
    "status": "Verbal"
   },
   {
@@ -316,8 +316,8 @@
    "state": "CA",
    "grade": 72,
    "rank": null,
-   "positionRank": 149,
-   "stateRank": 186,
+   "positionRank": 152,
+   "stateRank": 191,
    "status": "Verbal"
   },
   {
@@ -329,21 +329,21 @@
    "state": "CA",
    "grade": 72,
    "rank": null,
-   "positionRank": 145,
-   "stateRank": 183,
+   "positionRank": 156,
+   "stateRank": 188,
    "status": "Verbal"
   },
   {
    "id": "271641",
    "name": "Cooper Cook",
    "position": "DE",
-   "highSchool": "Tustin High School",
-   "city": "Tustin",
+   "highSchool": "Sierra Canyon High School",
+   "city": "Chatsworth",
    "state": "CA",
    "grade": 72,
    "rank": null,
-   "positionRank": 193,
-   "stateRank": 182,
+   "positionRank": 201,
+   "stateRank": 187,
    "status": "Verbal"
   },
   {
@@ -355,7 +355,7 @@
    "state": "CO",
    "grade": 72,
    "rank": null,
-   "positionRank": 80,
+   "positionRank": 87,
    "stateRank": 13,
    "status": "Verbal"
   },
@@ -369,35 +369,22 @@
    "grade": 72,
    "rank": null,
    "positionRank": 40,
-   "stateRank": 17,
+   "stateRank": 18,
    "status": "Verbal"
   },
   {
    "id": "272997",
    "name": "Hudson Ploog",
    "position": "TE-H",
-   "highSchool": "Troy High School",
-   "city": "Fullerton",
+   "highSchool": "Orange Lutheran High School",
+   "city": "Orange",
    "state": "CA",
    "grade": 71,
    "rank": null,
-   "positionRank": 82,
-   "stateRank": 190,
-   "status": "Verbal"
-  },
-  {
-   "id": "274838",
-   "name": "Ladarian Bell",
-   "position": "DT",
-   "highSchool": "Las Vegas High School",
-   "city": "Las Vegas",
-   "state": "NV",
-   "grade": 43,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
+   "positionRank": 89,
+   "stateRank": 195,
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-25T15:15Z"
+ "fetchedAt": "2026-12-02T12:16Z"
 }

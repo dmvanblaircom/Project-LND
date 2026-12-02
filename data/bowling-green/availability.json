@@ -7,13 +7,20 @@
  "sourceLabel": "GetSomeMACtion.com",
  "pdf": null,
  "parser": 1,
- "fetchedAt": "2026-11-21T11:39:16.644995+00:00",
+ "fetchedAt": "2026-11-28T23:38:31.590281+00:00",
  "reported": true,
- "effectiveAt": "2026-11-20",
+ "effectiveAt": "2026-11-28",
  "heading": "Game Day",
- "kickoffDate": "2026-11-20",
- "game": "at Toledo",
+ "kickoffDate": "2026-11-28",
+ "game": "Massachusetts",
  "players": [
+  {
+   "pos": "TE",
+   "no": "0",
+   "name": "Jeremiah Scoby",
+   "status": "questionable",
+   "detail": ""
+  },
   {
    "pos": "RB",
    "no": "1",
@@ -71,10 +78,24 @@
    "detail": ""
   },
   {
+   "pos": "FB",
+   "no": "44",
+   "name": "Leo Kemp",
+   "status": "questionable",
+   "detail": ""
+  },
+  {
    "pos": "LB",
    "no": "50",
    "name": "Jonathan Goins",
    "status": "out-game",
+   "detail": ""
+  },
+  {
+   "pos": "DL",
+   "no": "52",
+   "name": "Elijah Durham-Smith",
+   "status": "questionable",
    "detail": ""
   },
   {
@@ -107,8 +128,8 @@
   },
   {
    "pos": "OL",
-   "no": "76",
-   "name": "Theo Andall",
+   "no": "75",
+   "name": "Maddux Murphy",
    "status": "out-game",
    "detail": ""
   },

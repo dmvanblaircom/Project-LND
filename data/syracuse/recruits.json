@@ -84,7 +84,7 @@
    "rank": null,
    "positionRank": 66,
    "stateRank": 58,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "267650",
@@ -95,7 +95,7 @@
    "state": "PA",
    "grade": 77,
    "rank": null,
-   "positionRank": 68,
+   "positionRank": 69,
    "stateRank": 25,
    "status": "Verbal"
   },
@@ -109,7 +109,7 @@
    "grade": 77,
    "rank": null,
    "positionRank": 67,
-   "stateRank": 25,
+   "stateRank": 24,
    "status": "Verbal"
   },
   {
@@ -121,8 +121,8 @@
    "state": "FL",
    "grade": 76,
    "rank": null,
-   "positionRank": 113,
-   "stateRank": 119,
+   "positionRank": 114,
+   "stateRank": 122,
    "status": "Verbal"
   },
   {
@@ -155,13 +155,13 @@
    "id": "272465",
    "name": "Edan Richardson",
    "position": "DE",
-   "highSchool": "Calvary Christian Academy",
+   "highSchool": "Archbishop McCarthy High School",
    "city": "Fort Lauderdale",
    "state": "FL",
    "grade": 76,
    "rank": null,
-   "positionRank": 114,
-   "stateRank": 121,
+   "positionRank": 115,
+   "stateRank": 124,
    "status": "Verbal"
   },
   {
@@ -173,7 +173,7 @@
    "state": "NJ",
    "grade": 76,
    "rank": null,
-   "positionRank": 166,
+   "positionRank": 169,
    "stateRank": 35,
    "status": "Verbal"
   },
@@ -186,7 +186,7 @@
    "state": "NY",
    "grade": 75,
    "rank": null,
-   "positionRank": 80,
+   "positionRank": 81,
    "stateRank": 10,
    "status": "Verbal"
   },
@@ -199,7 +199,7 @@
    "state": "NY",
    "grade": 75,
    "rank": null,
-   "positionRank": 70,
+   "positionRank": 71,
    "stateRank": 7,
    "status": "Verbal"
   },
@@ -217,6 +217,19 @@
    "status": "Verbal"
   },
   {
+   "id": "273783",
+   "name": "Chima Okechukwu",
+   "position": "DT",
+   "highSchool": "Mt. Zion Prep",
+   "city": "Lanham",
+   "state": "MD",
+   "grade": 74,
+   "rank": null,
+   "positionRank": 111,
+   "stateRank": 36,
+   "status": "Verbal"
+  },
+  {
    "id": "271324",
    "name": "Nicolas Ramos",
    "position": "OT",
@@ -226,7 +239,7 @@
    "grade": 74,
    "rank": null,
    "positionRank": 124,
-   "stateRank": 147,
+   "stateRank": 151,
    "status": "Verbal"
   },
   {
@@ -238,8 +251,8 @@
    "state": "OH",
    "grade": 73,
    "rank": null,
-   "positionRank": 108,
-   "stateRank": 71,
+   "positionRank": 113,
+   "stateRank": 73,
    "status": "Verbal"
   },
   {
@@ -251,8 +264,8 @@
    "state": "IL",
    "grade": 73,
    "rank": null,
-   "positionRank": 74,
-   "stateRank": 54,
+   "positionRank": 77,
+   "stateRank": 57,
    "status": "Verbal"
   },
   {
@@ -264,8 +277,8 @@
    "state": "OH",
    "grade": 72,
    "rank": null,
-   "positionRank": 248,
-   "stateRank": 81,
+   "positionRank": 258,
+   "stateRank": 84,
    "status": "Verbal"
   },
   {
@@ -277,23 +290,10 @@
    "state": "PA",
    "grade": 72,
    "rank": null,
-   "positionRank": 173,
-   "stateRank": 46,
-   "status": "Verbal"
-  },
-  {
-   "id": "273783",
-   "name": "Chima Okechukwu",
-   "position": "DT",
-   "highSchool": "Mt. Zion Prep",
-   "city": "Lanham",
-   "state": "MD",
-   "grade": 44,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
+   "positionRank": 177,
+   "stateRank": 48,
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-25T15:14Z"
+ "fetchedAt": "2026-12-02T12:15Z"
 }

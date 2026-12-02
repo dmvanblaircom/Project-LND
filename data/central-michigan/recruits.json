@@ -9,6 +9,19 @@
  "committedElsewhere": 0,
  "recruits": [
   {
+   "id": "275020",
+   "name": "Dieuaime Lipanda",
+   "position": "OG",
+   "highSchool": null,
+   "city": "Iowa City",
+   "state": "IA",
+   "grade": 73,
+   "rank": 221,
+   "positionRank": 11,
+   "stateRank": 4,
+   "status": "Verbal"
+  },
+  {
    "id": "273485",
    "name": "Carl Tramble",
    "position": "ATH",
@@ -17,8 +30,8 @@
    "state": "MI",
    "grade": 73,
    "rank": null,
-   "positionRank": 96,
-   "stateRank": 24,
+   "positionRank": 100,
+   "stateRank": 27,
    "status": "Verbal"
   },
   {
@@ -30,8 +43,8 @@
    "state": "MI",
    "grade": 72,
    "rank": null,
-   "positionRank": 90,
-   "stateRank": 27,
+   "positionRank": 93,
+   "stateRank": 30,
    "status": "Verbal"
   },
   {
@@ -43,8 +56,8 @@
    "state": "NC",
    "grade": 72,
    "rank": null,
-   "positionRank": 84,
-   "stateRank": 60,
+   "positionRank": 88,
+   "stateRank": 65,
    "status": "Verbal"
   },
   {
@@ -56,8 +69,8 @@
    "state": "OH",
    "grade": 71,
    "rank": null,
-   "positionRank": 97,
-   "stateRank": 85,
+   "positionRank": 101,
+   "stateRank": 90,
    "status": "Verbal"
   },
   {
@@ -178,19 +191,6 @@
    "status": "Verbal"
   },
   {
-   "id": "273396",
-   "name": "Tyler Johnson-Huff",
-   "position": "OLB",
-   "highSchool": "Wyoming High School",
-   "city": "Wyoming",
-   "state": "OH",
-   "grade": 43,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Verbal"
-  },
-  {
    "id": "273386",
    "name": "William Fussman",
    "position": "WR",
@@ -204,5 +204,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-27T08:09Z"
+ "fetchedAt": "2026-12-02T12:10Z"
 }

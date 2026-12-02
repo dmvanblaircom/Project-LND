@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "254",
  "classYear": 2027,
- "listed": 22,
+ "listed": 24,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -18,7 +18,7 @@
    "grade": 79,
    "rank": null,
    "positionRank": 65,
-   "stateRank": 64,
+   "stateRank": 65,
    "status": "Verbal"
   },
   {
@@ -43,8 +43,8 @@
    "state": "TX",
    "grade": 79,
    "rank": null,
-   "positionRank": 43,
-   "stateRank": 56,
+   "positionRank": 44,
+   "stateRank": 57,
    "status": "Verbal"
   },
   {
@@ -56,8 +56,8 @@
    "state": "TX",
    "grade": 78,
    "rank": null,
-   "positionRank": 37,
-   "stateRank": 88,
+   "positionRank": 36,
+   "stateRank": 89,
    "status": "Verbal"
   },
   {
@@ -87,6 +87,19 @@
    "status": "Verbal"
   },
   {
+   "id": "273025",
+   "name": "Ryce Palepoi",
+   "position": "OLB",
+   "highSchool": "Corner Canyon High School",
+   "city": "Draper",
+   "state": "UT",
+   "grade": 78,
+   "rank": null,
+   "positionRank": 46,
+   "stateRank": 9,
+   "status": "Verbal"
+  },
+  {
    "id": "272568",
    "name": "Aiden Martin",
    "position": "S",
@@ -95,8 +108,8 @@
    "state": "TX",
    "grade": 77,
    "rank": null,
-   "positionRank": 85,
-   "stateRank": 103,
+   "positionRank": 84,
+   "stateRank": 104,
    "status": "Verbal"
   },
   {
@@ -121,7 +134,7 @@
    "state": "UT",
    "grade": 77,
    "rank": null,
-   "positionRank": 93,
+   "positionRank": 92,
    "stateRank": 15,
    "status": "Verbal"
   },
@@ -147,8 +160,8 @@
    "state": "TX",
    "grade": 76,
    "rank": null,
-   "positionRank": 117,
-   "stateRank": 137,
+   "positionRank": 118,
+   "stateRank": 140,
    "status": "Verbal"
   },
   {
@@ -173,7 +186,7 @@
    "state": "UT",
    "grade": 76,
    "rank": null,
-   "positionRank": 168,
+   "positionRank": 171,
    "stateRank": 25,
    "status": "Verbal"
   },
@@ -186,7 +199,7 @@
    "state": "ID",
    "grade": 76,
    "rank": null,
-   "positionRank": 117,
+   "positionRank": 118,
    "stateRank": 1,
    "status": "Verbal"
   },
@@ -204,6 +217,19 @@
    "status": "Verbal"
   },
   {
+   "id": "273537",
+   "name": "Noah Fiefia",
+   "position": "RB",
+   "highSchool": "Ridgeline High School",
+   "city": "Millville",
+   "state": "UT",
+   "grade": 76,
+   "rank": null,
+   "positionRank": 85,
+   "stateRank": 21,
+   "status": "Verbal"
+  },
+  {
    "id": "271858",
    "name": "Damian Anyasodo",
    "position": "OG",
@@ -212,7 +238,7 @@
    "state": "CA",
    "grade": 75,
    "rank": null,
-   "positionRank": 83,
+   "positionRank": 84,
    "stateRank": 113,
    "status": "Verbal"
   },
@@ -225,8 +251,8 @@
    "state": "AZ",
    "grade": 75,
    "rank": null,
-   "positionRank": 74,
-   "stateRank": 27,
+   "positionRank": 75,
+   "stateRank": 28,
    "status": "Verbal"
   },
   {
@@ -238,8 +264,8 @@
    "state": "AZ",
    "grade": 75,
    "rank": null,
-   "positionRank": 98,
-   "stateRank": 30,
+   "positionRank": 99,
+   "stateRank": 32,
    "status": "Verbal"
   },
   {
@@ -251,8 +277,8 @@
    "state": "OK",
    "grade": 74,
    "rank": null,
-   "positionRank": 48,
-   "stateRank": 22,
+   "positionRank": 50,
+   "stateRank": 25,
    "status": "Verbal"
   },
   {
@@ -265,7 +291,7 @@
    "grade": 74,
    "rank": null,
    "positionRank": 64,
-   "stateRank": 34,
+   "stateRank": 36,
    "status": "Verbal"
   },
   {
@@ -277,8 +303,8 @@
    "state": "UT",
    "grade": 73,
    "rank": null,
-   "positionRank": 125,
-   "stateRank": 32,
+   "positionRank": 136,
+   "stateRank": 36,
    "status": "Verbal"
   },
   {
@@ -290,10 +316,10 @@
    "state": "AZ",
    "grade": 73,
    "rank": null,
-   "positionRank": 115,
-   "stateRank": 39,
+   "positionRank": 116,
+   "stateRank": 40,
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-25T15:16Z"
+ "fetchedAt": "2026-12-02T12:17Z"
 }

@@ -17,7 +17,7 @@
    "state": "GA",
    "grade": 79,
    "rank": null,
-   "positionRank": 33,
+   "positionRank": 34,
    "stateRank": 54,
    "status": "Verbal"
   },
@@ -43,7 +43,7 @@
    "state": "FL",
    "grade": 78,
    "rank": null,
-   "positionRank": 38,
+   "positionRank": 37,
    "stateRank": 57,
    "status": "Verbal"
   },
@@ -82,8 +82,8 @@
    "state": "FL",
    "grade": 76,
    "rank": null,
-   "positionRank": 109,
-   "stateRank": 117,
+   "positionRank": 111,
+   "stateRank": 120,
    "status": "Verbal"
   },
   {
@@ -95,8 +95,8 @@
    "state": "MS",
    "grade": 76,
    "rank": null,
-   "positionRank": 140,
-   "stateRank": 27,
+   "positionRank": 141,
+   "stateRank": 28,
    "status": "Verbal"
   },
   {
@@ -108,8 +108,8 @@
    "state": "AL",
    "grade": 75,
    "rank": null,
-   "positionRank": 81,
-   "stateRank": 57,
+   "positionRank": 82,
+   "stateRank": 58,
    "status": "Verbal"
   },
   {
@@ -121,8 +121,8 @@
    "state": "FL",
    "grade": 75,
    "rank": null,
-   "positionRank": 90,
-   "stateRank": 143,
+   "positionRank": 92,
+   "stateRank": 147,
    "status": "Verbal"
   },
   {
@@ -135,7 +135,7 @@
    "grade": 74,
    "rank": null,
    "positionRank": 74,
-   "stateRank": 174,
+   "stateRank": 180,
    "status": "Verbal"
   },
   {
@@ -147,8 +147,8 @@
    "state": "TN",
    "grade": 74,
    "rank": null,
-   "positionRank": 68,
-   "stateRank": 60,
+   "positionRank": 71,
+   "stateRank": 63,
    "status": "Verbal"
   },
   {
@@ -160,8 +160,8 @@
    "state": "GA",
    "grade": 74,
    "rank": null,
-   "positionRank": 137,
-   "stateRank": 169,
+   "positionRank": 138,
+   "stateRank": 171,
    "status": "Verbal"
   },
   {
@@ -173,8 +173,8 @@
    "state": "GA",
    "grade": 74,
    "rank": null,
-   "positionRank": 98,
-   "stateRank": 172,
+   "positionRank": 100,
+   "stateRank": 174,
    "status": "Verbal"
   },
   {
@@ -186,8 +186,8 @@
    "state": "NC",
    "grade": 73,
    "rank": null,
-   "positionRank": 181,
-   "stateRank": 55,
+   "positionRank": 187,
+   "stateRank": 59,
    "status": "Verbal"
   },
   {
@@ -199,8 +199,8 @@
    "state": "FL",
    "grade": 73,
    "rank": null,
-   "positionRank": 112,
-   "stateRank": 191,
+   "positionRank": 113,
+   "stateRank": 198,
    "status": "Verbal"
   },
   {
@@ -212,8 +212,8 @@
    "state": "FL",
    "grade": 73,
    "rank": null,
-   "positionRank": 29,
-   "stateRank": 211,
+   "positionRank": 30,
+   "stateRank": 220,
    "status": "Verbal"
   },
   {
@@ -225,8 +225,8 @@
    "state": "FL",
    "grade": 73,
    "rank": null,
-   "positionRank": 199,
-   "stateRank": 216,
+   "positionRank": 208,
+   "stateRank": 225,
    "status": "Verbal"
   },
   {
@@ -238,7 +238,7 @@
    "state": "AR",
    "grade": 73,
    "rank": null,
-   "positionRank": 24,
+   "positionRank": 25,
    "stateRank": 14,
    "status": "Verbal"
   },
@@ -251,8 +251,21 @@
    "state": "FL",
    "grade": 73,
    "rank": null,
-   "positionRank": 201,
-   "stateRank": 219,
+   "positionRank": 210,
+   "stateRank": 228,
+   "status": "Verbal"
+  },
+  {
+   "id": "274669",
+   "name": "Julian Eliscard",
+   "position": "OT",
+   "highSchool": "The Villages Charter High School",
+   "city": "The Villages",
+   "state": "FL",
+   "grade": 72,
+   "rank": null,
+   "positionRank": 176,
+   "stateRank": 246,
    "status": "Verbal"
   },
   {
@@ -264,8 +277,8 @@
    "state": "FL",
    "grade": 72,
    "rank": null,
-   "positionRank": 145,
-   "stateRank": 238,
+   "positionRank": 153,
+   "stateRank": 249,
    "status": "Verbal"
   },
   {
@@ -277,23 +290,10 @@
    "state": "FL",
    "grade": 71,
    "rank": null,
-   "positionRank": 153,
-   "stateRank": 242,
-   "status": "Verbal"
-  },
-  {
-   "id": "274669",
-   "name": "Julian Eliscard",
-   "position": "OT",
-   "highSchool": "The Villages Charter High School",
-   "city": "The Villages",
-   "state": "FL",
-   "grade": 43,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
+   "positionRank": 156,
+   "stateRank": 253,
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-25T15:14Z"
+ "fetchedAt": "2026-12-02T12:15Z"
 }

@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "96",
  "classYear": 2027,
- "listed": 26,
+ "listed": 28,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -38,8 +38,8 @@
    "id": "271482",
    "name": "Trace Washington",
    "position": "OLB",
-   "highSchool": "Woodstock High School",
-   "city": "Woodstock",
+   "highSchool": "Sequoyah High School",
+   "city": "Canton",
    "state": "GA",
    "grade": 81,
    "rank": 207,
@@ -82,7 +82,7 @@
    "state": "KY",
    "grade": 80,
    "rank": null,
-   "positionRank": 18,
+   "positionRank": 17,
    "stateRank": 5,
    "status": "Verbal"
   },
@@ -139,15 +139,28 @@
    "status": "Verbal"
   },
   {
+   "id": "268518",
+   "name": "Jaden Bayonne",
+   "position": "DT",
+   "highSchool": "Alexandria Senior High School",
+   "city": "Alexandria",
+   "state": "LA",
+   "grade": 79,
+   "rank": null,
+   "positionRank": 41,
+   "stateRank": 17,
+   "status": "Verbal"
+  },
+  {
    "id": "261535",
    "name": "Jaylen Mercer",
    "position": "DE",
-   "highSchool": "Winton Woods High School",
+   "highSchool": "Princeton High School",
    "city": "Cincinnati",
    "state": "OH",
    "grade": 79,
    "rank": null,
-   "positionRank": 53,
+   "positionRank": 52,
    "stateRank": 16,
    "status": "Verbal"
   },
@@ -162,6 +175,19 @@
    "rank": null,
    "positionRank": 33,
    "stateRank": 11,
+   "status": "Verbal"
+  },
+  {
+   "id": "268147",
+   "name": "Tristin Hughes",
+   "position": "ATH",
+   "highSchool": "Rocky River High School",
+   "city": "Rocky River",
+   "state": "OH",
+   "grade": 79,
+   "rank": null,
+   "positionRank": 20,
+   "stateRank": 12,
    "status": "Verbal"
   },
   {
@@ -199,7 +225,7 @@
    "state": "FL",
    "grade": 78,
    "rank": null,
-   "positionRank": 48,
+   "positionRank": 49,
    "stateRank": 63,
    "status": "Verbal"
   },
@@ -207,12 +233,12 @@
    "id": "271315",
    "name": "Larron Westmoreland",
    "position": "S",
-   "highSchool": "Jeffersontown High School",
-   "city": "Louisville",
+   "highSchool": "Corbin High School",
+   "city": "Corbin",
    "state": "KY",
    "grade": 78,
    "rank": null,
-   "positionRank": 66,
+   "positionRank": 65,
    "stateRank": 10,
    "status": "Verbal"
   },
@@ -252,7 +278,7 @@
    "grade": 77,
    "rank": null,
    "positionRank": 112,
-   "stateRank": 79,
+   "stateRank": 80,
    "status": "Verbal"
   },
   {
@@ -264,7 +290,7 @@
    "state": "KY",
    "grade": 77,
    "rank": null,
-   "positionRank": 10,
+   "positionRank": 11,
    "stateRank": 13,
    "status": "Verbal"
   },
@@ -303,8 +329,8 @@
    "state": "AL",
    "grade": 77,
    "rank": null,
-   "positionRank": 80,
-   "stateRank": 41,
+   "positionRank": 82,
+   "stateRank": 42,
    "status": "Verbal"
   },
   {
@@ -316,7 +342,7 @@
    "state": "TN",
    "grade": 77,
    "rank": null,
-   "positionRank": 72,
+   "positionRank": 74,
    "stateRank": 30,
    "status": "Verbal"
   },
@@ -342,10 +368,10 @@
    "state": "KY",
    "grade": 76,
    "rank": null,
-   "positionRank": 14,
+   "positionRank": 15,
    "stateRank": 16,
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-26T11:39Z"
+ "fetchedAt": "2026-12-02T12:12Z"
 }

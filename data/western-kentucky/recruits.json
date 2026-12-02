@@ -5,22 +5,9 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "98",
  "classYear": 2027,
- "listed": 24,
+ "listed": 22,
  "committedElsewhere": 0,
  "recruits": [
-  {
-   "id": "273246",
-   "name": "Rashad Bobo",
-   "position": "ILB",
-   "highSchool": "Lake Cormorant High School",
-   "city": "Lake Cormorant",
-   "state": "MS",
-   "grade": 77,
-   "rank": null,
-   "positionRank": 38,
-   "stateRank": 24,
-   "status": "Verbal"
-  },
   {
    "id": "273132",
    "name": "Corey Wiggins",
@@ -30,8 +17,21 @@
    "state": "MS",
    "grade": 76,
    "rank": null,
-   "positionRank": 76,
+   "positionRank": 77,
    "stateRank": 31,
+   "status": "Verbal"
+  },
+  {
+   "id": "273632",
+   "name": "Dylan Owens",
+   "position": "WR",
+   "highSchool": "Hutto High School",
+   "city": "Hutto",
+   "state": "TX",
+   "grade": 76,
+   "rank": null,
+   "positionRank": 144,
+   "stateRank": 138,
    "status": "Verbal"
   },
   {
@@ -44,7 +44,7 @@
    "grade": 75,
    "rank": null,
    "positionRank": 17,
-   "stateRank": 39,
+   "stateRank": 40,
    "status": "Verbal"
   },
   {
@@ -55,9 +55,9 @@
    "city": "Mansfield",
    "state": "TX",
    "grade": 74,
-   "rank": 104,
-   "positionRank": 7,
-   "stateRank": 6,
+   "rank": 107,
+   "positionRank": 9,
+   "stateRank": 8,
    "status": "Verbal"
   },
   {
@@ -69,8 +69,8 @@
    "state": "GA",
    "grade": 74,
    "rank": null,
-   "positionRank": 172,
-   "stateRank": 175,
+   "positionRank": 179,
+   "stateRank": 178,
    "status": "Verbal"
   },
   {
@@ -82,34 +82,21 @@
    "state": "MS",
    "grade": 74,
    "rank": null,
-   "positionRank": 109,
-   "stateRank": 41,
+   "positionRank": 111,
+   "stateRank": 42,
    "status": "Verbal"
   },
   {
    "id": "265466",
    "name": "Brayden Maples",
    "position": "RB",
-   "highSchool": "Gatlinburg-Pittman High School",
-   "city": "Gatlinburg",
+   "highSchool": "Sevier County High School",
+   "city": "Sevierville",
    "state": "TN",
    "grade": 73,
    "rank": null,
-   "positionRank": 123,
-   "stateRank": 64,
-   "status": "Verbal"
-  },
-  {
-   "id": "273245",
-   "name": "Firass Ibrahim",
-   "position": "S",
-   "highSchool": "Brookwood High School",
-   "city": "Snellville",
-   "state": "GA",
-   "grade": 73,
-   "rank": null,
-   "positionRank": 190,
-   "stateRank": 193,
+   "positionRank": 132,
+   "stateRank": 67,
    "status": "Verbal"
   },
   {
@@ -121,8 +108,8 @@
    "state": "AL",
    "grade": 73,
    "rank": null,
-   "positionRank": 109,
-   "stateRank": 76,
+   "positionRank": 114,
+   "stateRank": 79,
    "status": "Verbal"
   },
   {
@@ -134,8 +121,8 @@
    "state": "FL",
    "grade": 73,
    "rank": null,
-   "positionRank": 168,
-   "stateRank": 201,
+   "positionRank": 179,
+   "stateRank": 209,
    "status": "Verbal"
   },
   {
@@ -147,8 +134,8 @@
    "state": "AL",
    "grade": 72,
    "rank": null,
-   "positionRank": 148,
-   "stateRank": 87,
+   "positionRank": 156,
+   "stateRank": 91,
    "status": "Verbal"
   },
   {
@@ -160,8 +147,8 @@
    "state": "TN",
    "grade": 72,
    "rank": null,
-   "positionRank": 195,
-   "stateRank": 72,
+   "positionRank": 203,
+   "stateRank": 75,
    "status": "Verbal"
   },
   {
@@ -197,19 +184,6 @@
    "highSchool": "Tyner Academy",
    "city": "Chattanooga",
    "state": "TN",
-   "grade": 43,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Verbal"
-  },
-  {
-   "id": "273632",
-   "name": "Dylan Owens",
-   "position": "WR",
-   "highSchool": "Hutto High School",
-   "city": "Hutto",
-   "state": "TX",
    "grade": 43,
    "rank": null,
    "positionRank": null,
@@ -321,5 +295,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-27T08:13Z"
+ "fetchedAt": "2026-12-02T12:17Z"
 }

@@ -9,6 +9,19 @@
  "committedElsewhere": 0,
  "recruits": [
   {
+   "id": "273443",
+   "name": "Aidan Jacobs",
+   "position": "TE-H",
+   "highSchool": "Traverse City West High School",
+   "city": "Traverse City",
+   "state": "MI",
+   "grade": 74,
+   "rank": null,
+   "positionRank": 55,
+   "stateRank": 22,
+   "status": "Verbal"
+  },
+  {
    "id": "274504",
    "name": "Jerry Black Jr.",
    "position": "OLB",
@@ -17,8 +30,8 @@
    "state": "OH",
    "grade": 73,
    "rank": null,
-   "positionRank": 121,
-   "stateRank": 77,
+   "positionRank": 126,
+   "stateRank": 80,
    "status": "Verbal"
   },
   {
@@ -30,8 +43,8 @@
    "state": "PA",
    "grade": 73,
    "rank": null,
-   "positionRank": 243,
-   "stateRank": 45,
+   "positionRank": 253,
+   "stateRank": 46,
    "status": "Verbal"
   },
   {
@@ -43,8 +56,8 @@
    "state": "OH",
    "grade": 73,
    "rank": null,
-   "positionRank": 138,
-   "stateRank": 80,
+   "positionRank": 149,
+   "stateRank": 83,
    "status": "Verbal"
   },
   {
@@ -57,7 +70,7 @@
    "grade": 72,
    "rank": null,
    "positionRank": 37,
-   "stateRank": 48,
+   "stateRank": 50,
    "status": "Verbal"
   },
   {
@@ -69,8 +82,8 @@
    "state": "PA",
    "grade": 72,
    "rank": null,
-   "positionRank": 180,
-   "stateRank": 47,
+   "positionRank": 193,
+   "stateRank": 49,
    "status": "Verbal"
   },
   {
@@ -82,21 +95,8 @@
    "state": "PA",
    "grade": 71,
    "rank": null,
-   "positionRank": 210,
-   "stateRank": 51,
-   "status": "Verbal"
-  },
-  {
-   "id": "273443",
-   "name": "Aidan Jacobs",
-   "position": "TE-H",
-   "highSchool": "Traverse City West High School",
-   "city": "Traverse City",
-   "state": "MI",
-   "grade": 43,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
+   "positionRank": 219,
+   "stateRank": 52,
    "status": "Verbal"
   },
   {
@@ -114,7 +114,7 @@
   },
   {
    "id": "273123",
-   "name": "Ayden Hawkins",
+   "name": "Ayden Hankins",
    "position": "OT",
    "highSchool": "Dawson Bryant High School",
    "city": "Ironton",
@@ -269,5 +269,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-25T15:12Z"
+ "fetchedAt": "2026-12-02T12:12Z"
 }

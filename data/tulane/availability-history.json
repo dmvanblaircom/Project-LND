@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "team": "tulane",
- "updated": "2026-11-22T11:38:43.016070+00:00",
+ "updated": "2026-11-29T11:38:35.029344+00:00",
  "reports": [
   {
    "schema": 1,
@@ -830,6 +830,158 @@
      "pos": "WR",
      "no": "81",
      "name": "Deuce Hadley Jr.",
+     "status": "out-game",
+     "detail": ""
+    },
+    {
+     "pos": "DL",
+     "no": "99",
+     "name": "Josh Lewis",
+     "status": "questionable",
+     "detail": ""
+    }
+   ],
+   "current": true
+  },
+  {
+   "schema": 1,
+   "team": "tulane",
+   "capability": "availability",
+   "tier": "official",
+   "sourceUrl": "https://theamerican.org/sports/football",
+   "sourceLabel": "TheAmerican.org",
+   "pdf": null,
+   "parser": 1,
+   "fetchedAt": "2026-11-29T11:38:35.029344+00:00",
+   "reported": true,
+   "effectiveAt": "2026-11-28",
+   "heading": "Game Day",
+   "kickoffDate": "2026-11-28",
+   "game": "at South Florida",
+   "players": [
+    {
+     "pos": "S",
+     "no": "1",
+     "name": "Jack Tchienchou",
+     "status": "questionable",
+     "detail": ""
+    },
+    {
+     "pos": "LB",
+     "no": "4",
+     "name": "Chris Rodgers",
+     "status": "out-game",
+     "detail": ""
+    },
+    {
+     "pos": "S",
+     "no": "7",
+     "name": "Kevin Adams III",
+     "status": "questionable",
+     "detail": ""
+    },
+    {
+     "pos": "TE",
+     "no": "13",
+     "name": "Ty Thompson",
+     "status": "out-game",
+     "detail": ""
+    },
+    {
+     "pos": "CB",
+     "no": "14",
+     "name": "Armani Cargo",
+     "status": "out-game",
+     "detail": ""
+    },
+    {
+     "pos": "WR",
+     "no": "15",
+     "name": "Antwaun Parham",
+     "status": "out-game",
+     "detail": ""
+    },
+    {
+     "pos": "WR",
+     "no": "16",
+     "name": "Garrett Mmahat",
+     "status": "out-game",
+     "detail": ""
+    },
+    {
+     "pos": "CB",
+     "no": "22",
+     "name": "Justin Agu",
+     "status": "out-game",
+     "detail": ""
+    },
+    {
+     "pos": "RB",
+     "no": "25",
+     "name": "Jamauri McClure",
+     "status": "out-game",
+     "detail": ""
+    },
+    {
+     "pos": "WR",
+     "no": "26",
+     "name": "Walker Davis",
+     "status": "out-game",
+     "detail": ""
+    },
+    {
+     "pos": "WR",
+     "no": "39",
+     "name": "John Barton",
+     "status": "out-game",
+     "detail": ""
+    },
+    {
+     "pos": "BAN",
+     "no": "40",
+     "name": "Warren Roberts, Jr.",
+     "status": "questionable",
+     "detail": ""
+    },
+    {
+     "pos": "LB",
+     "no": "43",
+     "name": "Grayson McPherson",
+     "status": "questionable",
+     "detail": ""
+    },
+    {
+     "pos": "OL",
+     "no": "51",
+     "name": "John Bock II",
+     "status": "questionable",
+     "detail": ""
+    },
+    {
+     "pos": "OL",
+     "no": "58",
+     "name": "Ryan Mickow",
+     "status": "out-game",
+     "detail": ""
+    },
+    {
+     "pos": "DL",
+     "no": "70",
+     "name": "Kameron Hamilton",
+     "status": "out-game",
+     "detail": ""
+    },
+    {
+     "pos": "WR",
+     "no": "81",
+     "name": "Deuce Hadley Jr.",
+     "status": "questionable",
+     "detail": ""
+    },
+    {
+     "pos": "TE",
+     "no": "86",
+     "name": "Gabe Lovorn",
      "status": "out-game",
      "detail": ""
     },

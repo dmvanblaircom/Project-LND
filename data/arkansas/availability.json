@@ -7,10 +7,10 @@
  "sourceLabel": "SECsports.com",
  "pdf": null,
  "parser": 1,
- "fetchedAt": "2026-11-28T01:38:25.913803+00:00",
+ "fetchedAt": "2026-11-28T23:38:29.564923+00:00",
  "reported": true,
- "effectiveAt": "2026-11-27",
- "heading": "Update 2",
+ "effectiveAt": "2026-11-28",
+ "heading": "Game Day",
  "kickoffDate": "2026-11-28",
  "game": "vs. LSU",
  "players": [
@@ -22,17 +22,10 @@
    "detail": ""
   },
   {
-   "pos": "LB",
-   "no": "8",
-   "name": "Phoenix Jackson",
-   "status": "questionable",
-   "detail": ""
-  },
-  {
    "pos": "DB",
    "no": "34",
    "name": "Brylan Green",
-   "status": "questionable",
+   "status": "gtd",
    "detail": ""
   },
   {
@@ -40,13 +33,6 @@
    "no": "47",
    "name": "Maddox Lassiter",
    "status": "out-game",
-   "detail": ""
-  },
-  {
-   "pos": "OL",
-   "no": "75",
-   "name": "Kavion Broussard",
-   "status": "probable",
    "detail": ""
   },
   {

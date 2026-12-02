@@ -160,7 +160,7 @@
    "state": "CA",
    "grade": 80,
    "rank": null,
-   "positionRank": 32,
+   "positionRank": 33,
    "stateRank": 29,
    "status": "Verbal"
   },
@@ -173,7 +173,7 @@
    "state": "IN",
    "grade": 79,
    "rank": null,
-   "positionRank": 50,
+   "positionRank": 49,
    "stateRank": 10,
    "status": "Verbal"
   },
@@ -213,7 +213,7 @@
    "grade": 78,
    "rank": null,
    "positionRank": 39,
-   "stateRank": 74,
+   "stateRank": 73,
    "status": "Verbal"
   },
   {
@@ -238,8 +238,8 @@
    "state": "MI",
    "grade": 77,
    "rank": null,
-   "positionRank": 47,
-   "stateRank": 14,
+   "positionRank": 48,
+   "stateRank": 15,
    "status": "Verbal"
   },
   {
@@ -252,7 +252,7 @@
    "grade": 76,
    "rank": null,
    "positionRank": 107,
-   "stateRank": 105,
+   "stateRank": 107,
    "status": "Verbal"
   },
   {
@@ -265,7 +265,7 @@
    "grade": 75,
    "rank": null,
    "positionRank": 114,
-   "stateRank": 50,
+   "stateRank": 51,
    "status": "Verbal"
   },
   {
@@ -277,8 +277,8 @@
    "state": "MI",
    "grade": 74,
    "rank": null,
-   "positionRank": 103,
-   "stateRank": 21,
+   "positionRank": 104,
+   "stateRank": 24,
    "status": "Verbal"
   },
   {
@@ -291,7 +291,20 @@
    "grade": 74,
    "rank": null,
    "positionRank": 8,
-   "stateRank": 174,
+   "stateRank": 177,
+   "status": "Verbal"
+  },
+  {
+   "id": "274996",
+   "name": "Landon Hall",
+   "position": "QB-PP",
+   "highSchool": "Penn High School",
+   "city": "Mishawaka",
+   "state": "IN",
+   "grade": 73,
+   "rank": null,
+   "positionRank": 84,
+   "stateRank": 29,
    "status": "Verbal"
   },
   {
@@ -303,23 +316,10 @@
    "state": "FL",
    "grade": 73,
    "rank": null,
-   "positionRank": 238,
-   "stateRank": 202,
-   "status": "Verbal"
-  },
-  {
-   "id": "274996",
-   "name": "Landon Hall",
-   "position": "QB-PP",
-   "highSchool": "Penn High School",
-   "city": "Mishawaka",
-   "state": "IN",
-   "grade": 44,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
+   "positionRank": 248,
+   "stateRank": 210,
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-27T08:10Z"
+ "fetchedAt": "2026-12-02T12:13Z"
 }

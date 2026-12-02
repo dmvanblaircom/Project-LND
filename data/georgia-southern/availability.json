@@ -7,18 +7,25 @@
  "sourceLabel": "SunBeltSports.org",
  "pdf": null,
  "parser": 1,
- "fetchedAt": "2026-11-28T15:38:36.690297+00:00",
+ "fetchedAt": "2026-12-02T02:08:44.025171+00:00",
  "reported": true,
- "effectiveAt": "2026-11-28",
- "heading": "Game Day",
- "kickoffDate": "2026-11-28",
+ "effectiveAt": "2026-12-02",
+ "heading": "Initial",
+ "kickoffDate": "2026-12-04",
  "game": "vs. LA Tech",
  "players": [
+  {
+   "pos": "ILB",
+   "no": "",
+   "name": "Kru Casey",
+   "status": "out-game",
+   "detail": ""
+  },
   {
    "pos": "DL",
    "no": "",
    "name": "Caleb Ellis",
-   "status": "out-game",
+   "status": "out-season",
    "detail": ""
   },
   {
@@ -36,9 +43,16 @@
    "detail": ""
   },
   {
-   "pos": "ILB",
+   "pos": "SP",
    "no": "",
-   "name": "CJ Allen",
+   "name": "Blake Ford",
+   "status": "questionable",
+   "detail": ""
+  },
+  {
+   "pos": "DB",
+   "no": "",
+   "name": "Jaylen Bentley",
    "status": "out-game",
    "detail": ""
   },

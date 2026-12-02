@@ -108,7 +108,7 @@
    "state": "DC",
    "grade": 79,
    "rank": null,
-   "positionRank": 41,
+   "positionRank": 42,
    "stateRank": 1,
    "status": "Verbal"
   },
@@ -147,7 +147,7 @@
    "state": "NC",
    "grade": 78,
    "rank": null,
-   "positionRank": 60,
+   "positionRank": 61,
    "stateRank": 24,
    "status": "Verbal"
   },
@@ -160,7 +160,7 @@
    "state": "OH",
    "grade": 77,
    "rank": null,
-   "positionRank": 86,
+   "positionRank": 88,
    "stateRank": 34,
    "status": "Verbal"
   },
@@ -173,7 +173,7 @@
    "state": "KY",
    "grade": 77,
    "rank": null,
-   "positionRank": 89,
+   "positionRank": 88,
    "stateRank": 14,
    "status": "Verbal"
   },
@@ -187,7 +187,7 @@
    "grade": 77,
    "rank": null,
    "positionRank": 77,
-   "stateRank": 16,
+   "stateRank": 15,
    "status": "Verbal"
   },
   {
@@ -212,8 +212,8 @@
    "state": "MD",
    "grade": 77,
    "rank": null,
-   "positionRank": 73,
-   "stateRank": 22,
+   "positionRank": 75,
+   "stateRank": 23,
    "status": "Verbal"
   },
   {
@@ -225,10 +225,10 @@
    "state": "MI",
    "grade": 74,
    "rank": null,
-   "positionRank": 92,
-   "stateRank": 19,
+   "positionRank": 93,
+   "stateRank": 21,
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-25T15:11Z"
+ "fetchedAt": "2026-12-02T12:11Z"
 }

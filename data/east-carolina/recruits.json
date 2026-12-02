@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "151",
  "classYear": 2027,
- "listed": 23,
+ "listed": 24,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -31,7 +31,7 @@
    "grade": 77,
    "rank": null,
    "positionRank": 73,
-   "stateRank": 31,
+   "stateRank": 32,
    "status": "Verbal"
   },
   {
@@ -43,7 +43,7 @@
    "state": "VA",
    "grade": 77,
    "rank": null,
-   "positionRank": 56,
+   "positionRank": 57,
    "stateRank": 16,
    "status": "Verbal"
   },
@@ -51,13 +51,13 @@
    "id": "273805",
    "name": "Jordan Matthewson",
    "position": "OLB",
-   "highSchool": "Riverside High School",
-   "city": "Durham",
+   "highSchool": "Martin County High School",
+   "city": "Williamston",
    "state": "NC",
    "grade": 76,
    "rank": null,
-   "positionRank": 74,
-   "stateRank": 36,
+   "positionRank": 75,
+   "stateRank": 37,
    "status": "Verbal"
   },
   {
@@ -69,8 +69,8 @@
    "state": "SC",
    "grade": 76,
    "rank": null,
-   "positionRank": 59,
-   "stateRank": 20,
+   "positionRank": 60,
+   "stateRank": 21,
    "status": "Verbal"
   },
   {
@@ -82,8 +82,8 @@
    "state": "GA",
    "grade": 76,
    "rank": null,
-   "positionRank": 172,
-   "stateRank": 144,
+   "positionRank": 175,
+   "stateRank": 145,
    "status": "Verbal"
   },
   {
@@ -95,7 +95,7 @@
    "state": "NJ",
    "grade": 75,
    "rank": null,
-   "positionRank": 150,
+   "positionRank": 154,
    "stateRank": 38,
    "status": "Verbal"
   },
@@ -108,8 +108,8 @@
    "state": "NC",
    "grade": 75,
    "rank": null,
-   "positionRank": 91,
-   "stateRank": 42,
+   "positionRank": 93,
+   "stateRank": 44,
    "status": "Verbal"
   },
   {
@@ -121,8 +121,8 @@
    "state": "SC",
    "grade": 74,
    "rank": null,
-   "positionRank": 155,
-   "stateRank": 35,
+   "positionRank": 158,
+   "stateRank": 37,
    "status": "Verbal"
   },
   {
@@ -134,8 +134,8 @@
    "state": "SC",
    "grade": 74,
    "rank": null,
-   "positionRank": 217,
-   "stateRank": 34,
+   "positionRank": 227,
+   "stateRank": 36,
    "status": "Verbal"
   },
   {
@@ -147,8 +147,8 @@
    "state": "FL",
    "grade": 74,
    "rank": null,
-   "positionRank": 104,
-   "stateRank": 149,
+   "positionRank": 109,
+   "stateRank": 153,
    "status": "Verbal"
   },
   {
@@ -160,8 +160,21 @@
    "state": "SC",
    "grade": 74,
    "rank": null,
-   "positionRank": 100,
-   "stateRank": 33,
+   "positionRank": 101,
+   "stateRank": 35,
+   "status": "Verbal"
+  },
+  {
+   "id": "275003",
+   "name": "Jordan Williams",
+   "position": "CB",
+   "highSchool": "Hoover High School",
+   "city": "Birmingham",
+   "state": "AL",
+   "grade": 74,
+   "rank": null,
+   "positionRank": 157,
+   "stateRank": 67,
    "status": "Verbal"
   },
   {
@@ -173,8 +186,8 @@
    "state": "NC",
    "grade": 73,
    "rank": null,
-   "positionRank": 195,
-   "stateRank": 53,
+   "positionRank": 204,
+   "stateRank": 57,
    "status": "Verbal"
   },
   {
@@ -186,7 +199,7 @@
    "state": "NY",
    "grade": 73,
    "rank": null,
-   "positionRank": 119,
+   "positionRank": 124,
    "stateRank": 14,
    "status": "Verbal"
   },
@@ -199,8 +212,8 @@
    "state": "AL",
    "grade": 73,
    "rank": null,
-   "positionRank": 170,
-   "stateRank": 80,
+   "positionRank": 181,
+   "stateRank": 83,
    "status": "Verbal"
   },
   {
@@ -212,8 +225,21 @@
    "state": "NC",
    "grade": 73,
    "rank": null,
-   "positionRank": 70,
-   "stateRank": 51,
+   "positionRank": 75,
+   "stateRank": 55,
+   "status": "Verbal"
+  },
+  {
+   "id": "274698",
+   "name": "Ryne Burks",
+   "position": "TE-H",
+   "highSchool": "Choctawhatchee High School",
+   "city": "Fort Walton Beach",
+   "state": "FL",
+   "grade": 73,
+   "rank": null,
+   "positionRank": 76,
+   "stateRank": 215,
    "status": "Verbal"
   },
   {
@@ -226,7 +252,7 @@
    "grade": 72,
    "rank": null,
    "positionRank": 36,
-   "stateRank": 59,
+   "stateRank": 64,
    "status": "Verbal"
   },
   {
@@ -238,8 +264,8 @@
    "state": "NC",
    "grade": 72,
    "rank": null,
-   "positionRank": 142,
-   "stateRank": 57,
+   "positionRank": 143,
+   "stateRank": 62,
    "status": "Verbal"
   },
   {
@@ -251,8 +277,8 @@
    "state": "TN",
    "grade": 72,
    "rank": null,
-   "positionRank": 141,
-   "stateRank": 71,
+   "positionRank": 142,
+   "stateRank": 74,
    "status": "Verbal"
   },
   {
@@ -264,8 +290,21 @@
    "state": "NC",
    "grade": 72,
    "rank": null,
-   "positionRank": 136,
-   "stateRank": 56,
+   "positionRank": 143,
+   "stateRank": 60,
+   "status": "Verbal"
+  },
+  {
+   "id": "274735",
+   "name": "Jarelle Sims",
+   "position": "QB-PP",
+   "highSchool": "Sandalwood High School",
+   "city": "Jacksonville",
+   "state": "FL",
+   "grade": 72,
+   "rank": null,
+   "positionRank": 91,
+   "stateRank": 231,
    "status": "Verbal"
   },
   {
@@ -277,36 +316,10 @@
    "state": "NC",
    "grade": 71,
    "rank": null,
-   "positionRank": 177,
-   "stateRank": 61,
-   "status": "Verbal"
-  },
-  {
-   "id": "274735",
-   "name": "Jarelle Sims",
-   "position": "QB-PP",
-   "highSchool": "Sandalwood High School",
-   "city": "Jacksonville",
-   "state": "FL",
-   "grade": 43,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Verbal"
-  },
-  {
-   "id": "274698",
-   "name": "Ryne Burks",
-   "position": "TE-H",
-   "highSchool": "Choctawhatchee High School",
-   "city": "Fort Walton Beach",
-   "state": "FL",
-   "grade": 43,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
+   "positionRank": 181,
+   "stateRank": 66,
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-25T15:10Z"
+ "fetchedAt": "2026-12-02T12:10Z"
 }

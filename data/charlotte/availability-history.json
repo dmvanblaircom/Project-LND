@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "team": "charlotte",
- "updated": "2026-11-28T15:08:38.061307+00:00",
+ "updated": "2026-11-29T11:38:27.435053+00:00",
  "reports": [
   {
    "schema": 1,
@@ -691,12 +691,12 @@
    "sourceLabel": "TheAmerican.org",
    "pdf": null,
    "parser": 1,
-   "fetchedAt": "2026-11-28T15:08:38.061307+00:00",
+   "fetchedAt": "2026-11-29T11:38:27.435053+00:00",
    "reported": true,
    "effectiveAt": "2026-11-28",
    "heading": "Game Day",
    "kickoffDate": "2026-11-28",
-   "game": "Navy",
+   "game": "vs. Navy",
    "players": [
     {
      "pos": "DB",

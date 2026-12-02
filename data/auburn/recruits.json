@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2",
  "classYear": 2027,
- "listed": 25,
+ "listed": 22,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -49,7 +49,7 @@
   },
   {
    "id": "260694",
-   "name": "James Pace",
+   "name": "James Pace III",
    "position": "DE",
    "highSchool": "DeMatha Catholic High School",
    "city": "Hyattsville",
@@ -84,19 +84,6 @@
    "rank": 156,
    "positionRank": 29,
    "stateRank": 5,
-   "status": "Verbal"
-  },
-  {
-   "id": "271286",
-   "name": "Isaac McNeil",
-   "position": "OLB",
-   "highSchool": "Vigor High School",
-   "city": "Prichard",
-   "state": "AL",
-   "grade": 82,
-   "rank": 158,
-   "positionRank": 12,
-   "stateRank": 6,
    "status": "Verbal"
   },
   {
@@ -161,7 +148,7 @@
    "grade": 80,
    "rank": null,
    "positionRank": 10,
-   "stateRank": 34,
+   "stateRank": 33,
    "status": "Verbal"
   },
   {
@@ -174,7 +161,7 @@
    "grade": 80,
    "rank": null,
    "positionRank": 21,
-   "stateRank": 6,
+   "stateRank": 7,
    "status": "Verbal"
   },
   {
@@ -194,8 +181,8 @@
    "id": "268510",
    "name": "Marquis Evans",
    "position": "DE",
-   "highSchool": "Minor High School",
-   "city": "Adamsville",
+   "highSchool": "Spain Park High School",
+   "city": "Birmingham",
    "state": "AL",
    "grade": 79,
    "rank": null,
@@ -213,7 +200,7 @@
    "grade": 78,
    "rank": null,
    "positionRank": 32,
-   "stateRank": 76,
+   "stateRank": 75,
    "status": "Verbal"
   },
   {
@@ -225,8 +212,8 @@
    "state": "MD",
    "grade": 78,
    "rank": null,
-   "positionRank": 67,
-   "stateRank": 18,
+   "positionRank": 66,
+   "stateRank": 19,
    "status": "Verbal"
   },
   {
@@ -243,19 +230,6 @@
    "status": "Verbal"
   },
   {
-   "id": "261575",
-   "name": "James Branch",
-   "position": "ATH",
-   "highSchool": "St. Frances Academy",
-   "city": "Baltimore",
-   "state": "MD",
-   "grade": 77,
-   "rank": null,
-   "positionRank": 42,
-   "stateRank": 21,
-   "status": "Verbal"
-  },
-  {
    "id": "271554",
    "name": "Gary Chatman",
    "position": "QB-DT",
@@ -265,7 +239,7 @@
    "grade": 76,
    "rank": null,
    "positionRank": 15,
-   "stateRank": 126,
+   "stateRank": 127,
    "status": "Verbal"
   },
   {
@@ -282,19 +256,6 @@
    "status": "Verbal"
   },
   {
-   "id": "273277",
-   "name": "Nasir Banks",
-   "position": "S",
-   "highSchool": "McEachern High School",
-   "city": "Powder Springs",
-   "state": "GA",
-   "grade": 76,
-   "rank": null,
-   "positionRank": 111,
-   "stateRank": 123,
-   "status": "Verbal"
-  },
-  {
    "id": "271271",
    "name": "Nazir Pitchford",
    "position": "CB",
@@ -303,8 +264,8 @@
    "state": "FL",
    "grade": 76,
    "rank": null,
-   "positionRank": 96,
-   "stateRank": 106,
+   "positionRank": 98,
+   "stateRank": 108,
    "status": "Verbal"
   },
   {
@@ -317,22 +278,22 @@
    "grade": 76,
    "rank": null,
    "positionRank": 2,
-   "stateRank": 126,
+   "stateRank": 129,
    "status": "Verbal"
   },
   {
    "id": "273172",
    "name": "Preston Williams",
    "position": "S",
-   "highSchool": null,
+   "highSchool": "George Long High School",
    "city": "Skipperville",
    "state": "AL",
    "grade": 74,
    "rank": null,
-   "positionRank": 165,
-   "stateRank": 64,
+   "positionRank": 172,
+   "stateRank": 66,
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-25T15:09Z"
+ "fetchedAt": "2026-12-02T12:09Z"
 }

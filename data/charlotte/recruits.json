@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2429",
  "classYear": 2027,
- "listed": 12,
+ "listed": 11,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -17,21 +17,34 @@
    "state": "SC",
    "grade": 76,
    "rank": null,
-   "positionRank": 148,
-   "stateRank": 22,
+   "positionRank": 150,
+   "stateRank": 23,
+   "status": "Verbal"
+  },
+  {
+   "id": "272949",
+   "name": "Ethan Dempsey",
+   "position": "WR",
+   "highSchool": "Providence Day School",
+   "city": "Charlotte",
+   "state": "NC",
+   "grade": 74,
+   "rank": null,
+   "positionRank": 217,
+   "stateRank": 46,
    "status": "Verbal"
   },
   {
    "id": "265399",
    "name": "Brayden Washington",
    "position": "OG",
-   "highSchool": "White Station High School",
-   "city": "Memphis",
+   "highSchool": "Collierville High School",
+   "city": "Collierville",
    "state": "TN",
    "grade": 73,
    "rank": null,
-   "positionRank": 130,
-   "stateRank": 69,
+   "positionRank": 131,
+   "stateRank": 72,
    "status": "Verbal"
   },
   {
@@ -43,8 +56,8 @@
    "state": "TX",
    "grade": 73,
    "rank": null,
-   "positionRank": 26,
-   "stateRank": 235,
+   "positionRank": 27,
+   "stateRank": 244,
    "status": "Verbal"
   },
   {
@@ -56,21 +69,34 @@
    "state": "FL",
    "grade": 72,
    "rank": null,
-   "positionRank": 139,
-   "stateRank": 231,
+   "positionRank": 147,
+   "stateRank": 241,
+   "status": "Verbal"
+  },
+  {
+   "id": "273604",
+   "name": "Kadence Pruitt",
+   "position": "DE",
+   "highSchool": "Reidsville High School",
+   "city": "Reidsville",
+   "state": "NC",
+   "grade": 72,
+   "rank": null,
+   "positionRank": 190,
+   "stateRank": 61,
    "status": "Verbal"
   },
   {
    "id": "271301",
    "name": "London Munoz",
    "position": "WR",
-   "highSchool": "Winder-Barrow High School",
-   "city": "Winder",
+   "highSchool": "Carrollton High School",
+   "city": "Carrollton",
    "state": "GA",
    "grade": 72,
    "rank": null,
-   "positionRank": 255,
-   "stateRank": 222,
+   "positionRank": 265,
+   "stateRank": 228,
    "status": "Verbal"
   },
   {
@@ -82,8 +108,8 @@
    "state": "FL",
    "grade": 72,
    "rank": null,
-   "positionRank": 250,
-   "stateRank": 229,
+   "positionRank": 260,
+   "stateRank": 239,
    "status": "Verbal"
   },
   {
@@ -95,34 +121,8 @@
    "state": "GA",
    "grade": 71,
    "rank": null,
-   "positionRank": 98,
-   "stateRank": 235,
-   "status": "Verbal"
-  },
-  {
-   "id": "272596",
-   "name": "Calvin Wofford",
-   "position": "RB",
-   "highSchool": "Crestwood High School",
-   "city": "Sumter",
-   "state": "SC",
-   "grade": 43,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Verbal"
-  },
-  {
-   "id": "272949",
-   "name": "Ethan Dempsey",
-   "position": "WR",
-   "highSchool": "Providence Day School",
-   "city": "Charlotte",
-   "state": "NC",
-   "grade": 43,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
+   "positionRank": 102,
+   "stateRank": 240,
    "status": "Verbal"
   },
   {
@@ -132,19 +132,6 @@
    "highSchool": "Riverdale High School",
    "city": "Murfreesboro",
    "state": "TN",
-   "grade": 43,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Verbal"
-  },
-  {
-   "id": "273604",
-   "name": "Kadence Pruitt",
-   "position": "DE",
-   "highSchool": "Reidsville High School",
-   "city": "Reidsville",
-   "state": "NC",
    "grade": 43,
    "rank": null,
    "positionRank": null,
@@ -165,5 +152,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-25T15:10Z"
+ "fetchedAt": "2026-12-02T12:10Z"
 }

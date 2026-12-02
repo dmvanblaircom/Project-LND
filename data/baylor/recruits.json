@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "239",
  "classYear": 2027,
- "listed": 12,
+ "listed": 17,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -17,21 +17,8 @@
    "state": "TX",
    "grade": 80,
    "rank": null,
-   "positionRank": 19,
-   "stateRank": 50,
-   "status": "Verbal"
-  },
-  {
-   "id": "265793",
-   "name": "Luke Babin",
-   "position": "QB-PP",
-   "highSchool": "Barbers Hill High",
-   "city": "Mont Belvieu",
-   "state": "TX",
-   "grade": 80,
-   "rank": null,
-   "positionRank": 20,
-   "stateRank": 44,
+   "positionRank": 18,
+   "stateRank": 51,
    "status": "Verbal"
   },
   {
@@ -43,21 +30,47 @@
    "state": "TX",
    "grade": 79,
    "rank": null,
-   "positionRank": 47,
-   "stateRank": 67,
+   "positionRank": 46,
+   "stateRank": 68,
    "status": "Verbal"
   },
   {
-   "id": "261887",
-   "name": "Trenton McCorvey",
-   "position": "ILB",
-   "highSchool": "Thompson High School",
-   "city": "Alabaster",
-   "state": "AL",
+   "id": "271906",
+   "name": "Ryan Taylor",
+   "position": "WR",
+   "highSchool": "Harker Heights High School",
+   "city": "Harker Heights",
+   "state": "TX",
    "grade": 78,
    "rank": null,
-   "positionRank": 24,
-   "stateRank": 27,
+   "positionRank": 95,
+   "stateRank": 94,
+   "status": "Verbal"
+  },
+  {
+   "id": "274672",
+   "name": "Arshawn Spann",
+   "position": "ATH",
+   "highSchool": "Harker Heights High School",
+   "city": "Harker Heights",
+   "state": "TX",
+   "grade": 77,
+   "rank": null,
+   "positionRank": 43,
+   "stateRank": 105,
+   "status": "Verbal"
+  },
+  {
+   "id": "268472",
+   "name": "Brice McCurdy",
+   "position": "QB-DT",
+   "highSchool": "Robinson High School",
+   "city": "Waco",
+   "state": "TX",
+   "grade": 77,
+   "rank": null,
+   "positionRank": 13,
+   "stateRank": 120,
    "status": "Verbal"
   },
   {
@@ -69,8 +82,34 @@
    "state": "TX",
    "grade": 77,
    "rank": null,
-   "positionRank": 86,
-   "stateRank": 105,
+   "positionRank": 85,
+   "stateRank": 107,
+   "status": "Verbal"
+  },
+  {
+   "id": "273215",
+   "name": "Dylan Medlock",
+   "position": "WR",
+   "highSchool": "Robinson High School",
+   "city": "Waco",
+   "state": "TX",
+   "grade": 77,
+   "rank": null,
+   "positionRank": 115,
+   "stateRank": 109,
+   "status": "Verbal"
+  },
+  {
+   "id": "274683",
+   "name": "Demetrius Dunlap",
+   "position": "S",
+   "highSchool": null,
+   "city": "Louisville",
+   "state": "KY",
+   "grade": 76,
+   "rank": 25,
+   "positionRank": 2,
+   "stateRank": 1,
    "status": "Verbal"
   },
   {
@@ -82,8 +121,8 @@
    "state": "TX",
    "grade": 76,
    "rank": null,
-   "positionRank": 56,
-   "stateRank": 125,
+   "positionRank": 57,
+   "stateRank": 127,
    "status": "Verbal"
   },
   {
@@ -95,21 +134,8 @@
    "state": "LA",
    "grade": 76,
    "rank": null,
-   "positionRank": 170,
+   "positionRank": 173,
    "stateRank": 37,
-   "status": "Verbal"
-  },
-  {
-   "id": "267366",
-   "name": "Micah Fleming",
-   "position": "CB",
-   "highSchool": "Thompson High School",
-   "city": "Alabaster",
-   "state": "AL",
-   "grade": 76,
-   "rank": null,
-   "positionRank": 98,
-   "stateRank": 47,
    "status": "Verbal"
   },
   {
@@ -122,7 +148,7 @@
    "grade": 76,
    "rank": null,
    "positionRank": 112,
-   "stateRank": 130,
+   "stateRank": 132,
    "status": "Verbal"
   },
   {
@@ -134,8 +160,8 @@
    "state": "OK",
    "grade": 75,
    "rank": null,
-   "positionRank": 129,
-   "stateRank": 20,
+   "positionRank": 130,
+   "stateRank": 22,
    "status": "Verbal"
   },
   {
@@ -147,8 +173,21 @@
    "state": "TX",
    "grade": 75,
    "rank": null,
-   "positionRank": 76,
-   "stateRank": 165,
+   "positionRank": 77,
+   "stateRank": 169,
+   "status": "Verbal"
+  },
+  {
+   "id": "272648",
+   "name": "Ethan Boyd",
+   "position": "OG",
+   "highSchool": "San Angelo Central High School",
+   "city": "San Angelo",
+   "state": "TX",
+   "grade": 73,
+   "rank": null,
+   "positionRank": 128,
+   "stateRank": 260,
    "status": "Verbal"
   },
   {
@@ -160,10 +199,36 @@
    "state": "TX",
    "grade": 73,
    "rank": null,
-   "positionRank": 172,
-   "stateRank": 255,
+   "positionRank": 178,
+   "stateRank": 266,
+   "status": "Verbal"
+  },
+  {
+   "id": "271757",
+   "name": "Khylan Davis",
+   "position": "QB-DT",
+   "highSchool": "C. E. King High School",
+   "city": "Houston",
+   "state": "TX",
+   "grade": 73,
+   "rank": null,
+   "positionRank": 33,
+   "stateRank": 268,
+   "status": "Verbal"
+  },
+  {
+   "id": "265744",
+   "name": "Quincy Carter",
+   "position": "S",
+   "highSchool": "Klein Oak High School",
+   "city": "Spring",
+   "state": "TX",
+   "grade": 73,
+   "rank": null,
+   "positionRank": 189,
+   "stateRank": 241,
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-25T15:09Z"
+ "fetchedAt": "2026-12-02T12:09Z"
 }

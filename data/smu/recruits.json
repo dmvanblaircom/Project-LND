@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2567",
  "classYear": 2027,
- "listed": 12,
+ "listed": 13,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -31,7 +31,7 @@
    "grade": 80,
    "rank": null,
    "positionRank": 10,
-   "stateRank": 39,
+   "stateRank": 40,
    "status": "Verbal"
   },
   {
@@ -44,7 +44,7 @@
    "grade": 80,
    "rank": null,
    "positionRank": 35,
-   "stateRank": 43,
+   "stateRank": 44,
    "status": "Verbal"
   },
   {
@@ -57,7 +57,7 @@
    "grade": 80,
    "rank": null,
    "positionRank": 39,
-   "stateRank": 49,
+   "stateRank": 50,
    "status": "Verbal"
   },
   {
@@ -70,7 +70,7 @@
    "grade": 80,
    "rank": null,
    "positionRank": 55,
-   "stateRank": 47,
+   "stateRank": 48,
    "status": "Verbal"
   },
   {
@@ -82,8 +82,8 @@
    "state": "TX",
    "grade": 79,
    "rank": null,
-   "positionRank": 46,
-   "stateRank": 65,
+   "positionRank": 45,
+   "stateRank": 66,
    "status": "Verbal"
   },
   {
@@ -96,20 +96,20 @@
    "grade": 78,
    "rank": null,
    "positionRank": 54,
-   "stateRank": 85,
+   "stateRank": 86,
    "status": "Verbal"
   },
   {
    "id": "267135",
    "name": "Cade Haug",
    "position": "ILB",
-   "highSchool": "Kingwood High School",
-   "city": "Kingwood",
+   "highSchool": "Katy High School",
+   "city": "Katy",
    "state": "TX",
    "grade": 78,
    "rank": null,
    "positionRank": 26,
-   "stateRank": 87,
+   "stateRank": 88,
    "status": "Verbal"
   },
   {
@@ -134,8 +134,8 @@
    "state": "TX",
    "grade": 76,
    "rank": null,
-   "positionRank": 130,
-   "stateRank": 153,
+   "positionRank": 131,
+   "stateRank": 156,
    "status": "Verbal"
   },
   {
@@ -148,7 +148,7 @@
    "grade": 74,
    "rank": null,
    "positionRank": 62,
-   "stateRank": 193,
+   "stateRank": 198,
    "status": "Verbal"
   },
   {
@@ -158,6 +158,19 @@
    "highSchool": "L. D. Bell High School",
    "city": "Hurst",
    "state": "TX",
+   "grade": 74,
+   "rank": null,
+   "positionRank": 95,
+   "stateRank": 201,
+   "status": "Verbal"
+  },
+  {
+   "id": "275050",
+   "name": "Chance Finley",
+   "position": "CB",
+   "highSchool": "Duncanville High School",
+   "city": "Duncanville",
+   "state": "TX",
    "grade": 44,
    "rank": null,
    "positionRank": null,
@@ -165,5 +178,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-11-26T11:40Z"
+ "fetchedAt": "2026-12-02T12:15Z"
 }
