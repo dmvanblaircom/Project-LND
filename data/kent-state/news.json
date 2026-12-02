@@ -1,7 +1,16 @@
 {
  "team": "kent-state",
- "updated": "2026-12-02T17:38:03.752326+00:00",
+ "updated": "2026-12-02T21:38:01.260979+00:00",
  "items": [
+  {
+   "title": "Coach Carney Press Conference: 2027 National signing Day",
+   "link": "https://kentstatesports.com/news/2026/12/2/football-coach-carney-press-conference-2027-national-signing-day",
+   "source": "Kent State Athletics",
+   "summary": "<img alt=\"Head Coach Mark Carney\" src=\"https://kentstatesports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/2/NSD27_THM.jpg\" /><br /><br />",
+   "image": "https://kentstatesports.com/images/2026/12/2/NSD27_THM.jpg?width=800",
+   "sourceLogo": "https://kentstatesports.com/favicon.ico",
+   "published": "2026-12-02T21:28:00+00:00"
+  },
   {
    "title": "Golden Flashes add 23 During the Early National Signing Period",
    "link": "https://kentstatesports.com/news/2026/12/2/football-golden-flashes-add-23-during-the-early-national-signing-period",
@@ -82,15 +91,6 @@
    "image": "https://kentstatesports.com/images/2026/11/9/_.jpg?width=800",
    "sourceLogo": "https://kentstatesports.com/favicon.ico",
    "published": "2026-11-09T21:20:00+00:00"
-  },
-  {
-   "title": "Coach Carney Week 11 Press Conference (at Bowling Green)",
-   "link": "https://kentstatesports.com/news/2026/11/2/football-coach-carney-week-11-press-conference-at-bowling-green",
-   "source": "Kent State Athletics",
-   "summary": "<img alt=\"Coach Carney Week 11 Press Conference\" src=\"https://kentstatesports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/2/Screenshot_2026-11-02_at_1.06.10_PM.png\" /><br /><br />",
-   "image": "https://kentstatesports.com/images/2026/11/2/Screenshot_2026-11-02_at_1.06.10_PM.png?width=800",
-   "sourceLogo": "https://kentstatesports.com/favicon.ico",
-   "published": "2026-11-02T18:07:00+00:00"
   }
  ]
 }
