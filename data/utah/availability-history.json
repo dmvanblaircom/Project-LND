@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "team": "utah",
- "updated": "2026-12-02T03:08:46.922591+00:00",
+ "updated": "2026-12-02T11:08:42.008996+00:00",
  "reports": [
   {
    "schema": 1,
@@ -309,12 +309,12 @@
    "sourceLabel": "Big12Sports.com",
    "pdf": null,
    "parser": 1,
-   "fetchedAt": "2026-12-02T03:08:46.922591+00:00",
+   "fetchedAt": "2026-12-02T11:08:42.008996+00:00",
    "reported": true,
    "effectiveAt": "2026-12-01",
    "heading": "Initial",
    "kickoffDate": "2026-12-04",
-   "game": "Texas Tech",
+   "game": "vs. Texas Tech",
    "players": [
     {
      "pos": "DT",
