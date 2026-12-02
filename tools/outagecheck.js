@@ -34,6 +34,10 @@ function ok(cond, what) {
 
   var ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, serviceWorkers: "block" });
   var page = await ctx.newPage(), errors = [];
+  // The fixture's week, never the real date: once the fixture season's last
+  // game is past, the app asks for the postseason schedule too, and "asks
+  // once" counted two (2026-11-28).
+  await page.clock.setSystemTime(new Date("2026-09-24T16:00:00Z"));
   page.on("pageerror", function (e) { errors.push(String(e)); });
   var st = { down: true, schedule: 0, slow: false };
   await page.route("**/*", async function (route) {
