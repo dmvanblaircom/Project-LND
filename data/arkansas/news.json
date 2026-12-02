@@ -1,7 +1,16 @@
 {
  "team": "arkansas",
- "updated": "2026-12-02T19:38:01.653761+00:00",
+ "updated": "2026-12-02T20:37:53.927719+00:00",
  "items": [
+  {
+   "title": "WATCH: Ryan Silverfield recaps National Signing Day",
+   "link": "https://on3.com/sites/hawg-beat/news/watch-ryan-silverfield-recaps-national-signing-day/",
+   "source": "HawgBeat",
+   "summary": "Hear from Arkansas head football coach Ryan Silverfield after the Razorbacks inked 24 signatures on 2027 National Signing Day.",
+   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/02140858/Ryan-Silverfield.jpeg",
+   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
+   "published": "2026-12-02T20:09:37+00:00"
+  },
   {
    "title": "Third Arkansas specialist plans to enter transfer portal",
    "link": "https://on3.com/sites/hawg-beat/news/third-arkansas-specialist-plans-to-enter-transfer-portal/",
@@ -262,15 +271,6 @@
    "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/08/05184557/Roberts.jpg",
    "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
    "published": "2026-11-28T23:38:05+00:00"
-  },
-  {
-   "title": "Arkansas offense as dead as grass on field in loss to LSU",
-   "link": "https://on3.com/sites/hawg-beat/news/arkansas-offense-as-dead-as-grass-on-field-in-loss-to-lsu/",
-   "source": "HawgBeat",
-   "summary": "Arkansas' offense was dead on arrival in the season finale loss to LSU on Saturday.",
-   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/11/28163019/a-3-1.png",
-   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
-   "published": "2026-11-28T22:35:00+00:00"
   }
  ]
 }
