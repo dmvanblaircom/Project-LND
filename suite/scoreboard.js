@@ -252,9 +252,12 @@ Suite.scoreboard = (function () {
     return TeamOS.art.venue(g || { venue: t.venueName }, time || "night");
   }
 
+  // A photo that fails to load (offline, a file the site no longer serves)
+  // is removed, never shown as a broken image: data-fallback, which
+  // Suite.ui settles (David's iPhone, 2026-11-28: a "?" on the stage).
   function photoHtml(ph) {
     return ph ? '<div class="stage-photo" aria-hidden="true"><img class="stage-img" src="' + esc(ph.src) + '" srcset="' + esc(ph.srcset) +
-                '" sizes="(min-width:64rem) 52rem, 100vw" alt="" decoding="async" fetchpriority="high" style="object-position:' + esc(ph.focus) + '"></div>' : "";
+                '" sizes="(min-width:64rem) 52rem, 100vw" alt="" decoding="async" fetchpriority="high" data-fallback style="object-position:' + esc(ph.focus) + '"></div>' : "";
   }
   // The same photograph and light behind Game's own header: the classes the
   // header's box takes, and its layers, or null when Suite has no photo.

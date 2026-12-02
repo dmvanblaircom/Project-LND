@@ -98,7 +98,7 @@ Suite.ui = (function () {
   function art(opts) {
     opts = opts || {};
     var photo = opts.photo && opts.photo.src
-      ? '<img class="art-photo" src="' + esc(opts.photo.src) + '" alt="" decoding="async"' +
+      ? '<img class="art-photo" src="' + esc(opts.photo.src) + '" alt="" decoding="async" data-fallback' +
         (opts.photo.position ? ' style="object-position:' + esc(opts.photo.position) + '"' : "") + ">"
       : "";
     return '<div class="art-slot' + (photo ? " has-photo" : "") + '" aria-hidden="true" data-decorative>' + photo +
