@@ -1,7 +1,16 @@
 {
  "team": "buffalo",
- "updated": "2026-12-01T20:37:56.412822+00:00",
+ "updated": "2026-12-02T03:07:57.578035+00:00",
  "items": [
+  {
+   "title": "Coach Lembo's Weekly Press Conference: Week 13",
+   "link": "https://ubbulls.com/news/2026/12/1/football-coach-lembos-weekly-press-conference-week-13",
+   "source": "UB Athletics",
+   "summary": "<img alt=\"Pete Lembo speaking at a podium\" src=\"https://ubbulls.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/1/LemboPC.jpg\" /><br /><br />",
+   "image": "https://ubbulls.com/images/2026/12/1/LemboPC.jpg?width=800",
+   "sourceLogo": "https://ubbulls.com/favicon.ico",
+   "published": "2026-12-02T02:51:00+00:00"
+  },
   {
    "title": "Bulls to Battle Toledo for MAC Championship on Saturday",
    "link": "https://ubbulls.com/news/2026/12/1/football-bulls-to-battle-toledo-for-mac-championship-on-saturday",
@@ -82,15 +91,6 @@
    "image": "https://ubbulls.com/images/2026/10/3/KIDS_HIGH-FIVE_TUNNEL-20261003fb-3137-web.jpg?width=800",
    "sourceLogo": "https://ubbulls.com/favicon.ico",
    "published": "2026-11-13T19:29:00+00:00"
-  },
-  {
-   "title": "Bulls Surge Past Ball State for Fifth Straight Win",
-   "link": "https://ubbulls.com/news/2026/11/12/football-bulls-surge-past-ball-state-for-fifth-straight-win",
-   "source": "UB Athletics",
-   "summary": "<img alt=\"Messiah Burch running against Ball State\" src=\"https://ubbulls.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/12/4Q.jpg\" /><br /><br />MUNCIE, IN \u2013 On a rainy night in Muncie, IN, the University at Buffalo football team relied on a steady dose of the run game to pull away from Ball State, 28-7, and secure their fifth straight win. The Bulls improved to 5-1 in Mid-American Conference play and stayed tied atop the league standings.",
-   "image": "https://ubbulls.com/images/2026/11/12/4Q.jpg?width=800",
-   "sourceLogo": "https://ubbulls.com/favicon.ico",
-   "published": "2026-11-12T05:35:00+00:00"
   }
  ]
 }

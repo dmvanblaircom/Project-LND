@@ -1,6 +1,6 @@
 {
  "team": "indiana",
- "updated": "2026-12-02T02:08:01.568424+00:00",
+ "updated": "2026-12-02T03:08:03.045892+00:00",
  "items": [
   {
    "title": "Penultimate CFP Rankings Has Indiana at No. 11",
@@ -381,15 +381,6 @@
    "published": "2026-11-29T22:08:36+00:00"
   },
   {
-   "title": "Big Ten Championship Teleconference: Curt Cignetti and Bob Chesney",
-   "link": "https://on3.com/teams/indiana-hoosiers/news/big-ten-championship-teleconference-curt-cignetti-and-bob-chesney/",
-   "source": "On3",
-   "summary": "Indiana head coach Curt Cignetti and UCLA head coach Bob Chesney discuss the upcoming Big Ten Championship.",
-   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/11/29154451/Image-11-29-26-at-4.44-PM.jpeg",
-   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
-   "published": "2026-11-29T21:45:57+00:00"
-  },
-  {
    "title": "PHOTOS: Indiana football defeats Purdue in the Old Oaken Bucket game",
    "link": "https://www.idsnews.com/article/2026/11/indiana-football-photos-purdue",
    "source": "Indiana Daily Student",
@@ -541,6 +532,15 @@
    "image": "https://snworksceo.imgix.net/ids/97d27d8b-bfa3-4277-8b2a-51945ce8f30b.sized-1000x1000.jpg?w=800&h=800",
    "sourceLogo": null,
    "published": "2026-11-25T01:38:22+00:00"
+  },
+  {
+   "title": "Anela's Analysis: Special teams crush Indiana football in 27-24 loss at Washington",
+   "link": "https://www.idsnews.com/article/2026/11/indiana-football-special-teams-loss-washington-iu-football",
+   "source": "Indiana Daily Student",
+   "summary": "<div><p><span data-contrast=\"none\">For 60 minutes of regulation and the overtime period, Indiana football looked poised to escape Husky Stadium in Seattle with a much-needed road win to control its destiny toward the College Football Playoff. Instead, the Hoosiers </span><a href=\"https://www.idsnews.com/article/2026/11/indiana-football-falls-washington-overtime-road-cignetti-iu\" target=\"_blank\"><span data-contrast=\"none\"><span data-ccp-charstyle=\"Hyperlink\">left the Pacific Northwest deflated</span></span></a><span data-contrast=\"none\">.</span><span data-ccp-props=\"{'335559738':180,'335559739'",
+   "image": "https://snworksceo.imgix.net/ids/7f273fee-cea1-4021-b2a9-1aa6d994be36.sized-1000x1000.jpg?w=800&h=800",
+   "sourceLogo": null,
+   "published": "2026-11-24T21:55:42+00:00"
   }
  ]
 }

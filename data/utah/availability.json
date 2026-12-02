@@ -7,25 +7,25 @@
  "sourceLabel": "Big12Sports.com",
  "pdf": null,
  "parser": 1,
- "fetchedAt": "2026-11-28T00:38:49.879155+00:00",
+ "fetchedAt": "2026-12-02T03:08:46.922591+00:00",
  "reported": true,
- "effectiveAt": "2026-11-27",
- "heading": "Game Day",
- "kickoffDate": "2026-11-27",
- "game": "vs. West Virginia",
+ "effectiveAt": "2026-12-01",
+ "heading": "Initial",
+ "kickoffDate": "2026-12-04",
+ "game": "Texas Tech",
  "players": [
   {
-   "pos": "RB",
-   "no": "1",
-   "name": "Wayshawn Parker",
-   "status": "gtd",
+   "pos": "DT",
+   "no": "51",
+   "name": "Karson Kaufusi",
+   "status": "doubtful",
    "detail": ""
   },
   {
    "pos": "LS",
    "no": "65",
    "name": "Logan Castor",
-   "status": "gtd",
+   "status": "questionable",
    "detail": ""
   }
  ],
