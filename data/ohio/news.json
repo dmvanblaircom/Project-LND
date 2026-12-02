@@ -1,7 +1,16 @@
 {
  "team": "ohio",
- "updated": "2026-11-30T16:38:00.865277+00:00",
+ "updated": "2026-12-02T13:08:05.481429+00:00",
  "items": [
+  {
+   "title": "2027 Football Signing Day",
+   "link": "https://ohiobobcats.com/news/2026/12/2/2027-football-signing-day",
+   "source": "Ohio Athletics",
+   "summary": "<img alt=\"Ohio FB vs. Stonehill\" src=\"https://ohiobobcats.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/1/FBvsStonehill_09_26_26_AM_126.jpg\" /><br /><br />",
+   "image": "https://ohiobobcats.com/images/2026/12/1/FBvsStonehill_09_26_26_AM_126.jpg?width=800",
+   "sourceLogo": "https://ohiobobcats.com/favicon.ico",
+   "published": "2026-12-02T12:42:00+00:00"
+  },
   {
    "title": "Davis Named MAC Co-Offensive Player of the Week",
    "link": "https://ohiobobcats.com/news/2026/11/30/football-davis-named-mac-co-offensive-player-of-the-week",
@@ -73,15 +82,6 @@
    "image": "https://ohiobobcats.com/images/2026/11/13/SAACFOODDRIVE.jpeg?width=800",
    "sourceLogo": "https://ohiobobcats.com/favicon.ico",
    "published": "2026-11-13T19:30:00+00:00"
-  },
-  {
-   "title": "Ohio Football Falls on The Road to Miami (OH)",
-   "link": "https://ohiobobcats.com/news/2026/11/11/football-ohio-falls-on-the-road-to-miami-oh",
-   "source": "Ohio Athletics",
-   "summary": "<img alt=\"Football\" src=\"https://ohiobobcats.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/11/FBvsMiami_11_10_26_AM_1.jpeg\" /><br /><br />FOLLOW OHIO FOOTBALL: Facebook | Twitter | Instagram",
-   "image": "https://ohiobobcats.com/images/2026/11/11/FBvsMiami_11_10_26_AM_1.jpeg?width=800",
-   "sourceLogo": "https://ohiobobcats.com/favicon.ico",
-   "published": "2026-11-11T05:32:00+00:00"
   }
  ]
 }
