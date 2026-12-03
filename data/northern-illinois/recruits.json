@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2459",
  "classYear": 2027,
- "listed": 23,
+ "listed": 26,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -45,7 +45,7 @@
    "rank": null,
    "positionRank": 145,
    "stateRank": 54,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271361",
@@ -58,7 +58,20 @@
    "rank": null,
    "positionRank": 124,
    "stateRank": 185,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "273141",
+   "name": "Jasiah Mcrae",
+   "position": "OLB",
+   "highSchool": "Coffee High School",
+   "city": "Douglas",
+   "state": "GA",
+   "grade": 74,
+   "rank": null,
+   "positionRank": 98,
+   "stateRank": 176,
+   "status": "Signed"
   },
   {
    "id": "273474",
@@ -87,6 +100,19 @@
    "status": "Verbal"
   },
   {
+   "id": "275080",
+   "name": "Cameron Gray",
+   "position": "WR",
+   "highSchool": null,
+   "city": "Milwaukee",
+   "state": "WI",
+   "grade": 73,
+   "rank": 239,
+   "positionRank": 27,
+   "stateRank": 3,
+   "status": "Signed"
+  },
+  {
    "id": "272196",
    "name": "Kai Moore",
    "position": "QB-PP",
@@ -97,7 +123,7 @@
    "rank": null,
    "positionRank": 81,
    "stateRank": 200,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273488",
@@ -123,7 +149,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273489",
@@ -162,7 +188,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273102",
@@ -188,7 +214,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272790",
@@ -214,7 +240,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273313",
@@ -227,7 +253,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273491",
@@ -240,7 +266,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273495",
@@ -279,7 +305,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273173",
@@ -305,8 +331,21 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "275078",
+   "name": "Will Liddell",
+   "position": "DE",
+   "highSchool": "Discovery High School",
+   "city": "Lawrenceville",
+   "state": "GA",
+   "grade": 43,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-02T12:13Z"
+ "fetchedAt": "2026-12-03T08:41Z"
 }

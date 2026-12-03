@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2623",
  "classYear": 2027,
- "listed": 27,
+ "listed": 28,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -17,9 +17,9 @@
    "state": "TX",
    "grade": 76,
    "rank": null,
-   "positionRank": 170,
-   "stateRank": 156,
-   "status": "Verbal"
+   "positionRank": 171,
+   "stateRank": 157,
+   "status": "Signed"
   },
   {
    "id": "272266",
@@ -30,9 +30,9 @@
    "state": "TX",
    "grade": 75,
    "rank": null,
-   "positionRank": 120,
-   "stateRank": 184,
-   "status": "Verbal"
+   "positionRank": 121,
+   "stateRank": 185,
+   "status": "Signed"
   },
   {
    "id": "274465",
@@ -43,9 +43,9 @@
    "state": "AR",
    "grade": 75,
    "rank": null,
-   "positionRank": 196,
+   "positionRank": 197,
    "stateRank": 8,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273462",
@@ -56,9 +56,9 @@
    "state": "IN",
    "grade": 74,
    "rank": null,
-   "positionRank": 208,
+   "positionRank": 209,
    "stateRank": 26,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "275018",
@@ -68,10 +68,10 @@
    "city": "Cooper",
    "state": "TX",
    "grade": 73,
-   "rank": 208,
+   "rank": 221,
    "positionRank": 16,
-   "stateRank": 18,
-   "status": "Verbal"
+   "stateRank": 19,
+   "status": "Signed"
   },
   {
    "id": "273099",
@@ -83,8 +83,8 @@
    "grade": 73,
    "rank": null,
    "positionRank": 146,
-   "stateRank": 263,
-   "status": "Verbal"
+   "stateRank": 265,
+   "status": "Signed"
   },
   {
    "id": "272817",
@@ -97,7 +97,7 @@
    "rank": null,
    "positionRank": 184,
    "stateRank": 22,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274470",
@@ -110,7 +110,20 @@
    "rank": null,
    "positionRank": 200,
    "stateRank": 16,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "273316",
+   "name": "Patrick Oliver",
+   "position": "CB",
+   "highSchool": "Dr. Thomas E. Randle High School",
+   "city": "Richmond",
+   "state": "TX",
+   "grade": 73,
+   "rank": null,
+   "positionRank": 178,
+   "stateRank": 244,
+   "status": "Signed"
   },
   {
    "id": "262683",
@@ -121,9 +134,9 @@
    "state": "TX",
    "grade": 72,
    "rank": null,
-   "positionRank": 154,
-   "stateRank": 274,
-   "status": "Verbal"
+   "positionRank": 155,
+   "stateRank": 276,
+   "status": "Signed"
   },
   {
    "id": "273092",
@@ -136,7 +149,7 @@
    "rank": null,
    "positionRank": 109,
    "stateRank": 25,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273281",
@@ -148,8 +161,8 @@
    "grade": 71,
    "rank": null,
    "positionRank": 103,
-   "stateRank": 78,
-   "status": "Verbal"
+   "stateRank": 79,
+   "status": "Signed"
   },
   {
    "id": "274464",
@@ -162,7 +175,7 @@
    "rank": null,
    "positionRank": 89,
    "stateRank": 26,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273098",
@@ -175,7 +188,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273105",
@@ -188,7 +201,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273237",
@@ -214,7 +227,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273090",
@@ -227,7 +240,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274473",
@@ -240,7 +253,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274471",
@@ -253,7 +266,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273091",
@@ -266,7 +279,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273100",
@@ -279,7 +292,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273097",
@@ -292,7 +305,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273275",
@@ -305,7 +318,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273095",
@@ -318,7 +331,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274475",
@@ -331,7 +344,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273093",
@@ -344,7 +357,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273096",
@@ -360,5 +373,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-02T12:13Z"
+ "fetchedAt": "2026-12-03T08:41Z"
 }

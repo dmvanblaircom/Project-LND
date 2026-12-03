@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2294",
  "classYear": 2027,
- "listed": 14,
+ "listed": 13,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -19,7 +19,7 @@
    "rank": 244,
    "positionRank": 25,
    "stateRank": 11,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "261998",
@@ -32,7 +32,7 @@
    "rank": null,
    "positionRank": 19,
    "stateRank": 3,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "266418",
@@ -45,7 +45,7 @@
    "rank": null,
    "positionRank": 17,
    "stateRank": 6,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271619",
@@ -58,7 +58,7 @@
    "rank": null,
    "positionRank": 61,
    "stateRank": 21,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271878",
@@ -71,7 +71,7 @@
    "rank": null,
    "positionRank": 28,
    "stateRank": 7,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "265982",
@@ -82,9 +82,9 @@
    "state": "OH",
    "grade": 77,
    "rank": null,
-   "positionRank": 80,
+   "positionRank": 81,
    "stateRank": 32,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271732",
@@ -97,7 +97,7 @@
    "rank": null,
    "positionRank": 121,
    "stateRank": 11,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272489",
@@ -110,7 +110,7 @@
    "rank": null,
    "positionRank": 91,
    "stateRank": 20,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272610",
@@ -123,7 +123,7 @@
    "rank": null,
    "positionRank": 90,
    "stateRank": 44,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271855",
@@ -136,7 +136,7 @@
    "rank": null,
    "positionRank": 53,
    "stateRank": 42,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "269416",
@@ -149,7 +149,7 @@
    "rank": null,
    "positionRank": 82,
    "stateRank": 14,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272656",
@@ -162,7 +162,7 @@
    "rank": null,
    "positionRank": 134,
    "stateRank": 38,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271666",
@@ -173,23 +173,10 @@
    "state": "IA",
    "grade": 75,
    "rank": null,
-   "positionRank": 112,
+   "positionRank": 113,
    "stateRank": 15,
-   "status": "Verbal"
-  },
-  {
-   "id": "273478",
-   "name": "Brett Singler",
-   "position": "DE",
-   "highSchool": "Shiocton High School",
-   "city": "Shiocton",
-   "state": "WI",
-   "grade": 72,
-   "rank": null,
-   "positionRank": 199,
-   "stateRank": 18,
-   "status": "Verbal"
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-02T12:11Z"
+ "fetchedAt": "2026-12-03T08:40Z"
 }

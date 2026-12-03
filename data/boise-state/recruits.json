@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "68",
  "classYear": 2027,
- "listed": 18,
+ "listed": 19,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -19,7 +19,7 @@
    "rank": 6,
    "positionRank": 2,
    "stateRank": 1,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273279",
@@ -30,9 +30,9 @@
    "state": "WA",
    "grade": 77,
    "rank": null,
-   "positionRank": 87,
+   "positionRank": 88,
    "stateRank": 11,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271830",
@@ -45,7 +45,7 @@
    "rank": null,
    "positionRank": 97,
    "stateRank": 2,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "260015",
@@ -58,7 +58,7 @@
    "rank": null,
    "positionRank": 49,
    "stateRank": 10,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "261922",
@@ -84,7 +84,7 @@
    "rank": 17,
    "positionRank": 3,
    "stateRank": 5,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272276",
@@ -97,7 +97,7 @@
    "rank": null,
    "positionRank": 112,
    "stateRank": 90,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "266465",
@@ -110,7 +110,7 @@
    "rank": null,
    "positionRank": 39,
    "stateRank": 22,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272070",
@@ -123,7 +123,7 @@
    "rank": null,
    "positionRank": 86,
    "stateRank": 90,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272603",
@@ -136,7 +136,7 @@
    "rank": null,
    "positionRank": 122,
    "stateRank": 27,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "275014",
@@ -146,10 +146,10 @@
    "city": "Waianae",
    "state": "HI",
    "grade": 74,
-   "rank": 93,
+   "rank": 95,
    "positionRank": 4,
    "stateRank": 2,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272765",
@@ -160,8 +160,8 @@
    "state": "GA",
    "grade": 74,
    "rank": null,
-   "positionRank": 156,
-   "stateRank": 173,
+   "positionRank": 158,
+   "stateRank": 174,
    "status": "Verbal"
   },
   {
@@ -175,7 +175,7 @@
    "rank": null,
    "positionRank": 94,
    "stateRank": 4,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273532",
@@ -186,9 +186,9 @@
    "state": "IL",
    "grade": 74,
    "rank": null,
-   "positionRank": 133,
+   "positionRank": 134,
    "stateRank": 45,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273258",
@@ -201,7 +201,7 @@
    "rank": null,
    "positionRank": 79,
    "stateRank": 20,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273297",
@@ -214,7 +214,7 @@
    "rank": null,
    "positionRank": 191,
    "stateRank": 10,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274419",
@@ -227,7 +227,7 @@
    "rank": null,
    "positionRank": 21,
    "stateRank": 20,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271792",
@@ -238,10 +238,23 @@
    "state": "ID",
    "grade": 72,
    "rank": null,
-   "positionRank": 170,
+   "positionRank": 171,
    "stateRank": 4,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "275053",
+   "name": "Joel Bennett",
+   "position": "K",
+   "highSchool": null,
+   "city": "Melbourne",
+   "state": "AUS",
+   "grade": 44,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-02T12:09Z"
+ "fetchedAt": "2026-12-03T08:39Z"
 }

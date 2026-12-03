@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "278",
  "classYear": 2027,
- "listed": 24,
+ "listed": 26,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -19,7 +19,7 @@
    "rank": null,
    "positionRank": 87,
    "stateRank": 54,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271525",
@@ -32,7 +32,33 @@
    "rank": null,
    "positionRank": 65,
    "stateRank": 98,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "274893",
+   "name": "Jake Minter",
+   "position": "S",
+   "highSchool": null,
+   "city": "Huntington Beach",
+   "state": "CA",
+   "grade": 74,
+   "rank": 85,
+   "positionRank": 10,
+   "stateRank": 14,
+   "status": "Signed"
+  },
+  {
+   "id": "275046",
+   "name": "Craig Noble",
+   "position": "DT",
+   "highSchool": null,
+   "city": "Bakersfield",
+   "state": "CA",
+   "grade": 74,
+   "rank": 118,
+   "positionRank": 6,
+   "stateRank": 19,
+   "status": "Signed"
   },
   {
    "id": "268560",
@@ -45,7 +71,7 @@
    "rank": null,
    "positionRank": 183,
    "stateRank": 147,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273529",
@@ -58,7 +84,7 @@
    "rank": null,
    "positionRank": 71,
    "stateRank": 139,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273039",
@@ -71,7 +97,7 @@
    "rank": null,
    "positionRank": 161,
    "stateRank": 149,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272617",
@@ -84,7 +110,7 @@
    "rank": null,
    "positionRank": 83,
    "stateRank": 120,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "275026",
@@ -94,10 +120,10 @@
    "city": "Brentwood",
    "state": "CA",
    "grade": 73,
-   "rank": 203,
+   "rank": 214,
    "positionRank": 37,
-   "stateRank": 40,
-   "status": "Verbal"
+   "stateRank": 42,
+   "status": "Signed"
   },
   {
    "id": "272658",
@@ -109,8 +135,8 @@
    "grade": 73,
    "rank": null,
    "positionRank": 118,
-   "stateRank": 234,
-   "status": "Verbal"
+   "stateRank": 236,
+   "status": "Signed"
   },
   {
    "id": "272408",
@@ -123,7 +149,7 @@
    "rank": null,
    "positionRank": 143,
    "stateRank": 165,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273051",
@@ -134,9 +160,9 @@
    "state": "CA",
    "grade": 73,
    "rank": null,
-   "positionRank": 123,
+   "positionRank": 124,
    "stateRank": 169,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273152",
@@ -147,9 +173,9 @@
    "state": "CA",
    "grade": 73,
    "rank": null,
-   "positionRank": 147,
+   "positionRank": 148,
    "stateRank": 151,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273622",
@@ -162,7 +188,7 @@
    "rank": null,
    "positionRank": 210,
    "stateRank": 178,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271683",
@@ -175,7 +201,7 @@
    "rank": null,
    "positionRank": 188,
    "stateRank": 175,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271827",
@@ -188,7 +214,7 @@
    "rank": null,
    "positionRank": 10,
    "stateRank": 181,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273153",
@@ -199,9 +225,9 @@
    "state": "CA",
    "grade": 71,
    "rank": null,
-   "positionRank": 160,
+   "positionRank": 161,
    "stateRank": 198,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274849",
@@ -225,9 +251,9 @@
    "state": "CA",
    "grade": 71,
    "rank": null,
-   "positionRank": 185,
+   "positionRank": 186,
    "stateRank": 199,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273101",
@@ -240,7 +266,7 @@
    "rank": null,
    "positionRank": 36,
    "stateRank": 194,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273171",
@@ -253,7 +279,20 @@
    "rank": null,
    "positionRank": 90,
    "stateRank": 196,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "275067",
+   "name": "Freddie Wilson",
+   "position": "K",
+   "highSchool": null,
+   "city": "Brisbane",
+   "state": "AUS",
+   "grade": 44,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
   },
   {
    "id": "273262",
@@ -266,7 +305,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273276",
@@ -279,7 +318,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272618",
@@ -292,7 +331,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271722",
@@ -305,21 +344,8 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
-  },
-  {
-   "id": "275046",
-   "name": "Craig Noble",
-   "position": "DT",
-   "highSchool": null,
-   "city": "Bakersfield",
-   "state": "CA",
-   "grade": 4,
-   "rank": 228,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-02T12:11Z"
+ "fetchedAt": "2026-12-03T08:40Z"
 }

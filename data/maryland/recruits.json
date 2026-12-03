@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "120",
  "classYear": 2027,
- "listed": 15,
+ "listed": 14,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -19,7 +19,7 @@
    "rank": 161,
    "positionRank": 30,
    "stateRank": 4,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "266757",
@@ -58,7 +58,7 @@
    "rank": null,
    "positionRank": 59,
    "stateRank": 87,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273317",
@@ -71,19 +71,6 @@
    "rank": null,
    "positionRank": 57,
    "stateRank": 15,
-   "status": "Verbal"
-  },
-  {
-   "id": "272282",
-   "name": "Alex Fontenot",
-   "position": "WR",
-   "highSchool": "Alexandria Senior High School",
-   "city": "Alexandria",
-   "state": "LA",
-   "grade": 77,
-   "rank": null,
-   "positionRank": 100,
-   "stateRank": 21,
    "status": "Verbal"
   },
   {
@@ -123,7 +110,7 @@
    "rank": null,
    "positionRank": 33,
    "stateRank": 72,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "262579",
@@ -134,9 +121,9 @@
    "state": "VA",
    "grade": 76,
    "rank": null,
-   "positionRank": 138,
+   "positionRank": 139,
    "stateRank": 19,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272528",
@@ -160,9 +147,9 @@
    "state": "TX",
    "grade": 75,
    "rank": null,
-   "positionRank": 177,
-   "stateRank": 161,
-   "status": "Verbal"
+   "positionRank": 178,
+   "stateRank": 162,
+   "status": "Signed"
   },
   {
    "id": "274591",
@@ -175,7 +162,7 @@
    "rank": null,
    "positionRank": 101,
    "stateRank": 32,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "268575",
@@ -188,7 +175,7 @@
    "rank": null,
    "positionRank": 138,
    "stateRank": 33,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273160",
@@ -199,10 +186,10 @@
    "state": "AL",
    "grade": 75,
    "rank": null,
-   "positionRank": 180,
+   "positionRank": 181,
    "stateRank": 54,
-   "status": "Verbal"
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-02T12:12Z"
+ "fetchedAt": "2026-12-03T08:41Z"
 }

@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2199",
  "classYear": 2027,
- "listed": 18,
+ "listed": 22,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -19,7 +19,7 @@
    "rank": 247,
    "positionRank": 10,
    "stateRank": 2,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "262564",
@@ -30,9 +30,9 @@
    "state": "FL",
    "grade": 74,
    "rank": null,
-   "positionRank": 232,
+   "positionRank": 233,
    "stateRank": 186,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272947",
@@ -43,7 +43,7 @@
    "state": "IL",
    "grade": 73,
    "rank": null,
-   "positionRank": 151,
+   "positionRank": 152,
    "stateRank": 54,
    "status": "Verbal"
   },
@@ -56,9 +56,9 @@
    "state": "FL",
    "grade": 72,
    "rank": null,
-   "positionRank": 261,
+   "positionRank": 262,
    "stateRank": 243,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271959",
@@ -71,7 +71,7 @@
    "rank": null,
    "positionRank": 107,
    "stateRank": 61,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273353",
@@ -84,7 +84,7 @@
    "rank": null,
    "positionRank": 7,
    "stateRank": 259,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272816",
@@ -97,7 +97,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274666",
@@ -149,7 +149,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273711",
@@ -162,7 +162,20 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "275095",
+   "name": "Josh Denoyer",
+   "position": "OT",
+   "highSchool": "Brownsburg High School",
+   "city": "Brownsburg",
+   "state": "IN",
+   "grade": 43,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
   },
   {
    "id": "273137",
@@ -175,7 +188,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273354",
@@ -188,7 +201,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272821",
@@ -201,7 +214,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273355",
@@ -214,7 +227,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273352",
@@ -227,7 +240,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273143",
@@ -240,8 +253,47 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "275096",
+   "name": "Deon Taylor",
+   "position": "CB",
+   "highSchool": null,
+   "city": "Lansing",
+   "state": "MI",
+   "grade": 4,
+   "rank": 245,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
+  },
+  {
+   "id": "275092",
+   "name": "Gabriel Truss",
+   "position": "DT",
+   "highSchool": null,
+   "city": "Columbia",
+   "state": "MO",
+   "grade": 4,
+   "rank": 245,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
+  },
+  {
+   "id": "275090",
+   "name": "Paul Porter",
+   "position": "S",
+   "highSchool": null,
+   "city": "Houston",
+   "state": "TX",
+   "grade": 4,
+   "rank": 245,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-02T12:10Z"
+ "fetchedAt": "2026-12-03T08:40Z"
 }

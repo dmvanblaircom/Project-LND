@@ -5,9 +5,22 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "254",
  "classYear": 2027,
- "listed": 24,
+ "listed": 25,
  "committedElsewhere": 0,
  "recruits": [
+  {
+   "id": "268460",
+   "name": "Ronnie Gomiller",
+   "position": "WR",
+   "highSchool": "East St. Louis High School",
+   "city": "East Saint Louis",
+   "state": "IL",
+   "grade": 81,
+   "rank": 234,
+   "positionRank": 37,
+   "stateRank": 10,
+   "status": "Signed"
+  },
   {
    "id": "273530",
    "name": "Darnell Jackson Jr.",
@@ -19,7 +32,7 @@
    "rank": null,
    "positionRank": 65,
    "stateRank": 65,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "261055",
@@ -32,7 +45,7 @@
    "rank": null,
    "positionRank": 22,
    "stateRank": 6,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271439",
@@ -45,7 +58,7 @@
    "rank": null,
    "positionRank": 44,
    "stateRank": 57,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274646",
@@ -58,7 +71,7 @@
    "rank": null,
    "positionRank": 36,
    "stateRank": 89,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271805",
@@ -71,7 +84,7 @@
    "rank": null,
    "positionRank": 44,
    "stateRank": 8,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "268516",
@@ -84,7 +97,7 @@
    "rank": null,
    "positionRank": 71,
    "stateRank": 10,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273025",
@@ -97,7 +110,7 @@
    "rank": null,
    "positionRank": 46,
    "stateRank": 9,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272568",
@@ -109,8 +122,8 @@
    "grade": 77,
    "rank": null,
    "positionRank": 84,
-   "stateRank": 104,
-   "status": "Verbal"
+   "stateRank": 105,
+   "status": "Signed"
   },
   {
    "id": "271680",
@@ -121,9 +134,9 @@
    "state": "UT",
    "grade": 77,
    "rank": null,
-   "positionRank": 125,
+   "positionRank": 126,
    "stateRank": 16,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273292",
@@ -136,7 +149,7 @@
    "rank": null,
    "positionRank": 92,
    "stateRank": 15,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273423",
@@ -149,7 +162,7 @@
    "rank": null,
    "positionRank": 90,
    "stateRank": 12,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271571",
@@ -161,8 +174,8 @@
    "grade": 76,
    "rank": null,
    "positionRank": 118,
-   "stateRank": 140,
-   "status": "Verbal"
+   "stateRank": 141,
+   "status": "Signed"
   },
   {
    "id": "271806",
@@ -175,7 +188,7 @@
    "rank": null,
    "positionRank": 103,
    "stateRank": 19,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271772",
@@ -186,9 +199,9 @@
    "state": "UT",
    "grade": 76,
    "rank": null,
-   "positionRank": 171,
+   "positionRank": 172,
    "stateRank": 25,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271681",
@@ -201,7 +214,7 @@
    "rank": null,
    "positionRank": 118,
    "stateRank": 1,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271797",
@@ -214,7 +227,7 @@
    "rank": null,
    "positionRank": 103,
    "stateRank": 18,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273537",
@@ -227,7 +240,7 @@
    "rank": null,
    "positionRank": 85,
    "stateRank": 21,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271858",
@@ -240,7 +253,7 @@
    "rank": null,
    "positionRank": 84,
    "stateRank": 113,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273036",
@@ -253,7 +266,7 @@
    "rank": null,
    "positionRank": 75,
    "stateRank": 28,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271763",
@@ -266,7 +279,7 @@
    "rank": null,
    "positionRank": 99,
    "stateRank": 32,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272644",
@@ -279,7 +292,7 @@
    "rank": null,
    "positionRank": 50,
    "stateRank": 25,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272993",
@@ -292,7 +305,7 @@
    "rank": null,
    "positionRank": 64,
    "stateRank": 36,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271961",
@@ -305,7 +318,7 @@
    "rank": null,
    "positionRank": 136,
    "stateRank": 36,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271511",
@@ -316,10 +329,10 @@
    "state": "AZ",
    "grade": 73,
    "rank": null,
-   "positionRank": 116,
+   "positionRank": 117,
    "stateRank": 40,
-   "status": "Verbal"
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-02T12:17Z"
+ "fetchedAt": "2026-12-03T08:43Z"
 }

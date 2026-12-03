@@ -29,9 +29,9 @@
    "city": "Rohnert Park",
    "state": "CA",
    "grade": 74,
-   "rank": 132,
+   "rank": 137,
    "positionRank": 25,
-   "stateRank": 23,
+   "stateRank": 24,
    "status": "Verbal"
   },
   {
@@ -42,8 +42,8 @@
    "city": "Allentown",
    "state": "PA",
    "grade": 73,
-   "rank": 186,
-   "positionRank": 11,
+   "rank": 195,
+   "positionRank": 13,
    "stateRank": 4,
    "status": "Verbal"
   },
@@ -56,8 +56,8 @@
    "state": "GA",
    "grade": 73,
    "rank": null,
-   "positionRank": 185,
-   "stateRank": 215,
+   "positionRank": 187,
+   "stateRank": 216,
    "status": "Verbal"
   },
   {
@@ -69,8 +69,8 @@
    "state": "GA",
    "grade": 73,
    "rank": null,
-   "positionRank": 187,
-   "stateRank": 219,
+   "positionRank": 189,
+   "stateRank": 220,
    "status": "Verbal"
   },
   {
@@ -82,7 +82,7 @@
    "state": "OH",
    "grade": 72,
    "rank": null,
-   "positionRank": 158,
+   "positionRank": 159,
    "stateRank": 89,
    "status": "Verbal"
   },
@@ -97,7 +97,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273455",
@@ -123,7 +123,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273466",
@@ -136,7 +136,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273459",
@@ -149,7 +149,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273464",
@@ -162,7 +162,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273456",
@@ -175,7 +175,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273461",
@@ -188,7 +188,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272469",
@@ -201,7 +201,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272468",
@@ -227,7 +227,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271461",
@@ -240,7 +240,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273463",
@@ -256,5 +256,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-02T12:17Z"
+ "fetchedAt": "2026-12-03T08:43Z"
 }

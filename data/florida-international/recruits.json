@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2229",
  "classYear": 2027,
- "listed": 18,
+ "listed": 20,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -19,7 +19,7 @@
    "rank": null,
    "positionRank": 7,
    "stateRank": 90,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274896",
@@ -29,10 +29,10 @@
    "city": "Philadelphia",
    "state": "MS",
    "grade": 74,
-   "rank": 82,
+   "rank": 84,
    "positionRank": 20,
-   "stateRank": 9,
-   "status": "Verbal"
+   "stateRank": 10,
+   "status": "Signed"
   },
   {
    "id": "275030",
@@ -42,10 +42,23 @@
    "city": "Booneville",
    "state": "MS",
    "grade": 74,
-   "rank": 111,
+   "rank": 114,
    "positionRank": 10,
-   "stateRank": 12,
-   "status": "Verbal"
+   "stateRank": 13,
+   "status": "Signed"
+  },
+  {
+   "id": "274911",
+   "name": "Blair Morrison-Scott",
+   "position": "DT",
+   "highSchool": null,
+   "city": "Jacksonville",
+   "state": "NC",
+   "grade": 74,
+   "rank": 115,
+   "positionRank": 5,
+   "stateRank": 1,
+   "status": "Signed"
   },
   {
    "id": "271372",
@@ -56,22 +69,9 @@
    "state": "FL",
    "grade": 74,
    "rank": null,
-   "positionRank": 139,
+   "positionRank": 140,
    "stateRank": 171,
-   "status": "Verbal"
-  },
-  {
-   "id": "272671",
-   "name": "Jayden Elder",
-   "position": "WR",
-   "highSchool": "Spanish River High School",
-   "city": "Boca Raton",
-   "state": "FL",
-   "grade": 74,
-   "rank": null,
-   "positionRank": 226,
-   "stateRank": 173,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271390",
@@ -82,9 +82,9 @@
    "state": "FL",
    "grade": 74,
    "rank": null,
-   "positionRank": 161,
+   "positionRank": 163,
    "stateRank": 182,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "265073",
@@ -97,7 +97,7 @@
    "rank": null,
    "positionRank": 207,
    "stateRank": 224,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273188",
@@ -108,9 +108,9 @@
    "state": "AL",
    "grade": 73,
    "rank": null,
-   "positionRank": 148,
+   "positionRank": 149,
    "stateRank": 73,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273221",
@@ -121,9 +121,9 @@
    "state": "FL",
    "grade": 73,
    "rank": null,
-   "positionRank": 150,
+   "positionRank": 151,
    "stateRank": 227,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271665",
@@ -134,9 +134,9 @@
    "state": "FL",
    "grade": 73,
    "rank": null,
-   "positionRank": 161,
+   "positionRank": 162,
    "stateRank": 216,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "261932",
@@ -149,7 +149,7 @@
    "rank": null,
    "positionRank": 79,
    "stateRank": 193,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272593",
@@ -162,7 +162,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273007",
@@ -175,7 +175,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273223",
@@ -188,7 +188,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274491",
@@ -204,6 +204,32 @@
    "status": "Verbal"
   },
   {
+   "id": "275128",
+   "name": "Justus Payne",
+   "position": "DT",
+   "highSchool": "Escambia High School",
+   "city": "Pensacola",
+   "state": "FL",
+   "grade": 43,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
+  },
+  {
+   "id": "275127",
+   "name": "King Parrom",
+   "position": "S",
+   "highSchool": "Columbia High School",
+   "city": "Decatur",
+   "state": "GA",
+   "grade": 43,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
+  },
+  {
    "id": "273222",
    "name": "Martez Jones",
    "position": "S",
@@ -214,7 +240,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272121",
@@ -227,7 +253,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273620",
@@ -240,8 +266,8 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-02T12:11Z"
+ "fetchedAt": "2026-12-03T08:40Z"
 }

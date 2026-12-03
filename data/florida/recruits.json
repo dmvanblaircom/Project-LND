@@ -19,7 +19,7 @@
    "rank": 3,
    "positionRank": 1,
    "stateRank": 1,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "265179",
@@ -32,7 +32,7 @@
    "rank": 12,
    "positionRank": 2,
    "stateRank": 2,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "265446",
@@ -45,7 +45,7 @@
    "rank": 66,
    "positionRank": 8,
    "stateRank": 4,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "261551",
@@ -58,7 +58,7 @@
    "rank": 78,
    "positionRank": 1,
    "stateRank": 11,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "266334",
@@ -71,7 +71,7 @@
    "rank": 109,
    "positionRank": 2,
    "stateRank": 12,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "264879",
@@ -84,7 +84,7 @@
    "rank": 117,
    "positionRank": 7,
    "stateRank": 13,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "266353",
@@ -97,7 +97,7 @@
    "rank": 147,
    "positionRank": 12,
    "stateRank": 2,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271318",
@@ -110,7 +110,7 @@
    "rank": 149,
    "positionRank": 27,
    "stateRank": 18,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "266493",
@@ -123,7 +123,7 @@
    "rank": 173,
    "positionRank": 8,
    "stateRank": 20,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "261457",
@@ -136,7 +136,7 @@
    "rank": 189,
    "positionRank": 11,
    "stateRank": 22,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "268400",
@@ -149,7 +149,7 @@
    "rank": 210,
    "positionRank": 23,
    "stateRank": 24,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271277",
@@ -162,7 +162,7 @@
    "rank": 221,
    "positionRank": 23,
    "stateRank": 5,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "261510",
@@ -175,7 +175,7 @@
    "rank": 271,
    "positionRank": 8,
    "stateRank": 15,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "266390",
@@ -188,7 +188,7 @@
    "rank": 279,
    "positionRank": 42,
    "stateRank": 27,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271712",
@@ -201,7 +201,7 @@
    "rank": null,
    "positionRank": 29,
    "stateRank": 45,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "268290",
@@ -214,7 +214,7 @@
    "rank": null,
    "positionRank": 17,
    "stateRank": 6,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "266370",
@@ -240,7 +240,7 @@
    "rank": null,
    "positionRank": 38,
    "stateRank": 40,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271365",
@@ -253,7 +253,7 @@
    "rank": null,
    "positionRank": 21,
    "stateRank": 21,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "261902",
@@ -266,7 +266,7 @@
    "rank": null,
    "positionRank": 37,
    "stateRank": 10,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272453",
@@ -279,7 +279,7 @@
    "rank": null,
    "positionRank": 55,
    "stateRank": 3,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "267987",
@@ -292,7 +292,7 @@
    "rank": null,
    "positionRank": 33,
    "stateRank": 13,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "268547",
@@ -305,7 +305,7 @@
    "rank": null,
    "positionRank": 59,
    "stateRank": 22,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "265084",
@@ -318,7 +318,7 @@
    "rank": null,
    "positionRank": 81,
    "stateRank": 93,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273249",
@@ -330,8 +330,8 @@
    "grade": 75,
    "rank": null,
    "positionRank": 3,
-   "stateRank": 155,
-   "status": "Verbal"
+   "stateRank": 156,
+   "status": "Signed"
   },
   {
    "id": "272646",
@@ -342,9 +342,9 @@
    "state": "NC",
    "grade": 75,
    "rank": null,
-   "positionRank": 119,
+   "positionRank": 120,
    "stateRank": 42,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272647",
@@ -356,9 +356,9 @@
    "grade": 68,
    "rank": null,
    "positionRank": 6,
-   "stateRank": 54,
-   "status": "Verbal"
+   "stateRank": 55,
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-02T12:10Z"
+ "fetchedAt": "2026-12-03T08:40Z"
 }

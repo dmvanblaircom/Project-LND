@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2579",
  "classYear": 2027,
- "listed": 19,
+ "listed": 20,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -19,7 +19,20 @@
    "rank": 9,
    "positionRank": 1,
    "stateRank": 1,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "264890",
+   "name": "Frederick Ards",
+   "position": "OLB",
+   "highSchool": "Jones High School",
+   "city": "Orlando",
+   "state": "FL",
+   "grade": 84,
+   "rank": 74,
+   "positionRank": 6,
+   "stateRank": 10,
+   "status": "Signed"
   },
   {
    "id": "262178",
@@ -32,7 +45,7 @@
    "rank": 166,
    "positionRank": 9,
    "stateRank": 3,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "260610",
@@ -45,7 +58,7 @@
    "rank": 180,
    "positionRank": 14,
    "stateRank": 6,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "266508",
@@ -58,7 +71,7 @@
    "rank": 197,
    "positionRank": 16,
    "stateRank": 7,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "266331",
@@ -71,7 +84,7 @@
    "rank": 236,
    "positionRank": 20,
    "stateRank": 10,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "261478",
@@ -84,7 +97,7 @@
    "rank": null,
    "positionRank": 24,
    "stateRank": 37,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271283",
@@ -97,7 +110,7 @@
    "rank": null,
    "positionRank": 66,
    "stateRank": 65,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "262565",
@@ -110,7 +123,7 @@
    "rank": null,
    "positionRank": 62,
    "stateRank": 9,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "266181",
@@ -123,7 +136,7 @@
    "rank": null,
    "positionRank": 71,
    "stateRank": 15,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "265490",
@@ -136,7 +149,7 @@
    "rank": null,
    "positionRank": 41,
    "stateRank": 14,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "261053",
@@ -149,7 +162,7 @@
    "rank": null,
    "positionRank": 20,
    "stateRank": 19,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272558",
@@ -162,7 +175,7 @@
    "rank": null,
    "positionRank": 45,
    "stateRank": 56,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271224",
@@ -173,9 +186,9 @@
    "state": "AL",
    "grade": 78,
    "rank": null,
-   "positionRank": 73,
+   "positionRank": 74,
    "stateRank": 31,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "262169",
@@ -187,8 +200,8 @@
    "grade": 77,
    "rank": null,
    "positionRank": 31,
-   "stateRank": 101,
-   "status": "Verbal"
+   "stateRank": 102,
+   "status": "Signed"
   },
   {
    "id": "266410",
@@ -199,9 +212,9 @@
    "state": "FL",
    "grade": 76,
    "rank": null,
-   "positionRank": 91,
+   "positionRank": 92,
    "stateRank": 102,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272559",
@@ -214,7 +227,7 @@
    "rank": null,
    "positionRank": 62,
    "stateRank": 18,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273312",
@@ -227,7 +240,7 @@
    "rank": null,
    "positionRank": 64,
    "stateRank": 24,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "268483",
@@ -238,9 +251,9 @@
    "state": "SC",
    "grade": 76,
    "rank": null,
-   "positionRank": 137,
+   "positionRank": 138,
    "stateRank": 19,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271406",
@@ -252,9 +265,9 @@
    "grade": 76,
    "rank": null,
    "positionRank": 61,
-   "stateRank": 133,
-   "status": "Verbal"
+   "stateRank": 134,
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-02T12:15Z"
+ "fetchedAt": "2026-12-03T08:42Z"
 }

@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "164",
  "classYear": 2027,
- "listed": 14,
+ "listed": 16,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -19,7 +19,7 @@
    "rank": null,
    "positionRank": 83,
    "stateRank": 19,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "265200",
@@ -32,7 +32,7 @@
    "rank": null,
    "positionRank": 45,
    "stateRank": 12,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "266569",
@@ -45,7 +45,7 @@
    "rank": null,
    "positionRank": 105,
    "stateRank": 24,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271963",
@@ -56,9 +56,9 @@
    "state": "DE",
    "grade": 77,
    "rank": null,
-   "positionRank": 131,
+   "positionRank": 132,
    "stateRank": 3,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273074",
@@ -71,7 +71,7 @@
    "rank": null,
    "positionRank": 115,
    "stateRank": 32,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "266538",
@@ -84,7 +84,20 @@
    "rank": null,
    "positionRank": 68,
    "stateRank": 6,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "271340",
+   "name": "Dennis Glenn Jr.",
+   "position": "DT",
+   "highSchool": "Boiling Springs High School",
+   "city": "Boiling Springs",
+   "state": "SC",
+   "grade": 76,
+   "rank": null,
+   "positionRank": 88,
+   "stateRank": 27,
+   "status": "Signed"
   },
   {
    "id": "271472",
@@ -96,8 +109,8 @@
    "grade": 76,
    "rank": null,
    "positionRank": 100,
-   "stateRank": 117,
-   "status": "Verbal"
+   "stateRank": 118,
+   "status": "Signed"
   },
   {
    "id": "271720",
@@ -110,7 +123,7 @@
    "rank": null,
    "positionRank": 13,
    "stateRank": 4,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271238",
@@ -122,8 +135,8 @@
    "grade": 75,
    "rank": null,
    "positionRank": 139,
-   "stateRank": 156,
-   "status": "Verbal"
+   "stateRank": 157,
+   "status": "Signed"
   },
   {
    "id": "272302",
@@ -136,7 +149,7 @@
    "rank": null,
    "positionRank": 81,
    "stateRank": 37,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271842",
@@ -149,7 +162,20 @@
    "rank": null,
    "positionRank": 135,
    "stateRank": 39,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "275058",
+   "name": "Olivier Leonard",
+   "position": "OG",
+   "highSchool": "Notre-Dame-de-Foy",
+   "city": "St. Augustin de Desmaure, QC",
+   "state": "CAN",
+   "grade": 75,
+   "rank": null,
+   "positionRank": 89,
+   "stateRank": 2,
+   "status": "Signed"
   },
   {
    "id": "272281",
@@ -162,7 +188,7 @@
    "rank": null,
    "positionRank": 156,
    "stateRank": 149,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272277",
@@ -173,9 +199,9 @@
    "state": "VA",
    "grade": 74,
    "rank": null,
-   "positionRank": 146,
+   "positionRank": 147,
    "stateRank": 43,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272279",
@@ -186,10 +212,10 @@
    "state": "PA",
    "grade": 73,
    "rank": null,
-   "positionRank": 110,
+   "positionRank": 111,
    "stateRank": 39,
-   "status": "Verbal"
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-02T12:14Z"
+ "fetchedAt": "2026-12-03T08:42Z"
 }

@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "326",
  "classYear": 2027,
- "listed": 17,
+ "listed": 18,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -18,8 +18,8 @@
    "grade": 77,
    "rank": null,
    "positionRank": 59,
-   "stateRank": 112,
-   "status": "Verbal"
+   "stateRank": 113,
+   "status": "Signed"
   },
   {
    "id": "272764",
@@ -32,7 +32,7 @@
    "rank": null,
    "positionRank": 40,
    "stateRank": 27,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "265912",
@@ -44,8 +44,8 @@
    "grade": 76,
    "rank": null,
    "positionRank": 72,
-   "stateRank": 121,
-   "status": "Verbal"
+   "stateRank": 122,
+   "status": "Signed"
   },
   {
    "id": "273483",
@@ -57,8 +57,21 @@
    "grade": 76,
    "rank": null,
    "positionRank": 119,
-   "stateRank": 158,
-   "status": "Verbal"
+   "stateRank": 159,
+   "status": "Signed"
+  },
+  {
+   "id": "274638",
+   "name": "Eric Harris",
+   "position": "CB",
+   "highSchool": null,
+   "city": "Owasso",
+   "state": "OK",
+   "grade": 75,
+   "rank": 50,
+   "positionRank": 12,
+   "stateRank": 2,
+   "status": "Signed"
   },
   {
    "id": "272666",
@@ -69,9 +82,9 @@
    "state": "TX",
    "grade": 75,
    "rank": null,
-   "positionRank": 200,
-   "stateRank": 195,
-   "status": "Verbal"
+   "positionRank": 201,
+   "stateRank": 196,
+   "status": "Signed"
   },
   {
    "id": "271577",
@@ -82,9 +95,9 @@
    "state": "TX",
    "grade": 75,
    "rank": null,
-   "positionRank": 199,
-   "stateRank": 193,
-   "status": "Verbal"
+   "positionRank": 200,
+   "stateRank": 194,
+   "status": "Signed"
   },
   {
    "id": "271654",
@@ -97,7 +110,7 @@
    "rank": null,
    "positionRank": 60,
    "stateRank": 50,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272189",
@@ -110,7 +123,7 @@
    "rank": null,
    "positionRank": 26,
    "stateRank": 13,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272508",
@@ -122,8 +135,8 @@
    "grade": 74,
    "rank": null,
    "positionRank": 180,
-   "stateRank": 221,
-   "status": "Verbal"
+   "stateRank": 223,
+   "status": "Signed"
   },
   {
    "id": "271405",
@@ -134,9 +147,9 @@
    "state": "TX",
    "grade": 73,
    "rank": null,
-   "positionRank": 130,
-   "stateRank": 269,
-   "status": "Verbal"
+   "positionRank": 131,
+   "stateRank": 271,
+   "status": "Signed"
   },
   {
    "id": "272787",
@@ -147,9 +160,9 @@
    "state": "CA",
    "grade": 73,
    "rank": null,
-   "positionRank": 239,
+   "positionRank": 240,
    "stateRank": 155,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "265117",
@@ -160,9 +173,9 @@
    "state": "LA",
    "grade": 72,
    "rank": null,
-   "positionRank": 137,
-   "stateRank": 59,
-   "status": "Verbal"
+   "positionRank": 138,
+   "stateRank": 60,
+   "status": "Signed"
   },
   {
    "id": "275017",
@@ -175,7 +188,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273008",
@@ -188,7 +201,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272758",
@@ -201,20 +214,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
-  },
-  {
-   "id": "274792",
-   "name": "Jeremy Rawls",
-   "position": "OT",
-   "highSchool": "Dr. Thomas E. Randle High School",
-   "city": "Richmond",
-   "state": "TX",
-   "grade": 43,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273270",
@@ -228,7 +228,20 @@
    "positionRank": null,
    "stateRank": null,
    "status": "Verbal"
+  },
+  {
+   "id": "275167",
+   "name": "Jason Douglas Jr.",
+   "position": "DT",
+   "highSchool": null,
+   "city": "DeSoto",
+   "state": "TX",
+   "grade": 4,
+   "rank": 245,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-02T12:16Z"
+ "fetchedAt": "2026-12-03T08:42Z"
 }

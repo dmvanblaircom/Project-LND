@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "221",
  "classYear": 2027,
- "listed": 24,
+ "listed": 26,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -19,7 +19,7 @@
    "rank": null,
    "positionRank": 5,
    "stateRank": 44,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "266168",
@@ -35,6 +35,19 @@
    "status": "Signed"
   },
   {
+   "id": "262174",
+   "name": "Gabriel Jenkins",
+   "position": "S",
+   "highSchool": "Propel Schools - Braddock Hills",
+   "city": "Pittsburgh",
+   "state": "PA",
+   "grade": 79,
+   "rank": null,
+   "positionRank": 39,
+   "stateRank": 12,
+   "status": "Signed"
+  },
+  {
    "id": "271485",
    "name": "Omarion Wallace",
    "position": "CB",
@@ -45,7 +58,7 @@
    "rank": null,
    "positionRank": 40,
    "stateRank": 51,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "265008",
@@ -58,7 +71,7 @@
    "rank": null,
    "positionRank": 86,
    "stateRank": 59,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272299",
@@ -71,7 +84,7 @@
    "rank": null,
    "positionRank": 53,
    "stateRank": 17,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "267373",
@@ -84,7 +97,7 @@
    "rank": null,
    "positionRank": 56,
    "stateRank": 78,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272505",
@@ -97,7 +110,7 @@
    "rank": null,
    "positionRank": 36,
    "stateRank": 81,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "265103",
@@ -110,7 +123,7 @@
    "rank": null,
    "positionRank": 51,
    "stateRank": 65,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272721",
@@ -123,7 +136,7 @@
    "rank": null,
    "positionRank": 96,
    "stateRank": 26,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271375",
@@ -136,7 +149,7 @@
    "rank": null,
    "positionRank": 27,
    "stateRank": 68,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "262578",
@@ -147,9 +160,9 @@
    "state": "AZ",
    "grade": 77,
    "rank": null,
-   "positionRank": 130,
+   "positionRank": 131,
    "stateRank": 20,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271753",
@@ -162,7 +175,7 @@
    "rank": null,
    "positionRank": 38,
    "stateRank": 29,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272283",
@@ -175,7 +188,7 @@
    "rank": null,
    "positionRank": 132,
    "stateRank": 127,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272291",
@@ -186,9 +199,9 @@
    "state": "GA",
    "grade": 76,
    "rank": null,
-   "positionRank": 100,
-   "stateRank": 135,
-   "status": "Verbal"
+   "positionRank": 101,
+   "stateRank": 136,
+   "status": "Signed"
   },
   {
    "id": "272294",
@@ -201,7 +214,7 @@
    "rank": null,
    "positionRank": 82,
    "stateRank": 39,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "268542",
@@ -214,7 +227,7 @@
    "rank": null,
    "positionRank": 117,
    "stateRank": 129,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272720",
@@ -226,8 +239,8 @@
    "grade": 76,
    "rank": null,
    "positionRank": 78,
-   "stateRank": 139,
-   "status": "Verbal"
+   "stateRank": 140,
+   "status": "Signed"
   },
   {
    "id": "265048",
@@ -252,8 +265,8 @@
    "grade": 75,
    "rank": null,
    "positionRank": 130,
-   "stateRank": 151,
-   "status": "Verbal"
+   "stateRank": 152,
+   "status": "Signed"
   },
   {
    "id": "261519",
@@ -266,7 +279,7 @@
    "rank": null,
    "positionRank": 141,
    "stateRank": 134,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "267074",
@@ -279,7 +292,20 @@
    "rank": null,
    "positionRank": 9,
    "stateRank": 152,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "272671",
+   "name": "Jayden Elder",
+   "position": "WR",
+   "highSchool": "Spanish River High School",
+   "city": "Boca Raton",
+   "state": "FL",
+   "grade": 74,
+   "rank": null,
+   "positionRank": 227,
+   "stateRank": 173,
+   "status": "Signed"
   },
   {
    "id": "271905",
@@ -291,8 +317,8 @@
    "grade": 74,
    "rank": null,
    "positionRank": 51,
-   "stateRank": 199,
-   "status": "Verbal"
+   "stateRank": 200,
+   "status": "Signed"
   },
   {
    "id": "272484",
@@ -303,9 +329,9 @@
    "state": "MI",
    "grade": 73,
    "rank": null,
-   "positionRank": 149,
+   "positionRank": 150,
    "stateRank": 25,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "265577",
@@ -316,10 +342,10 @@
    "state": "GA",
    "grade": 73,
    "rank": null,
-   "positionRank": 118,
-   "stateRank": 193,
-   "status": "Verbal"
+   "positionRank": 119,
+   "stateRank": 194,
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-02T12:14Z"
+ "fetchedAt": "2026-12-03T08:42Z"
 }

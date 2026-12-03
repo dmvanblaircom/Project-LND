@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "277",
  "classYear": 2027,
- "listed": 23,
+ "listed": 27,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -19,7 +19,7 @@
    "rank": null,
    "positionRank": 57,
    "stateRank": 11,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "260475",
@@ -32,7 +32,7 @@
    "rank": null,
    "positionRank": 21,
    "stateRank": 9,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271738",
@@ -45,7 +45,7 @@
    "rank": null,
    "positionRank": 38,
    "stateRank": 70,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "268707",
@@ -58,7 +58,7 @@
    "rank": null,
    "positionRank": 35,
    "stateRank": 89,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "261914",
@@ -82,9 +82,9 @@
    "state": "GA",
    "grade": 77,
    "rank": null,
-   "positionRank": 124,
-   "stateRank": 113,
-   "status": "Verbal"
+   "positionRank": 125,
+   "stateRank": 114,
+   "status": "Signed"
   },
   {
    "id": "267372",
@@ -95,9 +95,9 @@
    "state": "AL",
    "grade": 77,
    "rank": null,
-   "positionRank": 119,
+   "positionRank": 120,
    "stateRank": 39,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272772",
@@ -108,9 +108,9 @@
    "state": "AL",
    "grade": 77,
    "rank": null,
-   "positionRank": 83,
+   "positionRank": 84,
    "stateRank": 40,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "266214",
@@ -123,7 +123,7 @@
    "rank": null,
    "positionRank": 77,
    "stateRank": 27,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274547",
@@ -149,7 +149,7 @@
    "rank": null,
    "positionRank": 75,
    "stateRank": 103,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272447",
@@ -162,7 +162,7 @@
    "rank": null,
    "positionRank": 66,
    "stateRank": 26,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "264719",
@@ -174,8 +174,8 @@
    "grade": 76,
    "rank": null,
    "positionRank": 71,
-   "stateRank": 140,
-   "status": "Verbal"
+   "stateRank": 141,
+   "status": "Signed"
   },
   {
    "id": "271310",
@@ -188,7 +188,20 @@
    "rank": null,
    "positionRank": 92,
    "stateRank": 121,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "267366",
+   "name": "Micah Fleming",
+   "position": "CB",
+   "highSchool": "Thompson High School",
+   "city": "Alabaster",
+   "state": "AL",
+   "grade": 76,
+   "rank": null,
+   "positionRank": 100,
+   "stateRank": 48,
+   "status": "Signed"
   },
   {
    "id": "271456",
@@ -199,9 +212,9 @@
    "state": "GA",
    "grade": 76,
    "rank": null,
-   "positionRank": 174,
-   "stateRank": 144,
-   "status": "Verbal"
+   "positionRank": 175,
+   "stateRank": 145,
+   "status": "Signed"
   },
   {
    "id": "272691",
@@ -213,8 +226,21 @@
    "grade": 76,
    "rank": null,
    "positionRank": 62,
-   "stateRank": 128,
-   "status": "Verbal"
+   "stateRank": 129,
+   "status": "Signed"
+  },
+  {
+   "id": "272710",
+   "name": "Neal Roberts",
+   "position": "OG",
+   "highSchool": "Winona High School",
+   "city": "Winona",
+   "state": "MS",
+   "grade": 75,
+   "rank": null,
+   "positionRank": 86,
+   "stateRank": 34,
+   "status": "Signed"
   },
   {
    "id": "271741",
@@ -227,7 +253,7 @@
    "rank": null,
    "positionRank": 51,
    "stateRank": 36,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "267696",
@@ -240,7 +266,7 @@
    "rank": null,
    "positionRank": 84,
    "stateRank": 137,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271953",
@@ -252,8 +278,8 @@
    "grade": 74,
    "rank": null,
    "positionRank": 22,
-   "stateRank": 215,
-   "status": "Verbal"
+   "stateRank": 217,
+   "status": "Signed"
   },
   {
    "id": "272759",
@@ -265,8 +291,8 @@
    "grade": 74,
    "rank": null,
    "positionRank": 60,
-   "stateRank": 168,
-   "status": "Verbal"
+   "stateRank": 169,
+   "status": "Signed"
   },
   {
    "id": "272318",
@@ -279,7 +305,7 @@
    "rank": null,
    "positionRank": 115,
    "stateRank": 22,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273112",
@@ -292,7 +318,7 @@
    "rank": null,
    "positionRank": 9,
    "stateRank": 64,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271684",
@@ -306,7 +332,33 @@
    "positionRank": null,
    "stateRank": null,
    "status": "Verbal"
+  },
+  {
+   "id": "275124",
+   "name": "Caleb Poulter",
+   "position": "K",
+   "highSchool": null,
+   "city": "Ardrossan",
+   "state": "AUS",
+   "grade": 43,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
+  },
+  {
+   "id": "275125",
+   "name": "Charlie Finnegan",
+   "position": "K",
+   "highSchool": null,
+   "city": "Ireland",
+   "state": "EUR",
+   "grade": 43,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-02T12:17Z"
+ "fetchedAt": "2026-12-03T08:43Z"
 }

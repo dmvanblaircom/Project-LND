@@ -19,7 +19,7 @@
    "rank": 134,
    "positionRank": 5,
    "stateRank": 17,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "264900",
@@ -32,7 +32,7 @@
    "rank": 135,
    "positionRank": 17,
    "stateRank": 16,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "261562",
@@ -45,7 +45,7 @@
    "rank": 151,
    "positionRank": 28,
    "stateRank": 19,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "266417",
@@ -58,7 +58,7 @@
    "rank": 206,
    "positionRank": 15,
    "stateRank": 11,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "268495",
@@ -84,7 +84,7 @@
    "rank": 251,
    "positionRank": 18,
    "stateRank": 5,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "265494",
@@ -97,7 +97,7 @@
    "rank": 266,
    "positionRank": 26,
    "stateRank": 5,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271285",
@@ -110,7 +110,7 @@
    "rank": null,
    "positionRank": 12,
    "stateRank": 40,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "268150",
@@ -123,7 +123,7 @@
    "rank": null,
    "positionRank": 34,
    "stateRank": 38,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "260570",
@@ -136,7 +136,7 @@
    "rank": null,
    "positionRank": 31,
    "stateRank": 10,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "266348",
@@ -149,7 +149,7 @@
    "rank": null,
    "positionRank": 32,
    "stateRank": 2,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "269054",
@@ -175,7 +175,7 @@
    "rank": null,
    "positionRank": 52,
    "stateRank": 10,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "268545",
@@ -188,20 +188,7 @@
    "rank": null,
    "positionRank": 48,
    "stateRank": 20,
-   "status": "Verbal"
-  },
-  {
-   "id": "261516",
-   "name": "Max Brown",
-   "position": "ILB",
-   "highSchool": "Jefferson High School",
-   "city": "Jefferson",
-   "state": "GA",
-   "grade": 79,
-   "rank": null,
-   "positionRank": 15,
-   "stateRank": 57,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "264893",
@@ -227,7 +214,7 @@
    "rank": null,
    "positionRank": 25,
    "stateRank": 85,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "262686",
@@ -239,8 +226,8 @@
    "grade": 77,
    "rank": null,
    "positionRank": 65,
-   "stateRank": 95,
-   "status": "Verbal"
+   "stateRank": 96,
+   "status": "Signed"
   },
   {
    "id": "267348",
@@ -265,8 +252,8 @@
    "grade": 77,
    "rank": null,
    "positionRank": 99,
-   "stateRank": 98,
-   "status": "Verbal"
+   "stateRank": 99,
+   "status": "Signed"
   },
   {
    "id": "267584",
@@ -279,7 +266,7 @@
    "rank": null,
    "positionRank": 94,
    "stateRank": 20,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271646",
@@ -292,7 +279,7 @@
    "rank": null,
    "positionRank": 68,
    "stateRank": 49,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272404",
@@ -304,9 +291,22 @@
    "grade": 74,
    "rank": null,
    "positionRank": 52,
-   "stateRank": 161,
-   "status": "Verbal"
+   "stateRank": 162,
+   "status": "Signed"
+  },
+  {
+   "id": "275054",
+   "name": "Noah Hardy",
+   "position": "K",
+   "highSchool": "Fort Mill High School",
+   "city": "Fort Mill",
+   "state": "SC",
+   "grade": 44,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-02T12:10Z"
+ "fetchedAt": "2026-12-03T08:39Z"
 }

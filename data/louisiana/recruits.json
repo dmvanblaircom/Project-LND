@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "309",
  "classYear": 2027,
- "listed": 16,
+ "listed": 17,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -19,7 +19,7 @@
    "rank": null,
    "positionRank": 84,
    "stateRank": 33,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274014",
@@ -31,8 +31,8 @@
    "grade": 74,
    "rank": null,
    "positionRank": 57,
-   "stateRank": 205,
-   "status": "Verbal"
+   "stateRank": 207,
+   "status": "Signed"
   },
   {
    "id": "274016",
@@ -43,9 +43,9 @@
    "state": "LA",
    "grade": 74,
    "rank": null,
-   "positionRank": 205,
+   "positionRank": 206,
    "stateRank": 48,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273627",
@@ -57,8 +57,8 @@
    "grade": 73,
    "rank": null,
    "positionRank": 185,
-   "stateRank": 56,
-   "status": "Verbal"
+   "stateRank": 57,
+   "status": "Signed"
   },
   {
    "id": "273415",
@@ -70,8 +70,8 @@
    "grade": 73,
    "rank": null,
    "positionRank": 34,
-   "stateRank": 271,
-   "status": "Verbal"
+   "stateRank": 273,
+   "status": "Signed"
   },
   {
    "id": "265155",
@@ -82,9 +82,9 @@
    "state": "MS",
    "grade": 73,
    "rank": null,
-   "positionRank": 120,
-   "stateRank": 44,
-   "status": "Verbal"
+   "positionRank": 121,
+   "stateRank": 45,
+   "status": "Signed"
   },
   {
    "id": "268471",
@@ -96,8 +96,8 @@
    "grade": 73,
    "rank": null,
    "positionRank": 31,
-   "stateRank": 255,
-   "status": "Verbal"
+   "stateRank": 257,
+   "status": "Signed"
   },
   {
    "id": "273713",
@@ -108,9 +108,9 @@
    "state": "TX",
    "grade": 72,
    "rank": null,
-   "positionRank": 192,
-   "stateRank": 276,
-   "status": "Verbal"
+   "positionRank": 194,
+   "stateRank": 278,
+   "status": "Signed"
   },
   {
    "id": "271552",
@@ -123,7 +123,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273399",
@@ -136,7 +136,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274522",
@@ -149,7 +149,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274520",
@@ -162,7 +162,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274523",
@@ -175,7 +175,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274521",
@@ -188,7 +188,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273582",
@@ -201,7 +201,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274015",
@@ -214,8 +214,21 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "275106",
+   "name": "Ryan Reeder",
+   "position": "K",
+   "highSchool": "Union Parish High School",
+   "city": "Farmerville",
+   "state": "LA",
+   "grade": 43,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-02T12:12Z"
+ "fetchedAt": "2026-12-03T08:40Z"
 }

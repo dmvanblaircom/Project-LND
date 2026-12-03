@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2335",
  "classYear": 2027,
- "listed": 16,
+ "listed": 22,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -19,7 +19,20 @@
    "rank": null,
    "positionRank": 81,
    "stateRank": 90,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "274629",
+   "name": "Tydarion Grier",
+   "position": "RB",
+   "highSchool": null,
+   "city": "Winnsboro",
+   "state": "SC",
+   "grade": 76,
+   "rank": 29,
+   "positionRank": 1,
+   "stateRank": 1,
+   "status": "Signed"
   },
   {
    "id": "261571",
@@ -32,7 +45,7 @@
    "rank": null,
    "positionRank": 114,
    "stateRank": 110,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274643",
@@ -42,10 +55,10 @@
    "city": "Prichard",
    "state": "AL",
    "grade": 74,
-   "rank": 104,
+   "rank": 106,
    "positionRank": 6,
    "stateRank": 7,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272757",
@@ -58,7 +71,7 @@
    "rank": null,
    "positionRank": 146,
    "stateRank": 164,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274993",
@@ -68,10 +81,10 @@
    "city": "Seattle",
    "state": "WA",
    "grade": 73,
-   "rank": 175,
-   "positionRank": 8,
+   "rank": 184,
+   "positionRank": 9,
    "stateRank": 2,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274565",
@@ -81,10 +94,10 @@
    "city": "Atlanta",
    "state": "GA",
    "grade": 73,
-   "rank": 195,
-   "positionRank": 15,
+   "rank": 205,
+   "positionRank": 18,
    "stateRank": 16,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271348",
@@ -95,9 +108,9 @@
    "state": "FL",
    "grade": 73,
    "rank": null,
-   "positionRank": 119,
+   "positionRank": 120,
    "stateRank": 208,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271471",
@@ -109,8 +122,8 @@
    "grade": 73,
    "rank": null,
    "positionRank": 78,
-   "stateRank": 70,
-   "status": "Verbal"
+   "stateRank": 71,
+   "status": "Signed"
   },
   {
    "id": "273236",
@@ -123,7 +136,7 @@
    "rank": null,
    "positionRank": 162,
    "stateRank": 188,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272639",
@@ -134,9 +147,9 @@
    "state": "FL",
    "grade": 72,
    "rank": null,
-   "positionRank": 144,
+   "positionRank": 145,
    "stateRank": 242,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273233",
@@ -149,7 +162,20 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "275139",
+   "name": "Cole Hough",
+   "position": "QB-PP",
+   "highSchool": "Palisades High School",
+   "city": "Charlotte",
+   "state": "NC",
+   "grade": 43,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
   },
   {
    "id": "273283",
@@ -162,7 +188,20 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "275140",
+   "name": "Israel Harris",
+   "position": "OG",
+   "highSchool": "James Island High School",
+   "city": "Charleston",
+   "state": "SC",
+   "grade": 43,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
   },
   {
    "id": "273234",
@@ -175,7 +214,33 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "275137",
+   "name": "Judson Carithers",
+   "position": "OT",
+   "highSchool": "St. Christopher's School",
+   "city": "Richmond",
+   "state": "VA",
+   "grade": 43,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
+  },
+  {
+   "id": "275138",
+   "name": "Landon Martin",
+   "position": "QB-PP",
+   "highSchool": "Clay High School",
+   "city": "Green Cove Springs",
+   "state": "FL",
+   "grade": 43,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
   },
   {
    "id": "273235",
@@ -188,7 +253,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272976",
@@ -201,11 +266,11 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274693",
-   "name": "Xavier Cuth",
+   "name": "Xavier Cuthbertson",
    "position": "WR",
    "highSchool": "West Craven High School",
    "city": "Vanceboro",
@@ -214,8 +279,21 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "275141",
+   "name": "Elijah Ffrench",
+   "position": "S",
+   "highSchool": null,
+   "city": "Tucker",
+   "state": "GA",
+   "grade": 4,
+   "rank": 245,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-02T12:12Z"
+ "fetchedAt": "2026-12-03T08:40Z"
 }

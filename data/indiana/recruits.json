@@ -19,7 +19,7 @@
    "rank": 18,
    "positionRank": 4,
    "stateRank": 1,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "266368",
@@ -32,7 +32,7 @@
    "rank": 222,
    "positionRank": 17,
    "stateRank": 8,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "268556",
@@ -45,7 +45,7 @@
    "rank": 226,
    "positionRank": 18,
    "stateRank": 2,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "268598",
@@ -58,7 +58,7 @@
    "rank": 230,
    "positionRank": 22,
    "stateRank": 3,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "268481",
@@ -71,7 +71,7 @@
    "rank": 259,
    "positionRank": 39,
    "stateRank": 4,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271817",
@@ -84,7 +84,7 @@
    "rank": null,
    "positionRank": 12,
    "stateRank": 9,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "268496",
@@ -97,7 +97,7 @@
    "rank": null,
    "positionRank": 40,
    "stateRank": 7,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "262662",
@@ -110,7 +110,20 @@
    "rank": null,
    "positionRank": 42,
    "stateRank": 1,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "264838",
+   "name": "Elijajuan Houston",
+   "position": "S",
+   "highSchool": "North Crowley High School",
+   "city": "Fort Worth",
+   "state": "TX",
+   "grade": 79,
+   "rank": null,
+   "positionRank": 45,
+   "stateRank": 66,
+   "status": "Signed"
   },
   {
    "id": "266382",
@@ -123,7 +136,7 @@
    "rank": null,
    "positionRank": 48,
    "stateRank": 14,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "261606",
@@ -136,7 +149,7 @@
    "rank": null,
    "positionRank": 27,
    "stateRank": 22,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272536",
@@ -149,7 +162,7 @@
    "rank": null,
    "positionRank": 61,
    "stateRank": 24,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272774",
@@ -162,20 +175,7 @@
    "rank": null,
    "positionRank": 88,
    "stateRank": 34,
-   "status": "Verbal"
-  },
-  {
-   "id": "262673",
-   "name": "Garyon Hobbs",
-   "position": "S",
-   "highSchool": "Christian Academy Of Louisville",
-   "city": "Louisville",
-   "state": "KY",
-   "grade": 77,
-   "rank": null,
-   "positionRank": 88,
-   "stateRank": 14,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271143",
@@ -186,9 +186,9 @@
    "state": "IN",
    "grade": 77,
    "rank": null,
-   "positionRank": 77,
+   "positionRank": 78,
    "stateRank": 15,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "264737",
@@ -199,9 +199,9 @@
    "state": "GA",
    "grade": 77,
    "rank": null,
-   "positionRank": 120,
-   "stateRank": 111,
-   "status": "Verbal"
+   "positionRank": 121,
+   "stateRank": 112,
+   "status": "Signed"
   },
   {
    "id": "272013",
@@ -214,7 +214,7 @@
    "rank": null,
    "positionRank": 75,
    "stateRank": 23,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273164",
@@ -225,10 +225,10 @@
    "state": "MI",
    "grade": 74,
    "rank": null,
-   "positionRank": 93,
+   "positionRank": 94,
    "stateRank": 21,
-   "status": "Verbal"
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-02T12:11Z"
+ "fetchedAt": "2026-12-03T08:40Z"
 }

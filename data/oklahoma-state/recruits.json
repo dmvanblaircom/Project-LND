@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "197",
  "classYear": 2027,
- "listed": 27,
+ "listed": 26,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -19,7 +19,7 @@
    "rank": 211,
    "positionRank": 16,
    "stateRank": 6,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272480",
@@ -32,7 +32,7 @@
    "rank": null,
    "positionRank": 37,
    "stateRank": 8,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271381",
@@ -45,7 +45,7 @@
    "rank": null,
    "positionRank": 49,
    "stateRank": 70,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "268498",
@@ -58,7 +58,7 @@
    "rank": null,
    "positionRank": 51,
    "stateRank": 11,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "259508",
@@ -71,7 +71,7 @@
    "rank": null,
    "positionRank": 9,
    "stateRank": 79,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271586",
@@ -84,7 +84,7 @@
    "rank": null,
    "positionRank": 82,
    "stateRank": 15,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271402",
@@ -96,8 +96,8 @@
    "grade": 78,
    "rank": null,
    "positionRank": 83,
-   "stateRank": 93,
-   "status": "Verbal"
+   "stateRank": 94,
+   "status": "Signed"
   },
   {
    "id": "274856",
@@ -110,7 +110,7 @@
    "rank": 11,
    "positionRank": 1,
    "stateRank": 1,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "261554",
@@ -123,7 +123,7 @@
    "rank": null,
    "positionRank": 89,
    "stateRank": 17,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272524",
@@ -136,7 +136,7 @@
    "rank": null,
    "positionRank": 100,
    "stateRank": 37,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272556",
@@ -148,8 +148,8 @@
    "grade": 77,
    "rank": null,
    "positionRank": 95,
-   "stateRank": 108,
-   "status": "Verbal"
+   "stateRank": 109,
+   "status": "Signed"
   },
   {
    "id": "273318",
@@ -162,7 +162,7 @@
    "rank": 19,
    "positionRank": 4,
    "stateRank": 1,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274842",
@@ -175,7 +175,7 @@
    "rank": 23,
    "positionRank": 1,
    "stateRank": 2,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272501",
@@ -187,8 +187,8 @@
    "grade": 76,
    "rank": null,
    "positionRank": 97,
-   "stateRank": 129,
-   "status": "Verbal"
+   "stateRank": 130,
+   "status": "Signed"
   },
   {
    "id": "274824",
@@ -199,9 +199,9 @@
    "state": "TX",
    "grade": 76,
    "rank": null,
-   "positionRank": 142,
-   "stateRank": 135,
-   "status": "Verbal"
+   "positionRank": 143,
+   "stateRank": 136,
+   "status": "Signed"
   },
   {
    "id": "265438",
@@ -214,7 +214,7 @@
    "rank": null,
    "positionRank": 76,
    "stateRank": 33,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "268658",
@@ -227,7 +227,7 @@
    "rank": null,
    "positionRank": 94,
    "stateRank": 34,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271379",
@@ -238,9 +238,9 @@
    "state": "TX",
    "grade": 75,
    "rank": null,
-   "positionRank": 183,
-   "stateRank": 167,
-   "status": "Verbal"
+   "positionRank": 184,
+   "stateRank": 168,
+   "status": "Signed"
   },
   {
    "id": "273045",
@@ -253,7 +253,7 @@
    "rank": null,
    "positionRank": 86,
    "stateRank": 20,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273481",
@@ -265,8 +265,8 @@
    "grade": 75,
    "rank": null,
    "positionRank": 81,
-   "stateRank": 170,
-   "status": "Verbal"
+   "stateRank": 171,
+   "status": "Signed"
   },
   {
    "id": "271513",
@@ -279,20 +279,7 @@
    "rank": null,
    "positionRank": 47,
    "stateRank": 31,
-   "status": "Verbal"
-  },
-  {
-   "id": "275004",
-   "name": "Amanaki Henoa",
-   "position": "DT",
-   "highSchool": "Layton Christian Academy",
-   "city": "Layton",
-   "state": "UT",
-   "grade": 74,
-   "rank": null,
-   "positionRank": 102,
-   "stateRank": 28,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274832",
@@ -303,9 +290,9 @@
    "state": "LA",
    "grade": 74,
    "rank": null,
-   "positionRank": 131,
+   "positionRank": 132,
    "stateRank": 49,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272272",
@@ -316,9 +303,9 @@
    "state": "TX",
    "grade": 74,
    "rank": null,
-   "positionRank": 140,
-   "stateRank": 216,
-   "status": "Verbal"
+   "positionRank": 141,
+   "stateRank": 218,
+   "status": "Signed"
   },
   {
    "id": "266233",
@@ -331,7 +318,7 @@
    "rank": null,
    "positionRank": 72,
    "stateRank": 158,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273425",
@@ -342,9 +329,9 @@
    "state": "TX",
    "grade": 73,
    "rank": null,
-   "positionRank": 147,
-   "stateRank": 265,
-   "status": "Verbal"
+   "positionRank": 148,
+   "stateRank": 267,
+   "status": "Signed"
   },
   {
    "id": "274567",
@@ -355,10 +342,10 @@
    "state": "TX",
    "grade": 71,
    "rank": null,
-   "positionRank": 184,
-   "stateRank": 286,
-   "status": "Verbal"
+   "positionRank": 185,
+   "stateRank": 288,
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-02T12:14Z"
+ "fetchedAt": "2026-12-03T08:41Z"
 }

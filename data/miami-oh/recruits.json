@@ -18,8 +18,8 @@
    "grade": 76,
    "rank": null,
    "positionRank": 82,
-   "stateRank": 123,
-   "status": "Verbal"
+   "stateRank": 124,
+   "status": "Signed"
   },
   {
    "id": "272506",
@@ -32,7 +32,7 @@
    "rank": null,
    "positionRank": 126,
    "stateRank": 21,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273379",
@@ -43,9 +43,9 @@
    "state": "OH",
    "grade": 74,
    "rank": null,
-   "positionRank": 103,
+   "positionRank": 104,
    "stateRank": 62,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273361",
@@ -58,7 +58,7 @@
    "rank": null,
    "positionRank": 165,
    "stateRank": 71,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273362",
@@ -71,7 +71,7 @@
    "rank": null,
    "positionRank": 205,
    "stateRank": 82,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273368",
@@ -84,7 +84,7 @@
    "rank": null,
    "positionRank": 73,
    "stateRank": 55,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272804",
@@ -97,7 +97,7 @@
    "rank": null,
    "positionRank": 107,
    "stateRank": 40,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273363",
@@ -108,9 +108,9 @@
    "state": "IL",
    "grade": 72,
    "rank": null,
-   "positionRank": 150,
+   "positionRank": 151,
    "stateRank": 60,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273360",
@@ -121,9 +121,22 @@
    "state": "PA",
    "grade": 72,
    "rank": null,
-   "positionRank": 137,
+   "positionRank": 138,
    "stateRank": 51,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "273667",
+   "name": "Jake Rogers",
+   "position": "QB-PP",
+   "highSchool": "Basha High School",
+   "city": "Chandler",
+   "state": "AZ",
+   "grade": 71,
+   "rank": null,
+   "positionRank": 106,
+   "stateRank": 48,
+   "status": "Signed"
   },
   {
    "id": "273365",
@@ -136,7 +149,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273376",
@@ -149,7 +162,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273369",
@@ -162,20 +175,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
-  },
-  {
-   "id": "272614",
-   "name": "Collin Sumpter",
-   "position": "OLB",
-   "highSchool": "Cass Technical High School",
-   "city": "Detroit",
-   "state": "MI",
-   "grade": 43,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273378",
@@ -188,7 +188,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273370",
@@ -214,7 +214,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273366",
@@ -227,7 +227,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273381",
@@ -240,7 +240,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273367",
@@ -253,7 +253,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273364",
@@ -266,7 +266,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271748",
@@ -279,7 +279,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273375",
@@ -292,8 +292,8 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-02T12:12Z"
+ "fetchedAt": "2026-12-03T08:41Z"
 }

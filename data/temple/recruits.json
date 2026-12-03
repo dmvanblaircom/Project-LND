@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "218",
  "classYear": 2027,
- "listed": 19,
+ "listed": 20,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -19,7 +19,7 @@
    "rank": null,
    "positionRank": 37,
    "stateRank": 36,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "267374",
@@ -32,7 +32,7 @@
    "rank": null,
    "positionRank": 77,
    "stateRank": 29,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271897",
@@ -45,7 +45,7 @@
    "rank": null,
    "positionRank": 95,
    "stateRank": 33,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272814",
@@ -56,9 +56,9 @@
    "state": "VA",
    "grade": 75,
    "rank": null,
-   "positionRank": 193,
+   "positionRank": 194,
    "stateRank": 35,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274674",
@@ -68,10 +68,10 @@
    "city": "Gretna",
    "state": "LA",
    "grade": 74,
-   "rank": 126,
+   "rank": 131,
    "positionRank": 9,
    "stateRank": 5,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272978",
@@ -84,7 +84,7 @@
    "rank": null,
    "positionRank": 61,
    "stateRank": 42,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271875",
@@ -97,7 +97,7 @@
    "rank": null,
    "positionRank": 116,
    "stateRank": 44,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273630",
@@ -110,7 +110,7 @@
    "rank": null,
    "positionRank": 20,
    "stateRank": 29,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272659",
@@ -121,9 +121,9 @@
    "state": "NJ",
    "grade": 73,
    "rank": null,
-   "positionRank": 99,
+   "positionRank": 100,
    "stateRank": 46,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272637",
@@ -136,7 +136,7 @@
    "rank": null,
    "positionRank": 123,
    "stateRank": 75,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272267",
@@ -149,7 +149,7 @@
    "rank": null,
    "positionRank": 32,
    "stateRank": 48,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273624",
@@ -160,9 +160,9 @@
    "state": "NJ",
    "grade": 72,
    "rank": null,
-   "positionRank": 134,
+   "positionRank": 135,
    "stateRank": 47,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273122",
@@ -175,7 +175,7 @@
    "rank": null,
    "positionRank": 87,
    "stateRank": 16,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273059",
@@ -186,9 +186,9 @@
    "state": "NY",
    "grade": 72,
    "rank": null,
-   "positionRank": 133,
+   "positionRank": 134,
    "stateRank": 15,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274737",
@@ -201,7 +201,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274791",
@@ -214,7 +214,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "266720",
@@ -227,7 +227,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273009",
@@ -240,7 +240,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274780",
@@ -253,8 +253,21 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "275166",
+   "name": "Catron Hargrove",
+   "position": "CB",
+   "highSchool": null,
+   "city": "Baton Rouge",
+   "state": "LA",
+   "grade": 4,
+   "rank": 245,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-02T12:15Z"
+ "fetchedAt": "2026-12-03T08:42Z"
 }

@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "24",
  "classYear": 2027,
- "listed": 15,
+ "listed": 16,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -19,7 +19,7 @@
    "rank": null,
    "positionRank": 15,
    "stateRank": 7,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "261529",
@@ -32,7 +32,20 @@
    "rank": null,
    "positionRank": 21,
    "stateRank": 3,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "271687",
+   "name": "Adekunbi Adetayo",
+   "position": "OLB",
+   "highSchool": "Malcolm X. Shabazz High School",
+   "city": "Newark",
+   "state": "NJ",
+   "grade": 78,
+   "rank": null,
+   "positionRank": 41,
+   "stateRank": 14,
+   "status": "Signed"
   },
   {
    "id": "266224",
@@ -45,7 +58,7 @@
    "rank": null,
    "positionRank": 58,
    "stateRank": 14,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "266460",
@@ -58,7 +71,7 @@
    "rank": null,
    "positionRank": 72,
    "stateRank": 4,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273306",
@@ -71,7 +84,7 @@
    "rank": null,
    "positionRank": 63,
    "stateRank": 64,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271294",
@@ -84,7 +97,7 @@
    "rank": null,
    "positionRank": 44,
    "stateRank": 109,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272523",
@@ -96,8 +109,8 @@
    "grade": 76,
    "rank": null,
    "positionRank": 79,
-   "stateRank": 131,
-   "status": "Verbal"
+   "stateRank": 132,
+   "status": "Signed"
   },
   {
    "id": "271832",
@@ -108,9 +121,9 @@
    "state": "CA",
    "grade": 76,
    "rank": null,
-   "positionRank": 99,
+   "positionRank": 100,
    "stateRank": 95,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271955",
@@ -123,7 +136,7 @@
    "rank": null,
    "positionRank": 125,
    "stateRank": 35,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272724",
@@ -136,7 +149,7 @@
    "rank": null,
    "positionRank": 128,
    "stateRank": 139,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271865",
@@ -147,9 +160,9 @@
    "state": "CA",
    "grade": 74,
    "rank": null,
-   "positionRank": 127,
+   "positionRank": 128,
    "stateRank": 119,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272548",
@@ -162,7 +175,7 @@
    "rank": null,
    "positionRank": 9,
    "stateRank": 141,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "268490",
@@ -175,7 +188,7 @@
    "rank": null,
    "positionRank": 21,
    "stateRank": 46,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272309",
@@ -186,9 +199,9 @@
    "state": "AZ",
    "grade": 74,
    "rank": null,
-   "positionRank": 92,
+   "positionRank": 93,
    "stateRank": 35,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273084",
@@ -201,8 +214,8 @@
    "rank": null,
    "positionRank": 25,
    "stateRank": 48,
-   "status": "Verbal"
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-02T12:15Z"
+ "fetchedAt": "2026-12-03T08:42Z"
 }

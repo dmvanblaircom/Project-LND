@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "6",
  "classYear": 2027,
- "listed": 28,
+ "listed": 31,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -17,9 +17,9 @@
    "state": "LA",
    "grade": 77,
    "rank": null,
-   "positionRank": 132,
+   "positionRank": 133,
    "stateRank": 28,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274888",
@@ -42,10 +42,10 @@
    "city": "New Orleans",
    "state": "LA",
    "grade": 74,
-   "rank": 98,
+   "rank": 100,
    "positionRank": 24,
    "stateRank": 3,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274985",
@@ -55,10 +55,10 @@
    "city": "Hattiesburg",
    "state": "MS",
    "grade": 74,
-   "rank": 159,
+   "rank": 165,
    "positionRank": 12,
-   "stateRank": 23,
-   "status": "Verbal"
+   "stateRank": 24,
+   "status": "Signed"
   },
   {
    "id": "274562",
@@ -68,10 +68,10 @@
    "city": "Pearl",
    "state": "MS",
    "grade": 73,
-   "rank": 205,
+   "rank": 217,
    "positionRank": 15,
-   "stateRank": 33,
-   "status": "Verbal"
+   "stateRank": 35,
+   "status": "Signed"
   },
   {
    "id": "273030",
@@ -82,9 +82,9 @@
    "state": "AL",
    "grade": 73,
    "rank": null,
-   "positionRank": 255,
+   "positionRank": 256,
    "stateRank": 87,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272982",
@@ -97,7 +97,7 @@
    "rank": null,
    "positionRank": 141,
    "stateRank": 211,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273077",
@@ -108,9 +108,9 @@
    "state": "LA",
    "grade": 73,
    "rank": null,
-   "positionRank": 253,
-   "stateRank": 57,
-   "status": "Verbal"
+   "positionRank": 254,
+   "stateRank": 58,
+   "status": "Signed"
   },
   {
    "id": "274534",
@@ -121,9 +121,9 @@
    "state": "AL",
    "grade": 73,
    "rank": null,
-   "positionRank": 127,
+   "positionRank": 128,
    "stateRank": 85,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271493",
@@ -134,9 +134,9 @@
    "state": "AL",
    "grade": 72,
    "rank": null,
-   "positionRank": 257,
+   "positionRank": 258,
    "stateRank": 88,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271664",
@@ -149,7 +149,7 @@
    "rank": null,
    "positionRank": 99,
    "stateRank": 92,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272403",
@@ -160,9 +160,9 @@
    "state": "FL",
    "grade": 72,
    "rank": null,
-   "positionRank": 152,
+   "positionRank": 153,
    "stateRank": 233,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "265192",
@@ -173,9 +173,9 @@
    "state": "LA",
    "grade": 71,
    "rank": null,
-   "positionRank": 195,
-   "stateRank": 62,
-   "status": "Verbal"
+   "positionRank": 198,
+   "stateRank": 63,
+   "status": "Signed"
   },
   {
    "id": "273549",
@@ -187,8 +187,8 @@
    "grade": 71,
    "rank": null,
    "positionRank": 207,
-   "stateRank": 242,
-   "status": "Verbal"
+   "stateRank": 243,
+   "status": "Signed"
   },
   {
    "id": "273580",
@@ -214,7 +214,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273531",
@@ -227,7 +227,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272477",
@@ -240,7 +240,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273438",
@@ -253,7 +253,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274029",
@@ -266,7 +266,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274028",
@@ -279,7 +279,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273784",
@@ -292,20 +292,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
-  },
-  {
-   "id": "273437",
-   "name": "MarQuaVious McNeal",
-   "position": "ATH",
-   "highSchool": "Jacksonville High School",
-   "city": "Jacksonville",
-   "state": "AL",
-   "grade": 43,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272966",
@@ -318,7 +305,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272954",
@@ -331,7 +318,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274027",
@@ -344,7 +331,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272440",
@@ -371,7 +358,59 @@
    "positionRank": null,
    "stateRank": null,
    "status": "Verbal"
+  },
+  {
+   "id": "275153",
+   "name": "Darien Carlisle",
+   "position": "DE",
+   "highSchool": null,
+   "city": "Hoover",
+   "state": "AL",
+   "grade": 4,
+   "rank": 245,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
+  },
+  {
+   "id": "275154",
+   "name": "Erion Wilkins",
+   "position": "CB",
+   "highSchool": null,
+   "city": "Houston",
+   "state": "TX",
+   "grade": 4,
+   "rank": 245,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
+  },
+  {
+   "id": "275151",
+   "name": "La'Harry Debose",
+   "position": "CB",
+   "highSchool": null,
+   "city": "Gainesville",
+   "state": "FL",
+   "grade": 4,
+   "rank": 245,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
+  },
+  {
+   "id": "275152",
+   "name": "Makai Simpson",
+   "position": "OLB",
+   "highSchool": null,
+   "city": "Opelika",
+   "state": "AL",
+   "grade": 4,
+   "rank": 245,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-02T12:15Z"
+ "fetchedAt": "2026-12-03T08:42Z"
 }

@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "99",
  "classYear": 2027,
- "listed": 19,
+ "listed": 25,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -19,7 +19,7 @@
    "rank": 24,
    "positionRank": 1,
    "stateRank": 3,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "261491",
@@ -32,7 +32,7 @@
    "rank": 50,
    "positionRank": 6,
    "stateRank": 6,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "262004",
@@ -45,7 +45,7 @@
    "rank": 60,
    "positionRank": 8,
    "stateRank": 1,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "261521",
@@ -58,7 +58,7 @@
    "rank": 95,
    "positionRank": 4,
    "stateRank": 5,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "261592",
@@ -71,7 +71,7 @@
    "rank": 113,
    "positionRank": 22,
    "stateRank": 6,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "266344",
@@ -97,7 +97,7 @@
    "rank": 215,
    "positionRank": 14,
    "stateRank": 9,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "261563",
@@ -110,7 +110,7 @@
    "rank": null,
    "positionRank": 50,
    "stateRank": 35,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "265182",
@@ -123,7 +123,7 @@
    "rank": null,
    "positionRank": 40,
    "stateRank": 16,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "262687",
@@ -136,7 +136,7 @@
    "rank": null,
    "positionRank": 42,
    "stateRank": 60,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "268557",
@@ -149,7 +149,33 @@
    "rank": null,
    "positionRank": 84,
    "stateRank": 20,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "272282",
+   "name": "Alex Fontenot",
+   "position": "WR",
+   "highSchool": "Alexandria Senior High School",
+   "city": "Alexandria",
+   "state": "LA",
+   "grade": 77,
+   "rank": null,
+   "positionRank": 100,
+   "stateRank": 21,
+   "status": "Signed"
+  },
+  {
+   "id": "272583",
+   "name": "Anquan Jackson",
+   "position": "ATH",
+   "highSchool": "South Jones High School",
+   "city": "Ellisville",
+   "state": "MS",
+   "grade": 77,
+   "rank": null,
+   "positionRank": 52,
+   "stateRank": 22,
+   "status": "Signed"
   },
   {
    "id": "272641",
@@ -173,9 +199,9 @@
    "state": "CA",
    "grade": 76,
    "rank": null,
-   "positionRank": 89,
+   "positionRank": 90,
    "stateRank": 83,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272566",
@@ -187,8 +213,8 @@
    "grade": 76,
    "rank": null,
    "positionRank": 47,
-   "stateRank": 151,
-   "status": "Verbal"
+   "stateRank": 152,
+   "status": "Signed"
   },
   {
    "id": "272273",
@@ -199,9 +225,9 @@
    "state": "LA",
    "grade": 76,
    "rank": null,
-   "positionRank": 159,
+   "positionRank": 160,
    "stateRank": 34,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272763",
@@ -213,8 +239,21 @@
    "grade": 76,
    "rank": null,
    "positionRank": 67,
-   "stateRank": 130,
-   "status": "Verbal"
+   "stateRank": 131,
+   "status": "Signed"
+  },
+  {
+   "id": "272664",
+   "name": "Julian McDonald",
+   "position": "CB",
+   "highSchool": "Lillie B. Williamson High School",
+   "city": "Mobile",
+   "state": "AL",
+   "grade": 76,
+   "rank": null,
+   "positionRank": 104,
+   "stateRank": 50,
+   "status": "Signed"
   },
   {
    "id": "268548",
@@ -227,7 +266,33 @@
    "rank": null,
    "positionRank": 108,
    "stateRank": 33,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "274869",
+   "name": "La'Zeric Johnson",
+   "position": "S",
+   "highSchool": null,
+   "city": "Mobile",
+   "state": "AL",
+   "grade": 75,
+   "rank": 46,
+   "positionRank": 4,
+   "stateRank": 2,
+   "status": "Signed"
+  },
+  {
+   "id": "275119",
+   "name": "Kobe Williams",
+   "position": "OG",
+   "highSchool": null,
+   "city": "Amory",
+   "state": "MS",
+   "grade": 74,
+   "rank": 82,
+   "positionRank": 5,
+   "stateRank": 9,
+   "status": "Signed"
   },
   {
    "id": "273211",
@@ -240,7 +305,7 @@
    "rank": null,
    "positionRank": 180,
    "stateRank": 52,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272619",
@@ -251,10 +316,23 @@
    "state": "LA",
    "grade": 74,
    "rank": null,
-   "positionRank": 125,
+   "positionRank": 126,
    "stateRank": 45,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "275097",
+   "name": "Jermond Macklin",
+   "position": "RB",
+   "highSchool": "Edna Karr High School",
+   "city": "New Orleans",
+   "state": "LA",
+   "grade": 73,
+   "rank": null,
+   "positionRank": 147,
+   "stateRank": 55,
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-02T12:12Z"
+ "fetchedAt": "2026-12-03T08:40Z"
 }

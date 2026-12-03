@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "8",
  "classYear": 2027,
- "listed": 23,
+ "listed": 24,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -19,7 +19,7 @@
    "rank": null,
    "positionRank": 45,
    "stateRank": 2,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "262486",
@@ -32,7 +32,7 @@
    "rank": null,
    "positionRank": 24,
    "stateRank": 23,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "264728",
@@ -45,7 +45,7 @@
    "rank": null,
    "positionRank": 68,
    "stateRank": 67,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272499",
@@ -58,7 +58,7 @@
    "rank": null,
    "positionRank": 63,
    "stateRank": 16,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "265798",
@@ -70,8 +70,8 @@
    "grade": 77,
    "rank": null,
    "positionRank": 32,
-   "stateRank": 110,
-   "status": "Verbal"
+   "stateRank": 111,
+   "status": "Signed"
   },
   {
    "id": "272502",
@@ -82,9 +82,9 @@
    "state": "FL",
    "grade": 77,
    "rank": null,
-   "positionRank": 86,
+   "positionRank": 87,
    "stateRank": 95,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271650",
@@ -97,7 +97,7 @@
    "rank": null,
    "positionRank": 60,
    "stateRank": 41,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "267645",
@@ -109,8 +109,8 @@
    "grade": 76,
    "rank": null,
    "positionRank": 121,
-   "stateRank": 133,
-   "status": "Verbal"
+   "stateRank": 134,
+   "status": "Signed"
   },
   {
    "id": "272902",
@@ -122,8 +122,8 @@
    "grade": 76,
    "rank": null,
    "positionRank": 107,
-   "stateRank": 141,
-   "status": "Verbal"
+   "stateRank": 142,
+   "status": "Signed"
   },
   {
    "id": "272500",
@@ -135,8 +135,8 @@
    "grade": 76,
    "rank": null,
    "positionRank": 101,
-   "stateRank": 119,
-   "status": "Verbal"
+   "stateRank": 120,
+   "status": "Signed"
   },
   {
    "id": "272451",
@@ -149,7 +149,7 @@
    "rank": null,
    "positionRank": 72,
    "stateRank": 5,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "264317",
@@ -162,7 +162,7 @@
    "rank": null,
    "positionRank": 73,
    "stateRank": 7,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273114",
@@ -173,9 +173,9 @@
    "state": "TX",
    "grade": 75,
    "rank": null,
-   "positionRank": 198,
-   "stateRank": 192,
-   "status": "Verbal"
+   "positionRank": 199,
+   "stateRank": 193,
+   "status": "Signed"
   },
   {
    "id": "274812",
@@ -185,10 +185,10 @@
    "city": "Pearl",
    "state": "MS",
    "grade": 74,
-   "rank": 155,
+   "rank": 161,
    "positionRank": 6,
-   "stateRank": 22,
-   "status": "Verbal"
+   "stateRank": 23,
+   "status": "Signed"
   },
   {
    "id": "272450",
@@ -201,7 +201,7 @@
    "rank": null,
    "positionRank": 105,
    "stateRank": 11,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271718",
@@ -212,9 +212,9 @@
    "state": "AR",
    "grade": 74,
    "rank": null,
-   "positionRank": 102,
+   "positionRank": 103,
    "stateRank": 12,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272481",
@@ -226,8 +226,8 @@
    "grade": 74,
    "rank": null,
    "positionRank": 104,
-   "stateRank": 61,
-   "status": "Verbal"
+   "stateRank": 62,
+   "status": "Signed"
   },
   {
    "id": "271910",
@@ -238,9 +238,9 @@
    "state": "TN",
    "grade": 74,
    "rank": null,
-   "positionRank": 129,
+   "positionRank": 130,
    "stateRank": 55,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "275008",
@@ -253,7 +253,7 @@
    "rank": null,
    "positionRank": 135,
    "stateRank": 15,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272452",
@@ -265,8 +265,8 @@
    "grade": 73,
    "rank": null,
    "positionRank": 15,
-   "stateRank": 264,
-   "status": "Verbal"
+   "stateRank": 266,
+   "status": "Signed"
   },
   {
    "id": "271546",
@@ -277,9 +277,9 @@
    "state": "AR",
    "grade": 73,
    "rank": null,
-   "positionRank": 166,
+   "positionRank": 167,
    "stateRank": 17,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272632",
@@ -291,8 +291,8 @@
    "grade": 73,
    "rank": null,
    "positionRank": 64,
-   "stateRank": 65,
-   "status": "Verbal"
+   "stateRank": 66,
+   "status": "Signed"
   },
   {
    "id": "272321",
@@ -305,8 +305,21 @@
    "rank": null,
    "positionRank": 22,
    "stateRank": 21,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "275163",
+   "name": "Salvatore Sousa",
+   "position": "LS",
+   "highSchool": "Montour High School",
+   "city": "Mckees Rocks",
+   "state": "PA",
+   "grade": 44,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-02T12:09Z"
+ "fetchedAt": "2026-12-03T08:39Z"
 }

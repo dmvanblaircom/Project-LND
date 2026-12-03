@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "151",
  "classYear": 2027,
- "listed": 24,
+ "listed": 25,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -19,7 +19,7 @@
    "rank": null,
    "positionRank": 44,
    "stateRank": 15,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272529",
@@ -32,7 +32,7 @@
    "rank": null,
    "positionRank": 73,
    "stateRank": 32,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273066",
@@ -45,20 +45,20 @@
    "rank": null,
    "positionRank": 57,
    "stateRank": 16,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
-   "id": "273805",
-   "name": "Jordan Matthewson",
-   "position": "OLB",
-   "highSchool": "Martin County High School",
-   "city": "Williamston",
-   "state": "NC",
+   "id": "272709",
+   "name": "Anthony Williams",
+   "position": "WR",
+   "highSchool": "Oceanside Collegiate Academy",
+   "city": "Mount Pleasant",
+   "state": "SC",
    "grade": 76,
    "rank": null,
-   "positionRank": 75,
-   "stateRank": 37,
-   "status": "Verbal"
+   "positionRank": 136,
+   "stateRank": 16,
+   "status": "Signed"
   },
   {
    "id": "271934",
@@ -71,20 +71,7 @@
    "rank": null,
    "positionRank": 60,
    "stateRank": 21,
-   "status": "Verbal"
-  },
-  {
-   "id": "273320",
-   "name": "Zalen Green",
-   "position": "WR",
-   "highSchool": "Douglass High School",
-   "city": "Atlanta",
-   "state": "GA",
-   "grade": 76,
-   "rank": null,
-   "positionRank": 175,
-   "stateRank": 145,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272971",
@@ -97,7 +84,7 @@
    "rank": null,
    "positionRank": 154,
    "stateRank": 38,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273166",
@@ -110,7 +97,7 @@
    "rank": null,
    "positionRank": 93,
    "stateRank": 44,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272985",
@@ -123,7 +110,7 @@
    "rank": null,
    "positionRank": 158,
    "stateRank": 37,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273013",
@@ -134,9 +121,9 @@
    "state": "SC",
    "grade": 74,
    "rank": null,
-   "positionRank": 227,
+   "positionRank": 228,
    "stateRank": 36,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272967",
@@ -149,7 +136,7 @@
    "rank": null,
    "positionRank": 109,
    "stateRank": 153,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273325",
@@ -162,7 +149,7 @@
    "rank": null,
    "positionRank": 101,
    "stateRank": 35,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "275003",
@@ -173,9 +160,9 @@
    "state": "AL",
    "grade": 74,
    "rank": null,
-   "positionRank": 157,
+   "positionRank": 159,
    "stateRank": 67,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273167",
@@ -188,7 +175,7 @@
    "rank": null,
    "positionRank": 204,
    "stateRank": 57,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271231",
@@ -199,9 +186,9 @@
    "state": "NY",
    "grade": 73,
    "rank": null,
-   "positionRank": 124,
+   "positionRank": 125,
    "stateRank": 14,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273035",
@@ -212,7 +199,7 @@
    "state": "AL",
    "grade": 73,
    "rank": null,
-   "positionRank": 181,
+   "positionRank": 183,
    "stateRank": 83,
    "status": "Verbal"
   },
@@ -227,7 +214,7 @@
    "rank": null,
    "positionRank": 75,
    "stateRank": 55,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274698",
@@ -240,7 +227,7 @@
    "rank": null,
    "positionRank": 76,
    "stateRank": 215,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274487",
@@ -252,8 +239,8 @@
    "grade": 72,
    "rank": null,
    "positionRank": 36,
-   "stateRank": 64,
-   "status": "Verbal"
+   "stateRank": 65,
+   "status": "Signed"
   },
   {
    "id": "265488",
@@ -264,9 +251,22 @@
    "state": "NC",
    "grade": 72,
    "rank": null,
-   "positionRank": 143,
+   "positionRank": 144,
    "stateRank": 62,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "274804",
+   "name": "C.J. Deloatch",
+   "position": "CB",
+   "highSchool": "Ambassador Christian School",
+   "city": "Huntersville",
+   "state": "NC",
+   "grade": 72,
+   "rank": null,
+   "positionRank": 195,
+   "stateRank": 64,
+   "status": "Signed"
   },
   {
    "id": "272968",
@@ -277,9 +277,9 @@
    "state": "TN",
    "grade": 72,
    "rank": null,
-   "positionRank": 142,
-   "stateRank": 74,
-   "status": "Verbal"
+   "positionRank": 143,
+   "stateRank": 75,
+   "status": "Signed"
   },
   {
    "id": "273184",
@@ -292,7 +292,7 @@
    "rank": null,
    "positionRank": 143,
    "stateRank": 60,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274735",
@@ -305,7 +305,7 @@
    "rank": null,
    "positionRank": 91,
    "stateRank": 231,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273041",
@@ -316,10 +316,23 @@
    "state": "NC",
    "grade": 71,
    "rank": null,
-   "positionRank": 181,
-   "stateRank": 66,
-   "status": "Verbal"
+   "positionRank": 182,
+   "stateRank": 67,
+   "status": "Signed"
+  },
+  {
+   "id": "275164",
+   "name": "Chris George",
+   "position": "S",
+   "highSchool": "Scotland High School",
+   "city": "Laurinburg",
+   "state": "NC",
+   "grade": 44,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-02T12:10Z"
+ "fetchedAt": "2026-12-03T08:40Z"
 }

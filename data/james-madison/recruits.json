@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "256",
  "classYear": 2027,
- "listed": 22,
+ "listed": 21,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -18,21 +18,8 @@
    "grade": 77,
    "rank": null,
    "positionRank": 12,
-   "stateRank": 112,
-   "status": "Verbal"
-  },
-  {
-   "id": "265628",
-   "name": "Kaiden Watkins",
-   "position": "CB",
-   "highSchool": "Rock Hill High School",
-   "city": "Rock Hill",
-   "state": "SC",
-   "grade": 77,
-   "rank": null,
-   "positionRank": 89,
-   "stateRank": 14,
-   "status": "Verbal"
+   "stateRank": 113,
+   "status": "Signed"
   },
   {
    "id": "266721",
@@ -45,7 +32,7 @@
    "rank": null,
    "positionRank": 68,
    "stateRank": 24,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272631",
@@ -56,9 +43,9 @@
    "state": "VA",
    "grade": 76,
    "rank": null,
-   "positionRank": 140,
+   "positionRank": 141,
    "stateRank": 24,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274478",
@@ -71,7 +58,7 @@
    "rank": null,
    "positionRank": 150,
    "stateRank": 31,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273083",
@@ -84,7 +71,7 @@
    "rank": null,
    "positionRank": 55,
    "stateRank": 54,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272598",
@@ -97,7 +84,7 @@
    "rank": null,
    "positionRank": 138,
    "stateRank": 40,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272640",
@@ -110,7 +97,7 @@
    "rank": null,
    "positionRank": 155,
    "stateRank": 8,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274479",
@@ -121,9 +108,9 @@
    "state": "DE",
    "grade": 75,
    "rank": null,
-   "positionRank": 109,
+   "positionRank": 110,
    "stateRank": 4,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273480",
@@ -149,7 +136,7 @@
    "rank": null,
    "positionRank": 108,
    "stateRank": 39,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272711",
@@ -160,9 +147,9 @@
    "state": "NC",
    "grade": 74,
    "rank": null,
-   "positionRank": 106,
+   "positionRank": 107,
    "stateRank": 50,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273605",
@@ -175,7 +162,7 @@
    "rank": null,
    "positionRank": 122,
    "stateRank": 41,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274477",
@@ -186,9 +173,9 @@
    "state": "VA",
    "grade": 74,
    "rank": null,
-   "positionRank": 142,
+   "positionRank": 143,
    "stateRank": 40,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273115",
@@ -201,7 +188,7 @@
    "rank": null,
    "positionRank": 166,
    "stateRank": 72,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274480",
@@ -214,7 +201,7 @@
    "rank": null,
    "positionRank": 26,
    "stateRank": 53,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "265004",
@@ -227,7 +214,7 @@
    "rank": null,
    "positionRank": 140,
    "stateRank": 40,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274481",
@@ -238,9 +225,9 @@
    "state": "VA",
    "grade": 73,
    "rank": null,
-   "positionRank": 159,
+   "positionRank": 160,
    "stateRank": 44,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271825",
@@ -253,7 +240,7 @@
    "rank": null,
    "positionRank": 80,
    "stateRank": 12,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272806",
@@ -266,7 +253,7 @@
    "rank": null,
    "positionRank": 67,
    "stateRank": 41,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274482",
@@ -279,7 +266,7 @@
    "rank": null,
    "positionRank": 98,
    "stateRank": 49,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "266736",
@@ -290,10 +277,10 @@
    "state": "NJ",
    "grade": 71,
    "rank": null,
-   "positionRank": 158,
+   "positionRank": 159,
    "stateRank": 51,
-   "status": "Verbal"
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-02T12:12Z"
+ "fetchedAt": "2026-12-03T08:40Z"
 }

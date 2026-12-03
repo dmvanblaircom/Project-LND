@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "48",
  "classYear": 2027,
- "listed": 19,
+ "listed": 20,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -19,7 +19,7 @@
    "rank": null,
    "positionRank": 25,
    "stateRank": 61,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274010",
@@ -31,8 +31,8 @@
    "grade": 76,
    "rank": null,
    "positionRank": 123,
-   "stateRank": 134,
-   "status": "Verbal"
+   "stateRank": 135,
+   "status": "Signed"
   },
   {
    "id": "272731",
@@ -45,7 +45,20 @@
    "rank": null,
    "positionRank": 73,
    "stateRank": 7,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "274637",
+   "name": "Dai'Drien Parker",
+   "position": "OG",
+   "highSchool": null,
+   "city": "Oklahoma City",
+   "state": "OK",
+   "grade": 74,
+   "rank": 133,
+   "positionRank": 7,
+   "stateRank": 3,
+   "status": "Signed"
   },
   {
    "id": "272990",
@@ -58,7 +71,7 @@
    "rank": null,
    "positionRank": 112,
    "stateRank": 166,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273014",
@@ -71,7 +84,7 @@
    "rank": null,
    "positionRank": 167,
    "stateRank": 10,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273217",
@@ -94,9 +107,9 @@
    "city": "Rancho Cordova",
    "state": "CA",
    "grade": 73,
-   "rank": 220,
+   "rank": 233,
    "positionRank": 40,
-   "stateRank": 41,
+   "stateRank": 43,
    "status": "Verbal"
   },
   {
@@ -110,7 +123,7 @@
    "rank": null,
    "positionRank": 174,
    "stateRank": 13,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272708",
@@ -121,9 +134,9 @@
    "state": "NC",
    "grade": 73,
    "rank": null,
-   "positionRank": 127,
+   "positionRank": 128,
    "stateRank": 56,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273216",
@@ -134,9 +147,9 @@
    "state": "DE",
    "grade": 72,
    "rank": null,
-   "positionRank": 175,
+   "positionRank": 176,
    "stateRank": 6,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274011",
@@ -149,7 +162,7 @@
    "rank": null,
    "positionRank": 96,
    "stateRank": 7,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273219",
@@ -162,7 +175,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273220",
@@ -188,7 +201,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274009",
@@ -201,7 +214,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273218",
@@ -214,7 +227,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273439",
@@ -227,7 +240,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274008",
@@ -240,7 +253,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273371",
@@ -253,8 +266,8 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-02T12:10Z"
+ "fetchedAt": "2026-12-03T08:40Z"
 }

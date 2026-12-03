@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "195",
  "classYear": 2027,
- "listed": 18,
+ "listed": 21,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -19,7 +19,7 @@
    "rank": null,
    "positionRank": 120,
    "stateRank": 36,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273138",
@@ -32,7 +32,7 @@
    "rank": null,
    "positionRank": 16,
    "stateRank": 1,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "260600",
@@ -43,9 +43,9 @@
    "state": "NC",
    "grade": 76,
    "rank": null,
-   "positionRank": 156,
+   "positionRank": 157,
    "stateRank": 38,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273447",
@@ -58,7 +58,7 @@
    "rank": null,
    "positionRank": 82,
    "stateRank": 58,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271600",
@@ -71,7 +71,7 @@
    "rank": null,
    "positionRank": 175,
    "stateRank": 26,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273446",
@@ -82,9 +82,9 @@
    "state": "OH",
    "grade": 73,
    "rank": null,
-   "positionRank": 170,
+   "positionRank": 172,
    "stateRank": 70,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271359",
@@ -97,7 +97,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273543",
@@ -110,7 +110,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273450",
@@ -123,7 +123,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272304",
@@ -136,7 +136,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273451",
@@ -149,7 +149,33 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "275146",
+   "name": "Gabe Merrill",
+   "position": "OT",
+   "highSchool": "Canal Winchester High School",
+   "city": "Canal Winchester",
+   "state": "OH",
+   "grade": 43,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
+  },
+  {
+   "id": "275147",
+   "name": "Isaiah Kemper",
+   "position": "DE",
+   "highSchool": "Canal Winchester High School",
+   "city": "Canal Winchester",
+   "state": "OH",
+   "grade": 43,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
   },
   {
    "id": "273628",
@@ -162,7 +188,20 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "273727",
+   "name": "Jayden Remplet",
+   "position": "OT",
+   "highSchool": "Wyoming Seminary Prep School",
+   "city": "Kingston",
+   "state": "PA",
+   "grade": 43,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
   },
   {
    "id": "272957",
@@ -175,7 +214,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273144",
@@ -188,7 +227,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273449",
@@ -201,7 +240,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "275005",
@@ -227,7 +266,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273448",
@@ -240,8 +279,8 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-02T12:14Z"
+ "fetchedAt": "2026-12-03T08:41Z"
 }

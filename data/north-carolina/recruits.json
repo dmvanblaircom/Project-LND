@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "153",
  "classYear": 2027,
- "listed": 20,
+ "listed": 19,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -19,7 +19,7 @@
    "rank": 133,
    "positionRank": 16,
    "stateRank": 21,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "260607",
@@ -32,7 +32,7 @@
    "rank": 165,
    "positionRank": 31,
    "stateRank": 2,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "267636",
@@ -45,7 +45,7 @@
    "rank": 223,
    "positionRank": 15,
    "stateRank": 5,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "268592",
@@ -58,7 +58,7 @@
    "rank": null,
    "positionRank": 31,
    "stateRank": 32,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271378",
@@ -71,7 +71,7 @@
    "rank": null,
    "positionRank": 22,
    "stateRank": 34,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "268289",
@@ -84,7 +84,7 @@
    "rank": null,
    "positionRank": 25,
    "stateRank": 63,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "262671",
@@ -97,7 +97,7 @@
    "rank": null,
    "positionRank": 93,
    "stateRank": 11,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272937",
@@ -110,7 +110,7 @@
    "rank": null,
    "positionRank": 70,
    "stateRank": 29,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "266404",
@@ -123,7 +123,7 @@
    "rank": null,
    "positionRank": 41,
    "stateRank": 18,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "268536",
@@ -135,8 +135,8 @@
    "grade": 77,
    "rank": null,
    "positionRank": 52,
-   "stateRank": 99,
-   "status": "Verbal"
+   "stateRank": 100,
+   "status": "Signed"
   },
   {
    "id": "271620",
@@ -149,7 +149,7 @@
    "rank": null,
    "positionRank": 31,
    "stateRank": 27,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272009",
@@ -161,8 +161,8 @@
    "grade": 77,
    "rank": null,
    "positionRank": 80,
-   "stateRank": 103,
-   "status": "Verbal"
+   "stateRank": 104,
+   "status": "Signed"
   },
   {
    "id": "267370",
@@ -175,7 +175,7 @@
    "rank": null,
    "positionRank": 35,
    "stateRank": 28,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271352",
@@ -188,7 +188,7 @@
    "rank": null,
    "positionRank": 90,
    "stateRank": 117,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272572",
@@ -200,21 +200,8 @@
    "grade": 76,
    "rank": null,
    "positionRank": 43,
-   "stateRank": 148,
-   "status": "Verbal"
-  },
-  {
-   "id": "272710",
-   "name": "Neal Roberts",
-   "position": "OG",
-   "highSchool": "Winona High School",
-   "city": "Winona",
-   "state": "MS",
-   "grade": 75,
-   "rank": null,
-   "positionRank": 86,
-   "stateRank": 34,
-   "status": "Verbal"
+   "stateRank": 149,
+   "status": "Signed"
   },
   {
    "id": "271621",
@@ -227,7 +214,7 @@
    "rank": null,
    "positionRank": 111,
    "stateRank": 10,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274794",
@@ -239,8 +226,8 @@
    "grade": 73,
    "rank": null,
    "positionRank": 72,
-   "stateRank": 184,
-   "status": "Verbal"
+   "stateRank": 185,
+   "status": "Signed"
   },
   {
    "id": "271751",
@@ -251,9 +238,9 @@
    "state": "GA",
    "grade": 73,
    "rank": null,
-   "positionRank": 184,
-   "stateRank": 213,
-   "status": "Verbal"
+   "positionRank": 186,
+   "stateRank": 214,
+   "status": "Signed"
   },
   {
    "id": "274837",
@@ -265,9 +252,9 @@
    "grade": 68,
    "rank": null,
    "positionRank": 11,
-   "stateRank": 248,
-   "status": "Verbal"
+   "stateRank": 249,
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-02T12:13Z"
+ "fetchedAt": "2026-12-03T08:41Z"
 }

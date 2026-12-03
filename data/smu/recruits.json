@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2567",
  "classYear": 2027,
- "listed": 13,
+ "listed": 12,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -19,7 +19,7 @@
    "rank": 182,
    "positionRank": 12,
    "stateRank": 8,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "261511",
@@ -32,7 +32,7 @@
    "rank": null,
    "positionRank": 10,
    "stateRank": 40,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "266389",
@@ -45,7 +45,7 @@
    "rank": null,
    "positionRank": 35,
    "stateRank": 44,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "262166",
@@ -58,7 +58,7 @@
    "rank": null,
    "positionRank": 39,
    "stateRank": 50,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "262561",
@@ -71,20 +71,7 @@
    "rank": null,
    "positionRank": 55,
    "stateRank": 48,
-   "status": "Verbal"
-  },
-  {
-   "id": "264838",
-   "name": "Elijajuan Houston",
-   "position": "S",
-   "highSchool": "North Crowley High School",
-   "city": "Fort Worth",
-   "state": "TX",
-   "grade": 79,
-   "rank": null,
-   "positionRank": 45,
-   "stateRank": 66,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "261468",
@@ -97,7 +84,7 @@
    "rank": null,
    "positionRank": 54,
    "stateRank": 86,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "267135",
@@ -110,7 +97,7 @@
    "rank": null,
    "positionRank": 26,
    "stateRank": 88,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271768",
@@ -123,7 +110,7 @@
    "rank": null,
    "positionRank": 69,
    "stateRank": 56,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "264831",
@@ -135,8 +122,8 @@
    "grade": 76,
    "rank": null,
    "positionRank": 131,
-   "stateRank": 156,
-   "status": "Verbal"
+   "stateRank": 157,
+   "status": "Signed"
   },
   {
    "id": "272956",
@@ -148,8 +135,21 @@
    "grade": 74,
    "rank": null,
    "positionRank": 62,
-   "stateRank": 198,
-   "status": "Verbal"
+   "stateRank": 199,
+   "status": "Signed"
+  },
+  {
+   "id": "275050",
+   "name": "Chance Finley",
+   "position": "CB",
+   "highSchool": "Duncanville High School",
+   "city": "Duncanville",
+   "state": "TX",
+   "grade": 74,
+   "rank": null,
+   "positionRank": 148,
+   "stateRank": 201,
+   "status": "Signed"
   },
   {
    "id": "274990",
@@ -160,23 +160,10 @@
    "state": "TX",
    "grade": 74,
    "rank": null,
-   "positionRank": 95,
-   "stateRank": 201,
-   "status": "Verbal"
-  },
-  {
-   "id": "275050",
-   "name": "Chance Finley",
-   "position": "CB",
-   "highSchool": "Duncanville High School",
-   "city": "Duncanville",
-   "state": "TX",
-   "grade": 44,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Verbal"
+   "positionRank": 96,
+   "stateRank": 203,
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-02T12:15Z"
+ "fetchedAt": "2026-12-03T08:42Z"
 }

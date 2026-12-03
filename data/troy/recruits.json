@@ -5,9 +5,22 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2653",
  "classYear": 2027,
- "listed": 25,
+ "listed": 32,
  "committedElsewhere": 0,
  "recruits": [
+  {
+   "id": "274977",
+   "name": "Chase Meeking",
+   "position": "CB",
+   "highSchool": null,
+   "city": "Farmerville",
+   "state": "LA",
+   "grade": 76,
+   "rank": 18,
+   "positionRank": 4,
+   "stateRank": 1,
+   "status": "Signed"
+  },
   {
    "id": "271694",
    "name": "Makyree Cross",
@@ -18,8 +31,8 @@
    "grade": 76,
    "rank": null,
    "positionRank": 46,
-   "stateRank": 137,
-   "status": "Verbal"
+   "stateRank": 138,
+   "status": "Signed"
   },
   {
    "id": "274040",
@@ -32,7 +45,20 @@
    "rank": 77,
    "positionRank": 11,
    "stateRank": 2,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "274891",
+   "name": "Arterus Moffett",
+   "position": "CB",
+   "highSchool": null,
+   "city": "Loxley",
+   "state": "AL",
+   "grade": 74,
+   "rank": 81,
+   "positionRank": 19,
+   "stateRank": 5,
+   "status": "Signed"
   },
   {
    "id": "274535",
@@ -42,10 +68,10 @@
    "city": "Decatur",
    "state": "GA",
    "grade": 74,
-   "rank": 89,
-   "positionRank": 5,
+   "rank": 91,
+   "positionRank": 6,
    "stateRank": 8,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274907",
@@ -55,10 +81,10 @@
    "city": "Laurel",
    "state": "MS",
    "grade": 74,
-   "rank": 101,
+   "rank": 103,
    "positionRank": 5,
-   "stateRank": 11,
-   "status": "Verbal"
+   "stateRank": 12,
+   "status": "Signed"
   },
   {
    "id": "274537",
@@ -68,10 +94,10 @@
    "city": "Greenwood",
    "state": "MS",
    "grade": 74,
-   "rank": 121,
+   "rank": 125,
    "positionRank": 2,
-   "stateRank": 14,
-   "status": "Verbal"
+   "stateRank": 15,
+   "status": "Signed"
   },
   {
    "id": "274536",
@@ -81,10 +107,10 @@
    "city": "Ellisville",
    "state": "MS",
    "grade": 74,
-   "rank": 129,
+   "rank": 134,
    "positionRank": 7,
-   "stateRank": 16,
-   "status": "Verbal"
+   "stateRank": 17,
+   "status": "Signed"
   },
   {
    "id": "273130",
@@ -95,9 +121,9 @@
    "state": "AL",
    "grade": 74,
    "rank": null,
-   "positionRank": 108,
+   "positionRank": 109,
    "stateRank": 71,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272241",
@@ -109,7 +135,7 @@
    "grade": 74,
    "rank": null,
    "positionRank": 63,
-   "stateRank": 166,
+   "stateRank": 167,
    "status": "Verbal"
   },
   {
@@ -123,7 +149,7 @@
    "rank": null,
    "positionRank": 158,
    "stateRank": 38,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274983",
@@ -133,10 +159,10 @@
    "city": "Mobile",
    "state": "AL",
    "grade": 73,
-   "rank": 191,
-   "positionRank": 14,
+   "rank": 201,
+   "positionRank": 17,
    "stateRank": 9,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273607",
@@ -146,8 +172,8 @@
    "city": "Tuscaloosa",
    "state": "AL",
    "grade": 73,
-   "rank": 212,
-   "positionRank": 18,
+   "rank": 225,
+   "positionRank": 21,
    "stateRank": 12,
    "status": "Verbal"
   },
@@ -159,10 +185,10 @@
    "city": "Gulfport",
    "state": "MS",
    "grade": 73,
-   "rank": 215,
+   "rank": 228,
    "positionRank": 38,
-   "stateRank": 35,
-   "status": "Verbal"
+   "stateRank": 37,
+   "status": "Signed"
   },
   {
    "id": "267369",
@@ -175,7 +201,7 @@
    "rank": null,
    "positionRank": 125,
    "stateRank": 78,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273544",
@@ -187,8 +213,8 @@
    "grade": 72,
    "rank": null,
    "positionRank": 30,
-   "stateRank": 230,
-   "status": "Verbal"
+   "stateRank": 231,
+   "status": "Signed"
   },
   {
    "id": "261486",
@@ -201,7 +227,7 @@
    "rank": null,
    "positionRank": 208,
    "stateRank": 93,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274539",
@@ -214,7 +240,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273134",
@@ -227,20 +253,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
-  },
-  {
-   "id": "271651",
-   "name": "Dallas Williams",
-   "position": "CB",
-   "highSchool": "Center Hill High School",
-   "city": "Olive Branch",
-   "state": "MS",
-   "grade": 43,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274538",
@@ -253,7 +266,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273541",
@@ -266,7 +279,20 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "264729",
+   "name": "Kaiden James",
+   "position": "WR",
+   "highSchool": "Callaway High School",
+   "city": "Hogansville",
+   "state": "GA",
+   "grade": 43,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
   },
   {
    "id": "274032",
@@ -279,7 +305,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274033",
@@ -292,7 +318,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274540",
@@ -305,20 +331,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
-  },
-  {
-   "id": "274034",
-   "name": "Logan Murray",
-   "position": "OG",
-   "highSchool": "Davidson Academy",
-   "city": "Nashville",
-   "state": "TN",
-   "grade": 43,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273121",
@@ -331,8 +344,86 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "275157",
+   "name": "William Moseley",
+   "position": "LS",
+   "highSchool": "Valdosta High School",
+   "city": "Valdosta",
+   "state": "GA",
+   "grade": 43,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
+  },
+  {
+   "id": "275158",
+   "name": "Zion Picatoste",
+   "position": "K",
+   "highSchool": "Goshen High School",
+   "city": "Miami",
+   "state": "FL",
+   "grade": 43,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
+  },
+  {
+   "id": "275160",
+   "name": "Charleston Floyd",
+   "position": "OLB",
+   "highSchool": null,
+   "city": "Pensacola",
+   "state": "FL",
+   "grade": 4,
+   "rank": 245,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
+  },
+  {
+   "id": "275159",
+   "name": "Isaac Day",
+   "position": "RB",
+   "highSchool": null,
+   "city": "Drew",
+   "state": "MS",
+   "grade": 4,
+   "rank": 245,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
+  },
+  {
+   "id": "275161",
+   "name": "J.J. McCann",
+   "position": "OG",
+   "highSchool": null,
+   "city": "Gulfport",
+   "state": "MS",
+   "grade": 4,
+   "rank": 245,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
+  },
+  {
+   "id": "275162",
+   "name": "Jerone Baskin",
+   "position": "ILB",
+   "highSchool": null,
+   "city": "Columbus",
+   "state": "MS",
+   "grade": 4,
+   "rank": 245,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-02T12:16Z"
+ "fetchedAt": "2026-12-03T08:42Z"
 }

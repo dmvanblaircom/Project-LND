@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "41",
  "classYear": 2027,
- "listed": 29,
+ "listed": 30,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -19,7 +19,7 @@
    "rank": null,
    "positionRank": 60,
    "stateRank": 55,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273157",
@@ -32,7 +32,7 @@
    "rank": null,
    "positionRank": 92,
    "stateRank": 64,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272728",
@@ -45,7 +45,7 @@
    "rank": null,
    "positionRank": 38,
    "stateRank": 2,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272803",
@@ -58,7 +58,20 @@
    "rank": null,
    "positionRank": 81,
    "stateRank": 22,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "274792",
+   "name": "Jeremy Rawls",
+   "position": "OT",
+   "highSchool": "Dr. Thomas E. Randle High School",
+   "city": "Richmond",
+   "state": "TX",
+   "grade": 78,
+   "rank": null,
+   "positionRank": 71,
+   "stateRank": 91,
+   "status": "Signed"
   },
   {
    "id": "272542",
@@ -71,7 +84,7 @@
    "rank": null,
    "positionRank": 78,
    "stateRank": 21,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "265992",
@@ -82,9 +95,9 @@
    "state": "OH",
    "grade": 77,
    "rank": null,
-   "positionRank": 84,
+   "positionRank": 85,
    "stateRank": 33,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "267252",
@@ -97,7 +110,7 @@
    "rank": null,
    "positionRank": 57,
    "stateRank": 26,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274859",
@@ -110,7 +123,20 @@
    "rank": 22,
    "positionRank": 6,
    "stateRank": 2,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "271714",
+   "name": "Antwon Sanders",
+   "position": "RB",
+   "highSchool": "C. E. King High School",
+   "city": "Houston",
+   "state": "TX",
+   "grade": 76,
+   "rank": null,
+   "positionRank": 89,
+   "stateRank": 146,
+   "status": "Signed"
   },
   {
    "id": "271895",
@@ -121,9 +147,9 @@
    "state": "CT",
    "grade": 76,
    "rank": null,
-   "positionRank": 147,
+   "positionRank": 148,
    "stateRank": 5,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271384",
@@ -136,7 +162,7 @@
    "rank": null,
    "positionRank": 115,
    "stateRank": 127,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271410",
@@ -149,7 +175,7 @@
    "rank": null,
    "positionRank": 57,
    "stateRank": 146,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273078",
@@ -160,9 +186,9 @@
    "state": "OH",
    "grade": 75,
    "rank": null,
-   "positionRank": 89,
+   "positionRank": 90,
    "stateRank": 53,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272950",
@@ -173,9 +199,9 @@
    "state": "IN",
    "grade": 75,
    "rank": null,
-   "positionRank": 122,
+   "positionRank": 123,
    "stateRank": 25,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "261504",
@@ -188,7 +214,7 @@
    "rank": null,
    "positionRank": 77,
    "stateRank": 141,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272549",
@@ -199,9 +225,9 @@
    "state": "GA",
    "grade": 75,
    "rank": null,
-   "positionRank": 90,
-   "stateRank": 157,
-   "status": "Verbal"
+   "positionRank": 91,
+   "stateRank": 158,
+   "status": "Signed"
   },
   {
    "id": "274884",
@@ -214,7 +240,7 @@
    "rank": 73,
    "positionRank": 9,
    "stateRank": 9,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "265434",
@@ -227,7 +253,7 @@
    "rank": null,
    "positionRank": 60,
    "stateRank": 52,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "260704",
@@ -240,7 +266,7 @@
    "rank": null,
    "positionRank": 184,
    "stateRank": 42,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273255",
@@ -253,7 +279,7 @@
    "rank": null,
    "positionRank": 103,
    "stateRank": 38,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272588",
@@ -264,9 +290,9 @@
    "state": "OH",
    "grade": 73,
    "rank": null,
-   "positionRank": 168,
+   "positionRank": 169,
    "stateRank": 81,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271462",
@@ -278,8 +304,8 @@
    "grade": 73,
    "rank": null,
    "positionRank": 190,
-   "stateRank": 191,
-   "status": "Verbal"
+   "stateRank": 192,
+   "status": "Signed"
   },
   {
    "id": "272819",
@@ -292,7 +318,7 @@
    "rank": null,
    "positionRank": 163,
    "stateRank": 45,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272825",
@@ -303,9 +329,9 @@
    "state": "MS",
    "grade": 73,
    "rank": null,
-   "positionRank": 241,
-   "stateRank": 43,
-   "status": "Verbal"
+   "positionRank": 242,
+   "stateRank": 44,
+   "status": "Signed"
   },
   {
    "id": "272651",
@@ -318,20 +344,7 @@
    "rank": null,
    "positionRank": 69,
    "stateRank": 69,
-   "status": "Verbal"
-  },
-  {
-   "id": "272573",
-   "name": "Mikey Vernon",
-   "position": "WR",
-   "highSchool": "Armwood High School",
-   "city": "Seffner",
-   "state": "FL",
-   "grade": 73,
-   "rank": null,
-   "positionRank": 235,
-   "stateRank": 192,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273256",
@@ -343,8 +356,8 @@
    "grade": 73,
    "rank": null,
    "positionRank": 139,
-   "stateRank": 29,
-   "status": "Verbal"
+   "stateRank": 30,
+   "status": "Signed"
   },
   {
    "id": "274606",
@@ -357,7 +370,7 @@
    "rank": null,
    "positionRank": 104,
    "stateRank": 190,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "275006",
@@ -370,7 +383,7 @@
    "rank": null,
    "positionRank": 33,
    "stateRank": 86,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273497",
@@ -381,10 +394,10 @@
    "state": "NY",
    "grade": 72,
    "rank": null,
-   "positionRank": 173,
+   "positionRank": 174,
    "stateRank": 16,
-   "status": "Verbal"
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-02T12:16Z"
+ "fetchedAt": "2026-12-03T08:43Z"
 }

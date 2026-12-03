@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "23",
  "classYear": 2027,
- "listed": 10,
+ "listed": 11,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -19,7 +19,7 @@
    "rank": null,
    "positionRank": 83,
    "stateRank": 79,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "268467",
@@ -32,7 +32,7 @@
    "rank": null,
    "positionRank": 34,
    "stateRank": 74,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271859",
@@ -43,9 +43,9 @@
    "state": "CA",
    "grade": 74,
    "rank": null,
-   "positionRank": 211,
+   "positionRank": 212,
    "stateRank": 125,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272988",
@@ -56,9 +56,9 @@
    "state": "CA",
    "grade": 74,
    "rank": null,
-   "positionRank": 165,
+   "positionRank": 167,
    "stateRank": 149,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "259610",
@@ -69,9 +69,9 @@
    "state": "CA",
    "grade": 73,
    "rank": null,
-   "positionRank": 133,
+   "positionRank": 134,
    "stateRank": 174,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271800",
@@ -84,7 +84,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273429",
@@ -110,7 +110,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273412",
@@ -123,7 +123,20 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "275083",
+   "name": "Raymond Langi",
+   "position": "DT",
+   "highSchool": "Orange Lutheran High School",
+   "city": "Orange",
+   "state": "CA",
+   "grade": 43,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
   },
   {
    "id": "273419",
@@ -136,8 +149,8 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-02T12:15Z"
+ "fetchedAt": "2026-12-03T08:42Z"
 }

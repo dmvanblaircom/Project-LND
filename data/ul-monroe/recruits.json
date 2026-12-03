@@ -5,22 +5,9 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2433",
  "classYear": 2027,
- "listed": 4,
+ "listed": 10,
  "committedElsewhere": 0,
  "recruits": [
-  {
-   "id": "274637",
-   "name": "Dai'Drien Parker",
-   "position": "OG",
-   "highSchool": null,
-   "city": "Oklahoma City",
-   "state": "OK",
-   "grade": 74,
-   "rank": 128,
-   "positionRank": 6,
-   "stateRank": 3,
-   "status": "Verbal"
-  },
   {
    "id": "275041",
    "name": "Zaylin Dedeaux",
@@ -29,10 +16,75 @@
    "city": "Ocean Springs",
    "state": "MS",
    "grade": 74,
-   "rank": 160,
+   "rank": 166,
    "positionRank": 13,
-   "stateRank": 24,
-   "status": "Verbal"
+   "stateRank": 25,
+   "status": "Signed"
+  },
+  {
+   "id": "275112",
+   "name": "Jaden Landrum",
+   "position": "TE-Y",
+   "highSchool": null,
+   "city": "Garden City",
+   "state": "KS",
+   "grade": 73,
+   "rank": 176,
+   "positionRank": 7,
+   "stateRank": 3,
+   "status": "Signed"
+  },
+  {
+   "id": "275109",
+   "name": "Josiah Bushnell",
+   "position": "RB",
+   "highSchool": null,
+   "city": "Corsicana",
+   "state": "TX",
+   "grade": 73,
+   "rank": 183,
+   "positionRank": 16,
+   "stateRank": 14,
+   "status": "Signed"
+  },
+  {
+   "id": "275116",
+   "name": "Todd James",
+   "position": "WR",
+   "highSchool": null,
+   "city": "Oklahoma City",
+   "state": "OK",
+   "grade": 73,
+   "rank": 209,
+   "positionRank": 22,
+   "stateRank": 7,
+   "status": "Signed"
+  },
+  {
+   "id": "275114",
+   "name": "Michael Pride Jr.",
+   "position": "OG",
+   "highSchool": null,
+   "city": "Olive Branch",
+   "state": "MS",
+   "grade": 73,
+   "rank": 214,
+   "positionRank": 11,
+   "stateRank": 33,
+   "status": "Signed"
+  },
+  {
+   "id": "275111",
+   "name": "Clifton Gooden",
+   "position": "DE",
+   "highSchool": null,
+   "city": "Tyler",
+   "state": "TX",
+   "grade": 73,
+   "rank": 237,
+   "positionRank": 17,
+   "stateRank": 21,
+   "status": "Signed"
   },
   {
    "id": "273552",
@@ -44,8 +96,8 @@
    "grade": 72,
    "rank": null,
    "positionRank": 94,
-   "stateRank": 61,
-   "status": "Verbal"
+   "stateRank": 62,
+   "status": "Signed"
   },
   {
    "id": "264821",
@@ -58,8 +110,34 @@
    "rank": null,
    "positionRank": 103,
    "stateRank": 29,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "275115",
+   "name": "Michael McDonald",
+   "position": "CB",
+   "highSchool": null,
+   "city": "Cape Coral",
+   "state": "FL",
+   "grade": 4,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
+  },
+  {
+   "id": "275117",
+   "name": "Nazir Adams",
+   "position": "DE",
+   "highSchool": null,
+   "city": "Tyler",
+   "state": "TX",
+   "grade": 4,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-02T12:16Z"
+ "fetchedAt": "2026-12-03T08:43Z"
 }

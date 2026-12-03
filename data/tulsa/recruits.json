@@ -19,20 +19,7 @@
    "rank": null,
    "positionRank": 106,
    "stateRank": 34,
-   "status": "Verbal"
-  },
-  {
-   "id": "267940",
-   "name": "Trysten Shaw",
-   "position": "WR",
-   "highSchool": "Timberview High School",
-   "city": "Arlington",
-   "state": "TX",
-   "grade": 76,
-   "rank": null,
-   "positionRank": 143,
-   "stateRank": 136,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272510",
@@ -44,8 +31,8 @@
    "grade": 74,
    "rank": null,
    "positionRank": 69,
-   "stateRank": 221,
-   "status": "Verbal"
+   "stateRank": 223,
+   "status": "Signed"
   },
   {
    "id": "265970",
@@ -56,8 +43,8 @@
    "state": "TX",
    "grade": 73,
    "rank": null,
-   "positionRank": 247,
-   "stateRank": 251,
+   "positionRank": 248,
+   "stateRank": 253,
    "status": "Verbal"
   },
   {
@@ -70,8 +57,8 @@
    "grade": 73,
    "rank": null,
    "positionRank": 83,
-   "stateRank": 204,
-   "status": "Verbal"
+   "stateRank": 205,
+   "status": "Signed"
   },
   {
    "id": "274035",
@@ -83,8 +70,8 @@
    "grade": 73,
    "rank": null,
    "positionRank": 141,
-   "stateRank": 55,
-   "status": "Verbal"
+   "stateRank": 56,
+   "status": "Signed"
   },
   {
    "id": "268520",
@@ -134,9 +121,22 @@
    "state": "MO",
    "grade": 72,
    "rank": null,
-   "positionRank": 139,
+   "positionRank": 140,
    "stateRank": 24,
    "status": "Verbal"
+  },
+  {
+   "id": "275056",
+   "name": "Eli Fung",
+   "position": "K",
+   "highSchool": "Alexandria Senior High School",
+   "city": "Alexandria",
+   "state": "LA",
+   "grade": 44,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
   },
   {
    "id": "271918",
@@ -162,7 +162,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273213",
@@ -201,7 +201,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273533",
@@ -230,5 +230,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-02T12:16Z"
+ "fetchedAt": "2026-12-03T08:42Z"
 }

@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "55",
  "classYear": 2027,
- "listed": 26,
+ "listed": 29,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -19,7 +19,7 @@
    "rank": null,
    "positionRank": 39,
    "stateRank": 24,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "265016",
@@ -32,20 +32,7 @@
    "rank": null,
    "positionRank": 144,
    "stateRank": 147,
-   "status": "Verbal"
-  },
-  {
-   "id": "273676",
-   "name": "Lennox White",
-   "position": "OLB",
-   "highSchool": "Tupelo High School",
-   "city": "Tupelo",
-   "state": "MS",
-   "grade": 75,
-   "rank": null,
-   "positionRank": 91,
-   "stateRank": 35,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274494",
@@ -58,7 +45,7 @@
    "rank": null,
    "positionRank": 53,
    "stateRank": 142,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273190",
@@ -69,9 +56,9 @@
    "state": "AL",
    "grade": 74,
    "rank": null,
-   "positionRank": 148,
+   "positionRank": 149,
    "stateRank": 63,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272629",
@@ -84,7 +71,7 @@
    "rank": null,
    "positionRank": 73,
    "stateRank": 69,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272122",
@@ -95,7 +82,7 @@
    "state": "FL",
    "grade": 74,
    "rank": null,
-   "positionRank": 107,
+   "positionRank": 108,
    "stateRank": 178,
    "status": "Verbal"
   },
@@ -110,7 +97,7 @@
    "rank": null,
    "positionRank": 174,
    "stateRank": 174,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273230",
@@ -123,7 +110,7 @@
    "rank": null,
    "positionRank": 58,
    "stateRank": 64,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273231",
@@ -134,9 +121,9 @@
    "state": "AL",
    "grade": 74,
    "rank": null,
-   "positionRank": 228,
+   "positionRank": 229,
    "stateRank": 70,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "264745",
@@ -147,9 +134,9 @@
    "state": "GA",
    "grade": 73,
    "rank": null,
-   "positionRank": 252,
-   "stateRank": 214,
-   "status": "Verbal"
+   "positionRank": 253,
+   "stateRank": 215,
+   "status": "Signed"
   },
   {
    "id": "273224",
@@ -160,9 +147,22 @@
    "state": "TN",
    "grade": 71,
    "rank": null,
-   "positionRank": 268,
-   "stateRank": 81,
-   "status": "Verbal"
+   "positionRank": 269,
+   "stateRank": 82,
+   "status": "Signed"
+  },
+  {
+   "id": "273657",
+   "name": "Parker Gervais",
+   "position": "TE-Y",
+   "highSchool": "Christopher Columbus High School",
+   "city": "Miami",
+   "state": "FL",
+   "grade": 71,
+   "rank": null,
+   "positionRank": 37,
+   "stateRank": 254,
+   "status": "Signed"
   },
   {
    "id": "273225",
@@ -174,8 +174,8 @@
    "grade": 71,
    "rank": null,
    "positionRank": 39,
-   "stateRank": 80,
-   "status": "Verbal"
+   "stateRank": 81,
+   "status": "Signed"
   },
   {
    "id": "273496",
@@ -188,7 +188,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274493",
@@ -214,7 +214,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273226",
@@ -227,7 +227,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273187",
@@ -240,7 +240,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273124",
@@ -253,7 +253,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273126",
@@ -266,7 +266,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274495",
@@ -279,7 +279,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273019",
@@ -292,7 +292,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273499",
@@ -305,7 +305,20 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "275129",
+   "name": "Kannon Smith",
+   "position": "CB",
+   "highSchool": "Centennial High School",
+   "city": "Roswell",
+   "state": "GA",
+   "grade": 43,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
   },
   {
    "id": "274492",
@@ -318,7 +331,20 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "273437",
+   "name": "MarQuaVious McNeal",
+   "position": "ATH",
+   "highSchool": "Jacksonville High School",
+   "city": "Jacksonville",
+   "state": "AL",
+   "grade": 43,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
   },
   {
    "id": "271331",
@@ -331,7 +357,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273113",
@@ -344,8 +370,21 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "275169",
+   "name": "Read Barber",
+   "position": "K",
+   "highSchool": "Westbrook Christian School",
+   "city": "Rainbow City",
+   "state": "AL",
+   "grade": 43,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-02T12:11Z"
+ "fetchedAt": "2026-12-03T08:40Z"
 }

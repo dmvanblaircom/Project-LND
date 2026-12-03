@@ -5,22 +5,9 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2638",
  "classYear": 2027,
- "listed": 10,
+ "listed": 8,
  "committedElsewhere": 0,
  "recruits": [
-  {
-   "id": "273316",
-   "name": "Patrick Oliver",
-   "position": "CB",
-   "highSchool": "Dr. Thomas E. Randle High School",
-   "city": "Richmond",
-   "state": "TX",
-   "grade": 73,
-   "rank": null,
-   "positionRank": 176,
-   "stateRank": 242,
-   "status": "Verbal"
-  },
   {
    "id": "273177",
    "name": "Samuel Weary",
@@ -30,8 +17,8 @@
    "state": "TX",
    "grade": 73,
    "rank": null,
-   "positionRank": 118,
-   "stateRank": 248,
+   "positionRank": 119,
+   "stateRank": 250,
    "status": "Verbal"
   },
   {
@@ -44,7 +31,7 @@
    "grade": 73,
    "rank": null,
    "positionRank": 106,
-   "stateRank": 228,
+   "stateRank": 230,
    "status": "Verbal"
   },
   {
@@ -57,7 +44,7 @@
    "grade": 72,
    "rank": null,
    "positionRank": 38,
-   "stateRank": 283,
+   "stateRank": 285,
    "status": "Verbal"
   },
   {
@@ -100,19 +87,6 @@
    "status": "Verbal"
   },
   {
-   "id": "273374",
-   "name": "Joshua Ochelli",
-   "position": "DE",
-   "highSchool": "Travis High School",
-   "city": "Richmond",
-   "state": "TX",
-   "grade": 43,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Verbal"
-  },
-  {
    "id": "273110",
    "name": "Maxwell Nichols",
    "position": "WR",
@@ -139,5 +113,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-02T12:17Z"
+ "fetchedAt": "2026-12-03T08:43Z"
 }

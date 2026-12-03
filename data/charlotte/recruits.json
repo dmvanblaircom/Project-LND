@@ -17,9 +17,9 @@
    "state": "SC",
    "grade": 76,
    "rank": null,
-   "positionRank": 150,
+   "positionRank": 151,
    "stateRank": 23,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272949",
@@ -30,9 +30,9 @@
    "state": "NC",
    "grade": 74,
    "rank": null,
-   "positionRank": 217,
+   "positionRank": 218,
    "stateRank": 46,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "265399",
@@ -43,9 +43,9 @@
    "state": "TN",
    "grade": 73,
    "rank": null,
-   "positionRank": 131,
-   "stateRank": 72,
-   "status": "Verbal"
+   "positionRank": 132,
+   "stateRank": 73,
+   "status": "Signed"
   },
   {
    "id": "271398",
@@ -57,8 +57,8 @@
    "grade": 73,
    "rank": null,
    "positionRank": 27,
-   "stateRank": 244,
-   "status": "Verbal"
+   "stateRank": 246,
+   "status": "Signed"
   },
   {
    "id": "272627",
@@ -71,7 +71,7 @@
    "rank": null,
    "positionRank": 147,
    "stateRank": 241,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273604",
@@ -84,7 +84,7 @@
    "rank": null,
    "positionRank": 190,
    "stateRank": 61,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271301",
@@ -95,9 +95,9 @@
    "state": "GA",
    "grade": 72,
    "rank": null,
-   "positionRank": 265,
-   "stateRank": 228,
-   "status": "Verbal"
+   "positionRank": 266,
+   "stateRank": 229,
+   "status": "Signed"
   },
   {
    "id": "265045",
@@ -108,9 +108,9 @@
    "state": "FL",
    "grade": 72,
    "rank": null,
-   "positionRank": 260,
+   "positionRank": 261,
    "stateRank": 239,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272439",
@@ -122,8 +122,8 @@
    "grade": 71,
    "rank": null,
    "positionRank": 102,
-   "stateRank": 240,
-   "status": "Verbal"
+   "stateRank": 241,
+   "status": "Signed"
   },
   {
    "id": "273195",
@@ -136,7 +136,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273193",
@@ -149,8 +149,8 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-02T12:10Z"
+ "fetchedAt": "2026-12-03T08:39Z"
 }

@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "242",
  "classYear": 2027,
- "listed": 8,
+ "listed": 10,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -18,8 +18,8 @@
    "grade": 75,
    "rank": null,
    "positionRank": 88,
-   "stateRank": 180,
-   "status": "Verbal"
+   "stateRank": 181,
+   "status": "Signed"
   },
   {
    "id": "271574",
@@ -31,8 +31,8 @@
    "grade": 75,
    "rank": null,
    "positionRank": 139,
-   "stateRank": 163,
-   "status": "Verbal"
+   "stateRank": 164,
+   "status": "Signed"
   },
   {
    "id": "271391",
@@ -44,8 +44,8 @@
    "grade": 73,
    "rank": null,
    "positionRank": 145,
-   "stateRank": 45,
-   "status": "Verbal"
+   "stateRank": 46,
+   "status": "Signed"
   },
   {
    "id": "273205",
@@ -56,9 +56,9 @@
    "state": "TX",
    "grade": 73,
    "rank": null,
-   "positionRank": 132,
-   "stateRank": 270,
-   "status": "Verbal"
+   "positionRank": 133,
+   "stateRank": 272,
+   "status": "Signed"
   },
   {
    "id": "272672",
@@ -69,9 +69,9 @@
    "state": "TX",
    "grade": 73,
    "rank": null,
-   "positionRank": 173,
-   "stateRank": 233,
-   "status": "Verbal"
+   "positionRank": 175,
+   "stateRank": 235,
+   "status": "Signed"
   },
   {
    "id": "273559",
@@ -84,7 +84,7 @@
    "rank": null,
    "positionRank": 86,
    "stateRank": 245,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273206",
@@ -97,7 +97,20 @@
    "rank": null,
    "positionRank": 35,
    "stateRank": 6,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "275055",
+   "name": "Jackson Van Wie",
+   "position": "OLB",
+   "highSchool": "Memorial High School",
+   "city": "Houston",
+   "state": "TX",
+   "grade": 43,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
   },
   {
    "id": "273406",
@@ -110,8 +123,21 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "273374",
+   "name": "Joshua Ochelli",
+   "position": "DE",
+   "highSchool": "Travis High School",
+   "city": "Richmond",
+   "state": "TX",
+   "grade": 43,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-02T12:14Z"
+ "fetchedAt": "2026-12-03T08:42Z"
 }

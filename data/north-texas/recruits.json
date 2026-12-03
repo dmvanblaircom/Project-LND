@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "249",
  "classYear": 2027,
- "listed": 27,
+ "listed": 28,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -32,7 +32,7 @@
    "rank": null,
    "positionRank": 38,
    "stateRank": 83,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "268514",
@@ -44,8 +44,21 @@
    "grade": 76,
    "rank": null,
    "positionRank": 117,
-   "stateRank": 152,
-   "status": "Verbal"
+   "stateRank": 153,
+   "status": "Signed"
+  },
+  {
+   "id": "267940",
+   "name": "Trysten Shaw",
+   "position": "WR",
+   "highSchool": "Timberview High School",
+   "city": "Arlington",
+   "state": "TX",
+   "grade": 76,
+   "rank": null,
+   "positionRank": 144,
+   "stateRank": 137,
+   "status": "Signed"
   },
   {
    "id": "265922",
@@ -57,8 +70,8 @@
    "grade": 75,
    "rank": null,
    "positionRank": 78,
-   "stateRank": 186,
-   "status": "Verbal"
+   "stateRank": 187,
+   "status": "Signed"
   },
   {
    "id": "274420",
@@ -70,8 +83,8 @@
    "grade": 75,
    "rank": null,
    "positionRank": 143,
-   "stateRank": 168,
-   "status": "Verbal"
+   "stateRank": 169,
+   "status": "Signed"
   },
   {
    "id": "274022",
@@ -82,9 +95,9 @@
    "state": "TX",
    "grade": 75,
    "rank": null,
-   "positionRank": 186,
-   "stateRank": 173,
-   "status": "Verbal"
+   "positionRank": 187,
+   "stateRank": 174,
+   "status": "Signed"
   },
   {
    "id": "272939",
@@ -96,8 +109,8 @@
    "grade": 75,
    "rank": null,
    "positionRank": 98,
-   "stateRank": 181,
-   "status": "Verbal"
+   "stateRank": 182,
+   "status": "Signed"
   },
   {
    "id": "268559",
@@ -108,9 +121,9 @@
    "state": "CA",
    "grade": 74,
    "rank": null,
-   "positionRank": 91,
+   "positionRank": 92,
    "stateRank": 145,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273189",
@@ -122,8 +135,8 @@
    "grade": 74,
    "rank": null,
    "positionRank": 59,
-   "stateRank": 206,
-   "status": "Verbal"
+   "stateRank": 208,
+   "status": "Signed"
   },
   {
    "id": "273034",
@@ -134,9 +147,9 @@
    "state": "TX",
    "grade": 73,
    "rank": null,
-   "positionRank": 134,
-   "stateRank": 272,
-   "status": "Verbal"
+   "positionRank": 135,
+   "stateRank": 274,
+   "status": "Signed"
   },
   {
    "id": "273250",
@@ -149,7 +162,7 @@
    "rank": null,
    "positionRank": 135,
    "stateRank": 9,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273200",
@@ -161,7 +174,7 @@
    "grade": 73,
    "rank": null,
    "positionRank": 75,
-   "stateRank": 231,
+   "stateRank": 233,
    "status": "Verbal"
   },
   {
@@ -173,9 +186,9 @@
    "state": "TX",
    "grade": 73,
    "rank": null,
-   "positionRank": 166,
-   "stateRank": 267,
-   "status": "Verbal"
+   "positionRank": 167,
+   "stateRank": 269,
+   "status": "Signed"
   },
   {
    "id": "271425",
@@ -187,8 +200,8 @@
    "grade": 73,
    "rank": null,
    "positionRank": 126,
-   "stateRank": 245,
-   "status": "Verbal"
+   "stateRank": 247,
+   "status": "Signed"
   },
   {
    "id": "272941",
@@ -200,8 +213,8 @@
    "grade": 73,
    "rank": null,
    "positionRank": 130,
-   "stateRank": 247,
-   "status": "Verbal"
+   "stateRank": 249,
+   "status": "Signed"
   },
   {
    "id": "273201",
@@ -213,8 +226,8 @@
    "grade": 73,
    "rank": null,
    "positionRank": 171,
-   "stateRank": 259,
-   "status": "Verbal"
+   "stateRank": 261,
+   "status": "Signed"
   },
   {
    "id": "273307",
@@ -225,9 +238,9 @@
    "state": "TX",
    "grade": 73,
    "rank": null,
-   "positionRank": 174,
-   "stateRank": 236,
-   "status": "Verbal"
+   "positionRank": 176,
+   "stateRank": 238,
+   "status": "Signed"
   },
   {
    "id": "273252",
@@ -239,8 +252,8 @@
    "grade": 73,
    "rank": null,
    "positionRank": 132,
-   "stateRank": 258,
-   "status": "Verbal"
+   "stateRank": 260,
+   "status": "Signed"
   },
   {
    "id": "273108",
@@ -251,9 +264,9 @@
    "state": "TX",
    "grade": 73,
    "rank": null,
-   "positionRank": 169,
-   "stateRank": 232,
-   "status": "Verbal"
+   "positionRank": 171,
+   "stateRank": 234,
+   "status": "Signed"
   },
   {
    "id": "274694",
@@ -265,7 +278,7 @@
    "grade": 73,
    "rank": null,
    "positionRank": 203,
-   "stateRank": 257,
+   "stateRank": 259,
    "status": "Verbal"
   },
   {
@@ -279,7 +292,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273204",
@@ -292,7 +305,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273322",
@@ -305,7 +318,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273357",
@@ -318,7 +331,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273484",
@@ -331,7 +344,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273203",
@@ -344,7 +357,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274839",
@@ -360,5 +373,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-02T12:13Z"
+ "fetchedAt": "2026-12-03T08:41Z"
 }

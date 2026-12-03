@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "96",
  "classYear": 2027,
- "listed": 28,
+ "listed": 30,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -19,7 +19,7 @@
    "rank": 89,
    "positionRank": 3,
    "stateRank": 7,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "261492",
@@ -32,7 +32,7 @@
    "rank": 179,
    "positionRank": 13,
    "stateRank": 9,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271482",
@@ -45,7 +45,7 @@
    "rank": 207,
    "positionRank": 15,
    "stateRank": 23,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "268381",
@@ -71,7 +71,7 @@
    "rank": null,
    "positionRank": 26,
    "stateRank": 12,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "268386",
@@ -84,7 +84,7 @@
    "rank": null,
    "positionRank": 17,
    "stateRank": 5,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "261536",
@@ -97,7 +97,7 @@
    "rank": null,
    "positionRank": 34,
    "stateRank": 20,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271669",
@@ -110,7 +110,7 @@
    "rank": null,
    "positionRank": 23,
    "stateRank": 19,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271481",
@@ -123,7 +123,7 @@
    "rank": null,
    "positionRank": 26,
    "stateRank": 50,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "267357",
@@ -136,7 +136,7 @@
    "rank": null,
    "positionRank": 29,
    "stateRank": 12,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "268518",
@@ -149,7 +149,7 @@
    "rank": null,
    "positionRank": 41,
    "stateRank": 17,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "261535",
@@ -162,7 +162,7 @@
    "rank": null,
    "positionRank": 52,
    "stateRank": 16,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "268535",
@@ -175,7 +175,7 @@
    "rank": null,
    "positionRank": 33,
    "stateRank": 11,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "268147",
@@ -188,7 +188,7 @@
    "rank": null,
    "positionRank": 20,
    "stateRank": 12,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "259850",
@@ -201,7 +201,7 @@
    "rank": null,
    "positionRank": 5,
    "stateRank": 9,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "261487",
@@ -214,7 +214,7 @@
    "rank": null,
    "positionRank": 80,
    "stateRank": 25,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "265070",
@@ -227,7 +227,7 @@
    "rank": null,
    "positionRank": 49,
    "stateRank": 63,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271315",
@@ -240,7 +240,7 @@
    "rank": null,
    "positionRank": 65,
    "stateRank": 10,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "265018",
@@ -253,7 +253,7 @@
    "rank": null,
    "positionRank": 24,
    "stateRank": 53,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271457",
@@ -266,7 +266,7 @@
    "rank": null,
    "positionRank": 21,
    "stateRank": 7,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "265998",
@@ -279,7 +279,7 @@
    "rank": null,
    "positionRank": 112,
    "stateRank": 80,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271815",
@@ -292,7 +292,7 @@
    "rank": null,
    "positionRank": 11,
    "stateRank": 13,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272194",
@@ -305,7 +305,7 @@
    "rank": null,
    "positionRank": 70,
    "stateRank": 3,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "266013",
@@ -318,7 +318,7 @@
    "rank": null,
    "positionRank": 47,
    "stateRank": 28,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271689",
@@ -331,7 +331,7 @@
    "rank": null,
    "positionRank": 82,
    "stateRank": 42,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "268544",
@@ -344,7 +344,7 @@
    "rank": null,
    "positionRank": 74,
    "stateRank": 30,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "265991",
@@ -355,9 +355,9 @@
    "state": "OH",
    "grade": 77,
    "rank": null,
-   "positionRank": 76,
+   "positionRank": 77,
    "stateRank": 31,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272667",
@@ -370,8 +370,34 @@
    "rank": null,
    "positionRank": 15,
    "stateRank": 16,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "275099",
+   "name": "Steven Fox Jr.",
+   "position": "S",
+   "highSchool": null,
+   "city": "Nelsonville",
+   "state": "OH",
+   "grade": 74,
+   "rank": 143,
+   "positionRank": 20,
+   "stateRank": 2,
+   "status": "Signed"
+  },
+  {
+   "id": "275100",
+   "name": "Tom Williams",
+   "position": "K",
+   "highSchool": "Marist Regional College",
+   "city": "Burnie",
+   "state": "AUS",
+   "grade": 44,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-02T12:12Z"
+ "fetchedAt": "2026-12-03T08:40Z"
 }

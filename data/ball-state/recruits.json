@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2050",
  "classYear": 2027,
- "listed": 12,
+ "listed": 14,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -19,7 +19,7 @@
    "rank": null,
    "positionRank": 23,
    "stateRank": 20,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272585",
@@ -30,9 +30,9 @@
    "state": "KY",
    "grade": 73,
    "rank": null,
-   "positionRank": 177,
+   "positionRank": 179,
    "stateRank": 24,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272586",
@@ -45,7 +45,7 @@
    "rank": null,
    "positionRank": 77,
    "stateRank": 27,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "262670",
@@ -56,22 +56,9 @@
    "state": "KY",
    "grade": 73,
    "rank": null,
-   "positionRank": 97,
+   "positionRank": 98,
    "stateRank": 25,
-   "status": "Verbal"
-  },
-  {
-   "id": "273331",
-   "name": "Jaiden Daniels",
-   "position": "CB",
-   "highSchool": "Archbishop Hoban High School",
-   "city": "Akron",
-   "state": "OH",
-   "grade": 72,
-   "rank": null,
-   "positionRank": 190,
-   "stateRank": 85,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273179",
@@ -84,7 +71,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273329",
@@ -97,7 +84,20 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "275069",
+   "name": "Conner Welch",
+   "position": "TE-H",
+   "highSchool": "Wheeler High School",
+   "city": "Valparaiso",
+   "state": "IN",
+   "grade": 43,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
   },
   {
    "id": "271603",
@@ -110,7 +110,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272951",
@@ -123,7 +123,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274498",
@@ -149,7 +149,33 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "275068",
+   "name": "Oliver Rusher",
+   "position": "OG",
+   "highSchool": "Christ Prep Academy",
+   "city": "Independence",
+   "state": "MO",
+   "grade": 43,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
+  },
+  {
+   "id": "275070",
+   "name": "Quinn Vaka",
+   "position": "TE-H",
+   "highSchool": "Mill Valley High School",
+   "city": "Shawnee",
+   "state": "KS",
+   "grade": 43,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
   },
   {
    "id": "273282",
@@ -162,8 +188,8 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-02T12:09Z"
+ "fetchedAt": "2026-12-03T08:39Z"
 }

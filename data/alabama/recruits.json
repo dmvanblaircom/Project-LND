@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "333",
  "classYear": 2027,
- "listed": 21,
+ "listed": 23,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -19,20 +19,7 @@
    "rank": 8,
    "positionRank": 1,
    "stateRank": 1,
-   "status": "Verbal"
-  },
-  {
-   "id": "261542",
-   "name": "Osani Gayles",
-   "position": "WR",
-   "highSchool": "IMG Academy",
-   "city": "Bradenton",
-   "state": "FL",
-   "grade": 88,
-   "rank": 28,
-   "positionRank": 7,
-   "stateRank": 6,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "257087",
@@ -45,7 +32,7 @@
    "rank": 239,
    "positionRank": 16,
    "stateRank": 12,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274854",
@@ -71,7 +58,7 @@
    "rank": null,
    "positionRank": 34,
    "stateRank": 20,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "267351",
@@ -84,7 +71,7 @@
    "rank": null,
    "positionRank": 27,
    "stateRank": 11,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "261559",
@@ -97,7 +84,7 @@
    "rank": null,
    "positionRank": 30,
    "stateRank": 37,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271227",
@@ -113,6 +100,19 @@
    "status": "Verbal"
   },
   {
+   "id": "274627",
+   "name": "Hayden Lowe",
+   "position": "DE",
+   "highSchool": null,
+   "city": "Westlake Village",
+   "state": "CA",
+   "grade": 79,
+   "rank": 5,
+   "positionRank": 1,
+   "stateRank": 1,
+   "status": "Signed"
+  },
+  {
    "id": "272522",
    "name": "Cedrick Simmons",
    "position": "WR",
@@ -123,7 +123,7 @@
    "rank": null,
    "positionRank": 88,
    "stateRank": 28,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272580",
@@ -136,7 +136,7 @@
    "rank": null,
    "positionRank": 59,
    "stateRank": 30,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271467",
@@ -149,7 +149,7 @@
    "rank": null,
    "positionRank": 85,
    "stateRank": 34,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273055",
@@ -162,7 +162,7 @@
    "rank": null,
    "positionRank": 52,
    "stateRank": 44,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272560",
@@ -174,8 +174,8 @@
    "grade": 77,
    "rank": null,
    "positionRank": 87,
-   "stateRank": 115,
-   "status": "Verbal"
+   "stateRank": 116,
+   "status": "Signed"
   },
   {
    "id": "261575",
@@ -188,7 +188,7 @@
    "rank": null,
    "positionRank": 41,
    "stateRank": 22,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "262020",
@@ -201,7 +201,7 @@
    "rank": null,
    "positionRank": 40,
    "stateRank": 74,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272642",
@@ -214,7 +214,7 @@
    "rank": null,
    "positionRank": 112,
    "stateRank": 52,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "266510",
@@ -227,7 +227,7 @@
    "rank": null,
    "positionRank": 12,
    "stateRank": 26,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272546",
@@ -240,7 +240,20 @@
    "rank": null,
    "positionRank": 65,
    "stateRank": 51,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "274975",
+   "name": "Lo'Kavion Jackson",
+   "position": "S",
+   "highSchool": null,
+   "city": "Lynn Haven",
+   "state": "FL",
+   "grade": 75,
+   "rank": 44,
+   "positionRank": 3,
+   "stateRank": 7,
+   "status": "Signed"
   },
   {
    "id": "274681",
@@ -253,7 +266,7 @@
    "rank": null,
    "positionRank": 83,
    "stateRank": 59,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272594",
@@ -265,8 +278,8 @@
    "grade": 74,
    "rank": null,
    "positionRank": 12,
-   "stateRank": 224,
-   "status": "Verbal"
+   "stateRank": 226,
+   "status": "Signed"
   },
   {
    "id": "271539",
@@ -279,8 +292,21 @@
    "rank": null,
    "positionRank": 54,
    "stateRank": 11,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "273183",
+   "name": "Tavarco Jackson",
+   "position": "ATH",
+   "highSchool": "Melrose High School",
+   "city": "Memphis",
+   "state": "TN",
+   "grade": 74,
+   "rank": null,
+   "positionRank": 84,
+   "stateRank": 57,
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-02T12:09Z"
+ "fetchedAt": "2026-12-03T08:39Z"
 }

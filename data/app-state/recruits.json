@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2026",
  "classYear": 2027,
- "listed": 18,
+ "listed": 20,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -19,7 +19,7 @@
    "rank": null,
    "positionRank": 7,
    "stateRank": 58,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271293",
@@ -32,7 +32,20 @@
    "rank": null,
    "positionRank": 58,
    "stateRank": 86,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "265628",
+   "name": "Kaiden Watkins",
+   "position": "CB",
+   "highSchool": "Rock Hill High School",
+   "city": "Rock Hill",
+   "state": "SC",
+   "grade": 77,
+   "rank": null,
+   "positionRank": 89,
+   "stateRank": 14,
+   "status": "Signed"
   },
   {
    "id": "261933",
@@ -45,7 +58,7 @@
    "rank": null,
    "positionRank": 80,
    "stateRank": 105,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273006",
@@ -56,9 +69,9 @@
    "state": "SC",
    "grade": 76,
    "rank": null,
-   "positionRank": 172,
+   "positionRank": 173,
    "stateRank": 28,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "265066",
@@ -71,7 +84,7 @@
    "rank": null,
    "positionRank": 105,
    "stateRank": 113,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "268657",
@@ -83,8 +96,8 @@
    "grade": 75,
    "rank": null,
    "positionRank": 134,
-   "stateRank": 152,
-   "status": "Verbal"
+   "stateRank": 153,
+   "status": "Signed"
   },
   {
    "id": "272811",
@@ -95,7 +108,7 @@
    "state": "AL",
    "grade": 75,
    "rank": null,
-   "positionRank": 201,
+   "positionRank": 202,
    "stateRank": 62,
    "status": "Verbal"
   },
@@ -110,7 +123,7 @@
    "rank": null,
    "positionRank": 108,
    "stateRank": 9,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274845",
@@ -120,10 +133,10 @@
    "city": "Lewisville",
    "state": "TX",
    "grade": 74,
-   "rank": 149,
+   "rank": 155,
    "positionRank": 12,
    "stateRank": 11,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271733",
@@ -134,9 +147,9 @@
    "state": "FL",
    "grade": 74,
    "rank": null,
-   "positionRank": 232,
+   "positionRank": 233,
    "stateRank": 186,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "267647",
@@ -147,9 +160,9 @@
    "state": "GA",
    "grade": 74,
    "rank": null,
-   "positionRank": 162,
-   "stateRank": 182,
-   "status": "Verbal"
+   "positionRank": 164,
+   "stateRank": 183,
+   "status": "Signed"
   },
   {
    "id": "271542",
@@ -161,8 +174,8 @@
    "grade": 73,
    "rank": null,
    "positionRank": 140,
-   "stateRank": 212,
-   "status": "Verbal"
+   "stateRank": 213,
+   "status": "Signed"
   },
   {
    "id": "271828",
@@ -173,9 +186,9 @@
    "state": "PA",
    "grade": 73,
    "rank": null,
-   "positionRank": 130,
+   "positionRank": 131,
    "stateRank": 45,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273401",
@@ -188,7 +201,7 @@
    "rank": null,
    "positionRank": 74,
    "stateRank": 38,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271320",
@@ -201,7 +214,7 @@
    "rank": null,
    "positionRank": 81,
    "stateRank": 82,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274517",
@@ -214,7 +227,7 @@
    "rank": null,
    "positionRank": 215,
    "stateRank": 41,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272668",
@@ -225,9 +238,22 @@
    "state": "NC",
    "grade": 72,
    "rank": null,
-   "positionRank": 145,
+   "positionRank": 146,
    "stateRank": 63,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "275060",
+   "name": "Chip McCracken",
+   "position": "LS",
+   "highSchool": "Saint Stephens High School",
+   "city": "Hickory",
+   "state": "NC",
+   "grade": 44,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
   },
   {
    "id": "274575",
@@ -240,8 +266,8 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-02T12:09Z"
+ "fetchedAt": "2026-12-03T08:39Z"
 }

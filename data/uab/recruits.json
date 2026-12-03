@@ -18,7 +18,7 @@
    "grade": 77,
    "rank": null,
    "positionRank": 32,
-   "stateRank": 117,
+   "stateRank": 118,
    "status": "Verbal"
   },
   {
@@ -32,7 +32,7 @@
    "rank": null,
    "positionRank": 72,
    "stateRank": 30,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273214",
@@ -43,9 +43,9 @@
    "state": "GA",
    "grade": 74,
    "rank": null,
-   "positionRank": 230,
-   "stateRank": 180,
-   "status": "Verbal"
+   "positionRank": 231,
+   "stateRank": 181,
+   "status": "Signed"
   },
   {
    "id": "274489",
@@ -55,8 +55,8 @@
    "city": "Albany",
    "state": "GA",
    "grade": 73,
-   "rank": 210,
-   "positionRank": 17,
+   "rank": 223,
+   "positionRank": 20,
    "stateRank": 17,
    "status": "Verbal"
   },
@@ -70,7 +70,7 @@
    "grade": 73,
    "rank": null,
    "positionRank": 188,
-   "stateRank": 190,
+   "stateRank": 191,
    "status": "Verbal"
   },
   {
@@ -82,8 +82,8 @@
    "state": "GA",
    "grade": 73,
    "rank": null,
-   "positionRank": 135,
-   "stateRank": 218,
+   "positionRank": 136,
+   "stateRank": 219,
    "status": "Verbal"
   },
   {
@@ -97,7 +97,7 @@
    "rank": null,
    "positionRank": 36,
    "stateRank": 89,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271332",
@@ -110,7 +110,7 @@
    "rank": null,
    "positionRank": 11,
    "stateRank": 256,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274749",
@@ -136,8 +136,8 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-02T12:16Z"
+ "fetchedAt": "2026-12-03T08:42Z"
 }

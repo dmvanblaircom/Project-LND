@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2132",
  "classYear": 2027,
- "listed": 24,
+ "listed": 25,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -19,7 +19,7 @@
    "rank": 7,
    "positionRank": 2,
    "stateRank": 1,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272611",
@@ -32,7 +32,7 @@
    "rank": null,
    "positionRank": 63,
    "stateRank": 20,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272635",
@@ -45,7 +45,7 @@
    "rank": null,
    "positionRank": 78,
    "stateRank": 26,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "267719",
@@ -58,7 +58,20 @@
    "rank": null,
    "positionRank": 39,
    "stateRank": 13,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "272704",
+   "name": "Jahmiere Daniels-Portis",
+   "position": "OLB",
+   "highSchool": "Springfield High School",
+   "city": "Springfield",
+   "state": "OH",
+   "grade": 76,
+   "rank": null,
+   "positionRank": 64,
+   "stateRank": 35,
+   "status": "Signed"
   },
   {
    "id": "271479",
@@ -70,8 +83,8 @@
    "grade": 76,
    "rank": null,
    "positionRank": 69,
-   "stateRank": 126,
-   "status": "Verbal"
+   "stateRank": 127,
+   "status": "Signed"
   },
   {
    "id": "272539",
@@ -83,8 +96,8 @@
    "grade": 76,
    "rank": null,
    "positionRank": 109,
-   "stateRank": 130,
-   "status": "Verbal"
+   "stateRank": 131,
+   "status": "Signed"
   },
   {
    "id": "272735",
@@ -97,7 +110,7 @@
    "rank": null,
    "positionRank": 83,
    "stateRank": 33,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271490",
@@ -109,8 +122,8 @@
    "grade": 76,
    "rank": null,
    "positionRank": 95,
-   "stateRank": 122,
-   "status": "Verbal"
+   "stateRank": 123,
+   "status": "Signed"
   },
   {
    "id": "271618",
@@ -123,20 +136,7 @@
    "rank": null,
    "positionRank": 76,
    "stateRank": 47,
-   "status": "Verbal"
-  },
-  {
-   "id": "274699",
-   "name": "Kamdyn Stringer",
-   "position": "DE",
-   "highSchool": "Bob Jones High School",
-   "city": "Madison",
-   "state": "AL",
-   "grade": 75,
-   "rank": null,
-   "positionRank": 124,
-   "stateRank": 56,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271885",
@@ -149,7 +149,7 @@
    "rank": null,
    "positionRank": 135,
    "stateRank": 1,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271742",
@@ -161,8 +161,8 @@
    "grade": 74,
    "rank": null,
    "positionRank": 61,
-   "stateRank": 197,
-   "status": "Verbal"
+   "stateRank": 198,
+   "status": "Signed"
   },
   {
    "id": "273229",
@@ -173,9 +173,9 @@
    "state": "FL",
    "grade": 74,
    "rank": null,
-   "positionRank": 158,
+   "positionRank": 160,
    "stateRank": 176,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271743",
@@ -187,8 +187,8 @@
    "grade": 74,
    "rank": null,
    "positionRank": 113,
-   "stateRank": 180,
-   "status": "Verbal"
+   "stateRank": 181,
+   "status": "Signed"
   },
   {
    "id": "275036",
@@ -199,7 +199,7 @@
    "state": "NC",
    "grade": 74,
    "rank": null,
-   "positionRank": 210,
+   "positionRank": 211,
    "stateRank": 45,
    "status": "Verbal"
   },
@@ -214,7 +214,7 @@
    "rank": null,
    "positionRank": 110,
    "stateRank": 158,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272723",
@@ -225,9 +225,9 @@
    "state": "FL",
    "grade": 74,
    "rank": null,
-   "positionRank": 224,
+   "positionRank": 225,
    "stateRank": 170,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "270845",
@@ -238,9 +238,9 @@
    "state": "OH",
    "grade": 74,
    "rank": null,
-   "positionRank": 144,
+   "positionRank": 145,
    "stateRank": 66,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272609",
@@ -252,8 +252,8 @@
    "grade": 74,
    "rank": null,
    "positionRank": 161,
-   "stateRank": 164,
-   "status": "Verbal"
+   "stateRank": 165,
+   "status": "Signed"
   },
   {
    "id": "271730",
@@ -264,9 +264,9 @@
    "state": "OH",
    "grade": 74,
    "rank": null,
-   "positionRank": 136,
+   "positionRank": 137,
    "stateRank": 59,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274696",
@@ -277,9 +277,9 @@
    "state": "OH",
    "grade": 73,
    "rank": null,
-   "positionRank": 163,
+   "positionRank": 164,
    "stateRank": 79,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272782",
@@ -290,9 +290,9 @@
    "state": "GA",
    "grade": 73,
    "rank": null,
-   "positionRank": 109,
-   "stateRank": 184,
-   "status": "Verbal"
+   "positionRank": 110,
+   "stateRank": 185,
+   "status": "Signed"
   },
   {
    "id": "273359",
@@ -305,7 +305,7 @@
    "rank": null,
    "positionRank": 30,
    "stateRank": 76,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "269055",
@@ -316,10 +316,23 @@
    "state": "FL",
    "grade": 73,
    "rank": null,
-   "positionRank": 95,
+   "positionRank": 96,
    "stateRank": 202,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "275123",
+   "name": "Jacob Bauer",
+   "position": "K",
+   "highSchool": null,
+   "city": "Sydney",
+   "state": "AUS",
+   "grade": 43,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-02T12:10Z"
+ "fetchedAt": "2026-12-03T08:39Z"
 }

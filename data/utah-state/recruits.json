@@ -17,9 +17,9 @@
    "state": "AZ",
    "grade": 75,
    "rank": null,
-   "positionRank": 188,
+   "positionRank": 189,
    "stateRank": 29,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273273",
@@ -30,9 +30,9 @@
    "state": "UT",
    "grade": 74,
    "rank": null,
-   "positionRank": 87,
+   "positionRank": 88,
    "stateRank": 27,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271835",
@@ -43,7 +43,7 @@
    "state": "CA",
    "grade": 72,
    "rank": null,
-   "positionRank": 178,
+   "positionRank": 179,
    "stateRank": 188,
    "status": "Verbal"
   },
@@ -58,7 +58,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273271",
@@ -110,8 +110,8 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-02T12:17Z"
+ "fetchedAt": "2026-12-03T08:43Z"
 }

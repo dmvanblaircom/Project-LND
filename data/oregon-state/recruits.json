@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "204",
  "classYear": 2027,
- "listed": 20,
+ "listed": 23,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -19,7 +19,7 @@
    "rank": null,
    "positionRank": 85,
    "stateRank": 52,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "267586",
@@ -45,7 +45,33 @@
    "rank": null,
    "positionRank": 35,
    "stateRank": 7,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "274861",
+   "name": "Malik Thomas",
+   "position": "CB",
+   "highSchool": null,
+   "city": "East Bernard",
+   "state": "TX",
+   "grade": 76,
+   "rank": 21,
+   "positionRank": 5,
+   "stateRank": 1,
+   "status": "Signed"
+  },
+  {
+   "id": "274542",
+   "name": "Zavian Chones-Ashmore",
+   "position": "OG",
+   "highSchool": null,
+   "city": "Racine",
+   "state": "WI",
+   "grade": 76,
+   "rank": 24,
+   "positionRank": 3,
+   "stateRank": 1,
+   "status": "Signed"
   },
   {
    "id": "273408",
@@ -71,7 +97,7 @@
    "rank": 51,
    "positionRank": 5,
    "stateRank": 9,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "266471",
@@ -84,7 +110,7 @@
    "rank": null,
    "positionRank": 85,
    "stateRank": 4,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272406",
@@ -95,9 +121,9 @@
    "state": "CA",
    "grade": 74,
    "rank": null,
-   "positionRank": 84,
+   "positionRank": 85,
    "stateRank": 127,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271726",
@@ -108,9 +134,9 @@
    "state": "CA",
    "grade": 74,
    "rank": null,
-   "positionRank": 150,
+   "positionRank": 151,
    "stateRank": 126,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272795",
@@ -123,7 +149,7 @@
    "rank": null,
    "positionRank": 146,
    "stateRank": 19,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273263",
@@ -136,7 +162,7 @@
    "rank": null,
    "positionRank": 110,
    "stateRank": 16,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272706",
@@ -147,9 +173,9 @@
    "state": "CA",
    "grade": 74,
    "rank": null,
-   "positionRank": 151,
+   "positionRank": 152,
    "stateRank": 131,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "264993",
@@ -160,9 +186,9 @@
    "state": "FL",
    "grade": 73,
    "rank": null,
-   "positionRank": 166,
+   "positionRank": 168,
    "stateRank": 188,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272311",
@@ -173,9 +199,9 @@
    "state": "UT",
    "grade": 73,
    "rank": null,
-   "positionRank": 117,
+   "positionRank": 118,
    "stateRank": 37,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "262550",
@@ -187,8 +213,8 @@
    "grade": 73,
    "rank": null,
    "positionRank": 141,
-   "stateRank": 197,
-   "status": "Verbal"
+   "stateRank": 198,
+   "status": "Signed"
   },
   {
    "id": "272322",
@@ -199,9 +225,9 @@
    "state": "UT",
    "grade": 73,
    "rank": null,
-   "positionRank": 121,
+   "positionRank": 122,
    "stateRank": 38,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274826",
@@ -225,9 +251,9 @@
    "state": "OR",
    "grade": 72,
    "rank": null,
-   "positionRank": 189,
+   "positionRank": 191,
    "stateRank": 8,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271543",
@@ -238,9 +264,9 @@
    "state": "CA",
    "grade": 72,
    "rank": null,
-   "positionRank": 104,
+   "positionRank": 105,
    "stateRank": 182,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "264843",
@@ -252,8 +278,8 @@
    "grade": 72,
    "rank": null,
    "positionRank": 155,
-   "stateRank": 282,
-   "status": "Verbal"
+   "stateRank": 284,
+   "status": "Signed"
   },
   {
    "id": "274779",
@@ -264,10 +290,23 @@
    "state": "OR",
    "grade": 71,
    "rank": null,
-   "positionRank": 154,
+   "positionRank": 155,
    "stateRank": 10,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "275165",
+   "name": "Gabe Haines",
+   "position": "OG",
+   "highSchool": null,
+   "city": "Monmouth",
+   "state": "OR",
+   "grade": 4,
+   "rank": 245,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-02T12:14Z"
+ "fetchedAt": "2026-12-03T08:42Z"
 }

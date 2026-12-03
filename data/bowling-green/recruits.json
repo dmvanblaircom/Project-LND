@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "189",
  "classYear": 2027,
- "listed": 24,
+ "listed": 26,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -17,9 +17,9 @@
    "state": "FL",
    "grade": 74,
    "rank": null,
-   "positionRank": 160,
+   "positionRank": 162,
    "stateRank": 181,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273332",
@@ -32,7 +32,7 @@
    "rank": null,
    "positionRank": 78,
    "stateRank": 67,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "264976",
@@ -43,9 +43,9 @@
    "state": "FL",
    "grade": 73,
    "rank": null,
-   "positionRank": 180,
+   "positionRank": 182,
    "stateRank": 212,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274610",
@@ -57,8 +57,8 @@
    "grade": 73,
    "rank": null,
    "positionRank": 18,
-   "stateRank": 46,
-   "status": "Verbal"
+   "stateRank": 47,
+   "status": "Signed"
   },
   {
    "id": "273338",
@@ -71,7 +71,7 @@
    "rank": null,
    "positionRank": 187,
    "stateRank": 197,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273334",
@@ -82,9 +82,9 @@
    "state": "FL",
    "grade": 73,
    "rank": null,
-   "positionRank": 251,
+   "positionRank": 252,
    "stateRank": 216,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273716",
@@ -97,7 +97,7 @@
    "rank": null,
    "positionRank": 33,
    "stateRank": 31,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "262556",
@@ -108,7 +108,7 @@
    "state": "OH",
    "grade": 72,
    "rank": null,
-   "positionRank": 157,
+   "positionRank": 158,
    "stateRank": 88,
    "status": "Verbal"
   },
@@ -123,7 +123,7 @@
    "rank": null,
    "positionRank": 144,
    "stateRank": 235,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "266376",
@@ -134,9 +134,9 @@
    "state": "OH",
    "grade": 71,
    "rank": null,
-   "positionRank": 269,
+   "positionRank": 270,
    "stateRank": 91,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273337",
@@ -149,7 +149,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273106",
@@ -162,7 +162,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273336",
@@ -188,7 +188,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273333",
@@ -201,7 +201,20 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "275118",
+   "name": "Cooper Gregory",
+   "position": "OG",
+   "highSchool": "Granville High School",
+   "city": "Granville",
+   "state": "OH",
+   "grade": 43,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
   },
   {
    "id": "273155",
@@ -214,7 +227,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274502",
@@ -228,6 +241,19 @@
    "positionRank": null,
    "stateRank": null,
    "status": "Verbal"
+  },
+  {
+   "id": "275072",
+   "name": "Germain Green",
+   "position": "DE",
+   "highSchool": "Fork Union Military Academy",
+   "city": "Portsmouth",
+   "state": "VA",
+   "grade": 43,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
   },
   {
    "id": "273397",
@@ -253,7 +279,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272630",
@@ -279,7 +305,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274499",
@@ -318,8 +344,8 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-02T12:10Z"
+ "fetchedAt": "2026-12-03T08:39Z"
 }

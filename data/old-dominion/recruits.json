@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "295",
  "classYear": 2027,
- "listed": 12,
+ "listed": 18,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -19,7 +19,46 @@
    "rank": null,
    "positionRank": 63,
    "stateRank": 25,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "274543",
+   "name": "Michael Smith",
+   "position": "OT",
+   "highSchool": null,
+   "city": "Milwaukee",
+   "state": "WI",
+   "grade": 75,
+   "rank": 61,
+   "positionRank": 6,
+   "stateRank": 2,
+   "status": "Signed"
+  },
+  {
+   "id": "274881",
+   "name": "Jawon Springs",
+   "position": "S",
+   "highSchool": null,
+   "city": "Mobile",
+   "state": "AL",
+   "grade": 75,
+   "rank": 64,
+   "positionRank": 7,
+   "stateRank": 3,
+   "status": "Signed"
+  },
+  {
+   "id": "274636",
+   "name": "D.J. Watkins",
+   "position": "CB",
+   "highSchool": null,
+   "city": "Jackson",
+   "state": "MS",
+   "grade": 74,
+   "rank": 75,
+   "positionRank": 17,
+   "stateRank": 7,
+   "status": "Signed"
   },
   {
    "id": "274607",
@@ -32,7 +71,7 @@
    "rank": null,
    "positionRank": 208,
    "stateRank": 225,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "265162",
@@ -44,8 +83,8 @@
    "grade": 73,
    "rank": null,
    "positionRank": 88,
-   "stateRank": 47,
-   "status": "Verbal"
+   "stateRank": 48,
+   "status": "Signed"
   },
   {
    "id": "274530",
@@ -58,7 +97,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "265474",
@@ -71,7 +110,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272818",
@@ -84,7 +123,20 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "275148",
+   "name": "Jack McDonnell",
+   "position": "LS",
+   "highSchool": "Allen High School",
+   "city": "Allen",
+   "state": "TX",
+   "grade": 43,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
   },
   {
    "id": "273404",
@@ -110,7 +162,33 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "275149",
+   "name": "Jelandon Gray",
+   "position": "QB-DT",
+   "highSchool": "Barbe High School",
+   "city": "Lake Charles",
+   "state": "LA",
+   "grade": 43,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
+  },
+  {
+   "id": "275150",
+   "name": "Joshua Simpkins",
+   "position": "DT",
+   "highSchool": "North Augusta High School",
+   "city": "North Augusta",
+   "state": "SC",
+   "grade": 43,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
   },
   {
    "id": "274532",
@@ -123,7 +201,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274023",
@@ -136,7 +214,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273479",
@@ -149,7 +227,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274828",
@@ -162,8 +240,8 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-02T12:14Z"
+ "fetchedAt": "2026-12-03T08:41Z"
 }

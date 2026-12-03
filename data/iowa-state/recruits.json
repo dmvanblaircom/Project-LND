@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "66",
  "classYear": 2027,
- "listed": 23,
+ "listed": 24,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -19,7 +19,7 @@
    "rank": 209,
    "positionRank": 12,
    "stateRank": 1,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "266345",
@@ -32,7 +32,7 @@
    "rank": null,
    "positionRank": 18,
    "stateRank": 4,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "268597",
@@ -45,7 +45,20 @@
    "rank": null,
    "positionRank": 90,
    "stateRank": 27,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "274621",
+   "name": "Ja'Zir Dickerson",
+   "position": "S",
+   "highSchool": "Easton High School",
+   "city": "Easton",
+   "state": "MD",
+   "grade": 78,
+   "rank": null,
+   "positionRank": 51,
+   "stateRank": 14,
+   "status": "Signed"
   },
   {
    "id": "266413",
@@ -58,7 +71,7 @@
    "rank": null,
    "positionRank": 75,
    "stateRank": 9,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274626",
@@ -71,7 +84,7 @@
    "rank": 30,
    "positionRank": 7,
    "stateRank": 2,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271626",
@@ -82,9 +95,9 @@
    "state": "TX",
    "grade": 76,
    "rank": null,
-   "positionRank": 157,
-   "stateRank": 146,
-   "status": "Verbal"
+   "positionRank": 158,
+   "stateRank": 147,
+   "status": "Signed"
   },
   {
    "id": "272474",
@@ -97,7 +110,7 @@
    "rank": null,
    "positionRank": 45,
    "stateRank": 23,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272284",
@@ -110,7 +123,7 @@
    "rank": null,
    "positionRank": 129,
    "stateRank": 41,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272766",
@@ -123,7 +136,7 @@
    "rank": null,
    "positionRank": 110,
    "stateRank": 119,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271690",
@@ -134,7 +147,7 @@
    "state": "MI",
    "grade": 76,
    "rank": null,
-   "positionRank": 98,
+   "positionRank": 99,
    "stateRank": 17,
    "status": "Signed"
   },
@@ -149,20 +162,7 @@
    "rank": null,
    "positionRank": 133,
    "stateRank": 37,
-   "status": "Verbal"
-  },
-  {
-   "id": "273286",
-   "name": "Robenson Duclona",
-   "position": "S",
-   "highSchool": "Bishop Verot High School",
-   "city": "Fort Meade",
-   "state": "FL",
-   "grade": 75,
-   "rank": null,
-   "positionRank": 149,
-   "stateRank": 138,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274553",
@@ -172,10 +172,10 @@
    "city": "Austin",
    "state": "TX",
    "grade": 74,
-   "rank": 108,
+   "rank": 110,
    "positionRank": 8,
    "stateRank": 9,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271532",
@@ -188,7 +188,7 @@
    "rank": null,
    "positionRank": 20,
    "stateRank": 14,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272823",
@@ -201,7 +201,7 @@
    "rank": null,
    "positionRank": 64,
    "stateRank": 17,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271870",
@@ -214,7 +214,7 @@
    "rank": null,
    "positionRank": 62,
    "stateRank": 18,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272494",
@@ -227,7 +227,20 @@
    "rank": null,
    "positionRank": 68,
    "stateRank": 17,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "272600",
+   "name": "Quentin Dorsey",
+   "position": "DE",
+   "highSchool": "Grandview High School",
+   "city": "Aurora",
+   "state": "CO",
+   "grade": 74,
+   "rank": null,
+   "positionRank": 153,
+   "stateRank": 7,
+   "status": "Signed"
   },
   {
    "id": "272984",
@@ -239,8 +252,8 @@
    "grade": 74,
    "rank": null,
    "positionRank": 10,
-   "stateRank": 62,
-   "status": "Verbal"
+   "stateRank": 63,
+   "status": "Signed"
   },
   {
    "id": "271907",
@@ -253,7 +266,7 @@
    "rank": null,
    "positionRank": 106,
    "stateRank": 15,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272275",
@@ -265,8 +278,8 @@
    "grade": 73,
    "rank": null,
    "positionRank": 136,
-   "stateRank": 28,
-   "status": "Verbal"
+   "stateRank": 29,
+   "status": "Signed"
   },
   {
    "id": "272788",
@@ -279,7 +292,7 @@
    "rank": null,
    "positionRank": 186,
    "stateRank": 19,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272545",
@@ -292,7 +305,7 @@
    "rank": null,
    "positionRank": 70,
    "stateRank": 17,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272781",
@@ -305,8 +318,8 @@
    "rank": null,
    "positionRank": 195,
    "stateRank": 46,
-   "status": "Verbal"
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-02T12:11Z"
+ "fetchedAt": "2026-12-03T08:40Z"
 }

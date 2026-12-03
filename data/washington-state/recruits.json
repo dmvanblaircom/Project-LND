@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "265",
  "classYear": 2027,
- "listed": 22,
+ "listed": 24,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -19,7 +19,7 @@
    "rank": null,
    "positionRank": 15,
    "stateRank": 4,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "268314",
@@ -32,7 +32,7 @@
    "rank": null,
    "positionRank": 16,
    "stateRank": 7,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "268482",
@@ -45,7 +45,7 @@
    "rank": null,
    "positionRank": 132,
    "stateRank": 111,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272652",
@@ -56,9 +56,22 @@
    "state": "CA",
    "grade": 75,
    "rank": null,
-   "positionRank": 176,
+   "positionRank": 177,
    "stateRank": 105,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "275110",
+   "name": "Sentori Martino",
+   "position": "WR",
+   "highSchool": null,
+   "city": "Gresham",
+   "state": "OR",
+   "grade": 74,
+   "rank": 79,
+   "positionRank": 12,
+   "stateRank": 2,
+   "status": "Signed"
   },
   {
    "id": "274036",
@@ -69,9 +82,9 @@
    "state": "CA",
    "grade": 74,
    "rank": null,
-   "positionRank": 220,
+   "positionRank": 221,
    "stateRank": 136,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273010",
@@ -84,7 +97,7 @@
    "rank": null,
    "positionRank": 178,
    "stateRank": 142,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271908",
@@ -95,9 +108,9 @@
    "state": "CA",
    "grade": 74,
    "rank": null,
-   "positionRank": 97,
+   "positionRank": 98,
    "stateRank": 128,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271527",
@@ -108,9 +121,22 @@
    "state": "WA",
    "grade": 74,
    "rank": null,
-   "positionRank": 215,
+   "positionRank": 216,
    "stateRank": 15,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "275113",
+   "name": "Jack Nelson",
+   "position": "DT",
+   "highSchool": null,
+   "city": "Clovis",
+   "state": "CA",
+   "grade": 73,
+   "rank": 197,
+   "positionRank": 14,
+   "stateRank": 37,
+   "status": "Signed"
   },
   {
    "id": "267702",
@@ -123,7 +149,7 @@
    "rank": null,
    "positionRank": 112,
    "stateRank": 156,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272602",
@@ -136,7 +162,7 @@
    "rank": null,
    "positionRank": 81,
    "stateRank": 7,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271822",
@@ -147,9 +173,9 @@
    "state": "CA",
    "grade": 73,
    "rank": null,
-   "positionRank": 131,
+   "positionRank": 132,
    "stateRank": 178,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272813",
@@ -160,9 +186,9 @@
    "state": "WA",
    "grade": 73,
    "rank": null,
-   "positionRank": 115,
+   "positionRank": 116,
    "stateRank": 17,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272800",
@@ -173,9 +199,9 @@
    "state": "CA",
    "grade": 73,
    "rank": null,
-   "positionRank": 178,
+   "positionRank": 180,
    "stateRank": 163,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272402",
@@ -188,7 +214,7 @@
    "rank": null,
    "positionRank": 78,
    "stateRank": 171,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271863",
@@ -201,7 +227,7 @@
    "rank": null,
    "positionRank": 86,
    "stateRank": 22,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271860",
@@ -214,7 +240,7 @@
    "rank": null,
    "positionRank": 172,
    "stateRank": 168,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271799",
@@ -227,7 +253,7 @@
    "rank": null,
    "positionRank": 173,
    "stateRank": 39,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271512",
@@ -240,7 +266,7 @@
    "rank": null,
    "positionRank": 194,
    "stateRank": 45,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273080",
@@ -251,9 +277,9 @@
    "state": "HI",
    "grade": 72,
    "rank": null,
-   "positionRank": 179,
+   "positionRank": 180,
    "stateRank": 6,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "261924",
@@ -266,7 +292,7 @@
    "rank": null,
    "positionRank": 149,
    "stateRank": 186,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273782",
@@ -292,8 +318,8 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-02T12:17Z"
+ "fetchedAt": "2026-12-03T08:43Z"
 }

@@ -18,8 +18,8 @@
    "grade": 76,
    "rank": null,
    "positionRank": 67,
-   "stateRank": 159,
-   "status": "Verbal"
+   "stateRank": 160,
+   "status": "Signed"
   },
   {
    "id": "271747",
@@ -31,7 +31,7 @@
    "grade": 75,
    "rank": null,
    "positionRank": 132,
-   "stateRank": 178,
+   "stateRank": 179,
    "status": "Verbal"
   },
   {
@@ -44,8 +44,8 @@
    "grade": 74,
    "rank": null,
    "positionRank": 102,
-   "stateRank": 223,
-   "status": "Verbal"
+   "stateRank": 225,
+   "status": "Signed"
   },
   {
    "id": "272945",
@@ -57,7 +57,7 @@
    "grade": 73,
    "rank": null,
    "positionRank": 28,
-   "stateRank": 253,
+   "stateRank": 255,
    "status": "Verbal"
   },
   {
@@ -70,7 +70,7 @@
    "grade": 73,
    "rank": null,
    "positionRank": 133,
-   "stateRank": 237,
+   "stateRank": 239,
    "status": "Verbal"
   },
   {
@@ -83,7 +83,7 @@
    "grade": 73,
    "rank": null,
    "positionRank": 127,
-   "stateRank": 226,
+   "stateRank": 228,
    "status": "Verbal"
   },
   {
@@ -96,7 +96,7 @@
    "grade": 73,
    "rank": null,
    "positionRank": 76,
-   "stateRank": 227,
+   "stateRank": 229,
    "status": "Verbal"
   },
   {
@@ -108,9 +108,9 @@
    "state": "TX",
    "grade": 72,
    "rank": null,
-   "positionRank": 171,
-   "stateRank": 273,
-   "status": "Verbal"
+   "positionRank": 172,
+   "stateRank": 275,
+   "status": "Signed"
   },
   {
    "id": "274805",
@@ -126,5 +126,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-02T12:17Z"
+ "fetchedAt": "2026-12-03T08:43Z"
 }

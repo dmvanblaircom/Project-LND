@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "259",
  "classYear": 2027,
- "listed": 24,
+ "listed": 23,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -19,7 +19,7 @@
    "rank": 104,
    "positionRank": 6,
    "stateRank": 1,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "265457",
@@ -32,7 +32,7 @@
    "rank": 185,
    "positionRank": 32,
    "stateRank": 3,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "266407",
@@ -45,7 +45,7 @@
    "rank": 205,
    "positionRank": 9,
    "stateRank": 8,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "261479",
@@ -58,7 +58,7 @@
    "rank": 231,
    "positionRank": 7,
    "stateRank": 23,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "262172",
@@ -71,7 +71,7 @@
    "rank": 260,
    "positionRank": 27,
    "stateRank": 4,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "262685",
@@ -84,7 +84,7 @@
    "rank": null,
    "positionRank": 37,
    "stateRank": 49,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "266359",
@@ -97,7 +97,7 @@
    "rank": null,
    "positionRank": 36,
    "stateRank": 8,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "267638",
@@ -110,7 +110,7 @@
    "rank": null,
    "positionRank": 69,
    "stateRank": 12,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "265390",
@@ -123,7 +123,7 @@
    "rank": null,
    "positionRank": 20,
    "stateRank": 17,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "268523",
@@ -136,7 +136,7 @@
    "rank": null,
    "positionRank": 45,
    "stateRank": 16,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "268541",
@@ -162,7 +162,7 @@
    "rank": null,
    "positionRank": 51,
    "stateRank": 16,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271279",
@@ -175,7 +175,7 @@
    "rank": null,
    "positionRank": 54,
    "stateRank": 76,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272445",
@@ -188,7 +188,7 @@
    "rank": null,
    "positionRank": 61,
    "stateRank": 26,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "267350",
@@ -201,7 +201,7 @@
    "rank": null,
    "positionRank": 47,
    "stateRank": 17,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272286",
@@ -214,7 +214,7 @@
    "rank": null,
    "positionRank": 55,
    "stateRank": 1,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "266723",
@@ -227,20 +227,7 @@
    "rank": null,
    "positionRank": 22,
    "stateRank": 13,
-   "status": "Verbal"
-  },
-  {
-   "id": "271814",
-   "name": "Braxton Salster",
-   "position": "TE-H",
-   "highSchool": "Pleasant Valley High School",
-   "city": "Jacksonville",
-   "state": "AL",
-   "grade": 77,
-   "rank": null,
-   "positionRank": 29,
-   "stateRank": 35,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271952",
@@ -253,7 +240,7 @@
    "rank": null,
    "positionRank": 71,
    "stateRank": 20,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272725",
@@ -266,7 +253,7 @@
    "rank": null,
    "positionRank": 53,
    "stateRank": 31,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "268558",
@@ -279,7 +266,7 @@
    "rank": null,
    "positionRank": 60,
    "stateRank": 107,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "266398",
@@ -292,7 +279,7 @@
    "rank": null,
    "positionRank": 87,
    "stateRank": 83,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272488",
@@ -305,7 +292,7 @@
    "rank": null,
    "positionRank": 50,
    "stateRank": 17,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "266780",
@@ -318,8 +305,8 @@
    "rank": null,
    "positionRank": 113,
    "stateRank": 29,
-   "status": "Verbal"
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-02T12:17Z"
+ "fetchedAt": "2026-12-03T08:43Z"
 }

@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "167",
  "classYear": 2027,
- "listed": 20,
+ "listed": 22,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -19,7 +19,7 @@
    "rank": null,
    "positionRank": 34,
    "stateRank": 77,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "266280",
@@ -32,7 +32,7 @@
    "rank": null,
    "positionRank": 114,
    "stateRank": 67,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271437",
@@ -44,8 +44,8 @@
    "grade": 76,
    "rank": null,
    "positionRank": 93,
-   "stateRank": 124,
-   "status": "Verbal"
+   "stateRank": 125,
+   "status": "Signed"
   },
   {
    "id": "273467",
@@ -58,7 +58,7 @@
    "rank": null,
    "positionRank": 126,
    "stateRank": 13,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274840",
@@ -70,7 +70,7 @@
    "grade": 75,
    "rank": null,
    "positionRank": 148,
-   "stateRank": 175,
+   "stateRank": 176,
    "status": "Verbal"
   },
   {
@@ -97,7 +97,7 @@
    "rank": null,
    "positionRank": 82,
    "stateRank": 178,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273477",
@@ -108,8 +108,8 @@
    "state": "GA",
    "grade": 73,
    "rank": null,
-   "positionRank": 171,
-   "stateRank": 188,
+   "positionRank": 173,
+   "stateRank": 189,
    "status": "Verbal"
   },
   {
@@ -123,7 +123,7 @@
    "rank": null,
    "positionRank": 126,
    "stateRank": 3,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274511",
@@ -135,8 +135,8 @@
    "grade": 73,
    "rank": null,
    "positionRank": 144,
-   "stateRank": 256,
-   "status": "Verbal"
+   "stateRank": 258,
+   "status": "Signed"
   },
   {
    "id": "273117",
@@ -161,8 +161,8 @@
    "grade": 73,
    "rank": null,
    "positionRank": 123,
-   "stateRank": 191,
-   "status": "Verbal"
+   "stateRank": 192,
+   "status": "Signed"
   },
   {
    "id": "273264",
@@ -174,7 +174,7 @@
    "grade": 72,
    "rank": null,
    "positionRank": 197,
-   "stateRank": 275,
+   "stateRank": 277,
    "status": "Verbal"
   },
   {
@@ -186,9 +186,9 @@
    "state": "NM",
    "grade": 72,
    "rank": null,
-   "positionRank": 159,
+   "positionRank": 160,
    "stateRank": 5,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273781",
@@ -199,7 +199,7 @@
    "state": "NM",
    "grade": 72,
    "rank": null,
-   "positionRank": 132,
+   "positionRank": 133,
    "stateRank": 4,
    "status": "Verbal"
   },
@@ -213,8 +213,8 @@
    "grade": 72,
    "rank": null,
    "positionRank": 34,
-   "stateRank": 281,
-   "status": "Verbal"
+   "stateRank": 283,
+   "status": "Signed"
   },
   {
    "id": "273420",
@@ -227,7 +227,7 @@
    "rank": null,
    "positionRank": 91,
    "stateRank": 19,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274692",
@@ -243,6 +243,19 @@
    "status": "Verbal"
   },
   {
+   "id": "275075",
+   "name": "Gibson Wills",
+   "position": "K",
+   "highSchool": "South Walton High School",
+   "city": "Santa Rosa Beach",
+   "state": "FL",
+   "grade": 43,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
+  },
+  {
    "id": "274509",
    "name": "Gunner Edwards",
    "position": "DE",
@@ -253,7 +266,20 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "275074",
+   "name": "James Cabarrus",
+   "position": "S",
+   "highSchool": "The Woodlands College Park High School",
+   "city": "The Woodlands",
+   "state": "TX",
+   "grade": 43,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
   },
   {
    "id": "274510",
@@ -266,8 +292,8 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-02T12:13Z"
+ "fetchedAt": "2026-12-03T08:41Z"
 }

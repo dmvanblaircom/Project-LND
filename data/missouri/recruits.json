@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "142",
  "classYear": 2027,
- "listed": 19,
+ "listed": 20,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -19,7 +19,7 @@
    "rank": 148,
    "positionRank": 9,
    "stateRank": 3,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271451",
@@ -32,7 +32,7 @@
    "rank": 163,
    "positionRank": 7,
    "stateRank": 2,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "266342",
@@ -45,7 +45,7 @@
    "rank": 196,
    "positionRank": 8,
    "stateRank": 3,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "265444",
@@ -58,7 +58,7 @@
    "rank": 272,
    "positionRank": 14,
    "stateRank": 11,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "266363",
@@ -71,7 +71,7 @@
    "rank": 284,
    "positionRank": 9,
    "stateRank": 5,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "268659",
@@ -84,7 +84,7 @@
    "rank": 296,
    "positionRank": 22,
    "stateRank": 6,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271820",
@@ -97,7 +97,7 @@
    "rank": null,
    "positionRank": 30,
    "stateRank": 8,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "261561",
@@ -110,7 +110,7 @@
    "rank": null,
    "positionRank": 33,
    "stateRank": 14,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "268155",
@@ -123,7 +123,7 @@
    "rank": null,
    "positionRank": 36,
    "stateRank": 9,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "267724",
@@ -136,7 +136,7 @@
    "rank": null,
    "positionRank": 46,
    "stateRank": 44,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "265996",
@@ -149,7 +149,7 @@
    "rank": null,
    "positionRank": 76,
    "stateRank": 23,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272240",
@@ -162,7 +162,7 @@
    "rank": null,
    "positionRank": 57,
    "stateRank": 12,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "265985",
@@ -175,7 +175,20 @@
    "rank": null,
    "positionRank": 44,
    "stateRank": 24,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "274549",
+   "name": "Coaleon Johnson",
+   "position": "CB",
+   "highSchool": null,
+   "city": "Chicago",
+   "state": "IL",
+   "grade": 77,
+   "rank": 12,
+   "positionRank": 2,
+   "stateRank": 1,
+   "status": "Signed"
   },
   {
    "id": "266219",
@@ -186,7 +199,7 @@
    "state": "MI",
    "grade": 77,
    "rank": null,
-   "positionRank": 123,
+   "positionRank": 124,
    "stateRank": 14,
    "status": "Signed"
   },
@@ -201,7 +214,7 @@
    "rank": null,
    "positionRank": 70,
    "stateRank": 25,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272436",
@@ -212,9 +225,9 @@
    "state": "OH",
    "grade": 76,
    "rank": null,
-   "positionRank": 101,
+   "positionRank": 102,
    "stateRank": 42,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272525",
@@ -225,9 +238,9 @@
    "state": "AL",
    "grade": 76,
    "rank": null,
-   "positionRank": 94,
+   "positionRank": 95,
    "stateRank": 47,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "264783",
@@ -239,8 +252,8 @@
    "grade": 76,
    "rank": null,
    "positionRank": 56,
-   "stateRank": 123,
-   "status": "Verbal"
+   "stateRank": 124,
+   "status": "Signed"
   },
   {
    "id": "271498",
@@ -253,8 +266,8 @@
    "rank": null,
    "positionRank": 11,
    "stateRank": 51,
-   "status": "Verbal"
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-02T12:13Z"
+ "fetchedAt": "2026-12-03T08:41Z"
 }

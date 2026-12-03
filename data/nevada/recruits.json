@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2440",
  "classYear": 2027,
- "listed": 14,
+ "listed": 17,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -19,7 +19,46 @@
    "rank": null,
    "positionRank": 38,
    "stateRank": 87,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "275071",
+   "name": "Donovan Glover",
+   "position": "WR",
+   "highSchool": null,
+   "city": "Henderson",
+   "state": "NV",
+   "grade": 73,
+   "rank": 219,
+   "positionRank": 24,
+   "stateRank": 9,
+   "status": "Signed"
+  },
+  {
+   "id": "275073",
+   "name": "Christian English",
+   "position": "QB-DT",
+   "highSchool": null,
+   "city": "Fresno",
+   "state": "CA",
+   "grade": 73,
+   "rank": 238,
+   "positionRank": 5,
+   "stateRank": 44,
+   "status": "Signed"
+  },
+  {
+   "id": "272573",
+   "name": "Mikey Vernon",
+   "position": "WR",
+   "highSchool": "Armwood High School",
+   "city": "Seffner",
+   "state": "FL",
+   "grade": 73,
+   "rank": null,
+   "positionRank": 236,
+   "stateRank": 192,
+   "status": "Signed"
   },
   {
    "id": "272824",
@@ -30,9 +69,9 @@
    "state": "AZ",
    "grade": 73,
    "rank": null,
-   "positionRank": 182,
+   "positionRank": 184,
    "stateRank": 43,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271526",
@@ -45,7 +84,7 @@
    "rank": null,
    "positionRank": 196,
    "stateRank": 47,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273434",
@@ -56,9 +95,9 @@
    "state": "CA",
    "grade": 72,
    "rank": null,
-   "positionRank": 149,
+   "positionRank": 150,
    "stateRank": 190,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273433",
@@ -82,9 +121,9 @@
    "state": "OR",
    "grade": 72,
    "rank": null,
-   "positionRank": 262,
+   "positionRank": 263,
    "stateRank": 9,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274668",
@@ -97,7 +136,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274748",
@@ -110,7 +149,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273373",
@@ -123,7 +162,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273299",
@@ -136,7 +175,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274507",
@@ -149,7 +188,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274508",
@@ -162,7 +201,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274970",
@@ -175,7 +214,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271455",
@@ -188,8 +227,8 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-02T12:13Z"
+ "fetchedAt": "2026-12-03T08:41Z"
 }

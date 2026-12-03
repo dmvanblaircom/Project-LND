@@ -5,9 +5,22 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2309",
  "classYear": 2027,
- "listed": 20,
+ "listed": 24,
  "committedElsewhere": 0,
  "recruits": [
+  {
+   "id": "261614",
+   "name": "Christopher Quick",
+   "position": "CB",
+   "highSchool": "Saint Charles High School",
+   "city": "Waldorf",
+   "state": "MD",
+   "grade": 76,
+   "rank": null,
+   "positionRank": 96,
+   "stateRank": 27,
+   "status": "Signed"
+  },
   {
    "id": "273443",
    "name": "Aidan Jacobs",
@@ -19,7 +32,7 @@
    "rank": null,
    "positionRank": 55,
    "stateRank": 22,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274504",
@@ -30,9 +43,9 @@
    "state": "OH",
    "grade": 73,
    "rank": null,
-   "positionRank": 126,
+   "positionRank": 127,
    "stateRank": 80,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273442",
@@ -43,9 +56,9 @@
    "state": "PA",
    "grade": 73,
    "rank": null,
-   "positionRank": 253,
+   "positionRank": 254,
    "stateRank": 46,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "262547",
@@ -56,9 +69,9 @@
    "state": "OH",
    "grade": 73,
    "rank": null,
-   "positionRank": 149,
+   "positionRank": 150,
    "stateRank": 83,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271675",
@@ -71,7 +84,7 @@
    "rank": null,
    "positionRank": 37,
    "stateRank": 50,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273445",
@@ -82,9 +95,9 @@
    "state": "PA",
    "grade": 72,
    "rank": null,
-   "positionRank": 193,
+   "positionRank": 196,
    "stateRank": 49,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271893",
@@ -97,7 +110,7 @@
    "rank": null,
    "positionRank": 219,
    "stateRank": 52,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273323",
@@ -110,7 +123,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273123",
@@ -123,7 +136,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273674",
@@ -136,7 +149,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273440",
@@ -149,7 +162,20 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "275101",
+   "name": "Christian Wolf",
+   "position": "OG",
+   "highSchool": "Marion L. Steele High School",
+   "city": "Amherst",
+   "state": "OH",
+   "grade": 43,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
   },
   {
    "id": "273311",
@@ -162,7 +188,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273403",
@@ -175,7 +201,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273040",
@@ -188,7 +214,20 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "275103",
+   "name": "JP Butler",
+   "position": "WR",
+   "highSchool": "Lincoln High School",
+   "city": "Gahanna",
+   "state": "OH",
+   "grade": 43,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
   },
   {
    "id": "274503",
@@ -214,7 +253,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273441",
@@ -227,7 +266,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274787",
@@ -240,7 +279,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273435",
@@ -253,7 +292,20 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "275102",
+   "name": "Stephen Love II",
+   "position": "WR",
+   "highSchool": "Brookwood High School",
+   "city": "Snellville",
+   "state": "GA",
+   "grade": 43,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
   },
   {
    "id": "273444",
@@ -266,8 +318,8 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-02T12:12Z"
+ "fetchedAt": "2026-12-03T08:40Z"
 }

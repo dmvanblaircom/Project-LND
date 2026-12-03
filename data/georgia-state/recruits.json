@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2247",
  "classYear": 2027,
- "listed": 26,
+ "listed": 30,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -19,7 +19,7 @@
    "rank": 146,
    "positionRank": 6,
    "stateRank": 19,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "259218",
@@ -32,7 +32,7 @@
    "rank": 299,
    "positionRank": 19,
    "stateRank": 17,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272953",
@@ -43,9 +43,22 @@
    "state": "GA",
    "grade": 74,
    "rank": null,
-   "positionRank": 105,
-   "stateRank": 179,
-   "status": "Verbal"
+   "positionRank": 106,
+   "stateRank": 180,
+   "status": "Signed"
+  },
+  {
+   "id": "274568",
+   "name": "J'Cameron Riley",
+   "position": "DT",
+   "highSchool": null,
+   "city": "Louisville",
+   "state": "MS",
+   "grade": 73,
+   "rank": 206,
+   "positionRank": 19,
+   "stateRank": 32,
+   "status": "Signed"
   },
   {
    "id": "273785",
@@ -57,8 +70,8 @@
    "grade": 73,
    "rank": null,
    "positionRank": 137,
-   "stateRank": 208,
-   "status": "Verbal"
+   "stateRank": 209,
+   "status": "Signed"
   },
   {
    "id": "273180",
@@ -69,9 +82,9 @@
    "state": "GA",
    "grade": 73,
    "rank": null,
-   "positionRank": 186,
-   "stateRank": 216,
-   "status": "Verbal"
+   "positionRank": 188,
+   "stateRank": 217,
+   "status": "Signed"
   },
   {
    "id": "273032",
@@ -83,8 +96,8 @@
    "grade": 73,
    "rank": null,
    "positionRank": 84,
-   "stateRank": 205,
-   "status": "Verbal"
+   "stateRank": 206,
+   "status": "Signed"
   },
   {
    "id": "273675",
@@ -95,9 +108,9 @@
    "state": "MD",
    "grade": 73,
    "rank": null,
-   "positionRank": 115,
+   "positionRank": 116,
    "stateRank": 38,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273058",
@@ -109,7 +122,7 @@
    "grade": 73,
    "rank": null,
    "positionRank": 138,
-   "stateRank": 209,
+   "stateRank": 210,
    "status": "Verbal"
   },
   {
@@ -121,9 +134,9 @@
    "state": "AL",
    "grade": 73,
    "rank": null,
-   "positionRank": 125,
+   "positionRank": 126,
    "stateRank": 81,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273017",
@@ -134,9 +147,9 @@
    "state": "GA",
    "grade": 73,
    "rank": null,
-   "positionRank": 125,
-   "stateRank": 206,
-   "status": "Verbal"
+   "positionRank": 126,
+   "stateRank": 207,
+   "status": "Signed"
   },
   {
    "id": "272662",
@@ -148,8 +161,8 @@
    "grade": 73,
    "rank": null,
    "positionRank": 82,
-   "stateRank": 202,
-   "status": "Verbal"
+   "stateRank": 203,
+   "status": "Signed"
   },
   {
    "id": "272964",
@@ -160,9 +173,9 @@
    "state": "GA",
    "grade": 72,
    "rank": null,
-   "positionRank": 148,
-   "stateRank": 232,
-   "status": "Verbal"
+   "positionRank": 149,
+   "stateRank": 233,
+   "status": "Signed"
   },
   {
    "id": "264735",
@@ -174,8 +187,8 @@
    "grade": 72,
    "rank": null,
    "positionRank": 86,
-   "stateRank": 225,
-   "status": "Verbal"
+   "stateRank": 226,
+   "status": "Signed"
   },
   {
    "id": "273018",
@@ -186,9 +199,9 @@
    "state": "GA",
    "grade": 72,
    "rank": null,
-   "positionRank": 180,
-   "stateRank": 238,
-   "status": "Verbal"
+   "positionRank": 181,
+   "stateRank": 239,
+   "status": "Signed"
   },
   {
    "id": "272965",
@@ -200,8 +213,8 @@
    "grade": 72,
    "rank": null,
    "positionRank": 213,
-   "stateRank": 221,
-   "status": "Verbal"
+   "stateRank": 222,
+   "status": "Signed"
   },
   {
    "id": "273075",
@@ -214,7 +227,7 @@
    "rank": null,
    "positionRank": 212,
    "stateRank": 230,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273082",
@@ -225,9 +238,9 @@
    "state": "GA",
    "grade": 72,
    "rank": null,
-   "positionRank": 264,
-   "stateRank": 226,
-   "status": "Verbal"
+   "positionRank": 265,
+   "stateRank": 227,
+   "status": "Signed"
   },
   {
    "id": "273725",
@@ -238,8 +251,8 @@
    "state": "GA",
    "grade": 72,
    "rank": null,
-   "positionRank": 153,
-   "stateRank": 236,
+   "positionRank": 154,
+   "stateRank": 237,
    "status": "Verbal"
   },
   {
@@ -252,8 +265,8 @@
    "grade": 72,
    "rank": null,
    "positionRank": 88,
-   "stateRank": 238,
-   "status": "Verbal"
+   "stateRank": 239,
+   "status": "Signed"
   },
   {
    "id": "273407",
@@ -265,8 +278,8 @@
    "grade": 72,
    "rank": null,
    "positionRank": 216,
-   "stateRank": 233,
-   "status": "Verbal"
+   "stateRank": 234,
+   "status": "Signed"
   },
   {
    "id": "272315",
@@ -278,8 +291,8 @@
    "grade": 72,
    "rank": null,
    "positionRank": 35,
-   "stateRank": 237,
-   "status": "Verbal"
+   "stateRank": 238,
+   "status": "Signed"
   },
   {
    "id": "271673",
@@ -290,7 +303,7 @@
    "state": "FL",
    "grade": 72,
    "rank": null,
-   "positionRank": 151,
+   "positionRank": 152,
    "stateRank": 252,
    "status": "Verbal"
   },
@@ -303,9 +316,9 @@
    "state": "GA",
    "grade": 71,
    "rank": null,
-   "positionRank": 183,
-   "stateRank": 241,
-   "status": "Verbal"
+   "positionRank": 184,
+   "stateRank": 242,
+   "status": "Signed"
   },
   {
    "id": "274919",
@@ -318,7 +331,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274851",
@@ -331,7 +344,20 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "275104",
+   "name": "Trace Johnson",
+   "position": "DE",
+   "highSchool": "The First Academy",
+   "city": "Orlando",
+   "state": "FL",
+   "grade": 43,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
   },
   {
    "id": "275032",
@@ -344,8 +370,34 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "275122",
+   "name": "Ty'kevius Lock",
+   "position": "DT",
+   "highSchool": "Atkinson County High School",
+   "city": "Pearson",
+   "state": "GA",
+   "grade": 43,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
+  },
+  {
+   "id": "275105",
+   "name": "Oisin Matthews",
+   "position": "K",
+   "highSchool": null,
+   "city": "Milledgeville",
+   "state": "GA",
+   "grade": 3,
+   "rank": 274,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-02T12:11Z"
+ "fetchedAt": "2026-12-03T08:40Z"
 }

@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "103",
  "classYear": 2027,
- "listed": 27,
+ "listed": 26,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -19,7 +19,7 @@
    "rank": null,
    "positionRank": 22,
    "stateRank": 4,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "260452",
@@ -32,7 +32,7 @@
    "rank": null,
    "positionRank": 31,
    "stateRank": 2,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272702",
@@ -45,7 +45,7 @@
    "rank": null,
    "positionRank": 40,
    "stateRank": 11,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "262329",
@@ -58,7 +58,7 @@
    "rank": null,
    "positionRank": 76,
    "stateRank": 5,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272479",
@@ -71,7 +71,7 @@
    "rank": null,
    "positionRank": 111,
    "stateRank": 22,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "266209",
@@ -84,7 +84,7 @@
    "rank": null,
    "positionRank": 93,
    "stateRank": 18,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272518",
@@ -97,7 +97,7 @@
    "rank": null,
    "positionRank": 77,
    "stateRank": 31,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "261874",
@@ -109,8 +109,8 @@
    "grade": 76,
    "rank": null,
    "positionRank": 116,
-   "stateRank": 143,
-   "status": "Verbal"
+   "stateRank": 144,
+   "status": "Signed"
   },
   {
    "id": "273542",
@@ -123,7 +123,7 @@
    "rank": null,
    "positionRank": 49,
    "stateRank": 149,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "266520",
@@ -134,9 +134,9 @@
    "state": "MA",
    "grade": 75,
    "rank": null,
-   "positionRank": 121,
+   "positionRank": 122,
    "stateRank": 8,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "266211",
@@ -149,7 +149,7 @@
    "rank": null,
    "positionRank": 76,
    "stateRank": 20,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272037",
@@ -162,7 +162,7 @@
    "rank": null,
    "positionRank": 152,
    "stateRank": 9,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271876",
@@ -173,9 +173,9 @@
    "state": "GA",
    "grade": 74,
    "rank": null,
-   "positionRank": 207,
-   "stateRank": 163,
-   "status": "Verbal"
+   "positionRank": 208,
+   "stateRank": 164,
+   "status": "Signed"
   },
   {
    "id": "272989",
@@ -188,7 +188,7 @@
    "rank": null,
    "positionRank": 159,
    "stateRank": 56,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272654",
@@ -201,7 +201,7 @@
    "rank": null,
    "positionRank": 53,
    "stateRank": 44,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272777",
@@ -212,9 +212,9 @@
    "state": "TX",
    "grade": 74,
    "rank": null,
-   "positionRank": 93,
-   "stateRank": 224,
-   "status": "Verbal"
+   "positionRank": 94,
+   "stateRank": 226,
+   "status": "Signed"
   },
   {
    "id": "262635",
@@ -226,8 +226,8 @@
    "grade": 74,
    "rank": null,
    "positionRank": 21,
-   "stateRank": 159,
-   "status": "Verbal"
+   "stateRank": 160,
+   "status": "Signed"
   },
   {
    "id": "271811",
@@ -238,9 +238,9 @@
    "state": "FL",
    "grade": 74,
    "rank": null,
-   "positionRank": 206,
+   "positionRank": 207,
    "stateRank": 156,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271721",
@@ -253,7 +253,7 @@
    "rank": null,
    "positionRank": 66,
    "stateRank": 47,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271487",
@@ -264,9 +264,9 @@
    "state": "GA",
    "grade": 73,
    "rank": null,
-   "positionRank": 116,
-   "stateRank": 194,
-   "status": "Verbal"
+   "positionRank": 117,
+   "stateRank": 195,
+   "status": "Signed"
   },
   {
    "id": "262480",
@@ -279,7 +279,7 @@
    "rank": null,
    "positionRank": 29,
    "stateRank": 74,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "261525",
@@ -291,21 +291,8 @@
    "grade": 73,
    "rank": null,
    "positionRank": 120,
-   "stateRank": 189,
-   "status": "Verbal"
-  },
-  {
-   "id": "267108",
-   "name": "Mekhi Volcy",
-   "position": "DE",
-   "highSchool": "Avon High School",
-   "city": "Avon",
-   "state": "CT",
-   "grade": 73,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Verbal"
+   "stateRank": 190,
+   "status": "Signed"
   },
   {
    "id": "273290",
@@ -318,7 +305,7 @@
    "rank": null,
    "positionRank": 108,
    "stateRank": 11,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "268395",
@@ -329,9 +316,9 @@
    "state": "MA",
    "grade": 73,
    "rank": null,
-   "positionRank": 101,
+   "positionRank": 102,
    "stateRank": 15,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271316",
@@ -342,9 +329,9 @@
    "state": "CT",
    "grade": 72,
    "rank": null,
-   "positionRank": 138,
+   "positionRank": 139,
    "stateRank": 14,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273625",
@@ -360,5 +347,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-02T12:09Z"
+ "fetchedAt": "2026-12-03T08:39Z"
 }

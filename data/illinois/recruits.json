@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "356",
  "classYear": 2027,
- "listed": 17,
+ "listed": 16,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -19,7 +19,7 @@
    "rank": 298,
    "positionRank": 15,
    "stateRank": 13,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272496",
@@ -32,7 +32,7 @@
    "rank": null,
    "positionRank": 46,
    "stateRank": 14,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "268506",
@@ -45,7 +45,7 @@
    "rank": null,
    "positionRank": 41,
    "stateRank": 18,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "268504",
@@ -58,7 +58,7 @@
    "rank": null,
    "positionRank": 40,
    "stateRank": 17,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274605",
@@ -74,19 +74,6 @@
    "status": "Verbal"
   },
   {
-   "id": "272595",
-   "name": "Steven Alexis",
-   "position": "RB",
-   "highSchool": "Gibbs High School",
-   "city": "Saint Petersburg",
-   "state": "FL",
-   "grade": 77,
-   "rank": null,
-   "positionRank": 56,
-   "stateRank": 70,
-   "status": "Verbal"
-  },
-  {
    "id": "261494",
    "name": "Trezavant Boyd",
    "position": "CB",
@@ -97,7 +84,7 @@
    "rank": null,
    "positionRank": 73,
    "stateRank": 82,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "264777",
@@ -108,9 +95,9 @@
    "state": "TX",
    "grade": 76,
    "rank": null,
-   "positionRank": 145,
-   "stateRank": 139,
-   "status": "Verbal"
+   "positionRank": 146,
+   "stateRank": 140,
+   "status": "Signed"
   },
   {
    "id": "261541",
@@ -123,7 +110,7 @@
    "rank": null,
    "positionRank": 68,
    "stateRank": 19,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271715",
@@ -134,9 +121,9 @@
    "state": "IL",
    "grade": 76,
    "rank": null,
-   "positionRank": 96,
+   "positionRank": 97,
    "stateRank": 32,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272004",
@@ -149,7 +136,7 @@
    "rank": null,
    "positionRank": 48,
    "stateRank": 35,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272492",
@@ -162,7 +149,7 @@
    "rank": null,
    "positionRank": 40,
    "stateRank": 13,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272491",
@@ -175,7 +162,7 @@
    "rank": null,
    "positionRank": 133,
    "stateRank": 16,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272493",
@@ -188,7 +175,7 @@
    "rank": null,
    "positionRank": 52,
    "stateRank": 32,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271561",
@@ -200,8 +187,8 @@
    "grade": 74,
    "rank": null,
    "positionRank": 99,
-   "stateRank": 219,
-   "status": "Verbal"
+   "stateRank": 221,
+   "status": "Signed"
   },
   {
    "id": "272773",
@@ -214,7 +201,7 @@
    "rank": null,
    "positionRank": 162,
    "stateRank": 159,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273170",
@@ -227,8 +214,8 @@
    "rank": null,
    "positionRank": 19,
    "stateRank": 58,
-   "status": "Verbal"
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-02T12:11Z"
+ "fetchedAt": "2026-12-03T08:40Z"
 }

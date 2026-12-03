@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "25",
  "classYear": 2027,
- "listed": 19,
+ "listed": 21,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -19,7 +19,7 @@
    "rank": 97,
    "positionRank": 19,
    "stateRank": 9,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "262182",
@@ -32,7 +32,7 @@
    "rank": 143,
    "positionRank": 26,
    "stateRank": 2,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "261473",
@@ -45,7 +45,7 @@
    "rank": 192,
    "positionRank": 9,
    "stateRank": 18,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271735",
@@ -58,7 +58,7 @@
    "rank": 237,
    "positionRank": 26,
    "stateRank": 2,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "268555",
@@ -71,7 +71,7 @@
    "rank": 253,
    "positionRank": 13,
    "stateRank": 23,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "266373",
@@ -97,7 +97,7 @@
    "rank": null,
    "positionRank": 24,
    "stateRank": 9,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "266385",
@@ -110,7 +110,7 @@
    "rank": null,
    "positionRank": 61,
    "stateRank": 42,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271530",
@@ -123,7 +123,7 @@
    "rank": null,
    "positionRank": 59,
    "stateRank": 5,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "268507",
@@ -149,7 +149,7 @@
    "rank": null,
    "positionRank": 52,
    "stateRank": 85,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272464",
@@ -165,6 +165,19 @@
    "status": "Verbal"
   },
   {
+   "id": "274857",
+   "name": "Matthias Nenadovic",
+   "position": "TE-H",
+   "highSchool": null,
+   "city": "Washington",
+   "state": "DC",
+   "grade": 77,
+   "rank": 14,
+   "positionRank": 1,
+   "stateRank": 1,
+   "status": "Signed"
+  },
+  {
    "id": "262552",
    "name": "Jaxsen Stokes",
    "position": "RB",
@@ -175,7 +188,20 @@
    "rank": null,
    "positionRank": 61,
    "stateRank": 62,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "274978",
+   "name": "David Tauscher",
+   "position": "DE",
+   "highSchool": null,
+   "city": "Vancouver",
+   "state": "WA",
+   "grade": 76,
+   "rank": 26,
+   "positionRank": 4,
+   "stateRank": 1,
+   "status": "Signed"
   },
   {
    "id": "266472",
@@ -201,7 +227,7 @@
    "rank": null,
    "positionRank": 153,
    "stateRank": 144,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272973",
@@ -214,7 +240,7 @@
    "rank": null,
    "positionRank": 44,
    "stateRank": 115,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271834",
@@ -225,9 +251,9 @@
    "state": "CA",
    "grade": 75,
    "rank": null,
-   "positionRank": 103,
+   "positionRank": 104,
    "stateRank": 102,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271268",
@@ -240,7 +266,7 @@
    "rank": null,
    "positionRank": 79,
    "stateRank": 41,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273539",
@@ -253,8 +279,8 @@
    "rank": null,
    "positionRank": 17,
    "stateRank": 219,
-   "status": "Verbal"
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-02T12:10Z"
+ "fetchedAt": "2026-12-03T08:39Z"
 }

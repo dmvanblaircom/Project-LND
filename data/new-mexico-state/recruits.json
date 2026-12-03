@@ -16,9 +16,9 @@
    "city": "Tipp City",
    "state": "OH",
    "grade": 74,
-   "rank": 147,
+   "rank": 153,
    "positionRank": 6,
-   "stateRank": 2,
+   "stateRank": 3,
    "status": "Verbal"
   },
   {
@@ -87,5 +87,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-02T12:13Z"
+ "fetchedAt": "2026-12-03T08:41Z"
 }

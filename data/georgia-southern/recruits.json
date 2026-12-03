@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "290",
  "classYear": 2027,
- "listed": 14,
+ "listed": 24,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -19,7 +19,7 @@
    "rank": null,
    "positionRank": 13,
    "stateRank": 47,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272599",
@@ -30,8 +30,8 @@
    "state": "GA",
    "grade": 75,
    "rank": null,
-   "positionRank": 197,
-   "stateRank": 158,
+   "positionRank": 198,
+   "stateRank": 159,
    "status": "Verbal"
   },
   {
@@ -43,9 +43,9 @@
    "state": "FL",
    "grade": 74,
    "rank": null,
-   "positionRank": 216,
+   "positionRank": 217,
    "stateRank": 164,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271494",
@@ -57,8 +57,8 @@
    "grade": 74,
    "rank": null,
    "positionRank": 117,
-   "stateRank": 172,
-   "status": "Verbal"
+   "stateRank": 173,
+   "status": "Signed"
   },
   {
    "id": "272962",
@@ -69,9 +69,9 @@
    "state": "GA",
    "grade": 74,
    "rank": null,
-   "positionRank": 223,
-   "stateRank": 170,
-   "status": "Verbal"
+   "positionRank": 224,
+   "stateRank": 171,
+   "status": "Signed"
   },
   {
    "id": "272786",
@@ -83,8 +83,8 @@
    "grade": 73,
    "rank": null,
    "positionRank": 80,
-   "stateRank": 210,
-   "status": "Verbal"
+   "stateRank": 211,
+   "status": "Signed"
   },
   {
    "id": "272669",
@@ -96,8 +96,8 @@
    "grade": 73,
    "rank": null,
    "positionRank": 194,
-   "stateRank": 196,
-   "status": "Verbal"
+   "stateRank": 197,
+   "status": "Signed"
   },
   {
    "id": "272894",
@@ -110,7 +110,7 @@
    "rank": null,
    "positionRank": 24,
    "stateRank": 52,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272796",
@@ -133,10 +133,23 @@
    "city": "Stockbridge",
    "state": "GA",
    "grade": 72,
-   "rank": 223,
-   "positionRank": 13,
+   "rank": 240,
+   "positionRank": 15,
    "stateRank": 19,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "275082",
+   "name": "Aaden Peterson",
+   "position": "S",
+   "highSchool": "Southeast Bulloch High School",
+   "city": "Brooklet",
+   "state": "GA",
+   "grade": 43,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
   },
   {
    "id": "272638",
@@ -149,7 +162,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273280",
@@ -162,7 +175,59 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "275088",
+   "name": "Jeremiah Salley",
+   "position": "OT",
+   "highSchool": "Lancaster High School",
+   "city": "Lancaster",
+   "state": "SC",
+   "grade": 43,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
+  },
+  {
+   "id": "275085",
+   "name": "Jevon Golden",
+   "position": "OT",
+   "highSchool": "Peachtree Ridge High School",
+   "city": "Suwanee",
+   "state": "GA",
+   "grade": 43,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
+  },
+  {
+   "id": "275089",
+   "name": "Jonathan Norman Jr.",
+   "position": "CB",
+   "highSchool": "Lincoln County High School",
+   "city": "Lincolnton",
+   "state": "GA",
+   "grade": 43,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
+  },
+  {
+   "id": "275094",
+   "name": "Joshua Latson",
+   "position": "OT",
+   "highSchool": "Perry High School",
+   "city": "Perry",
+   "state": "GA",
+   "grade": 43,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
   },
   {
    "id": "273004",
@@ -175,7 +240,33 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "275093",
+   "name": "Lamont Sweeting Jr.",
+   "position": "OT",
+   "highSchool": "North Marion High School",
+   "city": "Citra",
+   "state": "FL",
+   "grade": 43,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
+  },
+  {
+   "id": "275079",
+   "name": "Nash Klemm",
+   "position": "K",
+   "highSchool": "ProKick Australia",
+   "city": "Melbourne",
+   "state": "AUS",
+   "grade": 43,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
   },
   {
    "id": "274519",
@@ -188,8 +279,47 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "275091",
+   "name": "Ta'Shaun Walker",
+   "position": "CB",
+   "highSchool": "Clayton High School",
+   "city": "Clayton",
+   "state": "NC",
+   "grade": 43,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
+  },
+  {
+   "id": "275086",
+   "name": "Ty'Mhyr Moore",
+   "position": "DE",
+   "highSchool": "Colquitt County High School",
+   "city": "Moultrie",
+   "state": "GA",
+   "grade": 43,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
+  },
+  {
+   "id": "275081",
+   "name": "Win Hoots",
+   "position": "S",
+   "highSchool": "Westfield School",
+   "city": "Perry",
+   "state": "GA",
+   "grade": 43,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-02T12:11Z"
+ "fetchedAt": "2026-12-03T08:40Z"
 }

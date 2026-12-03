@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "9",
  "classYear": 2027,
- "listed": 18,
+ "listed": 16,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -19,7 +19,7 @@
    "rank": 187,
    "positionRank": 33,
    "stateRank": 16,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "261533",
@@ -32,7 +32,7 @@
    "rank": 193,
    "positionRank": 18,
    "stateRank": 4,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "259486",
@@ -45,7 +45,7 @@
    "rank": null,
    "positionRank": 23,
    "stateRank": 55,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "262167",
@@ -58,7 +58,7 @@
    "rank": null,
    "positionRank": 52,
    "stateRank": 33,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "264803",
@@ -71,7 +71,7 @@
    "rank": null,
    "positionRank": 76,
    "stateRank": 90,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "266250",
@@ -84,7 +84,7 @@
    "rank": null,
    "positionRank": 64,
    "stateRank": 16,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271688",
@@ -97,7 +97,7 @@
    "rank": null,
    "positionRank": 68,
    "stateRank": 65,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "262583",
@@ -108,9 +108,9 @@
    "state": "CA",
    "grade": 77,
    "rank": null,
-   "positionRank": 117,
+   "positionRank": 118,
    "stateRank": 76,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "266270",
@@ -123,7 +123,7 @@
    "rank": null,
    "positionRank": 63,
    "stateRank": 26,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "268538",
@@ -136,7 +136,7 @@
    "rank": null,
    "positionRank": 45,
    "stateRank": 12,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272891",
@@ -148,21 +148,8 @@
    "grade": 76,
    "rank": null,
    "positionRank": 43,
-   "stateRank": 134,
-   "status": "Verbal"
-  },
-  {
-   "id": "274869",
-   "name": "La'Zeric Johnson",
-   "position": "S",
-   "highSchool": null,
-   "city": "Mobile",
-   "state": "AL",
-   "grade": 75,
-   "rank": 46,
-   "positionRank": 4,
-   "stateRank": 2,
-   "status": "Verbal"
+   "stateRank": 135,
+   "status": "Signed"
   },
   {
    "id": "271623",
@@ -175,7 +162,7 @@
    "rank": null,
    "positionRank": 46,
    "stateRank": 6,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271625",
@@ -188,7 +175,7 @@
    "rank": null,
    "positionRank": 4,
    "stateRank": 33,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273507",
@@ -199,9 +186,9 @@
    "state": "KS",
    "grade": 75,
    "rank": null,
-   "positionRank": 106,
+   "positionRank": 107,
    "stateRank": 8,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273024",
@@ -214,20 +201,7 @@
    "rank": null,
    "positionRank": 144,
    "stateRank": 123,
-   "status": "Verbal"
-  },
-  {
-   "id": "273402",
-   "name": "Nolan Carpenter",
-   "position": "DE",
-   "highSchool": "Montgomery High School",
-   "city": "Montgomery",
-   "state": "TX",
-   "grade": 73,
-   "rank": null,
-   "positionRank": 164,
-   "stateRank": 234,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271762",
@@ -240,8 +214,8 @@
    "rank": null,
    "positionRank": 41,
    "stateRank": 201,
-   "status": "Verbal"
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-02T12:09Z"
+ "fetchedAt": "2026-12-03T08:39Z"
 }

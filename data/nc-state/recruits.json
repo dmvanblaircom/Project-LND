@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "152",
  "classYear": 2027,
- "listed": 20,
+ "listed": 21,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -19,7 +19,7 @@
    "rank": 92,
    "positionRank": 8,
    "stateRank": 10,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "262006",
@@ -32,7 +32,7 @@
    "rank": 169,
    "positionRank": 11,
    "stateRank": 7,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "260454",
@@ -45,7 +45,7 @@
    "rank": null,
    "positionRank": 28,
    "stateRank": 69,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271938",
@@ -58,7 +58,7 @@
    "rank": null,
    "positionRank": 64,
    "stateRank": 17,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "265482",
@@ -71,7 +71,7 @@
    "rank": null,
    "positionRank": 40,
    "stateRank": 88,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "265616",
@@ -84,7 +84,7 @@
    "rank": null,
    "positionRank": 75,
    "stateRank": 20,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "261463",
@@ -97,7 +97,7 @@
    "rank": null,
    "positionRank": 30,
    "stateRank": 72,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "262688",
@@ -110,7 +110,7 @@
    "rank": null,
    "positionRank": 80,
    "stateRank": 30,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271627",
@@ -123,7 +123,7 @@
    "rank": null,
    "positionRank": 89,
    "stateRank": 26,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "267312",
@@ -136,7 +136,7 @@
    "rank": null,
    "positionRank": 71,
    "stateRank": 31,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271569",
@@ -148,8 +148,8 @@
    "grade": 77,
    "rank": null,
    "positionRank": 97,
-   "stateRank": 97,
-   "status": "Verbal"
+   "stateRank": 98,
+   "status": "Signed"
   },
   {
    "id": "272597",
@@ -161,8 +161,8 @@
    "grade": 76,
    "rank": null,
    "positionRank": 112,
-   "stateRank": 125,
-   "status": "Verbal"
+   "stateRank": 126,
+   "status": "Signed"
   },
   {
    "id": "268327",
@@ -175,7 +175,7 @@
    "rank": null,
    "positionRank": 35,
    "stateRank": 34,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272454",
@@ -188,7 +188,20 @@
    "rank": null,
    "positionRank": 71,
    "stateRank": 111,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "273320",
+   "name": "Zalen Green",
+   "position": "WR",
+   "highSchool": "Douglass High School",
+   "city": "Atlanta",
+   "state": "GA",
+   "grade": 76,
+   "rank": null,
+   "positionRank": 176,
+   "stateRank": 146,
+   "status": "Signed"
   },
   {
    "id": "261512",
@@ -200,8 +213,21 @@
    "grade": 75,
    "rank": null,
    "positionRank": 54,
-   "stateRank": 154,
-   "status": "Verbal"
+   "stateRank": 155,
+   "status": "Signed"
+  },
+  {
+   "id": "274699",
+   "name": "Kamdyn Stringer",
+   "position": "DE",
+   "highSchool": "Bob Jones High School",
+   "city": "Madison",
+   "state": "AL",
+   "grade": 75,
+   "rank": null,
+   "positionRank": 124,
+   "stateRank": 56,
+   "status": "Signed"
   },
   {
    "id": "271345",
@@ -214,7 +240,7 @@
    "rank": null,
    "positionRank": 107,
    "stateRank": 175,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272200",
@@ -239,8 +265,8 @@
    "grade": 73,
    "rank": null,
    "positionRank": 68,
-   "stateRank": 186,
-   "status": "Verbal"
+   "stateRank": 187,
+   "status": "Signed"
   },
   {
    "id": "272399",
@@ -253,21 +279,8 @@
    "rank": null,
    "positionRank": 111,
    "stateRank": 75,
-   "status": "Verbal"
-  },
-  {
-   "id": "272636",
-   "name": "Colt Hauser",
-   "position": "OG",
-   "highSchool": "Cardinal Newman High School",
-   "city": "West Palm Beach",
-   "state": "FL",
-   "grade": 72,
-   "rank": null,
-   "positionRank": 140,
-   "stateRank": 237,
-   "status": "Verbal"
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-02T12:13Z"
+ "fetchedAt": "2026-12-03T08:41Z"
 }

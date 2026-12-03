@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "252",
  "classYear": 2027,
- "listed": 19,
+ "listed": 20,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -19,7 +19,7 @@
    "rank": 167,
    "positionRank": 12,
    "stateRank": 14,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272547",
@@ -32,7 +32,7 @@
    "rank": 176,
    "positionRank": 20,
    "stateRank": 5,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "267352",
@@ -45,7 +45,20 @@
    "rank": null,
    "positionRank": 54,
    "stateRank": 31,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "275126",
+   "name": "Weston Port",
+   "position": "OLB",
+   "highSchool": "San Juan Hills High School",
+   "city": "San Juan Capistrano",
+   "state": "CA",
+   "grade": 78,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
   },
   {
    "id": "271788",
@@ -58,7 +71,7 @@
    "rank": null,
    "positionRank": 51,
    "stateRank": 82,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272527",
@@ -70,8 +83,8 @@
    "grade": 77,
    "rank": null,
    "positionRank": 86,
-   "stateRank": 114,
-   "status": "Verbal"
+   "stateRank": 115,
+   "status": "Signed"
   },
   {
    "id": "266462",
@@ -84,7 +97,7 @@
    "rank": null,
    "positionRank": 70,
    "stateRank": 20,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272120",
@@ -97,7 +110,7 @@
    "rank": null,
    "positionRank": 81,
    "stateRank": 22,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "266463",
@@ -110,7 +123,7 @@
    "rank": null,
    "positionRank": 39,
    "stateRank": 24,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271663",
@@ -123,7 +136,7 @@
    "rank": null,
    "positionRank": 74,
    "stateRank": 9,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "265389",
@@ -134,9 +147,9 @@
    "state": "TN",
    "grade": 75,
    "rank": null,
-   "positionRank": 117,
+   "positionRank": 118,
    "stateRank": 49,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "266564",
@@ -149,7 +162,20 @@
    "rank": null,
    "positionRank": 119,
    "stateRank": 37,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "275048",
+   "name": "Wesley Valgardson",
+   "position": "S",
+   "highSchool": null,
+   "city": "Highland",
+   "state": "UT",
+   "grade": 74,
+   "rank": 126,
+   "positionRank": 17,
+   "stateRank": 3,
+   "status": "Signed"
   },
   {
    "id": "272754",
@@ -160,9 +186,9 @@
    "state": "UT",
    "grade": 74,
    "rank": null,
-   "positionRank": 92,
+   "positionRank": 93,
    "stateRank": 31,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274373",
@@ -173,9 +199,22 @@
    "state": "UT",
    "grade": 74,
    "rank": null,
-   "positionRank": 88,
+   "positionRank": 89,
    "stateRank": 29,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "275049",
+   "name": "Motekiai Mounga",
+   "position": "DT",
+   "highSchool": null,
+   "city": "Orem",
+   "state": "UT",
+   "grade": 73,
+   "rank": 182,
+   "positionRank": 12,
+   "stateRank": 5,
+   "status": "Signed"
   },
   {
    "id": "262555",
@@ -188,7 +227,7 @@
    "rank": null,
    "positionRank": 129,
    "stateRank": 12,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "275000",
@@ -201,7 +240,7 @@
    "rank": null,
    "positionRank": 131,
    "stateRank": 33,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "261070",
@@ -212,9 +251,9 @@
    "state": "UT",
    "grade": 73,
    "rank": null,
-   "positionRank": 240,
+   "positionRank": 241,
    "stateRank": 34,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274418",
@@ -228,33 +267,7 @@
    "positionRank": 27,
    "stateRank": 49,
    "status": "Verbal"
-  },
-  {
-   "id": "275049",
-   "name": "Motekiai Mounga",
-   "position": "DT",
-   "highSchool": null,
-   "city": "Orem",
-   "state": "UT",
-   "grade": 4,
-   "rank": 228,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Verbal"
-  },
-  {
-   "id": "275048",
-   "name": "Wesley Valgardson",
-   "position": "S",
-   "highSchool": null,
-   "city": "Highland",
-   "state": "UT",
-   "grade": 4,
-   "rank": 228,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-02T12:10Z"
+ "fetchedAt": "2026-12-03T08:39Z"
 }

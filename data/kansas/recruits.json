@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2305",
  "classYear": 2027,
- "listed": 18,
+ "listed": 16,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -19,7 +19,7 @@
    "rank": 297,
    "positionRank": 44,
    "stateRank": 7,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271685",
@@ -32,7 +32,7 @@
    "rank": null,
    "positionRank": 57,
    "stateRank": 3,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "268553",
@@ -45,7 +45,7 @@
    "rank": null,
    "positionRank": 22,
    "stateRank": 9,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "265918",
@@ -58,7 +58,7 @@
    "rank": null,
    "positionRank": 54,
    "stateRank": 80,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271737",
@@ -69,22 +69,9 @@
    "state": "CA",
    "grade": 77,
    "rank": null,
-   "positionRank": 127,
+   "positionRank": 128,
    "stateRank": 80,
-   "status": "Verbal"
-  },
-  {
-   "id": "266265",
-   "name": "Chance Thomas",
-   "position": "QB-PP",
-   "highSchool": "Loudoun Sports Academy",
-   "city": "Leesburg",
-   "state": "VA",
-   "grade": 76,
-   "rank": null,
-   "positionRank": 44,
-   "stateRank": 28,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272537",
@@ -95,9 +82,9 @@
    "state": "TX",
    "grade": 76,
    "rank": null,
-   "positionRank": 157,
-   "stateRank": 146,
-   "status": "Verbal"
+   "positionRank": 158,
+   "stateRank": 147,
+   "status": "Signed"
   },
   {
    "id": "272551",
@@ -108,9 +95,9 @@
    "state": "FL",
    "grade": 76,
    "rank": null,
-   "positionRank": 165,
+   "positionRank": 166,
    "stateRank": 123,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "264833",
@@ -123,7 +110,7 @@
    "rank": null,
    "positionRank": 62,
    "stateRank": 6,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273545",
@@ -136,7 +123,7 @@
    "rank": 71,
    "positionRank": 7,
    "stateRank": 8,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "268149",
@@ -147,9 +134,9 @@
    "state": "CA",
    "grade": 75,
    "rank": null,
-   "positionRank": 123,
+   "positionRank": 124,
    "stateRank": 117,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272726",
@@ -162,7 +149,7 @@
    "rank": null,
    "positionRank": 140,
    "stateRank": 116,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272264",
@@ -175,7 +162,7 @@
    "rank": null,
    "positionRank": 18,
    "stateRank": 104,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272448",
@@ -186,9 +173,9 @@
    "state": "AZ",
    "grade": 75,
    "rank": null,
-   "positionRank": 113,
+   "positionRank": 114,
    "stateRank": 30,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "275001",
@@ -198,23 +185,10 @@
    "city": "Long Beach",
    "state": "CA",
    "grade": 74,
-   "rank": 118,
-   "positionRank": 7,
-   "stateRank": 19,
-   "status": "Verbal"
-  },
-  {
-   "id": "272600",
-   "name": "Quentin Dorsey",
-   "position": "DE",
-   "highSchool": "Grandview High School",
-   "city": "Aurora",
-   "state": "CO",
-   "grade": 74,
-   "rank": null,
-   "positionRank": 153,
-   "stateRank": 7,
-   "status": "Verbal"
+   "rank": 122,
+   "positionRank": 8,
+   "stateRank": 20,
+   "status": "Signed"
   },
   {
    "id": "272198",
@@ -225,9 +199,9 @@
    "state": "IN",
    "grade": 73,
    "rank": null,
-   "positionRank": 111,
+   "positionRank": 112,
    "stateRank": 28,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272612",
@@ -238,10 +212,10 @@
    "state": "MI",
    "grade": 71,
    "rank": null,
-   "positionRank": 138,
-   "stateRank": 31,
-   "status": "Verbal"
+   "positionRank": 139,
+   "stateRank": 32,
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-02T12:12Z"
+ "fetchedAt": "2026-12-03T08:40Z"
 }

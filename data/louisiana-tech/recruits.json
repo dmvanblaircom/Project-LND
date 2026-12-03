@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2348",
  "classYear": 2027,
- "listed": 12,
+ "listed": 15,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -19,7 +19,20 @@
    "rank": 39,
    "positionRank": 3,
    "stateRank": 6,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "274878",
+   "name": "Braylen Harris",
+   "position": "WR",
+   "highSchool": null,
+   "city": "Edna",
+   "state": "TX",
+   "grade": 75,
+   "rank": 59,
+   "positionRank": 8,
+   "stateRank": 3,
+   "status": "Signed"
   },
   {
    "id": "274561",
@@ -29,10 +42,10 @@
    "city": "Baton Rouge",
    "state": "LA",
    "grade": 74,
-   "rank": 84,
+   "rank": 86,
    "positionRank": 21,
    "stateRank": 2,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "275040",
@@ -42,10 +55,23 @@
    "city": "Sparks",
    "state": "NV",
    "grade": 74,
-   "rank": 109,
+   "rank": 111,
    "positionRank": 9,
    "stateRank": 5,
    "status": "Verbal"
+  },
+  {
+   "id": "275107",
+   "name": "Jontae Jordan",
+   "position": "OLB",
+   "highSchool": null,
+   "city": "Saint Petersburg",
+   "state": "FL",
+   "grade": 74,
+   "rank": 111,
+   "positionRank": 7,
+   "stateRank": 11,
+   "status": "Signed"
   },
   {
    "id": "274525",
@@ -56,9 +82,9 @@
    "state": "TN",
    "grade": 73,
    "rank": null,
-   "positionRank": 117,
-   "stateRank": 68,
-   "status": "Verbal"
+   "positionRank": 118,
+   "stateRank": 69,
+   "status": "Signed"
   },
   {
    "id": "274920",
@@ -68,10 +94,10 @@
    "city": "Ackerman",
    "state": "MS",
    "grade": 72,
-   "rank": 225,
-   "positionRank": 15,
-   "stateRank": 39,
-   "status": "Verbal"
+   "rank": 242,
+   "positionRank": 17,
+   "stateRank": 42,
+   "status": "Signed"
   },
   {
    "id": "268479",
@@ -82,8 +108,8 @@
    "state": "TX",
    "grade": 72,
    "rank": null,
-   "positionRank": 266,
-   "stateRank": 279,
+   "positionRank": 267,
+   "stateRank": 281,
    "status": "Verbal"
   },
   {
@@ -96,7 +122,7 @@
    "grade": 71,
    "rank": null,
    "positionRank": 40,
-   "stateRank": 63,
+   "stateRank": 64,
    "status": "Verbal"
   },
   {
@@ -110,7 +136,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274524",
@@ -123,7 +149,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273156",
@@ -136,7 +162,20 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "275108",
+   "name": "Kaleb Blackwolf",
+   "position": "RB",
+   "highSchool": "Del City High School",
+   "city": "Del City",
+   "state": "OK",
+   "grade": 43,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
   },
   {
    "id": "271958",
@@ -149,7 +188,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274018",
@@ -162,8 +201,8 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-02T12:12Z"
+ "fetchedAt": "2026-12-03T08:40Z"
 }

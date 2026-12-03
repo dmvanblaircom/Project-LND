@@ -19,7 +19,7 @@
    "rank": 283,
    "positionRank": 19,
    "stateRank": 10,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "266350",
@@ -32,7 +32,7 @@
    "rank": null,
    "positionRank": 22,
    "stateRank": 36,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "265445",
@@ -45,7 +45,7 @@
    "rank": null,
    "positionRank": 14,
    "stateRank": 11,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271919",
@@ -58,7 +58,7 @@
    "rank": null,
    "positionRank": 28,
    "stateRank": 26,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "268352",
@@ -71,7 +71,7 @@
    "rank": null,
    "positionRank": 66,
    "stateRank": 103,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "266297",
@@ -84,7 +84,7 @@
    "rank": null,
    "positionRank": 99,
    "stateRank": 23,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274628",
@@ -97,7 +97,7 @@
    "rank": 15,
    "positionRank": 2,
    "stateRank": 1,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271652",
@@ -110,7 +110,7 @@
    "rank": null,
    "positionRank": 62,
    "stateRank": 26,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271541",
@@ -121,9 +121,9 @@
    "state": "MS",
    "grade": 76,
    "rank": null,
-   "positionRank": 161,
+   "positionRank": 162,
    "stateRank": 30,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272802",
@@ -136,7 +136,7 @@
    "rank": null,
    "positionRank": 135,
    "stateRank": 48,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271466",
@@ -149,7 +149,7 @@
    "rank": null,
    "positionRank": 44,
    "stateRank": 51,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "265137",
@@ -160,9 +160,9 @@
    "state": "LA",
    "grade": 75,
    "rank": null,
-   "positionRank": 91,
+   "positionRank": 92,
    "stateRank": 43,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272526",
@@ -175,7 +175,7 @@
    "rank": null,
    "positionRank": 19,
    "stateRank": 37,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "275002",
@@ -185,11 +185,11 @@
    "city": "Booneville",
    "state": "MS",
    "grade": 73,
-   "rank": 169,
+   "rank": 175,
    "positionRank": 5,
-   "stateRank": 26,
-   "status": "Verbal"
+   "stateRank": 27,
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-02T12:13Z"
+ "fetchedAt": "2026-12-03T08:41Z"
 }

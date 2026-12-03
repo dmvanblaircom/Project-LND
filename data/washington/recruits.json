@@ -5,9 +5,22 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "264",
  "classYear": 2027,
- "listed": 23,
+ "listed": 25,
  "committedElsewhere": 0,
  "recruits": [
+  {
+   "id": "261542",
+   "name": "Osani Gayles",
+   "position": "WR",
+   "highSchool": "IMG Academy",
+   "city": "Bradenton",
+   "state": "FL",
+   "grade": 88,
+   "rank": 28,
+   "positionRank": 7,
+   "stateRank": 6,
+   "status": "Verbal"
+  },
   {
    "id": "261531",
    "name": "Tre Moore",
@@ -19,7 +32,7 @@
    "rank": 195,
    "positionRank": 34,
    "stateRank": 27,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "261469",
@@ -32,7 +45,7 @@
    "rank": 219,
    "positionRank": 24,
    "stateRank": 21,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "266351",
@@ -45,7 +58,7 @@
    "rank": 285,
    "positionRank": 26,
    "stateRank": 1,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "260031",
@@ -58,7 +71,7 @@
    "rank": null,
    "positionRank": 52,
    "stateRank": 2,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "266548",
@@ -71,7 +84,7 @@
    "rank": null,
    "positionRank": 38,
    "stateRank": 7,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "266360",
@@ -84,7 +97,7 @@
    "rank": null,
    "positionRank": 34,
    "stateRank": 28,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "261584",
@@ -97,7 +110,7 @@
    "rank": null,
    "positionRank": 11,
    "stateRank": 2,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "259996",
@@ -110,7 +123,7 @@
    "rank": null,
    "positionRank": 27,
    "stateRank": 6,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "261527",
@@ -123,7 +136,20 @@
    "rank": null,
    "positionRank": 43,
    "stateRank": 37,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "266403",
+   "name": "Lincoln Mageo",
+   "position": "OG",
+   "highSchool": "Oceanside High School",
+   "city": "Oceanside",
+   "state": "CA",
+   "grade": 79,
+   "rank": null,
+   "positionRank": 14,
+   "stateRank": 34,
+   "status": "Signed"
   },
   {
    "id": "262667",
@@ -136,7 +162,7 @@
    "rank": null,
    "positionRank": 51,
    "stateRank": 5,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "266372",
@@ -149,7 +175,7 @@
    "rank": null,
    "positionRank": 63,
    "stateRank": 8,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271454",
@@ -162,7 +188,7 @@
    "rank": null,
    "positionRank": 44,
    "stateRank": 13,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "259605",
@@ -175,7 +201,7 @@
    "rank": null,
    "positionRank": 23,
    "stateRank": 48,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "259602",
@@ -188,7 +214,7 @@
    "rank": null,
    "positionRank": 53,
    "stateRank": 68,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "266383",
@@ -201,7 +227,7 @@
    "rank": null,
    "positionRank": 29,
    "stateRank": 59,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "266243",
@@ -214,7 +240,7 @@
    "rank": null,
    "positionRank": 87,
    "stateRank": 58,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271505",
@@ -225,9 +251,9 @@
    "state": "AZ",
    "grade": 77,
    "rank": null,
-   "positionRank": 81,
+   "positionRank": 82,
    "stateRank": 18,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "267728",
@@ -240,7 +266,7 @@
    "rank": null,
    "positionRank": 105,
    "stateRank": 85,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "266386",
@@ -253,7 +279,7 @@
    "rank": null,
    "positionRank": 34,
    "stateRank": 12,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273475",
@@ -266,7 +292,7 @@
    "rank": null,
    "positionRank": 5,
    "stateRank": 34,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271144",
@@ -279,7 +305,7 @@
    "rank": null,
    "positionRank": 97,
    "stateRank": 3,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273154",
@@ -292,7 +318,7 @@
    "rank": null,
    "positionRank": 119,
    "stateRank": 154,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273416",
@@ -305,8 +331,8 @@
    "rank": null,
    "positionRank": 3,
    "stateRank": 52,
-   "status": "Verbal"
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-02T12:17Z"
+ "fetchedAt": "2026-12-03T08:43Z"
 }

@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "130",
  "classYear": 2027,
- "listed": 24,
+ "listed": 25,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -19,7 +19,7 @@
    "rank": 39,
    "positionRank": 1,
    "stateRank": 1,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "266170",
@@ -32,7 +32,7 @@
    "rank": 40,
    "positionRank": 9,
    "stateRank": 1,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "261578",
@@ -45,7 +45,7 @@
    "rank": 96,
    "positionRank": 4,
    "stateRank": 4,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "268459",
@@ -58,7 +58,7 @@
    "rank": 106,
    "positionRank": 4,
    "stateRank": 2,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "262015",
@@ -71,7 +71,7 @@
    "rank": 144,
    "positionRank": 18,
    "stateRank": 22,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271300",
@@ -84,7 +84,7 @@
    "rank": 155,
    "positionRank": 11,
    "stateRank": 6,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "268502",
@@ -97,7 +97,7 @@
    "rank": 157,
    "positionRank": 15,
    "stateRank": 3,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "261458",
@@ -110,7 +110,7 @@
    "rank": 159,
    "positionRank": 8,
    "stateRank": 7,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "261996",
@@ -123,7 +123,7 @@
    "rank": 172,
    "positionRank": 19,
    "stateRank": 4,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271686",
@@ -136,7 +136,7 @@
    "rank": 214,
    "positionRank": 22,
    "stateRank": 2,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "266201",
@@ -149,7 +149,7 @@
    "rank": 258,
    "positionRank": 29,
    "stateRank": 35,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "266380",
@@ -162,7 +162,7 @@
    "rank": null,
    "positionRank": 33,
    "stateRank": 29,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "266384",
@@ -175,20 +175,7 @@
    "rank": null,
    "positionRank": 49,
    "stateRank": 10,
-   "status": "Verbal"
-  },
-  {
-   "id": "266403",
-   "name": "Lincoln Mageo",
-   "position": "OG",
-   "highSchool": "Oceanside High School",
-   "city": "Oceanside",
-   "state": "CA",
-   "grade": 79,
-   "rank": null,
-   "positionRank": 14,
-   "stateRank": 34,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "265997",
@@ -201,7 +188,7 @@
    "rank": null,
    "positionRank": 19,
    "stateRank": 10,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "267648",
@@ -214,7 +201,7 @@
    "rank": null,
    "positionRank": 39,
    "stateRank": 73,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271798",
@@ -227,7 +214,7 @@
    "rank": null,
    "positionRank": 28,
    "stateRank": 13,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272183",
@@ -240,7 +227,7 @@
    "rank": null,
    "positionRank": 48,
    "stateRank": 15,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "262023",
@@ -253,7 +240,7 @@
    "rank": null,
    "positionRank": 107,
    "stateRank": 107,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272224",
@@ -264,9 +251,22 @@
    "state": "OH",
    "grade": 75,
    "rank": null,
-   "positionRank": 114,
+   "positionRank": 115,
    "stateRank": 51,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "266375",
+   "name": "Jernaro Gilford Jr.",
+   "position": "CB",
+   "highSchool": "Skyridge High School",
+   "city": "Lehi",
+   "state": "UT",
+   "grade": 75,
+   "rank": null,
+   "positionRank": 121,
+   "stateRank": 26,
+   "status": "Signed"
   },
   {
    "id": "271821",
@@ -277,9 +277,9 @@
    "state": "MI",
    "grade": 74,
    "rank": null,
-   "positionRank": 104,
+   "positionRank": 105,
    "stateRank": 24,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274834",
@@ -291,8 +291,21 @@
    "grade": 74,
    "rank": null,
    "positionRank": 8,
-   "stateRank": 177,
-   "status": "Verbal"
+   "stateRank": 178,
+   "status": "Signed"
+  },
+  {
+   "id": "272614",
+   "name": "Collin Sumpter",
+   "position": "OLB",
+   "highSchool": "Cass Technical High School",
+   "city": "Detroit",
+   "state": "MI",
+   "grade": 73,
+   "rank": null,
+   "positionRank": 115,
+   "stateRank": 27,
+   "status": "Signed"
   },
   {
    "id": "274996",
@@ -305,7 +318,7 @@
    "rank": null,
    "positionRank": 84,
    "stateRank": 29,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273348",
@@ -316,10 +329,10 @@
    "state": "FL",
    "grade": 73,
    "rank": null,
-   "positionRank": 248,
+   "positionRank": 249,
    "stateRank": 210,
-   "status": "Verbal"
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-02T12:13Z"
+ "fetchedAt": "2026-12-03T08:41Z"
 }

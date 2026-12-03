@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "58",
  "classYear": 2027,
- "listed": 22,
+ "listed": 25,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -19,7 +19,33 @@
    "rank": null,
    "positionRank": 34,
    "stateRank": 54,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "261083",
+   "name": "Jai Jones",
+   "position": "ATH",
+   "highSchool": "Chandler High School",
+   "city": "Chandler",
+   "state": "AZ",
+   "grade": 79,
+   "rank": null,
+   "positionRank": 29,
+   "stateRank": 11,
+   "status": "Signed"
+  },
+  {
+   "id": "274550",
+   "name": "Antrale Newson Jr.",
+   "position": "OT",
+   "highSchool": null,
+   "city": "Clarksdale",
+   "state": "MS",
+   "grade": 78,
+   "rank": 8,
+   "positionRank": 3,
+   "stateRank": 1,
+   "status": "Signed"
   },
   {
    "id": "266570",
@@ -32,7 +58,7 @@
    "rank": null,
    "positionRank": 94,
    "stateRank": 21,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "267721",
@@ -45,7 +71,7 @@
    "rank": null,
    "positionRank": 37,
    "stateRank": 57,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "268590",
@@ -58,7 +84,7 @@
    "rank": null,
    "positionRank": 26,
    "stateRank": 54,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272295",
@@ -71,6 +97,19 @@
    "rank": null,
    "positionRank": 94,
    "stateRank": 28,
+   "status": "Signed"
+  },
+  {
+   "id": "273116",
+   "name": "Austin Stinson",
+   "position": "RB",
+   "highSchool": "Houston County High School",
+   "city": "Warner Robins",
+   "state": "GA",
+   "grade": 76,
+   "rank": null,
+   "positionRank": 98,
+   "stateRank": 142,
    "status": "Verbal"
   },
   {
@@ -84,7 +123,7 @@
    "rank": null,
    "positionRank": 111,
    "stateRank": 120,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "262581",
@@ -95,9 +134,9 @@
    "state": "MS",
    "grade": 76,
    "rank": null,
-   "positionRank": 141,
+   "positionRank": 142,
    "stateRank": 28,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272810",
@@ -110,7 +149,7 @@
    "rank": null,
    "positionRank": 82,
    "stateRank": 58,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "268539",
@@ -123,7 +162,7 @@
    "rank": null,
    "positionRank": 92,
    "stateRank": 147,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272808",
@@ -136,7 +175,7 @@
    "rank": null,
    "positionRank": 74,
    "stateRank": 180,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272615",
@@ -148,8 +187,8 @@
    "grade": 74,
    "rank": null,
    "positionRank": 71,
-   "stateRank": 63,
-   "status": "Verbal"
+   "stateRank": 64,
+   "status": "Signed"
   },
   {
    "id": "272274",
@@ -160,9 +199,9 @@
    "state": "GA",
    "grade": 74,
    "rank": null,
-   "positionRank": 138,
-   "stateRank": 171,
-   "status": "Verbal"
+   "positionRank": 139,
+   "stateRank": 172,
+   "status": "Signed"
   },
   {
    "id": "272624",
@@ -173,9 +212,9 @@
    "state": "GA",
    "grade": 74,
    "rank": null,
-   "positionRank": 100,
-   "stateRank": 174,
-   "status": "Verbal"
+   "positionRank": 101,
+   "stateRank": 175,
+   "status": "Signed"
   },
   {
    "id": "272287",
@@ -188,7 +227,7 @@
    "rank": null,
    "positionRank": 187,
    "stateRank": 59,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274697",
@@ -199,9 +238,9 @@
    "state": "FL",
    "grade": 73,
    "rank": null,
-   "positionRank": 113,
+   "positionRank": 114,
    "stateRank": 198,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "264897",
@@ -214,7 +253,7 @@
    "rank": null,
    "positionRank": 30,
    "stateRank": 220,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272601",
@@ -227,7 +266,7 @@
    "rank": null,
    "positionRank": 208,
    "stateRank": 225,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273278",
@@ -240,7 +279,7 @@
    "rank": null,
    "positionRank": 25,
    "stateRank": 14,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272972",
@@ -264,9 +303,9 @@
    "state": "FL",
    "grade": 72,
    "rank": null,
-   "positionRank": 176,
+   "positionRank": 177,
    "stateRank": 246,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "264937",
@@ -279,7 +318,7 @@
    "rank": null,
    "positionRank": 153,
    "stateRank": 249,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272613",
@@ -290,10 +329,10 @@
    "state": "FL",
    "grade": 71,
    "rank": null,
-   "positionRank": 156,
+   "positionRank": 157,
    "stateRank": 253,
-   "status": "Verbal"
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-02T12:15Z"
+ "fetchedAt": "2026-12-03T08:42Z"
 }

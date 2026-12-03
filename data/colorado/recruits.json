@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "38",
  "classYear": 2027,
- "listed": 21,
+ "listed": 20,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -19,7 +19,7 @@
    "rank": 152,
    "positionRank": 10,
    "stateRank": 6,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "260609",
@@ -32,7 +32,7 @@
    "rank": null,
    "positionRank": 16,
    "stateRank": 7,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "261466",
@@ -45,7 +45,7 @@
    "rank": null,
    "positionRank": 29,
    "stateRank": 21,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "266369",
@@ -61,19 +61,6 @@
    "status": "Verbal"
   },
   {
-   "id": "262174",
-   "name": "Gabriel Jenkins",
-   "position": "S",
-   "highSchool": "Propel Schools - Braddock Hills",
-   "city": "Pittsburgh",
-   "state": "PA",
-   "grade": 79,
-   "rank": null,
-   "positionRank": 39,
-   "stateRank": 12,
-   "status": "Verbal"
-  },
-  {
    "id": "265121",
    "name": "Li'Marcus Jones",
    "position": "OT",
@@ -84,7 +71,7 @@
    "rank": null,
    "positionRank": 46,
    "stateRank": 18,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271635",
@@ -97,7 +84,7 @@
    "rank": null,
    "positionRank": 67,
    "stateRank": 17,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272689",
@@ -110,7 +97,7 @@
    "rank": null,
    "positionRank": 45,
    "stateRank": 23,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271816",
@@ -123,7 +110,7 @@
    "rank": null,
    "positionRank": 61,
    "stateRank": 101,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "265185",
@@ -136,7 +123,7 @@
    "rank": null,
    "positionRank": 66,
    "stateRank": 21,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "266387",
@@ -149,7 +136,7 @@
    "rank": null,
    "positionRank": 93,
    "stateRank": 94,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "265093",
@@ -162,7 +149,7 @@
    "rank": null,
    "positionRank": 101,
    "stateRank": 109,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274383",
@@ -175,7 +162,7 @@
    "rank": null,
    "positionRank": 54,
    "stateRank": 110,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "267657",
@@ -188,7 +175,7 @@
    "rank": null,
    "positionRank": 56,
    "stateRank": 61,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272521",
@@ -201,7 +188,7 @@
    "rank": null,
    "positionRank": 152,
    "stateRank": 169,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272977",
@@ -212,9 +199,9 @@
    "state": "TX",
    "grade": 74,
    "rank": null,
-   "positionRank": 96,
-   "stateRank": 202,
-   "status": "Verbal"
+   "positionRank": 97,
+   "stateRank": 204,
+   "status": "Signed"
   },
   {
    "id": "274790",
@@ -225,9 +212,9 @@
    "state": "TX",
    "grade": 74,
    "rank": null,
-   "positionRank": 155,
-   "stateRank": 212,
-   "status": "Verbal"
+   "positionRank": 157,
+   "stateRank": 214,
+   "status": "Signed"
   },
   {
    "id": "266481",
@@ -238,9 +225,9 @@
    "state": "UT",
    "grade": 74,
    "rank": null,
-   "positionRank": 163,
+   "positionRank": 165,
    "stateRank": 32,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272197",
@@ -251,9 +238,9 @@
    "state": "TX",
    "grade": 73,
    "rank": null,
-   "positionRank": 168,
-   "stateRank": 230,
-   "status": "Verbal"
+   "positionRank": 170,
+   "stateRank": 232,
+   "status": "Signed"
   },
   {
    "id": "265017",
@@ -264,9 +251,9 @@
    "state": "FL",
    "grade": 73,
    "rank": null,
-   "positionRank": 157,
+   "positionRank": 158,
    "stateRank": 203,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "275007",
@@ -276,11 +263,11 @@
    "city": "Gastonia",
    "state": "NC",
    "grade": 4,
-   "rank": 228,
+   "rank": 245,
    "positionRank": null,
    "stateRank": null,
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-02T12:10Z"
+ "fetchedAt": "2026-12-03T08:39Z"
 }

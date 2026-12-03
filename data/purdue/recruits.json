@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2509",
  "classYear": 2027,
- "listed": 17,
+ "listed": 19,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -19,7 +19,7 @@
    "rank": 275,
    "positionRank": 41,
    "stateRank": 38,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "266504",
@@ -32,7 +32,20 @@
    "rank": null,
    "positionRank": 24,
    "stateRank": 5,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "273719",
+   "name": "Alius Mayo",
+   "position": "CB",
+   "highSchool": null,
+   "city": "Stockton",
+   "state": "CA",
+   "grade": 77,
+   "rank": 13,
+   "positionRank": 3,
+   "stateRank": 4,
+   "status": "Signed"
   },
   {
    "id": "262553",
@@ -45,7 +58,7 @@
    "rank": null,
    "positionRank": 74,
    "stateRank": 99,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272516",
@@ -56,9 +69,9 @@
    "state": "GA",
    "grade": 77,
    "rank": null,
-   "positionRank": 129,
-   "stateRank": 116,
-   "status": "Verbal"
+   "positionRank": 130,
+   "stateRank": 117,
+   "status": "Signed"
   },
   {
    "id": "266205",
@@ -71,7 +84,7 @@
    "rank": null,
    "positionRank": 37,
    "stateRank": 16,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272513",
@@ -84,7 +97,7 @@
    "rank": null,
    "positionRank": 54,
    "stateRank": 17,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "261509",
@@ -97,7 +110,7 @@
    "rank": null,
    "positionRank": 91,
    "stateRank": 17,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "266735",
@@ -110,7 +123,7 @@
    "rank": null,
    "positionRank": 80,
    "stateRank": 28,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272512",
@@ -123,7 +136,7 @@
    "rank": null,
    "positionRank": 86,
    "stateRank": 53,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271727",
@@ -136,7 +149,7 @@
    "rank": null,
    "positionRank": 58,
    "stateRank": 42,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272462",
@@ -149,7 +162,7 @@
    "rank": null,
    "positionRank": 137,
    "stateRank": 41,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "265972",
@@ -160,9 +173,9 @@
    "state": "OH",
    "grade": 75,
    "rank": null,
-   "positionRank": 110,
+   "positionRank": 111,
    "stateRank": 48,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272515",
@@ -175,7 +188,7 @@
    "rank": null,
    "positionRank": 123,
    "stateRank": 45,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272608",
@@ -186,9 +199,9 @@
    "state": "IL",
    "grade": 74,
    "rank": null,
-   "positionRank": 101,
+   "positionRank": 102,
    "stateRank": 48,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "266281",
@@ -212,9 +225,9 @@
    "state": "IN",
    "grade": 73,
    "rank": null,
-   "positionRank": 148,
+   "positionRank": 149,
    "stateRank": 30,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274501",
@@ -227,8 +240,21 @@
    "rank": null,
    "positionRank": 104,
    "stateRank": 27,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "275051",
+   "name": "Darragh Gilsenan",
+   "position": "K",
+   "highSchool": null,
+   "city": "Ireland",
+   "state": "EUR",
+   "grade": 44,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-02T12:14Z"
+ "fetchedAt": "2026-12-03T08:42Z"
 }

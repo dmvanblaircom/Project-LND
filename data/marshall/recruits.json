@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "276",
  "classYear": 2027,
- "listed": 20,
+ "listed": 21,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -35,6 +35,19 @@
    "status": "Verbal"
   },
   {
+   "id": "274906",
+   "name": "Adam Kirtley",
+   "position": "ILB",
+   "highSchool": null,
+   "city": "Cincinnati",
+   "state": "OH",
+   "grade": 74,
+   "rank": 102,
+   "positionRank": 5,
+   "stateRank": 1,
+   "status": "Signed"
+  },
+  {
    "id": "273052",
    "name": "Camden Tietze",
    "position": "WR",
@@ -43,7 +56,7 @@
    "state": "FL",
    "grade": 74,
    "rank": null,
-   "positionRank": 231,
+   "positionRank": 232,
    "stateRank": 184,
    "status": "Verbal"
   },
@@ -58,7 +71,7 @@
    "rank": null,
    "positionRank": 25,
    "stateRank": 49,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272815",
@@ -95,7 +108,7 @@
    "state": "WV",
    "grade": 73,
    "rank": null,
-   "positionRank": 119,
+   "positionRank": 120,
    "stateRank": 2,
    "status": "Verbal"
   },
@@ -108,7 +121,7 @@
    "state": "DC",
    "grade": 72,
    "rank": null,
-   "positionRank": 151,
+   "positionRank": 152,
    "stateRank": 4,
    "status": "Verbal"
   },
@@ -201,7 +214,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274527",
@@ -269,5 +282,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-02T12:12Z"
+ "fetchedAt": "2026-12-03T08:41Z"
 }

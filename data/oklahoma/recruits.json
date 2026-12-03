@@ -19,7 +19,7 @@
    "rank": 35,
    "positionRank": 2,
    "stateRank": 3,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "266316",
@@ -32,7 +32,7 @@
    "rank": 43,
    "positionRank": 6,
    "stateRank": 1,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "261556",
@@ -45,7 +45,7 @@
    "rank": 54,
    "positionRank": 7,
    "stateRank": 2,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "259575",
@@ -58,7 +58,7 @@
    "rank": 71,
    "positionRank": 1,
    "stateRank": 8,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "268380",
@@ -71,7 +71,7 @@
    "rank": 72,
    "positionRank": 9,
    "stateRank": 2,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "266335",
@@ -84,7 +84,7 @@
    "rank": 87,
    "positionRank": 2,
    "stateRank": 1,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "266324",
@@ -97,7 +97,7 @@
    "rank": 114,
    "positionRank": 4,
    "stateRank": 4,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "268829",
@@ -110,7 +110,7 @@
    "rank": 122,
    "positionRank": 6,
    "stateRank": 15,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "261074",
@@ -123,7 +123,7 @@
    "rank": 138,
    "positionRank": 5,
    "stateRank": 4,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "266247",
@@ -136,7 +136,7 @@
    "rank": 208,
    "positionRank": 17,
    "stateRank": 20,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "264243",
@@ -149,7 +149,7 @@
    "rank": 265,
    "positionRank": 20,
    "stateRank": 14,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "264693",
@@ -162,7 +162,7 @@
    "rank": 290,
    "positionRank": 6,
    "stateRank": 16,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "261522",
@@ -175,7 +175,7 @@
    "rank": null,
    "positionRank": 28,
    "stateRank": 49,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "266248",
@@ -188,7 +188,7 @@
    "rank": null,
    "positionRank": 33,
    "stateRank": 27,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "261518",
@@ -201,7 +201,7 @@
    "rank": null,
    "positionRank": 39,
    "stateRank": 12,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271443",
@@ -214,7 +214,7 @@
    "rank": null,
    "positionRank": 24,
    "stateRank": 10,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "267640",
@@ -227,7 +227,7 @@
    "rank": null,
    "positionRank": 48,
    "stateRank": 64,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "265924",
@@ -240,7 +240,7 @@
    "rank": null,
    "positionRank": 42,
    "stateRank": 56,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "262469",
@@ -253,20 +253,7 @@
    "rank": null,
    "positionRank": 48,
    "stateRank": 10,
-   "status": "Verbal"
-  },
-  {
-   "id": "259497",
-   "name": "Trenton Blaylock",
-   "position": "CB",
-   "highSchool": "Atascocita High School",
-   "city": "Humble",
-   "state": "TX",
-   "grade": 79,
-   "rank": null,
-   "positionRank": 53,
-   "stateRank": 73,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "265790",
@@ -279,7 +266,7 @@
    "rank": null,
    "positionRank": 31,
    "stateRank": 76,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271441",
@@ -292,7 +279,7 @@
    "rank": null,
    "positionRank": 37,
    "stateRank": 6,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "265917",
@@ -304,8 +291,8 @@
    "grade": 77,
    "rank": null,
    "positionRank": 47,
-   "stateRank": 113,
-   "status": "Verbal"
+   "stateRank": 114,
+   "status": "Signed"
   },
   {
    "id": "272974",
@@ -317,8 +304,8 @@
    "grade": 77,
    "rank": null,
    "positionRank": 51,
-   "stateRank": 114,
-   "status": "Verbal"
+   "stateRank": 115,
+   "status": "Signed"
   },
   {
    "id": "271862",
@@ -331,7 +318,7 @@
    "rank": null,
    "positionRank": 86,
    "stateRank": 2,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271584",
@@ -342,9 +329,9 @@
    "state": "MO",
    "grade": 76,
    "rank": null,
-   "positionRank": 133,
+   "positionRank": 134,
    "stateRank": 11,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274846",
@@ -357,7 +344,7 @@
    "rank": null,
    "positionRank": 104,
    "stateRank": 23,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273046",
@@ -370,8 +357,21 @@
    "rank": null,
    "positionRank": 56,
    "stateRank": 24,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "275052",
+   "name": "Harry Lemmey",
+   "position": "K",
+   "highSchool": null,
+   "city": "Adelaide",
+   "state": "AUS",
+   "grade": 44,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-02T12:14Z"
+ "fetchedAt": "2026-12-03T08:41Z"
 }

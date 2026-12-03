@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "61",
  "classYear": 2027,
- "listed": 27,
+ "listed": 29,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -19,7 +19,7 @@
    "rank": 6,
    "positionRank": 3,
    "stateRank": 2,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "261560",
@@ -32,7 +32,7 @@
    "rank": 10,
    "positionRank": 1,
    "stateRank": 2,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "266333",
@@ -45,7 +45,7 @@
    "rank": 75,
    "positionRank": 2,
    "stateRank": 4,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271107",
@@ -58,7 +58,7 @@
    "rank": 111,
    "positionRank": 3,
    "stateRank": 13,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "261995",
@@ -71,7 +71,7 @@
    "rank": 126,
    "positionRank": 10,
    "stateRank": 16,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271864",
@@ -84,7 +84,7 @@
    "rank": 137,
    "positionRank": 25,
    "stateRank": 5,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "261608",
@@ -97,7 +97,7 @@
    "rank": 142,
    "positionRank": 8,
    "stateRank": 7,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271284",
@@ -110,7 +110,7 @@
    "rank": 153,
    "positionRank": 14,
    "stateRank": 20,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271286",
@@ -123,7 +123,7 @@
    "rank": 158,
    "positionRank": 12,
    "stateRank": 6,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "261496",
@@ -136,7 +136,7 @@
    "rank": 212,
    "positionRank": 16,
    "stateRank": 25,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272592",
@@ -149,7 +149,20 @@
    "rank": 3,
    "positionRank": 1,
    "stateRank": 1,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "265479",
+   "name": "Nathan Carson",
+   "position": "OT",
+   "highSchool": "Irmo High School",
+   "city": "Columbia",
+   "state": "SC",
+   "grade": 80,
+   "rank": 281,
+   "positionRank": 30,
+   "stateRank": 6,
+   "status": "Signed"
   },
   {
    "id": "265497",
@@ -162,7 +175,7 @@
    "rank": null,
    "positionRank": 36,
    "stateRank": 13,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "267487",
@@ -175,7 +188,7 @@
    "rank": null,
    "positionRank": 30,
    "stateRank": 6,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271553",
@@ -188,7 +201,7 @@
    "rank": null,
    "positionRank": 34,
    "stateRank": 48,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "265116",
@@ -201,7 +214,20 @@
    "rank": null,
    "positionRank": 49,
    "stateRank": 13,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "261516",
+   "name": "Max Brown",
+   "position": "ILB",
+   "highSchool": "Jefferson High School",
+   "city": "Jefferson",
+   "state": "GA",
+   "grade": 79,
+   "rank": null,
+   "positionRank": 15,
+   "stateRank": 57,
+   "status": "Signed"
   },
   {
    "id": "271628",
@@ -214,7 +240,7 @@
    "rank": null,
    "positionRank": 44,
    "stateRank": 60,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "267996",
@@ -227,7 +253,7 @@
    "rank": null,
    "positionRank": 50,
    "stateRank": 66,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271281",
@@ -240,7 +266,7 @@
    "rank": null,
    "positionRank": 60,
    "stateRank": 52,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "264706",
@@ -253,7 +279,7 @@
    "rank": null,
    "positionRank": 65,
    "stateRank": 91,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272405",
@@ -266,7 +292,7 @@
    "rank": null,
    "positionRank": 55,
    "stateRank": 83,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272385",
@@ -279,7 +305,7 @@
    "rank": null,
    "positionRank": 70,
    "stateRank": 80,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "266523",
@@ -292,7 +318,7 @@
    "rank": null,
    "positionRank": 59,
    "stateRank": 13,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "260556",
@@ -305,20 +331,20 @@
    "rank": null,
    "positionRank": 46,
    "stateRank": 71,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
-   "id": "273719",
-   "name": "Alius Mayo",
-   "position": "CB",
-   "highSchool": null,
-   "city": "Stockton",
-   "state": "CA",
+   "id": "275059",
+   "name": "A.J. Bailey",
+   "position": "WR",
+   "highSchool": "Social Circle High School",
+   "city": "Social Circle",
+   "state": "GA",
    "grade": 77,
-   "rank": 13,
-   "positionRank": 3,
-   "stateRank": 4,
-   "status": "Verbal"
+   "rank": null,
+   "positionRank": 116,
+   "stateRank": 111,
+   "status": "Signed"
   },
   {
    "id": "262548",
@@ -331,7 +357,7 @@
    "rank": null,
    "positionRank": 55,
    "stateRank": 98,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273643",
@@ -343,8 +369,8 @@
    "grade": 70,
    "rank": null,
    "positionRank": 112,
-   "stateRank": 84,
-   "status": "Verbal"
+   "stateRank": 85,
+   "status": "Signed"
   },
   {
    "id": "268645",
@@ -360,5 +386,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-02T12:11Z"
+ "fetchedAt": "2026-12-03T08:40Z"
 }

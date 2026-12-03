@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "52",
  "classYear": 2027,
- "listed": 13,
+ "listed": 18,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -19,7 +19,7 @@
    "rank": 48,
    "positionRank": 5,
    "stateRank": 5,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "265142",
@@ -32,7 +32,20 @@
    "rank": 103,
    "positionRank": 7,
    "stateRank": 3,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "266328",
+   "name": "Jatori Williams",
+   "position": "OG",
+   "highSchool": "Central High School",
+   "city": "Phenix City",
+   "state": "AL",
+   "grade": 81,
+   "rank": 178,
+   "positionRank": 5,
+   "stateRank": 8,
+   "status": "Signed"
   },
   {
    "id": "266492",
@@ -58,7 +71,7 @@
    "rank": 288,
    "positionRank": 43,
    "stateRank": 34,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274624",
@@ -84,7 +97,20 @@
    "rank": null,
    "positionRank": 65,
    "stateRank": 48,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "266405",
+   "name": "Kadin Fife",
+   "position": "DT",
+   "highSchool": "Cherokee County High School",
+   "city": "Centre",
+   "state": "AL",
+   "grade": 79,
+   "rank": null,
+   "positionRank": 43,
+   "stateRank": 24,
+   "status": "Signed"
   },
   {
    "id": "266402",
@@ -97,7 +123,7 @@
    "rank": null,
    "positionRank": 29,
    "stateRank": 62,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "266422",
@@ -110,7 +136,7 @@
    "rank": null,
    "positionRank": 50,
    "stateRank": 97,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "268003",
@@ -123,6 +149,19 @@
    "rank": null,
    "positionRank": 94,
    "stateRank": 96,
+   "status": "Signed"
+  },
+  {
+   "id": "272595",
+   "name": "Steven Alexis",
+   "position": "RB",
+   "highSchool": "Gibbs High School",
+   "city": "Saint Petersburg",
+   "state": "FL",
+   "grade": 77,
+   "rank": null,
+   "positionRank": 56,
+   "stateRank": 70,
    "status": "Verbal"
   },
   {
@@ -135,8 +174,8 @@
    "grade": 76,
    "rank": null,
    "positionRank": 42,
-   "stateRank": 121,
-   "status": "Verbal"
+   "stateRank": 122,
+   "status": "Signed"
   },
   {
    "id": "271483",
@@ -148,8 +187,8 @@
    "grade": 75,
    "rank": null,
    "positionRank": 80,
-   "stateRank": 147,
-   "status": "Verbal"
+   "stateRank": 148,
+   "status": "Signed"
   },
   {
    "id": "272288",
@@ -162,7 +201,20 @@
    "rank": null,
    "positionRank": 93,
    "stateRank": 33,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "273286",
+   "name": "Robenson Duclona",
+   "position": "S",
+   "highSchool": "Bishop Verot High School",
+   "city": "Fort Meade",
+   "state": "FL",
+   "grade": 75,
+   "rank": null,
+   "positionRank": 149,
+   "stateRank": 138,
+   "status": "Signed"
   },
   {
    "id": "273629",
@@ -176,7 +228,20 @@
    "positionRank": 16,
    "stateRank": 218,
    "status": "Verbal"
+  },
+  {
+   "id": "272636",
+   "name": "Colt Hauser",
+   "position": "OG",
+   "highSchool": "Cardinal Newman High School",
+   "city": "West Palm Beach",
+   "state": "FL",
+   "grade": 72,
+   "rank": null,
+   "positionRank": 141,
+   "stateRank": 237,
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-02T12:11Z"
+ "fetchedAt": "2026-12-03T08:40Z"
 }

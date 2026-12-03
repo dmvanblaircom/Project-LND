@@ -5,9 +5,22 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2393",
  "classYear": 2027,
- "listed": 10,
+ "listed": 14,
  "committedElsewhere": 0,
  "recruits": [
+  {
+   "id": "274889",
+   "name": "Isaiah Bird-Winston",
+   "position": "TE-Y",
+   "highSchool": null,
+   "city": "Minneapolis",
+   "state": "MN",
+   "grade": 74,
+   "rank": 80,
+   "positionRank": 4,
+   "stateRank": 2,
+   "status": "Signed"
+  },
   {
    "id": "273128",
    "name": "Ayden Ashlock",
@@ -18,8 +31,8 @@
    "grade": 73,
    "rank": null,
    "positionRank": 31,
-   "stateRank": 220,
-   "status": "Verbal"
+   "stateRank": 221,
+   "status": "Signed"
   },
   {
    "id": "273568",
@@ -31,8 +44,8 @@
    "grade": 73,
    "rank": null,
    "positionRank": 130,
-   "stateRank": 187,
-   "status": "Verbal"
+   "stateRank": 188,
+   "status": "Signed"
   },
   {
    "id": "271588",
@@ -43,9 +56,22 @@
    "state": "TN",
    "grade": 73,
    "rank": null,
-   "positionRank": 237,
-   "stateRank": 66,
-   "status": "Verbal"
+   "positionRank": 238,
+   "stateRank": 67,
+   "status": "Signed"
+  },
+  {
+   "id": "274609",
+   "name": "Peter Hagey",
+   "position": "K",
+   "highSchool": "Father Ryan High School",
+   "city": "Nashville",
+   "state": "TN",
+   "grade": 73,
+   "rank": null,
+   "positionRank": 14,
+   "stateRank": 72,
+   "status": "Signed"
   },
   {
    "id": "273301",
@@ -58,7 +84,7 @@
    "rank": null,
    "positionRank": 89,
    "stateRank": 18,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "265065",
@@ -84,7 +110,7 @@
    "rank": null,
    "positionRank": 218,
    "stateRank": 255,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274785",
@@ -97,7 +123,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "275023",
@@ -110,7 +136,33 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "274034",
+   "name": "Logan Murray",
+   "position": "OG",
+   "highSchool": "Davidson Academy",
+   "city": "Nashville",
+   "state": "TN",
+   "grade": 43,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
+  },
+  {
+   "id": "275142",
+   "name": "Madden Fredenburg",
+   "position": "OG",
+   "highSchool": "North Cobb High School",
+   "city": "Kennesaw",
+   "state": "GA",
+   "grade": 43,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
   },
   {
    "id": "273673",
@@ -136,8 +188,8 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-02T12:13Z"
+ "fetchedAt": "2026-12-03T08:41Z"
 }

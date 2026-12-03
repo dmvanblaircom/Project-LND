@@ -9,6 +9,19 @@
  "committedElsewhere": 0,
  "recruits": [
   {
+   "id": "265441",
+   "name": "Allen Evans",
+   "position": "CB",
+   "highSchool": "Trinity High School",
+   "city": "Louisville",
+   "state": "KY",
+   "grade": 83,
+   "rank": 102,
+   "positionRank": 12,
+   "stateRank": 2,
+   "status": "Verbal"
+  },
+  {
    "id": "266583",
    "name": "Ja'Hyde Brown",
    "position": "WR",
@@ -32,7 +45,7 @@
    "rank": 130,
    "positionRank": 10,
    "stateRank": 15,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "261508",
@@ -45,20 +58,7 @@
    "rank": 201,
    "positionRank": 3,
    "stateRank": 6,
-   "status": "Verbal"
-  },
-  {
-   "id": "271734",
-   "name": "A.J. Tillman",
-   "position": "ATH",
-   "highSchool": "Lithonia High School",
-   "city": "Lithonia",
-   "state": "GA",
-   "grade": 81,
-   "rank": 241,
-   "positionRank": 12,
-   "stateRank": 28,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "268602",
@@ -71,7 +71,7 @@
    "rank": 292,
    "positionRank": 27,
    "stateRank": 28,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272520",
@@ -84,7 +84,7 @@
    "rank": null,
    "positionRank": 25,
    "stateRank": 7,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "267347",
@@ -97,20 +97,7 @@
    "rank": null,
    "positionRank": 59,
    "stateRank": 18,
-   "status": "Verbal"
-  },
-  {
-   "id": "266405",
-   "name": "Kadin Fife",
-   "position": "DT",
-   "highSchool": "Cherokee County High School",
-   "city": "Centre",
-   "state": "AL",
-   "grade": 79,
-   "rank": null,
-   "positionRank": 43,
-   "stateRank": 24,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271917",
@@ -123,7 +110,7 @@
    "rank": null,
    "positionRank": 30,
    "stateRank": 11,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "262672",
@@ -136,7 +123,7 @@
    "rank": null,
    "positionRank": 56,
    "stateRank": 8,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271744",
@@ -149,7 +136,7 @@
    "rank": null,
    "positionRank": 50,
    "stateRank": 50,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "262009",
@@ -162,7 +149,7 @@
    "rank": null,
    "positionRank": 43,
    "stateRank": 93,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271272",
@@ -175,6 +162,19 @@
    "rank": null,
    "positionRank": 70,
    "stateRank": 97,
+   "status": "Signed"
+  },
+  {
+   "id": "262673",
+   "name": "Garyon Hobbs",
+   "position": "S",
+   "highSchool": "Christian Academy Of Louisville",
+   "city": "Louisville",
+   "state": "KY",
+   "grade": 77,
+   "rank": null,
+   "positionRank": 88,
+   "stateRank": 14,
    "status": "Verbal"
   },
   {
@@ -188,7 +188,7 @@
    "rank": null,
    "positionRank": 62,
    "stateRank": 24,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271761",
@@ -201,7 +201,7 @@
    "rank": null,
    "positionRank": 93,
    "stateRank": 30,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272400",
@@ -213,8 +213,8 @@
    "grade": 76,
    "rank": null,
    "positionRank": 76,
-   "stateRank": 149,
-   "status": "Verbal"
+   "stateRank": 150,
+   "status": "Signed"
   },
   {
    "id": "265988",
@@ -227,7 +227,7 @@
    "rank": null,
    "positionRank": 14,
    "stateRank": 38,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "262676",
@@ -251,10 +251,10 @@
    "state": "KY",
    "grade": 73,
    "rank": null,
-   "positionRank": 128,
+   "positionRank": 129,
    "stateRank": 28,
-   "status": "Verbal"
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-02T12:12Z"
+ "fetchedAt": "2026-12-03T08:40Z"
 }

@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2117",
  "classYear": 2027,
- "listed": 15,
+ "listed": 17,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -16,10 +16,10 @@
    "city": "Iowa City",
    "state": "IA",
    "grade": 73,
-   "rank": 221,
-   "positionRank": 11,
+   "rank": 234,
+   "positionRank": 13,
    "stateRank": 4,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273485",
@@ -30,9 +30,9 @@
    "state": "MI",
    "grade": 73,
    "rank": null,
-   "positionRank": 100,
-   "stateRank": 27,
-   "status": "Verbal"
+   "positionRank": 101,
+   "stateRank": 28,
+   "status": "Signed"
   },
   {
    "id": "273391",
@@ -44,8 +44,8 @@
    "grade": 72,
    "rank": null,
    "positionRank": 93,
-   "stateRank": 30,
-   "status": "Verbal"
+   "stateRank": 31,
+   "status": "Signed"
   },
   {
    "id": "273194",
@@ -57,8 +57,8 @@
    "grade": 72,
    "rank": null,
    "positionRank": 88,
-   "stateRank": 65,
-   "status": "Verbal"
+   "stateRank": 66,
+   "status": "Signed"
   },
   {
    "id": "273393",
@@ -71,7 +71,7 @@
    "rank": null,
    "positionRank": 101,
    "stateRank": 90,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273389",
@@ -84,7 +84,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273385",
@@ -97,7 +97,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272992",
@@ -110,7 +110,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273392",
@@ -123,7 +123,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273395",
@@ -149,7 +149,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273285",
@@ -175,20 +175,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
-  },
-  {
-   "id": "273390",
-   "name": "Matt Richardson",
-   "position": "WR",
-   "highSchool": "Warren G. Harding High School",
-   "city": "Warren",
-   "state": "OH",
-   "grade": 43,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273386",
@@ -201,8 +188,47 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "275084",
+   "name": "Jason Wilson",
+   "position": "DE",
+   "highSchool": null,
+   "city": "Oklahoma City",
+   "state": "OK",
+   "grade": 4,
+   "rank": 245,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
+  },
+  {
+   "id": "275077",
+   "name": "Trevon Hall",
+   "position": "DE",
+   "highSchool": null,
+   "city": "Champaign",
+   "state": "IL",
+   "grade": 4,
+   "rank": 245,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
+  },
+  {
+   "id": "275087",
+   "name": "Zereian Quarles",
+   "position": "RB",
+   "highSchool": null,
+   "city": "El Paso",
+   "state": "TX",
+   "grade": 4,
+   "rank": 245,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-02T12:10Z"
+ "fetchedAt": "2026-12-03T08:39Z"
 }

@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "16",
  "classYear": 2027,
- "listed": 18,
+ "listed": 23,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -19,7 +19,33 @@
    "rank": null,
    "positionRank": 80,
    "stateRank": 50,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "274640",
+   "name": "Phillip DeFelice",
+   "position": "TE-H",
+   "highSchool": null,
+   "city": "Pensacola",
+   "state": "FL",
+   "grade": 75,
+   "rank": 35,
+   "positionRank": 3,
+   "stateRank": 5,
+   "status": "Signed"
+  },
+  {
+   "id": "274867",
+   "name": "Ojani Gray",
+   "position": "CB",
+   "highSchool": null,
+   "city": "Sherwood",
+   "state": "OR",
+   "grade": 75,
+   "rank": 42,
+   "positionRank": 10,
+   "stateRank": 1,
+   "status": "Signed"
   },
   {
    "id": "266692",
@@ -30,9 +56,9 @@
    "state": "CA",
    "grade": 75,
    "rank": null,
-   "positionRank": 185,
+   "positionRank": 186,
    "stateRank": 109,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271773",
@@ -45,7 +71,7 @@
    "rank": null,
    "positionRank": 177,
    "stateRank": 140,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271965",
@@ -56,9 +82,9 @@
    "state": "CA",
    "grade": 74,
    "rank": null,
-   "positionRank": 149,
+   "positionRank": 150,
    "stateRank": 122,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273308",
@@ -69,7 +95,7 @@
    "state": "AZ",
    "grade": 73,
    "rank": null,
-   "positionRank": 242,
+   "positionRank": 243,
    "stateRank": 39,
    "status": "Verbal"
   },
@@ -82,7 +108,7 @@
    "state": "CA",
    "grade": 72,
    "rank": null,
-   "positionRank": 105,
+   "positionRank": 106,
    "stateRank": 192,
    "status": "Verbal"
   },
@@ -97,7 +123,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "267272",
@@ -110,7 +136,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274505",
@@ -123,7 +149,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "267085",
@@ -136,7 +162,20 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "275145",
+   "name": "Jaron Hodson",
+   "position": "S",
+   "highSchool": "Folsom High School",
+   "city": "Folsom",
+   "state": "CA",
+   "grade": 43,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
   },
   {
    "id": "273454",
@@ -149,7 +188,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273540",
@@ -162,7 +201,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274024",
@@ -175,7 +214,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273453",
@@ -188,7 +227,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "267703",
@@ -201,7 +240,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273085",
@@ -214,7 +253,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273610",
@@ -227,7 +266,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273111",
@@ -240,8 +279,34 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "275143",
+   "name": "Aaron Davis-Beckford",
+   "position": "DT",
+   "highSchool": null,
+   "city": "Gilroy",
+   "state": "CA",
+   "grade": 4,
+   "rank": 245,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
+  },
+  {
+   "id": "275144",
+   "name": "Samuel Malepeai",
+   "position": "OT",
+   "highSchool": null,
+   "city": "San Bruno",
+   "state": "CA",
+   "grade": 4,
+   "rank": 245,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-02T12:15Z"
+ "fetchedAt": "2026-12-03T08:42Z"
 }

@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "324",
  "classYear": 2027,
- "listed": 16,
+ "listed": 15,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -17,9 +17,9 @@
    "state": "SC",
    "grade": 76,
    "rank": null,
-   "positionRank": 154,
+   "positionRank": 155,
    "stateRank": 25,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272807",
@@ -31,8 +31,8 @@
    "grade": 76,
    "rank": null,
    "positionRank": 104,
-   "stateRank": 120,
-   "status": "Verbal"
+   "stateRank": 121,
+   "status": "Signed"
   },
   {
    "id": "273069",
@@ -43,9 +43,9 @@
    "state": "SC",
    "grade": 75,
    "rank": null,
-   "positionRank": 187,
+   "positionRank": 188,
    "stateRank": 33,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "268554",
@@ -56,22 +56,9 @@
    "state": "GA",
    "grade": 74,
    "rank": null,
-   "positionRank": 86,
-   "stateRank": 165,
-   "status": "Verbal"
-  },
-  {
-   "id": "273141",
-   "name": "Jasiah Mcrae",
-   "position": "OLB",
-   "highSchool": "Coffee High School",
-   "city": "Douglas",
-   "state": "GA",
-   "grade": 74,
-   "rank": null,
-   "positionRank": 98,
-   "stateRank": 175,
-   "status": "Verbal"
+   "positionRank": 87,
+   "stateRank": 166,
+   "status": "Signed"
   },
   {
    "id": "262576",
@@ -82,9 +69,9 @@
    "state": "MA",
    "grade": 73,
    "rank": null,
-   "positionRank": 249,
+   "positionRank": 250,
    "stateRank": 14,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "264907",
@@ -97,7 +84,7 @@
    "rank": null,
    "positionRank": 86,
    "stateRank": 47,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273001",
@@ -109,8 +96,8 @@
    "grade": 73,
    "rank": null,
    "positionRank": 129,
-   "stateRank": 195,
-   "status": "Verbal"
+   "stateRank": 196,
+   "status": "Signed"
   },
   {
    "id": "271229",
@@ -121,7 +108,7 @@
    "state": "FL",
    "grade": 73,
    "rank": null,
-   "positionRank": 120,
+   "positionRank": 121,
    "stateRank": 204,
    "status": "Verbal"
   },
@@ -134,7 +121,7 @@
    "state": "AL",
    "grade": 72,
    "rank": null,
-   "positionRank": 191,
+   "positionRank": 193,
    "stateRank": 90,
    "status": "Verbal"
   },
@@ -149,7 +136,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273005",
@@ -162,7 +149,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "264988",
@@ -175,7 +162,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273182",
@@ -201,7 +188,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274485",
@@ -214,8 +201,8 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-02T12:10Z"
+ "fetchedAt": "2026-12-03T08:39Z"
 }

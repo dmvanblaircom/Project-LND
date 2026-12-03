@@ -30,9 +30,22 @@
    "state": "TX",
    "grade": 76,
    "rank": null,
-   "positionRank": 144,
-   "stateRank": 138,
-   "status": "Verbal"
+   "positionRank": 145,
+   "stateRank": 139,
+   "status": "Signed"
+  },
+  {
+   "id": "273277",
+   "name": "Nasir Banks",
+   "position": "S",
+   "highSchool": "McEachern High School",
+   "city": "Powder Springs",
+   "state": "GA",
+   "grade": 76,
+   "rank": null,
+   "positionRank": 111,
+   "stateRank": 125,
+   "status": "Signed"
   },
   {
    "id": "273037",
@@ -45,7 +58,7 @@
    "rank": null,
    "positionRank": 17,
    "stateRank": 40,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274910",
@@ -55,10 +68,10 @@
    "city": "Mansfield",
    "state": "TX",
    "grade": 74,
-   "rank": 107,
+   "rank": 109,
    "positionRank": 9,
    "stateRank": 8,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273631",
@@ -70,8 +83,8 @@
    "grade": 74,
    "rank": null,
    "positionRank": 179,
-   "stateRank": 178,
-   "status": "Verbal"
+   "stateRank": 179,
+   "status": "Signed"
   },
   {
    "id": "273168",
@@ -83,7 +96,7 @@
    "grade": 74,
    "rank": null,
    "positionRank": 111,
-   "stateRank": 42,
+   "stateRank": 43,
    "status": "Verbal"
   },
   {
@@ -96,7 +109,7 @@
    "grade": 73,
    "rank": null,
    "positionRank": 132,
-   "stateRank": 67,
+   "stateRank": 68,
    "status": "Verbal"
   },
   {
@@ -110,7 +123,7 @@
    "rank": null,
    "positionRank": 114,
    "stateRank": 79,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273253",
@@ -121,9 +134,9 @@
    "state": "FL",
    "grade": 73,
    "rank": null,
-   "positionRank": 179,
+   "positionRank": 181,
    "stateRank": 209,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273026",
@@ -136,7 +149,7 @@
    "rank": null,
    "positionRank": 156,
    "stateRank": 91,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273139",
@@ -148,7 +161,7 @@
    "grade": 72,
    "rank": null,
    "positionRank": 203,
-   "stateRank": 75,
+   "stateRank": 76,
    "status": "Verbal"
   },
   {
@@ -201,7 +214,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273247",
@@ -214,7 +227,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273289",
@@ -227,7 +240,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273254",
@@ -240,7 +253,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271595",
@@ -253,7 +266,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274497",
@@ -279,21 +292,8 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
-  },
-  {
-   "id": "273183",
-   "name": "Tavarco Jackson",
-   "position": "ATH",
-   "highSchool": "Melrose High School",
-   "city": "Memphis",
-   "state": "TN",
-   "grade": 43,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-02T12:17Z"
+ "fetchedAt": "2026-12-03T08:43Z"
 }

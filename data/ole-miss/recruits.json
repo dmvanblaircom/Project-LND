@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "145",
  "classYear": 2027,
- "listed": 25,
+ "listed": 26,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -19,7 +19,7 @@
    "rank": 118,
    "positionRank": 5,
    "stateRank": 11,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "261569",
@@ -45,7 +45,7 @@
    "rank": 121,
    "positionRank": 13,
    "stateRank": 8,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271305",
@@ -58,7 +58,7 @@
    "rank": 128,
    "positionRank": 9,
    "stateRank": 5,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "268383",
@@ -71,7 +71,7 @@
    "rank": 181,
    "positionRank": 6,
    "stateRank": 8,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "260472",
@@ -84,7 +84,7 @@
    "rank": 184,
    "positionRank": 13,
    "stateRank": 8,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "259379",
@@ -110,7 +110,7 @@
    "rank": 268,
    "positionRank": 40,
    "stateRank": 36,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271302",
@@ -136,7 +136,7 @@
    "rank": 291,
    "positionRank": 32,
    "stateRank": 14,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "266319",
@@ -149,7 +149,7 @@
    "rank": null,
    "positionRank": 30,
    "stateRank": 15,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271306",
@@ -162,7 +162,7 @@
    "rank": null,
    "positionRank": 25,
    "stateRank": 43,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "267780",
@@ -175,7 +175,7 @@
    "rank": null,
    "positionRank": 23,
    "stateRank": 15,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "265174",
@@ -188,7 +188,7 @@
    "rank": null,
    "positionRank": 45,
    "stateRank": 10,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271679",
@@ -214,7 +214,7 @@
    "rank": null,
    "positionRank": 56,
    "stateRank": 18,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "268494",
@@ -227,7 +227,7 @@
    "rank": null,
    "positionRank": 60,
    "stateRank": 2,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "268148",
@@ -240,7 +240,7 @@
    "rank": null,
    "positionRank": 18,
    "stateRank": 74,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "265475",
@@ -253,7 +253,7 @@
    "rank": null,
    "positionRank": 71,
    "stateRank": 84,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "268799",
@@ -266,20 +266,7 @@
    "rank": null,
    "positionRank": 79,
    "stateRank": 25,
-   "status": "Verbal"
-  },
-  {
-   "id": "274549",
-   "name": "Coaleon Johnson",
-   "position": "CB",
-   "highSchool": null,
-   "city": "Chicago",
-   "state": "IL",
-   "grade": 77,
-   "rank": 12,
-   "positionRank": 2,
-   "stateRank": 1,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271677",
@@ -292,7 +279,7 @@
    "rank": null,
    "positionRank": 10,
    "stateRank": 27,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271739",
@@ -305,7 +292,7 @@
    "rank": null,
    "positionRank": 60,
    "stateRank": 27,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271867",
@@ -318,7 +305,20 @@
    "rank": null,
    "positionRank": 102,
    "stateRank": 31,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "273676",
+   "name": "Lennox White",
+   "position": "OLB",
+   "highSchool": "Tupelo High School",
+   "city": "Tupelo",
+   "state": "MS",
+   "grade": 75,
+   "rank": null,
+   "positionRank": 91,
+   "stateRank": 35,
+   "status": "Signed"
   },
   {
    "id": "265455",
@@ -331,8 +331,21 @@
    "rank": null,
    "positionRank": 63,
    "stateRank": 53,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "271651",
+   "name": "Dallas Williams",
+   "position": "CB",
+   "highSchool": "Center Hill High School",
+   "city": "Olive Branch",
+   "state": "MS",
+   "grade": 74,
+   "rank": null,
+   "positionRank": 153,
+   "stateRank": 39,
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-02T12:14Z"
+ "fetchedAt": "2026-12-03T08:41Z"
 }

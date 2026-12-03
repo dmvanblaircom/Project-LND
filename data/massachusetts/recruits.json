@@ -5,9 +5,22 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "113",
  "classYear": 2027,
- "listed": 7,
+ "listed": 10,
  "committedElsewhere": 0,
  "recruits": [
+  {
+   "id": "274868",
+   "name": "Maverick Bright",
+   "position": "TE-Y",
+   "highSchool": null,
+   "city": "Cayucos",
+   "state": "CA",
+   "grade": 75,
+   "rank": 45,
+   "positionRank": 2,
+   "stateRank": 7,
+   "status": "Signed"
+  },
   {
    "id": "272746",
    "name": "Joel Gomez",
@@ -19,7 +32,7 @@
    "rank": null,
    "positionRank": 41,
    "stateRank": 2,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273340",
@@ -30,9 +43,9 @@
    "state": "MA",
    "grade": 73,
    "rank": null,
-   "positionRank": 114,
+   "positionRank": 115,
    "stateRank": 13,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "266737",
@@ -45,7 +58,7 @@
    "rank": null,
    "positionRank": 121,
    "stateRank": 37,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273583",
@@ -58,7 +71,20 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "275120",
+   "name": "Dayvian Sullivan",
+   "position": "CB",
+   "highSchool": "Saint John's Prep",
+   "city": "Saugus",
+   "state": "MA",
+   "grade": 43,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
   },
   {
    "id": "273339",
@@ -71,7 +97,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274992",
@@ -84,7 +110,20 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "275121",
+   "name": "Max Hoke",
+   "position": "OT",
+   "highSchool": "Taft School",
+   "city": "Sweden",
+   "state": "EUR",
+   "grade": 43,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
   },
   {
    "id": "273776",
@@ -97,8 +136,8 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-02T12:12Z"
+ "fetchedAt": "2026-12-03T08:41Z"
 }
