@@ -7,10 +7,10 @@
  "sourceLabel": "Big12Sports.com",
  "pdf": null,
  "parser": 1,
- "fetchedAt": "2026-12-02T11:08:42.008996+00:00",
+ "fetchedAt": "2026-12-03T03:08:33.064246+00:00",
  "reported": true,
- "effectiveAt": "2026-12-01",
- "heading": "Initial",
+ "effectiveAt": "2026-12-02",
+ "heading": "Update 1",
  "kickoffDate": "2026-12-04",
  "game": "vs. Texas Tech",
  "players": [
@@ -18,7 +18,7 @@
    "pos": "DT",
    "no": "51",
    "name": "Karson Kaufusi",
-   "status": "doubtful",
+   "status": "questionable",
    "detail": ""
   },
   {

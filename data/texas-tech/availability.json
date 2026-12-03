@@ -7,10 +7,10 @@
  "sourceLabel": "Big12Sports.com",
  "pdf": null,
  "parser": 1,
- "fetchedAt": "2026-12-02T11:08:40.776169+00:00",
+ "fetchedAt": "2026-12-03T03:08:32.155300+00:00",
  "reported": true,
- "effectiveAt": "2026-12-01",
- "heading": "Initial",
+ "effectiveAt": "2026-12-02",
+ "heading": "Update 1",
  "kickoffDate": "2026-12-04",
  "game": "vs. Utah",
  "players": [
@@ -18,14 +18,14 @@
    "pos": "RB",
    "no": "0",
    "name": "Quinten Joyner",
-   "status": "questionable",
+   "status": "probable",
    "detail": ""
   },
   {
    "pos": "S",
    "no": "3",
    "name": "Peyton Morgan",
-   "status": "questionable",
+   "status": "probable",
    "detail": ""
   },
   {
@@ -33,13 +33,6 @@
    "no": "6",
    "name": "Jalen Jones",
    "status": "out-game",
-   "detail": ""
-  },
-  {
-   "pos": "LB",
-   "no": "15",
-   "name": "Austin Romaine",
-   "status": "probable",
    "detail": ""
   },
   {
@@ -53,7 +46,7 @@
    "pos": "S",
    "no": "22",
    "name": "Marcus Ramon-Edwards",
-   "status": "questionable",
+   "status": "probable",
    "detail": ""
   },
   {
@@ -68,20 +61,6 @@
    "no": "40",
    "name": "Wesley Smith",
    "status": "questionable",
-   "detail": ""
-  },
-  {
-   "pos": "OL",
-   "no": "52",
-   "name": "Cash Cleveland",
-   "status": "probable",
-   "detail": ""
-  },
-  {
-   "pos": "OL",
-   "no": "61",
-   "name": "Connor Carty",
-   "status": "probable",
    "detail": ""
   }
  ],
