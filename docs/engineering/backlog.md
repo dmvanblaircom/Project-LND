@@ -129,7 +129,7 @@ Grouped by where it would live, for the tab-by-tab creative review. Within each 
 - **Ohio State remainder (W20).** Conference-only availability freshness expectations. The depth chart waits on Ourlads' permission (X).
 - **January verification** of polls and ESPN's projections against live payloads (Kalshi's markets were removed, decision 0045). Keep capturing real delayed, suspended and canceled games; never label invented fixtures as real.
 - **Recheck only if it recurs:** the Top 25 table 2 px wide at Ohio State, 320 px (#154).
-- **SP+ through November: ride it out (David, 2026-11-11, option A).** CFBD refuses the key until its allowance resets (calendar month assumed, decision 0012). Fans see the newest kept table (Week 9), marked as a saved copy (#255). No paid tier, SP+ not hidden. Claude checks on December 2 that the clock read a fresh table and the deploy's SP+ smoke shows `stale=False`.
+- **SP+ is fresh again (checked 2026-12-03).** CFBD refused the key through November (David, 2026-11-11, option A: ride it out, no paid tier). Its allowance reset on December 1, the calendar month as decision 0012 assumed, and Around → SP+ shows Week 14 as the latest. **Weeks 10–13 were never captured**: CFBD publishes only the current table, so the picker jumps from Week 14 to Week 9. David asked CFBD (draft in the Sept thread with Bill, 2026-12-03) whether those tables are kept anywhere. If not, the picker labels the gap ("Weeks 10–13 · not available").
 - **Season figures, postseason ranks (decision 0044).** The passing-offense FBS rank is computed from regular-season values; in bowl season Stats shows the whole season's value. Rank the postseason values too, once a team has played one.
 - **ESPN against the NCAA, again.** Re-run the 2026-11-11 audit (`docs/engineering/espn-accuracy-2026-11-11.md`) after the regular season, before trusting the figures through the bowls.
 
@@ -142,9 +142,17 @@ Grouped by where it would live, for the tab-by-tab creative review. Within each 
 | Projected NFL team | a usable mock-draft source |
 | Mountain West and Conference USA availability, read rather than linked | a feed from Faktor or the conferences |
 | DEV/Lab environments (#135) | David resuming; Cloudflare sign-in |
-| Kalshi's prices back in Season Outlook, beside ESPN's | Kalshi's Display & Internal Use license (decision 0045): it needs a registered business (a DBA qualifies), is fee-free for 12 months, and the data must be cached privately, not committed. Questions to Kalshi Institutional are open; Claude checks for the answers on December 1 |
+| Kalshi's prices back in Season Outlook, beside ESPN's | Kalshi's Display & Internal Use license (decision 0045). Kalshi Institutional answered on 2026-11-19. **David:** register the sole proprietorship and DBA, then apply at institutional.kalshi.com with the DBA certificate, a W-9, ID and a mockup of the display. **Terms:** fee-free for 12 months, then any fee must be agreed in writing first. The term renews every 6 months; Kalshi may audit usage records. **Data and display:** cached privately in the Worker, never as an open endpoint. Credit reads "Powered by Kalshi Research", prices are labelled as delayed, and there are no calls to trade. **Claude:** builds the mockup and the Worker cache when David has the DBA. |
 
 ## 7. Housekeeping
+
+- **GitHub account security, David's to-dos (2026-12-03).**
+  - **Background:** on 2026-11-28 GitHub forced a password reset after a suspicious login. It restricted the account as part of a campaign against account hijacking. It lifted the restrictions on 2026-11-30, saying the account was "unlikely to have been affected" (ticket 5073321). The refresh cadence was not the cause, and stays at every 30 minutes (David, 2026-12-03).
+  - **Steps:**
+    1. Read the security log (github.com/settings/security-log) for logins or actions around 2026-11-28 that weren't David.
+    2. Review sessions, authorized apps, personal access tokens and SSH keys. Revoke anything unknown.
+    3. If the log shows anyone else, rotate `REFRESH_CLOCK_TOKEN`, the CFBD key and the Cloudflare token (Claude walks through each).
+    4. Run a malware scan on the computer used for GitHub, which is what GitHub's notice points to.
 
 - **Branches for David to delete:** `probe/cfp-2026-11-17` and `probe/standings-2026-11-19` (source probes, finished).
 - **Branch cleanup: done** (David, 2026-11-11). He deleted the 22 listed probe, capture and audit branches, and noop-temp. What remains is main, open PR branches and the old branches he chose to keep.
