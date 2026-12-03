@@ -1,7 +1,16 @@
 {
  "team": "sam-houston",
- "updated": "2026-11-29T00:08:05.882354+00:00",
+ "updated": "2026-12-03T17:38:10.193271+00:00",
  "items": [
+  {
+   "title": "Five Kats named all-CUSA",
+   "link": "https://gobearkats.com/news/2026/12/3/football-five-kats-named-all-cusa",
+   "source": "Sam Houston Athletics",
+   "summary": "<img alt=\"Ish Atkins 2026 vs MTSU\" src=\"https://gobearkats.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/2/DSC09953.jpg\" /><br /><br />DALLAS - Five Sam Houston players have been named to the 2026 All-Conference USA football teams, with three more Bearkats earning spots on the league's All-Freshman team, Conference USA announced Thursday.",
+   "image": "https://gobearkats.com/images/2026/12/2/DSC09953.jpg?width=800",
+   "sourceLogo": "https://gobearkats.com/favicon.ico",
+   "published": "2026-12-03T17:00:00+00:00"
+  },
   {
    "title": "Kats fall at FIU to close 2026",
    "link": "https://gobearkats.com/news/2026/11/28/football-kats-fall-at-fiu-to-close-2026",
@@ -82,15 +91,6 @@
    "image": "https://gobearkats.com/images/2026/11/7/12336.jpg?width=800",
    "sourceLogo": "https://gobearkats.com/favicon.ico",
    "published": "2026-11-08T04:48:00+00:00"
-  },
-  {
-   "title": "Jax State hands Kats 47-14 setback",
-   "link": "https://gobearkats.com/news/2026/11/7/football-jax-state-hands-kats-47-14-setback",
-   "source": "Sam Houston Athletics",
-   "summary": "<img alt=\"Chris Reeds turns up field with the ball against Jax State at AmFirst Stadium\" src=\"https://gobearkats.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/7/12312.JPG\" /><br /><br />JACKSONVILLE, Ala. - Sam Houston showed some sparks in the second half of a 47-14 loss to Jax State on Saturday night at AmFirst Stadium.",
-   "image": "https://gobearkats.com/images/2026/11/7/12312.JPG?width=800",
-   "sourceLogo": "https://gobearkats.com/favicon.ico",
-   "published": "2026-11-08T04:42:00+00:00"
   }
  ]
 }
