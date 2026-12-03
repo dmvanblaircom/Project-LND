@@ -1,7 +1,16 @@
 {
  "team": "western-michigan",
- "updated": "2026-12-03T01:38:13.178712+00:00",
+ "updated": "2026-12-03T23:38:20.259399+00:00",
  "items": [
+  {
+   "title": "Thirteen Broncos Named All-MAC",
+   "link": "https://wmubroncos.com/news/2026/12/3/football-thirteen-broncos-named-all-mac.aspx",
+   "source": "WMU Athletics",
+   "summary": "<img alt=\"Jalen Buckley being tackled\" src=\"https://wmubroncos.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/2/CMoss261031-490A2298.JPG\" /><br /><br />CLEVELAND -- The Western Michigan football team had 13 student-athletes named to the All-Mid American Conference Team, announced by the MAC on Thursday, led by First Team selections Jalen Buckley, Chad Schuster and Dieter Kelly.",
+   "image": "https://wmubroncos.com/images/2026/11/2/CMoss261031-490A2298.JPG?width=800",
+   "sourceLogo": "https://wmubroncos.com/favicon.ico",
+   "published": "2026-12-03T23:30:00+00:00"
+  },
   {
    "title": "Western Michigan Welcomes 11 to the Bronco Brotherood",
    "link": "https://wmubroncos.com/news/2026/12/2/football-western-michigan-welcomes-11-to-the-bronco-brotherood.aspx",
@@ -82,15 +91,6 @@
    "image": "https://wmubroncos.com/images/2026/11/2/CMoss261031-490A4028.JPG?width=800",
    "sourceLogo": "https://wmubroncos.com/favicon.ico",
    "published": "2026-11-09T18:40:00+00:00"
-  },
-  {
-   "title": "Broncos Bowl Eligible After Downing Bowling Green",
-   "link": "https://wmubroncos.com/news/2026/10/31/football-broncos-bowl-eligible-after-downing-bowling-green.aspx",
-   "source": "WMU Athletics",
-   "summary": "<img alt=\"Cole Cabana runs down the field against Bowling Green\" src=\"https://wmubroncos.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/10/31/CMoss261031-490A1248.JPG\" /><br /><br />KALAMAZOO, Mich. -- The Western Michigan football team earned bowl eligibility for the third-straight season after the Broncos defeated Bowling Green, 23-10, at Stafford-Smith Field at Waldo Stadium on Saturday.",
-   "image": "https://wmubroncos.com/images/2026/10/31/CMoss261031-490A1248.JPG?width=800",
-   "sourceLogo": "https://wmubroncos.com/favicon.ico",
-   "published": "2026-11-01T03:58:00+00:00"
   }
  ]
 }
