@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "team": "texas",
- "updated": "2026-11-27T23:08:47.449951+00:00",
+ "updated": "2026-12-03T01:38:35.747711+00:00",
  "reports": [
   {
    "schema": 1,
@@ -456,6 +456,88 @@
      "no": "77",
      "name": "Andre Cojoe",
      "status": "gtd",
+     "detail": ""
+    },
+    {
+     "pos": "TE",
+     "no": "81",
+     "name": "Nick Townsend",
+     "status": "out-game",
+     "detail": ""
+    },
+    {
+     "pos": "DL",
+     "no": "93",
+     "name": "Hero Kanu",
+     "status": "out-game",
+     "detail": ""
+    }
+   ],
+   "current": true
+  },
+  {
+   "schema": 1,
+   "team": "texas",
+   "capability": "availability",
+   "tier": "official",
+   "sourceUrl": "https://www.secsports.com/fbreports",
+   "sourceLabel": "SECsports.com",
+   "pdf": null,
+   "parser": 1,
+   "fetchedAt": "2026-12-03T01:38:35.747711+00:00",
+   "reported": true,
+   "effectiveAt": "2026-12-02",
+   "heading": "Initial",
+   "kickoffDate": "2026-12-05",
+   "game": "Georgia",
+   "players": [
+    {
+     "pos": "EDG",
+     "no": "1",
+     "name": "Colin Simmons",
+     "status": "questionable",
+     "detail": ""
+    },
+    {
+     "pos": "RB",
+     "no": "2",
+     "name": "Hollywood Smothers",
+     "status": "out-game",
+     "detail": ""
+    },
+    {
+     "pos": "DB",
+     "no": "6",
+     "name": "Kobe Black",
+     "status": "out-game",
+     "detail": ""
+    },
+    {
+     "pos": "EDG",
+     "no": "19",
+     "name": "Zina Umeozulu",
+     "status": "questionable",
+     "detail": ""
+    },
+    {
+     "pos": "OL",
+     "no": "73",
+     "name": "Brandon Baker",
+     "status": "questionable",
+     "detail": ""
+    },
+    {
+     "pos": "OL",
+     "no": "74",
+     "name": "Trevor Goosby",
+     "status": "out-game",
+     "detail": ""
+    },
+    {
+     "pos": "OL",
+     "no": "77",
+     "name": "Andre Cojoe",
+     "status": "questionable",
      "detail": ""
     },
     {

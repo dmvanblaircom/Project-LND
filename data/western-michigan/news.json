@@ -1,7 +1,16 @@
 {
  "team": "western-michigan",
- "updated": "2026-12-02T15:08:19.191596+00:00",
+ "updated": "2026-12-03T01:38:13.178712+00:00",
  "items": [
+  {
+   "title": "Western Michigan Welcomes 11 to the Bronco Brotherood",
+   "link": "https://wmubroncos.com/news/2026/12/2/football-western-michigan-welcomes-11-to-the-bronco-brotherood.aspx",
+   "source": "WMU Athletics",
+   "summary": "<img alt=\"Updated NLI\" src=\"https://wmubroncos.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/2/Untitled-1.JPEG\" /><br /><br />",
+   "image": "https://wmubroncos.com/images/2026/12/2/Untitled-1.JPEG?width=800",
+   "sourceLogo": "https://wmubroncos.com/favicon.ico",
+   "published": "2026-12-02T20:13:00+00:00"
+  },
   {
    "title": "Lance Taylor Resigns From Western Michigan to Take Head Football Coach Position at Maryland",
    "link": "https://wmubroncos.com/news/2026/12/2/lance-taylor-resigns-from-western-michigan-to-take-head-football-coach-position-at-maryland.aspx",
@@ -82,15 +91,6 @@
    "image": "https://wmubroncos.com/images/2026/10/31/CMoss261031-490A1248.JPG?width=800",
    "sourceLogo": "https://wmubroncos.com/favicon.ico",
    "published": "2026-11-01T03:58:00+00:00"
-  },
-  {
-   "title": "Football Hosts Bowling Green for Halloween Showdown",
-   "link": "https://wmubroncos.com/news/2026/10/30/football-hosts-bowling-green-for-halloween-showdown.aspx",
-   "source": "WMU Athletics",
-   "summary": "<img alt=\"Broc Lowry runs past a KSU tackler.\" src=\"https://wmubroncos.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/10/12/CMoss261010-490A6068.JPG\" /><br /><br />The Western Michigan welcomes Bowling Green for a Mid-American Conference showdown on Saturday at 12 p.m. The game can be watched live on CBS Sports Network and heard live on the Bronco Media Network.",
-   "image": "https://wmubroncos.com/images/2026/10/12/CMoss261010-490A6068.JPG?width=800",
-   "sourceLogo": "https://wmubroncos.com/favicon.ico",
-   "published": "2026-10-30T17:00:00+00:00"
   }
  ]
 }

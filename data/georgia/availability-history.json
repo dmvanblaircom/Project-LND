@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "team": "georgia",
- "updated": "2026-11-21T23:08:39.682136+00:00",
+ "updated": "2026-12-03T01:38:29.157561+00:00",
  "reports": [
   {
    "schema": 1,
@@ -477,6 +477,67 @@
      "no": "74",
      "name": "Drew Bobo",
      "status": "out-game",
+     "detail": ""
+    }
+   ],
+   "current": true
+  },
+  {
+   "schema": 1,
+   "team": "georgia",
+   "capability": "availability",
+   "tier": "official",
+   "sourceUrl": "https://www.secsports.com/fbreports",
+   "sourceLabel": "SECsports.com",
+   "pdf": null,
+   "parser": 1,
+   "fetchedAt": "2026-12-03T01:38:29.157561+00:00",
+   "reported": true,
+   "effectiveAt": "2026-12-02",
+   "heading": "Initial",
+   "kickoffDate": "2026-12-05",
+   "game": "Texas",
+   "players": [
+    {
+     "pos": "RB",
+     "no": "3",
+     "name": "Nate Frazier",
+     "status": "questionable",
+     "detail": ""
+    },
+    {
+     "pos": "WR",
+     "no": "8",
+     "name": "Landon Roldan",
+     "status": "questionable",
+     "detail": ""
+    },
+    {
+     "pos": "ILB",
+     "no": "13",
+     "name": "AJ Kruah",
+     "status": "out-game",
+     "detail": ""
+    },
+    {
+     "pos": "OLB",
+     "no": "17",
+     "name": "Amaris Williams",
+     "status": "out-game",
+     "detail": ""
+    },
+    {
+     "pos": "DB",
+     "no": "31",
+     "name": "Kyron Jones",
+     "status": "out-game",
+     "detail": ""
+    },
+    {
+     "pos": "OL",
+     "no": "74",
+     "name": "Drew Bobo",
+     "status": "questionable",
      "detail": ""
     }
    ],
