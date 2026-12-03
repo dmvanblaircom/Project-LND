@@ -99,6 +99,7 @@ eq([W.effect(now("rain"), { state: "pre", indoor: false }, T0, T0), W.effect(now
    "before or after the game: nothing");
 eq(W.effect(now("rain"), LIVE, T0, T0 + 44 * 60e3), "rain", "read 44 minutes ago: still shown");
 eq(W.effect(now("rain"), LIVE, T0, T0 + 46 * 60e3), null, "read 46 minutes ago: stale, nothing");
+eq(W.effect(now("rain"), LIVE, null, T0), null, "a kept copy of unknown age (the worker's, offline): nothing (Codex, #302)");
 eq([W.effect(now("rain"), LIVE, null, T0), W.effect(null, LIVE, T0, T0), W.effect(now("rain"), null, T0, T0)], [null, null, null],
    "no read time, no weather or no game: nothing");
 

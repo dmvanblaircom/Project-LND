@@ -1772,7 +1772,11 @@ function loadHomeWeather(g){
     .then(function(d){
       if(HOME.weatherKey!==key) return;
       HOME.weather = live ? TeamOS.weather.current(d) : TeamOS.weather.at(d, g.date);
-      HOME.weatherOk = Date.now();          // when this answer arrived: the effect's freshness
+      // When these conditions were read: the network's answer is now; a copy
+      // the worker kept when the network failed is as old as it says, and
+      // one of unknown age counts as stale (Codex, #302: cached rain is not
+      // rain now). noteSource has just recorded this answer.
+      HOME.weatherOk = SRC.weather ? SRC.weather.fetchedAt : null;
       paintHome(); paintGame();
     }).catch(function(){ if(HOME.weatherKey===key) HOME.weather=null; });
 }
