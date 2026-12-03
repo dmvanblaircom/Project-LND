@@ -61,7 +61,8 @@ app now exist and they are chosen by *how fresh the data has to be*:
 - **ASSUMPTION.** CFBD carries opponent versions of its team season stat fields,
   plus an advanced endpoint (success rate, explosiveness, PPA, havoc rate). Free
   tier is 1,000 calls per calendar month. **Not verified against the live API** —
-  see Blockers.
+  see Blockers. *Confirmed in part (2026-12-03): after CFBD refused the key
+  through November, the allowance reset on December 1, the calendar month.*
 - **ASSUMPTION.** CFBD's terms permit commercial use but prohibit redistributing
   data without explicit permission. **See Blockers.**
 
