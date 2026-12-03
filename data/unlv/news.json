@@ -1,7 +1,16 @@
 {
  "team": "unlv",
- "updated": "2026-12-01T19:38:05.286147+00:00",
+ "updated": "2026-12-03T02:38:06.512379+00:00",
  "items": [
+  {
+   "title": "UNLV Football Signs League's Top-Rated Class",
+   "link": "https://unlvrebels.com/news/2026/12/2/unlv-football-signs-leagues-top-rated-class",
+   "source": "UNLV Athletics",
+   "summary": "<img alt=\"Helmet Art\" src=\"https://unlvrebels.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/9/22/_LKP9460.jpg\" /><br /><br />LAS VEGAS (UNLVRebels.com) \u2013 UNLV football head coach Dan Mullen announced the top-rated class in the Mountain West as 26 scholarship student-athletes have signed commitments to become Rebels during Wednesday's opening day of the early national signing period.",
+   "image": "https://unlvrebels.com/images/2026/9/22/_LKP9460.jpg?width=800",
+   "sourceLogo": "https://unlvrebels.com/favicon.ico",
+   "published": "2026-12-03T00:37:00+00:00"
+  },
   {
    "title": "Player Of The Year Arnold Leads Rebel All-MW Contingent",
    "link": "https://unlvrebels.com/news/2026/12/1/football-player-of-the-year-arnold-leads-rebel-all-mw-contingent",
@@ -82,15 +91,6 @@
    "image": "https://unlvrebels.com/images/2026/11/16/_LKP1046.jpg?width=800",
    "sourceLogo": "https://unlvrebels.com/favicon.ico",
    "published": "2026-11-17T01:37:00+00:00"
-  },
-  {
-   "title": "UNLV To Open 2027 Season At Home Against CSU",
-   "link": "https://unlvrebels.com/news/2026/11/16/football-unlv-to-open-2027-season-at-home-against-csu",
-   "source": "UNLV Athletics",
-   "summary": "<img alt=\"CSU series\" src=\"https://unlvrebels.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/16/UNLVFB_vs_CSU_Announcement.png\" /><br /><br />LAS VEGAS (UNLVRebels.com) \u2013 UNLV football will host Colorado State to kick off its 2027 season as part of a home-and-home series announced by the schools Monday.",
-   "image": "https://unlvrebels.com/images/2026/11/16/UNLVFB_vs_CSU_Announcement.png?width=800",
-   "sourceLogo": "https://unlvrebels.com/favicon.ico",
-   "published": "2026-11-16T21:08:00+00:00"
   }
  ]
 }
