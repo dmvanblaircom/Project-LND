@@ -7,18 +7,18 @@
  "sourceLabel": "TheACC.com",
  "pdf": null,
  "parser": 1,
- "fetchedAt": "2026-11-28T15:08:42.170216+00:00",
+ "fetchedAt": "2026-12-03T01:08:24.161863+00:00",
  "reported": true,
- "effectiveAt": "2026-11-28",
- "heading": "Game Day",
- "kickoffDate": "2026-11-28",
- "game": "vs. Boston College",
+ "effectiveAt": "2026-12-02",
+ "heading": "Initial",
+ "kickoffDate": "2026-12-05",
+ "game": "Wake Forest",
  "players": [
   {
    "pos": "WR",
    "no": "1",
    "name": "Malachi Toney",
-   "status": "gtd",
+   "status": "probable",
    "detail": ""
   },
   {
@@ -36,24 +36,10 @@
    "detail": ""
   },
   {
-   "pos": "DB",
-   "no": "7",
-   "name": "Zechariah Poyser",
-   "status": "gtd",
-   "detail": ""
-  },
-  {
    "pos": "TE",
    "no": "9",
    "name": "Elija Lofton",
-   "status": "gtd",
-   "detail": ""
-  },
-  {
-   "pos": "DB",
-   "no": "16",
-   "name": "Ja'Boree Antoine",
-   "status": "gtd",
+   "status": "probable",
    "detail": ""
   },
   {
@@ -65,16 +51,9 @@
   },
   {
    "pos": "OL",
-   "no": "66",
-   "name": "Max Buchanan",
-   "status": "gtd",
-   "detail": ""
-  },
-  {
-   "pos": "OL",
    "no": "79",
    "name": "Jackson Cantwell",
-   "status": "out-game",
+   "status": "questionable",
    "detail": ""
   },
   {

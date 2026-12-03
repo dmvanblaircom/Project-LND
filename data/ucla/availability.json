@@ -7,12 +7,12 @@
  "sourceLabel": "BigTen.org",
  "pdf": null,
  "parser": 1,
- "fetchedAt": "2026-11-28T23:38:43.296095+00:00",
+ "fetchedAt": "2026-12-03T01:08:29.001150+00:00",
  "reported": true,
- "effectiveAt": "2026-11-28",
- "heading": "Game Day",
- "kickoffDate": "2026-11-28",
- "game": "vs. USC",
+ "effectiveAt": "2026-12-02",
+ "heading": "Initial",
+ "kickoffDate": "2026-12-05",
+ "game": "Indiana",
  "players": [
   {
    "pos": "WR",
@@ -32,14 +32,7 @@
    "pos": "LB",
    "no": "9",
    "name": "Jalen Woods",
-   "status": "out-game",
-   "detail": ""
-  },
-  {
-   "pos": "QB",
-   "no": "14",
-   "name": "Ty Dieffenbach",
-   "status": "gtd",
+   "status": "doubtful",
    "detail": ""
   },
   {

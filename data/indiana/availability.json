@@ -7,32 +7,25 @@
  "sourceLabel": "BigTen.org",
  "pdf": null,
  "parser": 1,
- "fetchedAt": "2026-11-28T23:38:34.873100+00:00",
+ "fetchedAt": "2026-12-03T01:08:22.559628+00:00",
  "reported": true,
- "effectiveAt": "2026-11-28",
- "heading": "Game Day",
- "kickoffDate": "2026-11-28",
- "game": "vs. Purdue",
+ "effectiveAt": "2026-12-02",
+ "heading": "Initial",
+ "kickoffDate": "2026-12-05",
+ "game": "UCLA",
  "players": [
   {
    "pos": "DB",
    "no": "4",
    "name": "A.J. Harris",
-   "status": "out-game",
+   "status": "doubtful",
    "detail": ""
   },
   {
    "pos": "DL",
    "no": "18",
    "name": "Kellan Wyatt",
-   "status": "out-game",
-   "detail": ""
-  },
-  {
-   "pos": "RB",
-   "no": "28",
-   "name": "Khobie Martin",
-   "status": "out-game",
+   "status": "questionable",
    "detail": ""
   },
   {

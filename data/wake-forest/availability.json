@@ -7,18 +7,39 @@
  "sourceLabel": "TheACC.com",
  "pdf": null,
  "parser": 1,
- "fetchedAt": "2026-11-28T23:38:44.491830+00:00",
+ "fetchedAt": "2026-12-03T01:08:29.920690+00:00",
  "reported": true,
- "effectiveAt": "2026-11-28",
- "heading": "Game Day",
- "kickoffDate": "2026-11-28",
- "game": "vs. Duke",
+ "effectiveAt": "2026-12-02",
+ "heading": "Initial",
+ "kickoffDate": "2026-12-05",
+ "game": "Miami",
  "players": [
+  {
+   "pos": "QB",
+   "no": "3",
+   "name": "Gio Lopez",
+   "status": "probable",
+   "detail": ""
+  },
   {
    "pos": "RB",
    "no": "4",
    "name": "Ty Clark III",
    "status": "out-game",
+   "detail": ""
+  },
+  {
+   "pos": "DB",
+   "no": "6",
+   "name": "Rushaun Tongue",
+   "status": "doubtful",
+   "detail": ""
+  },
+  {
+   "pos": "DL",
+   "no": "11",
+   "name": "Langston Hardy",
+   "status": "probable",
    "detail": ""
   },
   {
@@ -29,16 +50,30 @@
    "detail": ""
   },
   {
+   "pos": "LB",
+   "no": "21",
+   "name": "Aiden Hall",
+   "status": "probable",
+   "detail": ""
+  },
+  {
    "pos": "OL",
    "no": "55",
    "name": "Tolu Olajide",
-   "status": "out-game",
+   "status": "probable",
    "detail": ""
   },
   {
    "pos": "OL",
    "no": "69",
    "name": "Dalton DeBoer",
+   "status": "out-game",
+   "detail": ""
+  },
+  {
+   "pos": "DL",
+   "no": "71",
+   "name": "Sydir Mitchell",
    "status": "out-game",
    "detail": ""
   },
