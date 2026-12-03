@@ -202,7 +202,7 @@ eq(Object.keys(TeamOS.espn.teamStatus(teamFixture)), ["rank","record"], "exactly
 
 // ---- scoreboard ----
 var sbFixture = JSON.parse(read("tools/fixtures/espn-scoreboard.json"));
-var LG = ["id","date","timeSet","state","status","hasStarted","period","clock","detail","venue","net","odds","home","away","mine","live"];
+var LG = ["id","date","timeSet","state","status","hasStarted","period","clock","detail","venue","indoor","net","odds","home","away","mine","live"];
 var SIDE_LG = ["name","abbr","providerId","rank","record","score"];
 var LGLEAK = /competitions|competitors|curatedRank|homeAway|shortDetail|situation|downDistanceText|geoBroadcasts|displayName|espn/i;
 
@@ -1261,6 +1261,21 @@ ok(!/\b(document|window|navigator|localStorage|caches)\b/.test(uncomment(liveSrc
 ok(!/espn|ESPN/.test(uncomment(liveSrc)), "names no provider: it reads domain objects");
 ok(!/notre|irish|ohio|buckeye/i.test(uncomment(liveSrc)), "names no team");
 eq(Object.keys(TeamOS.live).sort(), ["anyLive", "atHalf", "carryBall", "isLive", "openingSide", "receives", "reconcile", "reconcileAll", "withBall", "withOpening"], "exactly the documented functions");
+
+// Under a roof or open to the sky: the scoreboard's venue.indoor, carried
+// onto the team's game (brief §6.2: no rain on Game's header in a dome).
+console.log("indoor venues");
+var sbIn = JSON.parse(read("tools/fixtures/espn-scoreboard-sep26.json"));
+var lgIn = TeamOS.espn.scoreboard(sbIn, TEAM_CONFIG);
+ok(lgIn.length && lgIn.every(function (x) { return x.indoor === true || x.indoor === false || x.indoor === null; }), "every league game says indoor true, false or null");
+var ev0 = JSON.parse(JSON.stringify(sbIn.events[0]));
+ev0.competitions[0].venue.indoor = true;
+eq(TeamOS.espn.scoreboard({ events: [ev0] }, TEAM_CONFIG)[0].indoor, true, "a dome reads as indoor");
+delete ev0.competitions[0].venue.indoor;
+eq(TeamOS.espn.scoreboard({ events: [ev0] }, TEAM_CONFIG)[0].indoor, null, "no word from ESPN: null, never a guess");
+var lg0 = TeamOS.espn.scoreboard(sbIn, TEAM_CONFIG)[0], g0 = { id: lg0.id, home: true, state: "pre" };
+eq(TeamOS.live.reconcile(g0, Object.assign({}, lg0, { indoor: false, state: "in" })).indoor, false, "the game takes the scoreboard's answer");
+eq("indoor" in TeamOS.live.reconcile(g0, Object.assign({}, lg0, { indoor: null, state: "in" })), false, "and leaves it off when ESPN says nothing");
 
 console.log("who gets the ball to start the second half (David, 2026-09-26)");
 var purFinal = TeamOS.espn.gameDetail(JSON.parse(read("tools/fixtures/espn-summary-pur-final.json")), team, TEAM_CONFIG);

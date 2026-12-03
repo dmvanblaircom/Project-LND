@@ -79,6 +79,29 @@ eq(W.at(Object.assign({}, dst, { timezone: "Not/AZone" }), "2026-11-07T19:30:00Z
    "(an unknown zone falls back to the offset - which is the old answer, an hour out)");
 eq((W.at({ timezone: "America/Chicago", hourly: { time: ["2026-11-01T00:00"], temperature_2m: [33] } }, "2026-11-01T05:10:00Z") || {}).tempF, 33,
    "midnight at the venue is hour 00");
+// Rain or snow on Game's header (brief §6.2): only what is falling now, at a
+// venue open to the sky, during the game, from an answer read in the last
+// 45 minutes.
+console.log("weather on Game's header (brief §6.2)");
+var T0 = Date.parse("2026-10-03T19:30:00Z"), LIVE = { state: "in", indoor: false };
+function now(sky) { return Object.assign({}, W.current(wx), { sky: sky }); }
+eq(W.current(wx).observed, true, "conditions now say they are observed");
+eq(W.effect(now("rain"), LIVE, T0, T0), "rain", "rain now, outdoors, live, just read: rain");
+eq([W.effect(now("showers"), LIVE, T0, T0), W.effect(now("drizzle"), LIVE, T0, T0), W.effect(now("thunderstorms"), LIVE, T0, T0)],
+   ["rain", "rain", "rain"], "showers, drizzle and thunderstorms fall as rain");
+eq([W.effect(now("snow"), LIVE, T0, T0), W.effect(now("snow showers"), LIVE, T0, T0)], ["snow", "snow"], "snow and snow showers as snow");
+eq([W.effect(now("overcast"), LIVE, T0, T0), W.effect(now("fog"), LIVE, T0, T0), W.effect(now(""), LIVE, T0, T0)], [null, null, null],
+   "clouds, fog or an unknown code: nothing");
+eq(W.effect(W.at(wx, "2026-10-03T19:30:00Z"), LIVE, T0, T0), null, "a forecast never rains on the header, even a rainy one");
+eq(W.effect(now("rain"), { state: "in", indoor: true }, T0, T0), null, "under a roof: nothing");
+eq(W.effect(now("rain"), { state: "in" }, T0, T0), null, "a venue the scoreboard has not ruled out a roof for: nothing");
+eq([W.effect(now("rain"), { state: "pre", indoor: false }, T0, T0), W.effect(now("rain"), { state: "post", indoor: false }, T0, T0)], [null, null],
+   "before or after the game: nothing");
+eq(W.effect(now("rain"), LIVE, T0, T0 + 44 * 60e3), "rain", "read 44 minutes ago: still shown");
+eq(W.effect(now("rain"), LIVE, T0, T0 + 46 * 60e3), null, "read 46 minutes ago: stale, nothing");
+eq([W.effect(now("rain"), LIVE, null, T0), W.effect(null, LIVE, T0, T0), W.effect(now("rain"), null, T0, T0)], [null, null, null],
+   "no read time, no weather or no game: nothing");
+
 console.log("geocoding (teamos/weather.js)");
 ok(/^https:\/\/geocoding-api\.open-meteo\.com\/v1\/search\?name=South%20Bend&/.test(W.placeUrl("South Bend")), "one search, the name encoded");
 var geo = { results: [ { latitude: 50.1, longitude: 8.6, country_code: "DE", admin1: "Hesse" },

@@ -110,8 +110,21 @@ TeamOS.weather = (function () {
     if (!c || n(c.temperature_2m) == null) return null;
     return { tempF: Math.round(c.temperature_2m), sky: sky(c.weather_code), rainPct: null,
              windMph: n(c.wind_speed_10m) == null ? null : Math.round(c.wind_speed_10m),
-             zone: d.timezone || null, at: c.time || null };
+             zone: d.timezone || null, at: c.time || null, observed: true };
   }
 
-  return { url: url, at: at, current: current, sky: sky, placeUrl: placeUrl, place: place };
+  // Rain or snow on Game's header (brief §6.2): "rain", "snow" or null.
+  // Only what is falling now at a venue open to the sky, while the game is
+  // on, from conditions read in the last 45 minutes - never a forecast, a
+  // stale answer, or a venue whose roof the scoreboard has not ruled out.
+  var RAIN = { drizzle: 1, rain: 1, showers: 1, thunderstorms: 1 }, SNOW = { snow: 1, "snow showers": 1 };
+  var FRESH = 45 * 60e3;
+  function effect(w, g, fetchedAt, now) {
+    if (!w || !w.observed || !g || g.state !== "in" || g.indoor !== false) return null;
+    var t = now instanceof Date ? now.getTime() : now;
+    if (typeof fetchedAt !== "number" || typeof t !== "number" || t - fetchedAt > FRESH || fetchedAt - t > 60e3) return null;
+    return RAIN[w.sky] ? "rain" : SNOW[w.sky] ? "snow" : null;
+  }
+
+  return { url: url, at: at, current: current, effect: effect, sky: sky, placeUrl: placeUrl, place: place };
 })();

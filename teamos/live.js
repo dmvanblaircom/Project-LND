@@ -66,6 +66,8 @@ TeamOS.live = (function () {
     // or a final is the scoreboard's news too (decision 0024 §14).
     if (lg.status) { out.status = lg.status; out.hasStarted = !!lg.hasStarted || !!game.hasStarted; }
     if (lg.period != null) out.period = lg.period;
+    // under a roof or open to the sky, when the scoreboard says
+    if (lg.indoor === true || lg.indoor === false) out.indoor = lg.indoor;
     if (lg.clock != null) out.clock = lg.clock;
     // Where the ball is, from the team's side: "us", "them" or null. Only
     // while the scoreboard has a live situation; gone when it does not.
