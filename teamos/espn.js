@@ -429,6 +429,8 @@ TeamOS.espn = (function () {
       status:  (qb && qb.status) || gs.status, hasStarted: gs.hasStarted, period: qb ? qb.period : gs.period, clock: qb ? qb.clock : gs.clock,
       detail:  qb ? qb.detail : str(st.shortDetail),
       venue:   comp.venue ? str(comp.venue.fullName) : "",
+      // under a roof: true, false, or null when ESPN does not say
+      indoor:  comp.venue && typeof comp.venue.indoor === "boolean" ? comp.venue.indoor : null,
       net:     broadcast(comp),
       odds:    odds(comp),
       home:    leagueSide(home),

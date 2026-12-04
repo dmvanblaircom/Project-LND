@@ -23,6 +23,8 @@
        model.side        "us" | "them" - Leaders and Box Score team toggle
        model.open        { disclosure key: open? } - the fan's own choices
        model.weather     Weather | null
+       model.weatherFx   "rain" | "snow" | null: what is falling at the venue now
+                         (TeamOS.weather.effect), drawn faintly on the header
        model.now         Date
        model.base        the route its views hang off: "#game" (default) or
                          "#schedule/<id>"
@@ -163,6 +165,9 @@ Suite.game = (function () {
     var bd = Suite.scoreboard && Suite.scoreboard.backdrop ? Suite.scoreboard.backdrop(m) : null;
     return '<section class="game-head on-dark gh-' + st + (bd ? bd.cls : "") + '" aria-label="' + esc(summary(m, st)) + '">' +
              (bd ? bd.html : ui.art({ photo: m.photo, name: m.team.name, abbr: m.team.abbr, markUrl: m.team.markUrl })) +
+             // what is falling at the venue now, over the photograph and
+             // under the light that keeps the text readable (brief §6.2)
+             (m.weatherFx === "rain" || m.weatherFx === "snow" ? '<div class="wx-fx wx-' + m.weatherFx + '" aria-hidden="true"></div>' : "") +
              '<div class="gh-inner">' +
                '<div class="gh-row" aria-hidden="true">' + teamBlock(m, true, st) + center + teamBlock(m, false, st) + "</div>" +
                (halfLine ? '<div aria-hidden="true">' + halfLine + "</div>" : "") +

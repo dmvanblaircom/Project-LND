@@ -1772,6 +1772,11 @@ function loadHomeWeather(g){
     .then(function(d){
       if(HOME.weatherKey!==key) return;
       HOME.weather = live ? TeamOS.weather.current(d) : TeamOS.weather.at(d, g.date);
+      // When these conditions were read: the network's answer is now; a copy
+      // the worker kept when the network failed is as old as it says, and
+      // one of unknown age counts as stale (Codex, #302: cached rain is not
+      // rain now). noteSource has just recorded this answer.
+      HOME.weatherOk = SRC.weather ? SRC.weather.fetchedAt : null;
       paintHome(); paintGame();
     }).catch(function(){ if(HOME.weatherKey===key) HOME.weather=null; });
 }
@@ -1866,6 +1871,8 @@ function gameModel(V, g, lc, view, base){
     photo:ID.art, game:g, detail:V.gd, lifecycle:lc, base:base,
     view: view || lc.defaultView, preview:V.preview, side:V.side, open:V.open,
     weather: g && HOME.weatherFor===g.id ? HOME.weather : null, now:new Date(),
+    // rain or snow on the header, only from fresh conditions at an open venue (brief §6.2)
+    weatherFx: g && HOME.weatherFor===g.id ? TeamOS.weather.effect(HOME.weather, g, HOME.weatherOk, Date.now()) : null,
     // this game's facts from the week's notes: only the game they were written for
     notes: TeamOS.notes.forGame(NOTES.model, g),
     // where the program posts its game notes, for the fan to read them there
