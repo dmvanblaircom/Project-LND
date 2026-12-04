@@ -805,6 +805,31 @@ var TEAM_ART = (function (W) { return {
       label: "War Memorial Stadium", names: ["War Memorial Stadium"],
       day: { path: "assets/venues/war-memorial-stadium/day-{w}.webp", widths: [800, 1280, 1680], focus: "50% 50%",
         credit: { author: "Tony Webster", license: "CC BY 2.0", licenseUrl: "https://creativecommons.org/licenses/by/2.0", url: "https://commons.wikimedia.org/wiki/File:University_of_Wyoming_Football_Game_-_War_Memorial_Stadium.jpg", changes: "cropped, resized" } }
+    },
+    // the second search for the venues still on the stand-in (2026-12-04,
+    // tools/asset-sources/venues-missing7 on assets/venues-missing7)
+    "elliott-t-bowers-stadium": {
+      label: "Elliott T. Bowers Stadium", names: ["Elliott T. Bowers Stadium", "Bowers Stadium"],
+      day: { path: "assets/venues/elliott-t-bowers-stadium/day-{w}.webp", widths: [800, 1280, 1792], focus: "40% 55%",
+        credit: { author: "Larry D. Moore", license: "CC BY 4.0", licenseUrl: "https://creativecommons.org/licenses/by/4.0", url: "https://commons.wikimedia.org/wiki/File:Bowers_stadium_huntsville_tx_2014.jpg", changes: "cropped, resized" } }
+    },
+    "dix-stadium": {
+      label: "Dix Stadium", names: ["Zoeller Field at Dix Stadium", "Dix Stadium"],
+      day: { path: "assets/venues/dix-stadium/day-{w}.webp", widths: W, focus: "48% 50%",
+        credit: { author: "JonRidinger", license: "CC BY-SA 3.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0", url: "https://commons.wikimedia.org/wiki/File:Dix_Stadium_west.JPG", changes: "cropped, resized" } }
+    },
+    // a night photo only: day games show it too, as at the other venues
+    // with only a night photo (David, 2026-12-04)
+    "bill-snyder-family-stadium": {
+      label: "Bill Snyder Family Stadium", names: ["Bill Snyder Family Stadium", "KSU Stadium"],
+      night: { path: "assets/venues/bill-snyder-family-stadium/night-{w}.webp", widths: W, focus: "50% 52%",
+        credit: { author: "Dawson Wagner (Wagnair Media)", license: "CC BY 4.0", licenseUrl: "https://creativecommons.org/licenses/by/4.0", url: "https://commons.wikimedia.org/wiki/File:Stripe_out_Game_at_Bill_Snyder_Family_Stadium_01.jpg", changes: "resized" } }
+    },
+    // cropped clear of the stair railing on the right, so 1440 wide at most
+    "centennial-bank-stadium": {
+      label: "Centennial Bank Stadium", names: ["Centennial Bank Stadium"],
+      day: { path: "assets/venues/centennial-bank-stadium/day-{w}.webp", widths: [800, 1280, 1440], focus: "60% 50%",
+        credit: { author: "SkythrillASU", license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0", url: "https://commons.wikimedia.org/wiki/File:Centennial_Bank_Stadium.jpg", changes: "cropped, resized" } }
     }
   }
 }; })([800, 1280, 1920]);
