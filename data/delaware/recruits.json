@@ -55,9 +55,9 @@
    "city": "Oklahoma City",
    "state": "OK",
    "grade": 74,
-   "rank": 133,
+   "rank": 141,
    "positionRank": 7,
-   "stateRank": 3,
+   "stateRank": 4,
    "status": "Signed"
   },
   {
@@ -107,10 +107,10 @@
    "city": "Rancho Cordova",
    "state": "CA",
    "grade": 73,
-   "rank": 233,
-   "positionRank": 40,
-   "stateRank": 43,
-   "status": "Verbal"
+   "rank": 251,
+   "positionRank": 44,
+   "stateRank": 44,
+   "status": "Signed"
   },
   {
    "id": "273228",
@@ -269,5 +269,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-03T08:40Z"
+ "fetchedAt": "2026-12-04T05:09Z"
 }

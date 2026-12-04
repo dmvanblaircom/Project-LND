@@ -48,6 +48,19 @@
    "status": "Signed"
   },
   {
+   "id": "275141",
+   "name": "Elijah Ffrench",
+   "position": "S",
+   "highSchool": null,
+   "city": "Tucker",
+   "state": "GA",
+   "grade": 74,
+   "rank": 93,
+   "positionRank": 13,
+   "stateRank": 8,
+   "status": "Signed"
+  },
+  {
    "id": "274643",
    "name": "Carlos Benjamin Jr.",
    "position": "RB",
@@ -55,9 +68,9 @@
    "city": "Prichard",
    "state": "AL",
    "grade": 74,
-   "rank": 106,
+   "rank": 114,
    "positionRank": 6,
-   "stateRank": 7,
+   "stateRank": 8,
    "status": "Signed"
   },
   {
@@ -81,7 +94,7 @@
    "city": "Seattle",
    "state": "WA",
    "grade": 73,
-   "rank": 184,
+   "rank": 200,
    "positionRank": 9,
    "stateRank": 2,
    "status": "Signed"
@@ -94,9 +107,9 @@
    "city": "Atlanta",
    "state": "GA",
    "grade": 73,
-   "rank": 205,
-   "positionRank": 18,
-   "stateRank": 16,
+   "rank": 223,
+   "positionRank": 20,
+   "stateRank": 17,
    "status": "Signed"
   },
   {
@@ -280,20 +293,7 @@
    "positionRank": null,
    "stateRank": null,
    "status": "Signed"
-  },
-  {
-   "id": "275141",
-   "name": "Elijah Ffrench",
-   "position": "S",
-   "highSchool": null,
-   "city": "Tucker",
-   "state": "GA",
-   "grade": 4,
-   "rank": 245,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-03T08:40Z"
+ "fetchedAt": "2026-12-04T05:10Z"
 }

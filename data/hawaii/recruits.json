@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "62",
  "classYear": 2027,
- "listed": 8,
+ "listed": 10,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -61,6 +61,19 @@
    "status": "Signed"
   },
   {
+   "id": "275190",
+   "name": "Harrison Perkins",
+   "position": "WR",
+   "highSchool": "Lee's Summit West High School",
+   "city": "Lee's Summit",
+   "state": "MO",
+   "grade": 44,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
+  },
+  {
    "id": "273426",
    "name": "Asofa Lauifi",
    "position": "OG",
@@ -110,8 +123,21 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "275189",
+   "name": "Maile Fonua",
+   "position": "OG",
+   "highSchool": null,
+   "city": "Riverton",
+   "state": "UT",
+   "grade": 4,
+   "rank": 269,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-03T08:40Z"
+ "fetchedAt": "2026-12-04T05:10Z"
 }

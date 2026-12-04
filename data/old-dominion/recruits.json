@@ -29,7 +29,7 @@
    "city": "Milwaukee",
    "state": "WI",
    "grade": 75,
-   "rank": 61,
+   "rank": 62,
    "positionRank": 6,
    "stateRank": 2,
    "status": "Signed"
@@ -42,7 +42,7 @@
    "city": "Mobile",
    "state": "AL",
    "grade": 75,
-   "rank": 64,
+   "rank": 65,
    "positionRank": 7,
    "stateRank": 3,
    "status": "Signed"
@@ -55,8 +55,8 @@
    "city": "Jackson",
    "state": "MS",
    "grade": 74,
-   "rank": 75,
-   "positionRank": 17,
+   "rank": 77,
+   "positionRank": 18,
    "stateRank": 7,
    "status": "Signed"
   },
@@ -243,5 +243,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-03T08:41Z"
+ "fetchedAt": "2026-12-04T05:11Z"
 }

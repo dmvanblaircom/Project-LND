@@ -84,7 +84,7 @@
    "rank": null,
    "positionRank": 127,
    "stateRank": 8,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272570",
@@ -97,7 +97,7 @@
    "rank": null,
    "positionRank": 90,
    "stateRank": 183,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "261590",
@@ -175,7 +175,7 @@
    "rank": null,
    "positionRank": 142,
    "stateRank": 38,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271771",
@@ -334,19 +334,6 @@
    "status": "Signed"
   },
   {
-   "id": "271641",
-   "name": "Cooper Cook",
-   "position": "DE",
-   "highSchool": "Sierra Canyon High School",
-   "city": "Chatsworth",
-   "state": "CA",
-   "grade": 72,
-   "rank": null,
-   "positionRank": 201,
-   "stateRank": 187,
-   "status": "Verbal"
-  },
-  {
    "id": "273424",
    "name": "Jackson Post",
    "position": "TE-H",
@@ -373,6 +360,19 @@
    "status": "Verbal"
   },
   {
+   "id": "261901",
+   "name": "Tamatoa Gaoteote",
+   "position": "OLB",
+   "highSchool": "Bishop Gorman High School",
+   "city": "Las Vegas",
+   "state": "NV",
+   "grade": 72,
+   "rank": null,
+   "positionRank": 137,
+   "stateRank": 17,
+   "status": "Signed"
+  },
+  {
    "id": "272997",
    "name": "Hudson Ploog",
    "position": "TE-H",
@@ -386,5 +386,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-03T08:43Z"
+ "fetchedAt": "2026-12-04T05:13Z"
 }

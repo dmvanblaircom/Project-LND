@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "249",
  "classYear": 2027,
- "listed": 28,
+ "listed": 29,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -137,6 +137,19 @@
    "positionRank": 59,
    "stateRank": 208,
    "status": "Signed"
+  },
+  {
+   "id": "274557",
+   "name": "Phoenix Pope",
+   "position": "DE",
+   "highSchool": null,
+   "city": "Galveston",
+   "state": "TX",
+   "grade": 73,
+   "rank": 222,
+   "positionRank": 17,
+   "stateRank": 21,
+   "status": "Verbal"
   },
   {
    "id": "273034",
@@ -373,5 +386,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-03T08:41Z"
+ "fetchedAt": "2026-12-04T05:11Z"
 }

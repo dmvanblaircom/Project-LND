@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "58",
  "classYear": 2027,
- "listed": 25,
+ "listed": 26,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -87,6 +87,19 @@
    "status": "Signed"
   },
   {
+   "id": "261887",
+   "name": "Trenton McCorvey",
+   "position": "ILB",
+   "highSchool": "Thompson High School",
+   "city": "Alabaster",
+   "state": "AL",
+   "grade": 78,
+   "rank": null,
+   "positionRank": 24,
+   "stateRank": 27,
+   "status": "Signed"
+  },
+  {
    "id": "272295",
    "name": "Kelsey Rose Jr.",
    "position": "DE",
@@ -110,7 +123,7 @@
    "rank": null,
    "positionRank": 98,
    "stateRank": 142,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272535",
@@ -334,5 +347,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-03T08:42Z"
+ "fetchedAt": "2026-12-04T05:12Z"
 }

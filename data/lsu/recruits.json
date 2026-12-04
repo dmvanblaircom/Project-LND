@@ -289,7 +289,7 @@
    "city": "Amory",
    "state": "MS",
    "grade": 74,
-   "rank": 82,
+   "rank": 84,
    "positionRank": 5,
    "stateRank": 9,
    "status": "Signed"
@@ -334,5 +334,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-03T08:40Z"
+ "fetchedAt": "2026-12-04T05:11Z"
 }

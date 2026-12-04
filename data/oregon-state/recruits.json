@@ -178,6 +178,19 @@
    "status": "Signed"
   },
   {
+   "id": "275165",
+   "name": "Gabe Haines",
+   "position": "OG",
+   "highSchool": null,
+   "city": "Monmouth",
+   "state": "OR",
+   "grade": 73,
+   "rank": 255,
+   "positionRank": 16,
+   "stateRank": 3,
+   "status": "Signed"
+  },
+  {
    "id": "264993",
    "name": "Amir Reese",
    "position": "CB",
@@ -293,20 +306,7 @@
    "positionRank": 155,
    "stateRank": 10,
    "status": "Signed"
-  },
-  {
-   "id": "275165",
-   "name": "Gabe Haines",
-   "position": "OG",
-   "highSchool": null,
-   "city": "Monmouth",
-   "state": "OR",
-   "grade": 4,
-   "rank": 245,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-03T08:42Z"
+ "fetchedAt": "2026-12-04T05:12Z"
 }

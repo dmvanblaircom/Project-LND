@@ -9,6 +9,45 @@
  "committedElsewhere": 0,
  "recruits": [
   {
+   "id": "275084",
+   "name": "Jason Wilson",
+   "position": "DE",
+   "highSchool": null,
+   "city": "Oklahoma City",
+   "state": "OK",
+   "grade": 74,
+   "rank": 108,
+   "positionRank": 9,
+   "stateRank": 3,
+   "status": "Signed"
+  },
+  {
+   "id": "275077",
+   "name": "Trevon Hall",
+   "position": "DE",
+   "highSchool": null,
+   "city": "Champaign",
+   "state": "IL",
+   "grade": 74,
+   "rank": 109,
+   "positionRank": 10,
+   "stateRank": 3,
+   "status": "Signed"
+  },
+  {
+   "id": "275087",
+   "name": "Zereian Quarles",
+   "position": "RB",
+   "highSchool": null,
+   "city": "El Paso",
+   "state": "TX",
+   "grade": 73,
+   "rank": 195,
+   "positionRank": 17,
+   "stateRank": 16,
+   "status": "Signed"
+  },
+  {
    "id": "275020",
    "name": "Dieuaime Lipanda",
    "position": "OG",
@@ -16,8 +55,8 @@
    "city": "Iowa City",
    "state": "IA",
    "grade": 73,
-   "rank": 234,
-   "positionRank": 13,
+   "rank": 252,
+   "positionRank": 14,
    "stateRank": 4,
    "status": "Signed"
   },
@@ -189,46 +228,7 @@
    "positionRank": null,
    "stateRank": null,
    "status": "Signed"
-  },
-  {
-   "id": "275084",
-   "name": "Jason Wilson",
-   "position": "DE",
-   "highSchool": null,
-   "city": "Oklahoma City",
-   "state": "OK",
-   "grade": 4,
-   "rank": 245,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Signed"
-  },
-  {
-   "id": "275077",
-   "name": "Trevon Hall",
-   "position": "DE",
-   "highSchool": null,
-   "city": "Champaign",
-   "state": "IL",
-   "grade": 4,
-   "rank": 245,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Signed"
-  },
-  {
-   "id": "275087",
-   "name": "Zereian Quarles",
-   "position": "RB",
-   "highSchool": null,
-   "city": "El Paso",
-   "state": "TX",
-   "grade": 4,
-   "rank": 245,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-03T08:39Z"
+ "fetchedAt": "2026-12-04T05:09Z"
 }

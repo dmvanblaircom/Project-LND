@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2623",
  "classYear": 2027,
- "listed": 28,
+ "listed": 35,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -48,6 +48,19 @@
    "status": "Signed"
   },
   {
+   "id": "274931",
+   "name": "Mike Williams",
+   "position": "CB",
+   "highSchool": null,
+   "city": "Natchez",
+   "state": "MS",
+   "grade": 74,
+   "rank": 164,
+   "positionRank": 30,
+   "stateRank": 21,
+   "status": "Signed"
+  },
+  {
    "id": "273462",
    "name": "Zechariah Wallace",
    "position": "WR",
@@ -68,9 +81,22 @@
    "city": "Cooper",
    "state": "TX",
    "grade": 73,
-   "rank": 221,
-   "positionRank": 16,
-   "stateRank": 19,
+   "rank": 239,
+   "positionRank": 19,
+   "stateRank": 23,
+   "status": "Signed"
+  },
+  {
+   "id": "274489",
+   "name": "Jshawn Jinks",
+   "position": "DT",
+   "highSchool": null,
+   "city": "Albany",
+   "state": "GA",
+   "grade": 73,
+   "rank": 241,
+   "positionRank": 22,
+   "stateRank": 18,
    "status": "Signed"
   },
   {
@@ -175,6 +201,19 @@
    "rank": null,
    "positionRank": 89,
    "stateRank": 26,
+   "status": "Signed"
+  },
+  {
+   "id": "264841",
+   "name": "Caryell Brown",
+   "position": "CB",
+   "highSchool": "Juan Seguin High School",
+   "city": "Arlington",
+   "state": "TX",
+   "grade": 44,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
    "status": "Signed"
   },
   {
@@ -371,7 +410,59 @@
    "positionRank": null,
    "stateRank": null,
    "status": "Verbal"
+  },
+  {
+   "id": "275175",
+   "name": "Calvion Johnson",
+   "position": "S",
+   "highSchool": null,
+   "city": "Flora",
+   "state": "MS",
+   "grade": 4,
+   "rank": 269,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
+  },
+  {
+   "id": "275178",
+   "name": "Dilon Tallie",
+   "position": "WR",
+   "highSchool": null,
+   "city": "Arlington",
+   "state": "TX",
+   "grade": 4,
+   "rank": 269,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
+  },
+  {
+   "id": "275176",
+   "name": "Khayree Lee Jr.",
+   "position": "OT",
+   "highSchool": null,
+   "city": "New Orleans",
+   "state": "LA",
+   "grade": 4,
+   "rank": 269,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
+  },
+  {
+   "id": "275177",
+   "name": "Stephon Shivers",
+   "position": "DT",
+   "highSchool": null,
+   "city": "Brentwood",
+   "state": "TN",
+   "grade": 4,
+   "rank": 269,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-03T08:41Z"
+ "fetchedAt": "2026-12-04T05:11Z"
 }

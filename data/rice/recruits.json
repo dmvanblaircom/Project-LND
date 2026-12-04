@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "242",
  "classYear": 2027,
- "listed": 10,
+ "listed": 12,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -100,6 +100,19 @@
    "status": "Signed"
   },
   {
+   "id": "275172",
+   "name": "Philip Georgopoulos",
+   "position": "K",
+   "highSchool": "J. L. Mann High School",
+   "city": "Greenville",
+   "state": "SC",
+   "grade": 44,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
+  },
+  {
    "id": "275055",
    "name": "Jackson Van Wie",
    "position": "OLB",
@@ -137,7 +150,20 @@
    "positionRank": null,
    "stateRank": null,
    "status": "Signed"
+  },
+  {
+   "id": "275173",
+   "name": "Mitchell Harris",
+   "position": "CB",
+   "highSchool": "Archbishop Rummel School For Boys",
+   "city": "Metairie",
+   "state": "LA",
+   "grade": 43,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-03T08:42Z"
+ "fetchedAt": "2026-12-04T05:12Z"
 }

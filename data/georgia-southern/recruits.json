@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "290",
  "classYear": 2027,
- "listed": 24,
+ "listed": 23,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -113,19 +113,6 @@
    "status": "Signed"
   },
   {
-   "id": "272796",
-   "name": "Terrance Lewis Jr.",
-   "position": "QB-DT",
-   "highSchool": "Vanguard High School",
-   "city": "Ocala",
-   "state": "FL",
-   "grade": 73,
-   "rank": null,
-   "positionRank": 32,
-   "stateRank": 214,
-   "status": "Verbal"
-  },
-  {
    "id": "273033",
    "name": "Xavier Spikes",
    "position": "OG",
@@ -133,9 +120,9 @@
    "city": "Stockbridge",
    "state": "GA",
    "grade": 72,
-   "rank": 240,
-   "positionRank": 15,
-   "stateRank": 19,
+   "rank": 260,
+   "positionRank": 17,
+   "stateRank": 20,
    "status": "Signed"
   },
   {
@@ -321,5 +308,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-03T08:40Z"
+ "fetchedAt": "2026-12-04T05:10Z"
 }

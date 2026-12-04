@@ -48,17 +48,17 @@
    "status": "Signed"
   },
   {
-   "id": "274489",
-   "name": "Jshawn Jinks",
+   "id": "275019",
+   "name": "Evan Bryant",
    "position": "DT",
    "highSchool": null,
-   "city": "Albany",
-   "state": "GA",
+   "city": "New Iberia",
+   "state": "LA",
    "grade": 73,
-   "rank": 223,
-   "positionRank": 20,
-   "stateRank": 17,
-   "status": "Verbal"
+   "rank": 216,
+   "positionRank": 17,
+   "stateRank": 10,
+   "status": "Signed"
   },
   {
    "id": "273436",
@@ -139,5 +139,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-03T08:42Z"
+ "fetchedAt": "2026-12-04T05:12Z"
 }

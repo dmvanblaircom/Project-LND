@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2433",
  "classYear": 2027,
- "listed": 10,
+ "listed": 11,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -16,8 +16,8 @@
    "city": "Ocean Springs",
    "state": "MS",
    "grade": 74,
-   "rank": 166,
-   "positionRank": 13,
+   "rank": 175,
+   "positionRank": 14,
    "stateRank": 25,
    "status": "Signed"
   },
@@ -29,7 +29,7 @@
    "city": "Garden City",
    "state": "KS",
    "grade": 73,
-   "rank": 176,
+   "rank": 188,
    "positionRank": 7,
    "stateRank": 3,
    "status": "Signed"
@@ -42,9 +42,9 @@
    "city": "Corsicana",
    "state": "TX",
    "grade": 73,
-   "rank": 183,
-   "positionRank": 16,
-   "stateRank": 14,
+   "rank": 199,
+   "positionRank": 18,
+   "stateRank": 18,
    "status": "Signed"
   },
   {
@@ -55,9 +55,9 @@
    "city": "Oklahoma City",
    "state": "OK",
    "grade": 73,
-   "rank": 209,
+   "rank": 227,
    "positionRank": 22,
-   "stateRank": 7,
+   "stateRank": 8,
    "status": "Signed"
   },
   {
@@ -68,9 +68,9 @@
    "city": "Olive Branch",
    "state": "MS",
    "grade": 73,
-   "rank": 214,
-   "positionRank": 11,
-   "stateRank": 33,
+   "rank": 232,
+   "positionRank": 12,
+   "stateRank": 37,
    "status": "Signed"
   },
   {
@@ -81,9 +81,9 @@
    "city": "Tyler",
    "state": "TX",
    "grade": 73,
-   "rank": 237,
-   "positionRank": 17,
-   "stateRank": 21,
+   "rank": 256,
+   "positionRank": 20,
+   "stateRank": 25,
    "status": "Signed"
   },
   {
@@ -113,6 +113,19 @@
    "status": "Signed"
   },
   {
+   "id": "275185",
+   "name": "David Daniels",
+   "position": "DE",
+   "highSchool": null,
+   "city": "Brooklyn Park",
+   "state": "MN",
+   "grade": 4,
+   "rank": 269,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
+  },
+  {
    "id": "275115",
    "name": "Michael McDonald",
    "position": "CB",
@@ -139,5 +152,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-03T08:43Z"
+ "fetchedAt": "2026-12-04T05:13Z"
 }

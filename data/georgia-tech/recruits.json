@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "59",
  "classYear": 2027,
- "listed": 24,
+ "listed": 25,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -123,7 +123,7 @@
    "rank": null,
    "positionRank": 21,
    "stateRank": 61,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "267411",
@@ -319,7 +319,20 @@
    "positionRank": 24,
    "stateRank": 218,
    "status": "Signed"
+  },
+  {
+   "id": "275198",
+   "name": "Zayden Lassiter",
+   "position": "LS",
+   "highSchool": "Bleckley County High School",
+   "city": "Cochran",
+   "state": "GA",
+   "grade": 44,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-03T08:40Z"
+ "fetchedAt": "2026-12-04T05:10Z"
 }

@@ -71,7 +71,7 @@
    "rank": null,
    "positionRank": 66,
    "stateRank": 72,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274541",
@@ -146,7 +146,7 @@
    "city": "Waianae",
    "state": "HI",
    "grade": 74,
-   "rank": 95,
+   "rank": 99,
    "positionRank": 4,
    "stateRank": 2,
    "status": "Signed"
@@ -162,7 +162,7 @@
    "rank": null,
    "positionRank": 158,
    "stateRank": 174,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273057",
@@ -256,5 +256,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-03T08:39Z"
+ "fetchedAt": "2026-12-04T05:09Z"
 }

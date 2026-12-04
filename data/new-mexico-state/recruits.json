@@ -16,7 +16,7 @@
    "city": "Tipp City",
    "state": "OH",
    "grade": 74,
-   "rank": 153,
+   "rank": 161,
    "positionRank": 6,
    "stateRank": 3,
    "status": "Verbal"
@@ -32,7 +32,7 @@
    "rank": null,
    "positionRank": 67,
    "stateRank": 2,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274602",
@@ -84,8 +84,8 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-03T08:41Z"
+ "fetchedAt": "2026-12-04T05:11Z"
 }

@@ -5,8 +5,8 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2199",
  "classYear": 2027,
- "listed": 22,
- "committedElsewhere": 0,
+ "listed": 23,
+ "committedElsewhere": 1,
  "recruits": [
   {
    "id": "274667",
@@ -22,6 +22,19 @@
    "status": "Signed"
   },
   {
+   "id": "275096",
+   "name": "Deon Taylor",
+   "position": "CB",
+   "highSchool": null,
+   "city": "Lansing",
+   "state": "MI",
+   "grade": 74,
+   "rank": 174,
+   "positionRank": 34,
+   "stateRank": 2,
+   "status": "Signed"
+  },
+  {
    "id": "262564",
    "name": "Jayden St. Fort",
    "position": "WR",
@@ -32,6 +45,32 @@
    "rank": null,
    "positionRank": 233,
    "stateRank": 186,
+   "status": "Signed"
+  },
+  {
+   "id": "275090",
+   "name": "Paul Porter",
+   "position": "S",
+   "highSchool": null,
+   "city": "Houston",
+   "state": "TX",
+   "grade": 73,
+   "rank": 196,
+   "positionRank": 23,
+   "stateRank": 17,
+   "status": "Signed"
+  },
+  {
+   "id": "275092",
+   "name": "Gabriel Truss",
+   "position": "DT",
+   "highSchool": null,
+   "city": "Columbia",
+   "state": "MO",
+   "grade": 73,
+   "rank": 218,
+   "positionRank": 18,
+   "stateRank": 5,
    "status": "Signed"
   },
   {
@@ -136,7 +175,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272472",
@@ -254,46 +293,7 @@
    "positionRank": null,
    "stateRank": null,
    "status": "Signed"
-  },
-  {
-   "id": "275096",
-   "name": "Deon Taylor",
-   "position": "CB",
-   "highSchool": null,
-   "city": "Lansing",
-   "state": "MI",
-   "grade": 4,
-   "rank": 245,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Signed"
-  },
-  {
-   "id": "275092",
-   "name": "Gabriel Truss",
-   "position": "DT",
-   "highSchool": null,
-   "city": "Columbia",
-   "state": "MO",
-   "grade": 4,
-   "rank": 245,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Signed"
-  },
-  {
-   "id": "275090",
-   "name": "Paul Porter",
-   "position": "S",
-   "highSchool": null,
-   "city": "Houston",
-   "state": "TX",
-   "grade": 4,
-   "rank": 245,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-03T08:40Z"
+ "fetchedAt": "2026-12-04T05:09Z"
 }

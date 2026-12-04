@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2440",
  "classYear": 2027,
- "listed": 17,
+ "listed": 18,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -29,7 +29,7 @@
    "city": "Henderson",
    "state": "NV",
    "grade": 73,
-   "rank": 219,
+   "rank": 237,
    "positionRank": 24,
    "stateRank": 9,
    "status": "Signed"
@@ -42,9 +42,9 @@
    "city": "Fresno",
    "state": "CA",
    "grade": 73,
-   "rank": 238,
+   "rank": 257,
    "positionRank": 5,
-   "stateRank": 44,
+   "stateRank": 45,
    "status": "Signed"
   },
   {
@@ -228,7 +228,20 @@
    "positionRank": null,
    "stateRank": null,
    "status": "Signed"
+  },
+  {
+   "id": "275191",
+   "name": "D.J. Crowe",
+   "position": "DE",
+   "highSchool": null,
+   "city": "Denver",
+   "state": "CO",
+   "grade": 4,
+   "rank": 269,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-03T08:41Z"
+ "fetchedAt": "2026-12-04T05:11Z"
 }

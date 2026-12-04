@@ -172,8 +172,8 @@
    "city": "Highland",
    "state": "UT",
    "grade": 74,
-   "rank": 126,
-   "positionRank": 17,
+   "rank": 134,
+   "positionRank": 18,
    "stateRank": 3,
    "status": "Signed"
   },
@@ -211,8 +211,8 @@
    "city": "Orem",
    "state": "UT",
    "grade": 73,
-   "rank": 182,
-   "positionRank": 12,
+   "rank": 198,
+   "positionRank": 13,
    "stateRank": 5,
    "status": "Signed"
   },
@@ -269,5 +269,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-03T08:39Z"
+ "fetchedAt": "2026-12-04T05:09Z"
 }

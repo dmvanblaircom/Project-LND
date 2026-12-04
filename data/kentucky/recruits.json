@@ -380,8 +380,8 @@
    "city": "Nelsonville",
    "state": "OH",
    "grade": 74,
-   "rank": 143,
-   "positionRank": 20,
+   "rank": 151,
+   "positionRank": 21,
    "stateRank": 2,
    "status": "Signed"
   },
@@ -399,5 +399,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-03T08:40Z"
+ "fetchedAt": "2026-12-04T05:10Z"
 }

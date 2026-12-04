@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "239",
  "classYear": 2027,
- "listed": 18,
+ "listed": 19,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -45,7 +45,7 @@
    "rank": null,
    "positionRank": 95,
    "stateRank": 95,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274672",
@@ -58,7 +58,7 @@
    "rank": null,
    "positionRank": 43,
    "stateRank": 106,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "268472",
@@ -188,7 +188,20 @@
    "rank": null,
    "positionRank": 129,
    "stateRank": 262,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "268469",
+   "name": "Grant Sweeney",
+   "position": "QB-PP",
+   "highSchool": "Boerne High School",
+   "city": "Boerne",
+   "state": "TX",
+   "grade": 73,
+   "rank": null,
+   "positionRank": 76,
+   "stateRank": 229,
+   "status": "Signed"
   },
   {
    "id": "274680",
@@ -243,5 +256,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-03T08:39Z"
+ "fetchedAt": "2026-12-04T05:09Z"
 }

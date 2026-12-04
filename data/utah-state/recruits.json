@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "328",
  "classYear": 2027,
- "listed": 8,
+ "listed": 9,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -45,7 +45,7 @@
    "rank": null,
    "positionRank": 179,
    "stateRank": 188,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273272",
@@ -71,7 +71,20 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "275195",
+   "name": "M.J. Bateman",
+   "position": "DE",
+   "highSchool": "Orem High School",
+   "city": "Orem",
+   "state": "UT",
+   "grade": 43,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
   },
   {
    "id": "273274",
@@ -84,7 +97,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274821",
@@ -97,7 +110,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273142",
@@ -113,5 +126,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-03T08:43Z"
+ "fetchedAt": "2026-12-04T05:13Z"
 }

@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "52",
  "classYear": 2027,
- "listed": 18,
+ "listed": 19,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -58,7 +58,7 @@
    "rank": 217,
    "positionRank": 17,
    "stateRank": 26,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "262003",
@@ -162,7 +162,7 @@
    "rank": null,
    "positionRank": 56,
    "stateRank": 70,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272677",
@@ -217,6 +217,19 @@
    "status": "Signed"
   },
   {
+   "id": "272796",
+   "name": "Terrance Lewis Jr.",
+   "position": "QB-DT",
+   "highSchool": "Vanguard High School",
+   "city": "Ocala",
+   "state": "FL",
+   "grade": 73,
+   "rank": null,
+   "positionRank": 32,
+   "stateRank": 214,
+   "status": "Signed"
+  },
+  {
    "id": "273629",
    "name": "Vance Fones",
    "position": "K",
@@ -243,5 +256,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-03T08:40Z"
+ "fetchedAt": "2026-12-04T05:10Z"
 }

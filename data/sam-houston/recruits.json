@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2534",
  "classYear": 2027,
- "listed": 13,
+ "listed": 15,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -126,6 +126,19 @@
    "status": "Signed"
   },
   {
+   "id": "275179",
+   "name": "Eric Walker II",
+   "position": "RB",
+   "highSchool": "Taylor High School",
+   "city": "Taylor",
+   "state": "TX",
+   "grade": 43,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
+  },
+  {
    "id": "273637",
    "name": "Henry Brooks",
    "position": "WR",
@@ -136,7 +149,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274615",
@@ -175,8 +188,21 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "275180",
+   "name": "Shamar Mathews",
+   "position": "CB",
+   "highSchool": null,
+   "city": "San Jose",
+   "state": "CA",
+   "grade": 4,
+   "rank": 269,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-03T08:42Z"
+ "fetchedAt": "2026-12-04T05:12Z"
 }

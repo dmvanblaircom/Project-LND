@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "103",
  "classYear": 2027,
- "listed": 26,
+ "listed": 27,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -269,6 +269,19 @@
    "status": "Signed"
   },
   {
+   "id": "271418",
+   "name": "Johnny Hamilton",
+   "position": "QB-DT",
+   "highSchool": "Longview High School",
+   "city": "Longview",
+   "state": "TX",
+   "grade": 73,
+   "rank": null,
+   "positionRank": 28,
+   "stateRank": 240,
+   "status": "Verbal"
+  },
+  {
    "id": "262480",
    "name": "Kayden Edwards",
    "position": "QB-DT",
@@ -347,5 +360,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-03T08:39Z"
+ "fetchedAt": "2026-12-04T05:09Z"
 }

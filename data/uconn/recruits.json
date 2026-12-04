@@ -237,7 +237,7 @@
    "city": "Miami",
    "state": "FL",
    "grade": 74,
-   "rank": 73,
+   "rank": 75,
    "positionRank": 9,
    "stateRank": 9,
    "status": "Signed"
@@ -399,5 +399,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-03T08:43Z"
+ "fetchedAt": "2026-12-04T05:13Z"
 }

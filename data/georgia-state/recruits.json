@@ -55,9 +55,9 @@
    "city": "Louisville",
    "state": "MS",
    "grade": 73,
-   "rank": 206,
-   "positionRank": 19,
-   "stateRank": 32,
+   "rank": 224,
+   "positionRank": 21,
+   "stateRank": 36,
    "status": "Signed"
   },
   {
@@ -393,11 +393,11 @@
    "city": "Milledgeville",
    "state": "GA",
    "grade": 3,
-   "rank": 274,
+   "rank": 289,
    "positionRank": null,
    "stateRank": null,
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-03T08:40Z"
+ "fetchedAt": "2026-12-04T05:10Z"
 }

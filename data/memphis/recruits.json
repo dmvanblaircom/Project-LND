@@ -42,8 +42,8 @@
    "city": "Oxford",
    "state": "MS",
    "grade": 75,
-   "rank": 52,
-   "positionRank": 13,
+   "rank": 53,
+   "positionRank": 14,
    "stateRank": 4,
    "status": "Signed"
   },
@@ -126,5 +126,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-03T08:41Z"
+ "fetchedAt": "2026-12-04T05:11Z"
 }

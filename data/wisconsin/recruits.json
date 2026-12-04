@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "275",
  "classYear": 2027,
- "listed": 22,
+ "listed": 21,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -33,19 +33,6 @@
    "positionRank": 49,
    "stateRank": 6,
    "status": "Signed"
-  },
-  {
-   "id": "268513",
-   "name": "Isaac Miller",
-   "position": "DE",
-   "highSchool": "Catholic Memorial High School",
-   "city": "Waukesha",
-   "state": "WI",
-   "grade": 80,
-   "rank": null,
-   "positionRank": 35,
-   "stateRank": 3,
-   "status": "Verbal"
   },
   {
    "id": "271655",
@@ -295,5 +282,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-03T08:43Z"
+ "fetchedAt": "2026-12-04T05:13Z"
 }

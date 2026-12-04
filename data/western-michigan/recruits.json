@@ -5,22 +5,9 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2711",
  "classYear": 2027,
- "listed": 19,
+ "listed": 18,
  "committedElsewhere": 0,
  "recruits": [
-  {
-   "id": "273358",
-   "name": "Kane Morris",
-   "position": "ATH",
-   "highSchool": "Portage Northern High School",
-   "city": "Portage",
-   "state": "MI",
-   "grade": 77,
-   "rank": null,
-   "positionRank": 46,
-   "stateRank": 13,
-   "status": "Verbal"
-  },
   {
    "id": "274930",
    "name": "Ananias Walker",
@@ -29,9 +16,9 @@
    "city": "Rohnert Park",
    "state": "CA",
    "grade": 74,
-   "rank": 137,
-   "positionRank": 25,
-   "stateRank": 24,
+   "rank": 145,
+   "positionRank": 27,
+   "stateRank": 25,
    "status": "Verbal"
   },
   {
@@ -42,8 +29,8 @@
    "city": "Allentown",
    "state": "PA",
    "grade": 73,
-   "rank": 195,
-   "positionRank": 13,
+   "rank": 212,
+   "positionRank": 14,
    "stateRank": 4,
    "status": "Verbal"
   },
@@ -110,7 +97,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273460",
@@ -256,5 +243,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-03T08:43Z"
+ "fetchedAt": "2026-12-04T05:13Z"
 }

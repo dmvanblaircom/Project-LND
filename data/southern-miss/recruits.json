@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2572",
  "classYear": 2027,
- "listed": 34,
+ "listed": 33,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -81,8 +81,8 @@
    "city": "Dallas",
    "state": "TX",
    "grade": 74,
-   "rank": 97,
-   "positionRank": 22,
+   "rank": 101,
+   "positionRank": 23,
    "stateRank": 5,
    "status": "Signed"
   },
@@ -94,9 +94,9 @@
    "city": "San Antonio",
    "state": "TX",
    "grade": 74,
-   "rank": 107,
+   "rank": 115,
    "positionRank": 7,
-   "stateRank": 6,
+   "stateRank": 8,
    "status": "Signed"
   },
   {
@@ -107,9 +107,9 @@
    "city": "Katy",
    "state": "TX",
    "grade": 74,
-   "rank": 108,
+   "rank": 116,
    "positionRank": 8,
-   "stateRank": 7,
+   "stateRank": 9,
    "status": "Signed"
   },
   {
@@ -120,7 +120,7 @@
    "city": "Starkville",
    "state": "MS",
    "grade": 74,
-   "rank": 119,
+   "rank": 127,
    "positionRank": 2,
    "stateRank": 14,
    "status": "Signed"
@@ -133,8 +133,8 @@
    "city": "Carriere",
    "state": "MS",
    "grade": 74,
-   "rank": 132,
-   "positionRank": 10,
+   "rank": 140,
+   "positionRank": 11,
    "stateRank": 16,
    "status": "Signed"
   },
@@ -146,9 +146,9 @@
    "city": "New Orleans",
    "state": "LA",
    "grade": 74,
-   "rank": 135,
+   "rank": 143,
    "positionRank": 8,
-   "stateRank": 6,
+   "stateRank": 7,
    "status": "Signed"
   },
   {
@@ -172,9 +172,9 @@
    "city": "Napa",
    "state": "CA",
    "grade": 73,
-   "rank": 179,
+   "rank": 191,
    "positionRank": 8,
-   "stateRank": 34,
+   "stateRank": 35,
    "status": "Signed"
   },
   {
@@ -185,9 +185,9 @@
    "city": "Tupelo",
    "state": "MS",
    "grade": 73,
-   "rank": 181,
+   "rank": 194,
    "positionRank": 8,
-   "stateRank": 29,
+   "stateRank": 31,
    "status": "Signed"
   },
   {
@@ -198,23 +198,10 @@
    "city": "Pearl",
    "state": "MS",
    "grade": 73,
-   "rank": 196,
-   "positionRank": 10,
-   "stateRank": 31,
+   "rank": 213,
+   "positionRank": 11,
+   "stateRank": 35,
    "status": "Signed"
-  },
-  {
-   "id": "275019",
-   "name": "Evan Bryant",
-   "position": "DT",
-   "highSchool": null,
-   "city": "New Iberia",
-   "state": "LA",
-   "grade": 73,
-   "rank": 199,
-   "positionRank": 16,
-   "stateRank": 9,
-   "status": "Verbal"
   },
   {
    "id": "275045",
@@ -224,9 +211,9 @@
    "city": "Maben",
    "state": "MS",
    "grade": 73,
-   "rank": 216,
+   "rank": 234,
    "positionRank": 23,
-   "stateRank": 34,
+   "stateRank": 38,
    "status": "Signed"
   },
   {
@@ -237,9 +224,9 @@
    "city": "Philadelphia",
    "state": "MS",
    "grade": 73,
-   "rank": 231,
-   "positionRank": 12,
-   "stateRank": 38,
+   "rank": 249,
+   "positionRank": 13,
+   "stateRank": 42,
    "status": "Signed"
   },
   {
@@ -250,9 +237,9 @@
    "city": "Columbus",
    "state": "MS",
    "grade": 73,
-   "rank": 235,
-   "positionRank": 41,
-   "stateRank": 39,
+   "rank": 253,
+   "positionRank": 45,
+   "stateRank": 43,
    "status": "Signed"
   },
   {
@@ -263,9 +250,9 @@
    "city": "Summit",
    "state": "MS",
    "grade": 73,
-   "rank": 236,
-   "positionRank": 14,
-   "stateRank": 40,
+   "rank": 254,
+   "positionRank": 15,
+   "stateRank": 44,
    "status": "Signed"
   },
   {
@@ -289,9 +276,9 @@
    "city": "Ackerman",
    "state": "MS",
    "grade": 72,
-   "rank": 241,
-   "positionRank": 16,
-   "stateRank": 41,
+   "rank": 261,
+   "positionRank": 18,
+   "stateRank": 45,
    "status": "Signed"
   },
   {
@@ -451,5 +438,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-03T08:42Z"
+ "fetchedAt": "2026-12-04T05:12Z"
 }

@@ -5,9 +5,22 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "202",
  "classYear": 2027,
- "listed": 17,
+ "listed": 21,
  "committedElsewhere": 0,
  "recruits": [
+  {
+   "id": "271496",
+   "name": "Donterrius Mincey",
+   "position": "RB",
+   "highSchool": "Toombs High School",
+   "city": "Lyons",
+   "state": "GA",
+   "grade": 78,
+   "rank": null,
+   "positionRank": 50,
+   "stateRank": 94,
+   "status": "Signed"
+  },
   {
    "id": "267371",
    "name": "Romel Koon",
@@ -84,7 +97,7 @@
    "rank": null,
    "positionRank": 185,
    "stateRank": 28,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274019",
@@ -97,7 +110,7 @@
    "rank": null,
    "positionRank": 85,
    "stateRank": 27,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274690",
@@ -123,7 +136,7 @@
    "rank": null,
    "positionRank": 140,
    "stateRank": 24,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "275056",
@@ -165,6 +178,32 @@
    "status": "Signed"
   },
   {
+   "id": "275170",
+   "name": "Gus Matthews",
+   "position": "OT",
+   "highSchool": "Ada High School",
+   "city": "Ada",
+   "state": "OK",
+   "grade": 43,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
+  },
+  {
+   "id": "275171",
+   "name": "Jake Matthews",
+   "position": "OT",
+   "highSchool": "Ada High School",
+   "city": "Ada",
+   "state": "OK",
+   "grade": 43,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
+  },
+  {
    "id": "273213",
    "name": "Javin Bass",
    "position": "CB",
@@ -175,7 +214,20 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "275196",
+   "name": "Joe McKinney",
+   "position": "RB",
+   "highSchool": "Duncanville High School",
+   "city": "Duncanville",
+   "state": "TX",
+   "grade": 43,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
   },
   {
    "id": "275025",
@@ -188,7 +240,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "275034",
@@ -214,11 +266,11 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273310",
-   "name": "Sean Cole-Keyes",
+   "name": "Sean-Cole Keyes",
    "position": "CB",
    "highSchool": "Edmond Santa Fe High School",
    "city": "Edmond",
@@ -227,8 +279,8 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-03T08:42Z"
+ "fetchedAt": "2026-12-04T05:12Z"
 }

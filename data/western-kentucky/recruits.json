@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "98",
  "classYear": 2027,
- "listed": 22,
+ "listed": 24,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -68,9 +68,9 @@
    "city": "Mansfield",
    "state": "TX",
    "grade": 74,
-   "rank": 109,
+   "rank": 117,
    "positionRank": 9,
-   "stateRank": 8,
+   "stateRank": 10,
    "status": "Signed"
   },
   {
@@ -162,7 +162,7 @@
    "rank": null,
    "positionRank": 203,
    "stateRank": 76,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273119",
@@ -175,7 +175,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273103",
@@ -201,7 +201,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273131",
@@ -256,6 +256,19 @@
    "status": "Signed"
   },
   {
+   "id": "275182",
+   "name": "Kato Hunter",
+   "position": "OLB",
+   "highSchool": "Warner Robins High School",
+   "city": "Warner Robins",
+   "state": "GA",
+   "grade": 43,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
+  },
+  {
    "id": "271595",
    "name": "Kevin Gilyard",
    "position": "OT",
@@ -279,7 +292,20 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "275181",
+   "name": "Liam Carneiro",
+   "position": "K",
+   "highSchool": null,
+   "city": "Cornelius",
+   "state": "NC",
+   "grade": 43,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
   },
   {
    "id": "273501",
@@ -295,5 +321,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-03T08:43Z"
+ "fetchedAt": "2026-12-04T05:13Z"
 }

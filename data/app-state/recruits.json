@@ -133,9 +133,9 @@
    "city": "Lewisville",
    "state": "TX",
    "grade": 74,
-   "rank": 155,
-   "positionRank": 12,
-   "stateRank": 11,
+   "rank": 163,
+   "positionRank": 15,
+   "stateRank": 13,
    "status": "Signed"
   },
   {
@@ -269,5 +269,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-03T08:39Z"
+ "fetchedAt": "2026-12-04T05:09Z"
 }

@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "167",
  "classYear": 2027,
- "listed": 22,
+ "listed": 23,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -71,7 +71,7 @@
    "rank": null,
    "positionRank": 148,
    "stateRank": 176,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "262473",
@@ -84,7 +84,7 @@
    "rank": null,
    "positionRank": 68,
    "stateRank": 123,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273469",
@@ -110,7 +110,7 @@
    "rank": null,
    "positionRank": 173,
    "stateRank": 189,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273471",
@@ -175,7 +175,7 @@
    "rank": null,
    "positionRank": 197,
    "stateRank": 277,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273698",
@@ -240,7 +240,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "275075",
@@ -293,7 +293,20 @@
    "positionRank": null,
    "stateRank": null,
    "status": "Signed"
+  },
+  {
+   "id": "275192",
+   "name": "Jontae Della",
+   "position": "CB",
+   "highSchool": "Central East High School",
+   "city": "Fresno",
+   "state": "CA",
+   "grade": 43,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-03T08:41Z"
+ "fetchedAt": "2026-12-04T05:11Z"
 }

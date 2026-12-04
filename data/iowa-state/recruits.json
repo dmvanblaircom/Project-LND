@@ -172,9 +172,9 @@
    "city": "Austin",
    "state": "TX",
    "grade": 74,
-   "rank": 110,
-   "positionRank": 8,
-   "stateRank": 9,
+   "rank": 118,
+   "positionRank": 11,
+   "stateRank": 11,
    "status": "Signed"
   },
   {
@@ -321,5 +321,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-03T08:40Z"
+ "fetchedAt": "2026-12-04T05:10Z"
 }

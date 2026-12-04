@@ -48,6 +48,19 @@
    "status": "Signed"
   },
   {
+   "id": "275166",
+   "name": "Catron Hargrove",
+   "position": "CB",
+   "highSchool": null,
+   "city": "Baton Rouge",
+   "state": "LA",
+   "grade": 75,
+   "rank": 52,
+   "positionRank": 13,
+   "stateRank": 2,
+   "status": "Signed"
+  },
+  {
    "id": "272814",
    "name": "Jakari Graham",
    "position": "WR",
@@ -68,9 +81,9 @@
    "city": "Gretna",
    "state": "LA",
    "grade": 74,
-   "rank": 131,
-   "positionRank": 9,
-   "stateRank": 5,
+   "rank": 139,
+   "positionRank": 10,
+   "stateRank": 6,
    "status": "Signed"
   },
   {
@@ -254,20 +267,7 @@
    "positionRank": null,
    "stateRank": null,
    "status": "Signed"
-  },
-  {
-   "id": "275166",
-   "name": "Catron Hargrove",
-   "position": "CB",
-   "highSchool": null,
-   "city": "Baton Rouge",
-   "state": "LA",
-   "grade": 4,
-   "rank": 245,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-03T08:42Z"
+ "fetchedAt": "2026-12-04T05:12Z"
 }

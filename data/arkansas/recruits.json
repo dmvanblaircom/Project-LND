@@ -185,7 +185,7 @@
    "city": "Pearl",
    "state": "MS",
    "grade": 74,
-   "rank": 161,
+   "rank": 169,
    "positionRank": 6,
    "stateRank": 23,
    "status": "Signed"
@@ -321,5 +321,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-03T08:39Z"
+ "fetchedAt": "2026-12-04T05:09Z"
 }

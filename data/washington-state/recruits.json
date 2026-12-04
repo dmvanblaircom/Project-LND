@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "265",
  "classYear": 2027,
- "listed": 24,
+ "listed": 25,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -68,7 +68,7 @@
    "city": "Gresham",
    "state": "OR",
    "grade": 74,
-   "rank": 79,
+   "rank": 81,
    "positionRank": 12,
    "stateRank": 2,
    "status": "Signed"
@@ -133,9 +133,9 @@
    "city": "Clovis",
    "state": "CA",
    "grade": 73,
-   "rank": 197,
-   "positionRank": 14,
-   "stateRank": 37,
+   "rank": 214,
+   "positionRank": 15,
+   "stateRank": 38,
    "status": "Signed"
   },
   {
@@ -319,7 +319,20 @@
    "positionRank": null,
    "stateRank": null,
    "status": "Signed"
+  },
+  {
+   "id": "275197",
+   "name": "Chris Boddy Jr.",
+   "position": "ILB",
+   "highSchool": null,
+   "city": "Las Vegas",
+   "state": "NV",
+   "grade": 4,
+   "rank": 269,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-03T08:43Z"
+ "fetchedAt": "2026-12-04T05:13Z"
 }

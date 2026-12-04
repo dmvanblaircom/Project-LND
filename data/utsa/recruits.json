@@ -32,7 +32,7 @@
    "rank": null,
    "positionRank": 132,
    "stateRank": 179,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273251",
@@ -87,19 +87,6 @@
    "status": "Verbal"
   },
   {
-   "id": "268469",
-   "name": "Grant Sweeney",
-   "position": "QB-PP",
-   "highSchool": "Boerne High School",
-   "city": "Boerne",
-   "state": "TX",
-   "grade": 73,
-   "rank": null,
-   "positionRank": 76,
-   "stateRank": 229,
-   "status": "Verbal"
-  },
-  {
    "id": "273145",
    "name": "Simon Johnson-Watson",
    "position": "OT",
@@ -124,7 +111,20 @@
    "positionRank": null,
    "stateRank": null,
    "status": "Verbal"
+  },
+  {
+   "id": "275174",
+   "name": "Tamarcus Sanders",
+   "position": "OG",
+   "highSchool": null,
+   "city": "East Bernard",
+   "state": "TX",
+   "grade": 4,
+   "rank": 269,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-03T08:43Z"
+ "fetchedAt": "2026-12-04T05:13Z"
 }

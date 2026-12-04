@@ -42,7 +42,7 @@
    "city": "Belleville",
    "state": "IL",
    "grade": 74,
-   "rank": 77,
+   "rank": 79,
    "positionRank": 11,
    "stateRank": 2,
    "status": "Signed"
@@ -55,9 +55,9 @@
    "city": "Loxley",
    "state": "AL",
    "grade": 74,
-   "rank": 81,
-   "positionRank": 19,
-   "stateRank": 5,
+   "rank": 83,
+   "positionRank": 20,
+   "stateRank": 6,
    "status": "Signed"
   },
   {
@@ -68,9 +68,9 @@
    "city": "Decatur",
    "state": "GA",
    "grade": 74,
-   "rank": 91,
+   "rank": 95,
    "positionRank": 6,
-   "stateRank": 8,
+   "stateRank": 9,
    "status": "Signed"
   },
   {
@@ -81,7 +81,7 @@
    "city": "Laurel",
    "state": "MS",
    "grade": 74,
-   "rank": 103,
+   "rank": 111,
    "positionRank": 5,
    "stateRank": 12,
    "status": "Signed"
@@ -94,7 +94,7 @@
    "city": "Greenwood",
    "state": "MS",
    "grade": 74,
-   "rank": 125,
+   "rank": 133,
    "positionRank": 2,
    "stateRank": 15,
    "status": "Signed"
@@ -107,7 +107,7 @@
    "city": "Ellisville",
    "state": "MS",
    "grade": 74,
-   "rank": 134,
+   "rank": 142,
    "positionRank": 7,
    "stateRank": 17,
    "status": "Signed"
@@ -152,6 +152,32 @@
    "status": "Signed"
   },
   {
+   "id": "275159",
+   "name": "Isaac Day",
+   "position": "RB",
+   "highSchool": null,
+   "city": "Drew",
+   "state": "MS",
+   "grade": 73,
+   "rank": 193,
+   "positionRank": 16,
+   "stateRank": 30,
+   "status": "Signed"
+  },
+  {
+   "id": "275161",
+   "name": "J.J. McCann",
+   "position": "OG",
+   "highSchool": null,
+   "city": "Gulfport",
+   "state": "MS",
+   "grade": 73,
+   "rank": 209,
+   "positionRank": 10,
+   "stateRank": 34,
+   "status": "Signed"
+  },
+  {
    "id": "274983",
    "name": "AaMarii Lofton",
    "position": "DT",
@@ -159,9 +185,9 @@
    "city": "Mobile",
    "state": "AL",
    "grade": 73,
-   "rank": 201,
-   "positionRank": 17,
-   "stateRank": 9,
+   "rank": 219,
+   "positionRank": 19,
+   "stateRank": 11,
    "status": "Signed"
   },
   {
@@ -172,9 +198,9 @@
    "city": "Tuscaloosa",
    "state": "AL",
    "grade": 73,
-   "rank": 225,
-   "positionRank": 21,
-   "stateRank": 12,
+   "rank": 243,
+   "positionRank": 23,
+   "stateRank": 14,
    "status": "Verbal"
   },
   {
@@ -185,9 +211,9 @@
    "city": "Gulfport",
    "state": "MS",
    "grade": 73,
-   "rank": 228,
-   "positionRank": 38,
-   "stateRank": 37,
+   "rank": 246,
+   "positionRank": 42,
+   "stateRank": 41,
    "status": "Signed"
   },
   {
@@ -201,6 +227,32 @@
    "rank": null,
    "positionRank": 125,
    "stateRank": 78,
+   "status": "Signed"
+  },
+  {
+   "id": "275162",
+   "name": "Jerone Baskin",
+   "position": "ILB",
+   "highSchool": null,
+   "city": "Columbus",
+   "state": "MS",
+   "grade": 72,
+   "rank": 263,
+   "positionRank": 15,
+   "stateRank": 47,
+   "status": "Signed"
+  },
+  {
+   "id": "275160",
+   "name": "Charleston Floyd",
+   "position": "S",
+   "highSchool": null,
+   "city": "Pensacola",
+   "state": "FL",
+   "grade": 72,
+   "rank": 264,
+   "positionRank": 31,
+   "stateRank": 15,
    "status": "Signed"
   },
   {
@@ -371,59 +423,7 @@
    "positionRank": null,
    "stateRank": null,
    "status": "Signed"
-  },
-  {
-   "id": "275160",
-   "name": "Charleston Floyd",
-   "position": "OLB",
-   "highSchool": null,
-   "city": "Pensacola",
-   "state": "FL",
-   "grade": 4,
-   "rank": 245,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Signed"
-  },
-  {
-   "id": "275159",
-   "name": "Isaac Day",
-   "position": "RB",
-   "highSchool": null,
-   "city": "Drew",
-   "state": "MS",
-   "grade": 4,
-   "rank": 245,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Signed"
-  },
-  {
-   "id": "275161",
-   "name": "J.J. McCann",
-   "position": "OG",
-   "highSchool": null,
-   "city": "Gulfport",
-   "state": "MS",
-   "grade": 4,
-   "rank": 245,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Signed"
-  },
-  {
-   "id": "275162",
-   "name": "Jerone Baskin",
-   "position": "ILB",
-   "highSchool": null,
-   "city": "Columbus",
-   "state": "MS",
-   "grade": 4,
-   "rank": 245,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-03T08:42Z"
+ "fetchedAt": "2026-12-04T05:12Z"
 }

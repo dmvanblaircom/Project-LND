@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "16",
  "classYear": 2027,
- "listed": 23,
+ "listed": 24,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -61,6 +61,19 @@
    "status": "Signed"
   },
   {
+   "id": "275144",
+   "name": "Samuel Malepeai",
+   "position": "OT",
+   "highSchool": null,
+   "city": "San Bruno",
+   "state": "CA",
+   "grade": 74,
+   "rank": 92,
+   "positionRank": 7,
+   "stateRank": 17,
+   "status": "Signed"
+  },
+  {
    "id": "271773",
    "name": "Alonzo Green",
    "position": "S",
@@ -87,6 +100,19 @@
    "status": "Signed"
   },
   {
+   "id": "275143",
+   "name": "Aaron Davis-Beckford",
+   "position": "DT",
+   "highSchool": null,
+   "city": "Gilroy",
+   "state": "CA",
+   "grade": 73,
+   "rank": 257,
+   "positionRank": 24,
+   "stateRank": 45,
+   "status": "Signed"
+  },
+  {
    "id": "273308",
    "name": "Maxwell Sprott",
    "position": "WR",
@@ -98,6 +124,19 @@
    "positionRank": 243,
    "stateRank": 39,
    "status": "Verbal"
+  },
+  {
+   "id": "271641",
+   "name": "Cooper Cook",
+   "position": "DE",
+   "highSchool": "Sierra Canyon High School",
+   "city": "Chatsworth",
+   "state": "CA",
+   "grade": 72,
+   "rank": null,
+   "positionRank": 201,
+   "stateRank": 187,
+   "status": "Signed"
   },
   {
    "id": "273452",
@@ -280,33 +319,7 @@
    "positionRank": null,
    "stateRank": null,
    "status": "Signed"
-  },
-  {
-   "id": "275143",
-   "name": "Aaron Davis-Beckford",
-   "position": "DT",
-   "highSchool": null,
-   "city": "Gilroy",
-   "state": "CA",
-   "grade": 4,
-   "rank": 245,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Signed"
-  },
-  {
-   "id": "275144",
-   "name": "Samuel Malepeai",
-   "position": "OT",
-   "highSchool": null,
-   "city": "San Bruno",
-   "state": "CA",
-   "grade": 4,
-   "rank": 245,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-03T08:42Z"
+ "fetchedAt": "2026-12-04T05:12Z"
 }

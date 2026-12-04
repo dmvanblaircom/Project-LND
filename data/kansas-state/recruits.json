@@ -315,8 +315,8 @@
    "city": "Topeka",
    "state": "KS",
    "grade": 74,
-   "rank": 121,
-   "positionRank": 7,
+   "rank": 129,
+   "positionRank": 8,
    "stateRank": 1,
    "status": "Signed"
   },
@@ -367,9 +367,9 @@
    "city": "Miami",
    "state": "OK",
    "grade": 73,
-   "rank": 171,
-   "positionRank": 14,
-   "stateRank": 6,
+   "rank": 181,
+   "positionRank": 15,
+   "stateRank": 7,
    "status": "Signed"
   },
   {
@@ -386,5 +386,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-03T08:40Z"
+ "fetchedAt": "2026-12-04T05:10Z"
 }

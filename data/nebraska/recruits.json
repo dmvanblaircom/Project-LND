@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "158",
  "classYear": 2027,
- "listed": 21,
+ "listed": 20,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -256,19 +256,6 @@
    "status": "Signed"
   },
   {
-   "id": "265617",
-   "name": "Brennan Drummond",
-   "position": "S",
-   "highSchool": "Providence Day School",
-   "city": "Charlotte",
-   "state": "NC",
-   "grade": 74,
-   "rank": null,
-   "positionRank": 175,
-   "stateRank": 47,
-   "status": "Verbal"
-  },
-  {
    "id": "272961",
    "name": "Justyn Lindsay",
    "position": "WR",
@@ -282,5 +269,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-03T08:41Z"
+ "fetchedAt": "2026-12-04T05:11Z"
 }

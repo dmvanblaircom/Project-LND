@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2429",
  "classYear": 2027,
- "listed": 11,
+ "listed": 12,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -19,6 +19,19 @@
    "rank": null,
    "positionRank": 151,
    "stateRank": 23,
+   "status": "Signed"
+  },
+  {
+   "id": "273480",
+   "name": "Myles Brooks",
+   "position": "ATH",
+   "highSchool": "Rock Hill High School",
+   "city": "Rock Hill",
+   "state": "SC",
+   "grade": 75,
+   "rank": null,
+   "positionRank": 70,
+   "stateRank": 29,
    "status": "Signed"
   },
   {
@@ -152,5 +165,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-03T08:39Z"
+ "fetchedAt": "2026-12-04T05:09Z"
 }

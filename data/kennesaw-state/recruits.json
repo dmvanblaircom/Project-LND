@@ -29,9 +29,9 @@
    "city": "Lawrenceville",
    "state": "GA",
    "grade": 74,
-   "rank": 105,
-   "positionRank": 14,
-   "stateRank": 9,
+   "rank": 113,
+   "positionRank": 15,
+   "stateRank": 10,
    "status": "Signed"
   },
   {
@@ -42,9 +42,9 @@
    "city": "Powder Springs",
    "state": "GA",
    "grade": 74,
-   "rank": 140,
-   "positionRank": 11,
-   "stateRank": 12,
+   "rank": 148,
+   "positionRank": 14,
+   "stateRank": 13,
    "status": "Signed"
   },
   {
@@ -55,9 +55,9 @@
    "city": "Rockmart",
    "state": "GA",
    "grade": 74,
-   "rank": 164,
-   "positionRank": 31,
-   "stateRank": 14,
+   "rank": 172,
+   "positionRank": 33,
+   "stateRank": 15,
    "status": "Signed"
   },
   {
@@ -81,9 +81,35 @@
    "city": "Saint Louis",
    "state": "MO",
    "grade": 73,
-   "rank": 169,
+   "rank": 179,
    "positionRank": 13,
    "stateRank": 3,
+   "status": "Signed"
+  },
+  {
+   "id": "275131",
+   "name": "Fred Jones",
+   "position": "OT",
+   "highSchool": null,
+   "city": "Greenville",
+   "state": "MS",
+   "grade": 73,
+   "rank": 184,
+   "positionRank": 16,
+   "stateRank": 27,
+   "status": "Signed"
+  },
+  {
+   "id": "275130",
+   "name": "KJ Flowers",
+   "position": "S",
+   "highSchool": null,
+   "city": "Courtland",
+   "state": "MS",
+   "grade": 73,
+   "rank": 197,
+   "positionRank": 24,
+   "stateRank": 32,
    "status": "Signed"
   },
   {
@@ -126,6 +152,32 @@
    "status": "Signed"
   },
   {
+   "id": "275132",
+   "name": "Jadarius Young",
+   "position": "DT",
+   "highSchool": null,
+   "city": "Terry",
+   "state": "MS",
+   "grade": 72,
+   "rank": 262,
+   "positionRank": 25,
+   "stateRank": 46,
+   "status": "Signed"
+  },
+  {
+   "id": "275134",
+   "name": "Cameron Mackey",
+   "position": "DT",
+   "highSchool": null,
+   "city": "Clarksdale",
+   "state": "MS",
+   "grade": 72,
+   "rank": 265,
+   "positionRank": 26,
+   "stateRank": 48,
+   "status": "Signed"
+  },
+  {
    "id": "274564",
    "name": "Seth Kidd",
    "position": "DT",
@@ -133,9 +185,9 @@
    "city": "Mobile",
    "state": "AL",
    "grade": 72,
-   "rank": 243,
-   "positionRank": 22,
-   "stateRank": 14,
+   "rank": 267,
+   "positionRank": 27,
+   "stateRank": 16,
    "status": "Signed"
   },
   {
@@ -267,59 +319,7 @@
    "positionRank": null,
    "stateRank": null,
    "status": "Signed"
-  },
-  {
-   "id": "275134",
-   "name": "Cameron Mackey",
-   "position": "DT",
-   "highSchool": null,
-   "city": "Clarksdale",
-   "state": "MS",
-   "grade": 4,
-   "rank": 245,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Signed"
-  },
-  {
-   "id": "275131",
-   "name": "Fred Jones",
-   "position": "OT",
-   "highSchool": null,
-   "city": "Greenville",
-   "state": "MS",
-   "grade": 4,
-   "rank": 245,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Signed"
-  },
-  {
-   "id": "275132",
-   "name": "Jadarius Young",
-   "position": "DT",
-   "highSchool": null,
-   "city": "Terry",
-   "state": "MS",
-   "grade": 4,
-   "rank": 245,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Signed"
-  },
-  {
-   "id": "275130",
-   "name": "KJ Flowers",
-   "position": "S",
-   "highSchool": null,
-   "city": "Courtland",
-   "state": "MS",
-   "grade": 4,
-   "rank": 245,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-03T08:40Z"
+ "fetchedAt": "2026-12-04T05:10Z"
 }

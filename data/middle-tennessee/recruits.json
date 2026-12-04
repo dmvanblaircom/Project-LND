@@ -16,7 +16,7 @@
    "city": "Minneapolis",
    "state": "MN",
    "grade": 74,
-   "rank": 80,
+   "rank": 82,
    "positionRank": 4,
    "stateRank": 2,
    "status": "Signed"
@@ -191,5 +191,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-03T08:41Z"
+ "fetchedAt": "2026-12-04T05:11Z"
 }

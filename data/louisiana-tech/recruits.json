@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2348",
  "classYear": 2027,
- "listed": 15,
+ "listed": 17,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -29,7 +29,7 @@
    "city": "Edna",
    "state": "TX",
    "grade": 75,
-   "rank": 59,
+   "rank": 60,
    "positionRank": 8,
    "stateRank": 3,
    "status": "Signed"
@@ -42,9 +42,9 @@
    "city": "Baton Rouge",
    "state": "LA",
    "grade": 74,
-   "rank": 86,
-   "positionRank": 21,
-   "stateRank": 2,
+   "rank": 88,
+   "positionRank": 22,
+   "stateRank": 3,
    "status": "Signed"
   },
   {
@@ -55,10 +55,10 @@
    "city": "Sparks",
    "state": "NV",
    "grade": 74,
-   "rank": 111,
-   "positionRank": 9,
+   "rank": 119,
+   "positionRank": 12,
    "stateRank": 5,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "275107",
@@ -68,7 +68,7 @@
    "city": "Saint Petersburg",
    "state": "FL",
    "grade": 74,
-   "rank": 111,
+   "rank": 119,
    "positionRank": 7,
    "stateRank": 11,
    "status": "Signed"
@@ -94,9 +94,9 @@
    "city": "Ackerman",
    "state": "MS",
    "grade": 72,
-   "rank": 242,
-   "positionRank": 17,
-   "stateRank": 42,
+   "rank": 266,
+   "positionRank": 19,
+   "stateRank": 49,
    "status": "Signed"
   },
   {
@@ -202,7 +202,33 @@
    "positionRank": null,
    "stateRank": null,
    "status": "Signed"
+  },
+  {
+   "id": "275183",
+   "name": "Nathan Maggiore",
+   "position": "DE",
+   "highSchool": null,
+   "city": "Claremont",
+   "state": "CA",
+   "grade": 4,
+   "rank": 269,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
+  },
+  {
+   "id": "275184",
+   "name": "Ryan White Jr.",
+   "position": "OG",
+   "highSchool": null,
+   "city": "Madison",
+   "state": "MS",
+   "grade": 4,
+   "rank": 269,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-03T08:40Z"
+ "fetchedAt": "2026-12-04T05:11Z"
 }

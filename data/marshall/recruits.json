@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "276",
  "classYear": 2027,
- "listed": 21,
+ "listed": 22,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -19,7 +19,7 @@
    "rank": null,
    "positionRank": 128,
    "stateRank": 41,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273158",
@@ -42,7 +42,7 @@
    "city": "Cincinnati",
    "state": "OH",
    "grade": 74,
-   "rank": 102,
+   "rank": 107,
    "positionRank": 5,
    "stateRank": 1,
    "status": "Signed"
@@ -58,7 +58,7 @@
    "rank": null,
    "positionRank": 232,
    "stateRank": 184,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "268473",
@@ -84,7 +84,7 @@
    "rank": null,
    "positionRank": 100,
    "stateRank": 21,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274020",
@@ -97,7 +97,7 @@
    "rank": null,
    "positionRank": 205,
    "stateRank": 220,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272780",
@@ -110,20 +110,7 @@
    "rank": null,
    "positionRank": 120,
    "stateRank": 2,
-   "status": "Verbal"
-  },
-  {
-   "id": "273021",
-   "name": "Tyric Powell",
-   "position": "RB",
-   "highSchool": "St. John's College High School",
-   "city": "Washington",
-   "state": "DC",
-   "grade": 72,
-   "rank": null,
-   "positionRank": 152,
-   "stateRank": 4,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273049",
@@ -136,7 +123,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "275044",
@@ -149,7 +136,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272756",
@@ -162,7 +149,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274528",
@@ -175,7 +162,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272785",
@@ -188,7 +175,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272661",
@@ -201,7 +188,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273486",
@@ -227,7 +214,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273023",
@@ -240,7 +227,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "272625",
@@ -253,7 +240,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274526",
@@ -266,7 +253,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273636",
@@ -279,8 +266,34 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
+  },
+  {
+   "id": "275187",
+   "name": "Hezekiah Jones",
+   "position": "S",
+   "highSchool": null,
+   "city": "Lehigh Acres",
+   "state": "FL",
+   "grade": 4,
+   "rank": 269,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
+  },
+  {
+   "id": "275186",
+   "name": "Jah'khi Daves",
+   "position": "S",
+   "highSchool": null,
+   "city": "Macungie",
+   "state": "PA",
+   "grade": 4,
+   "rank": 269,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-03T08:41Z"
+ "fetchedAt": "2026-12-04T05:11Z"
 }
