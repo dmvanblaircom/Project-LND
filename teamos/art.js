@@ -13,6 +13,8 @@
    home/away logic can put a game in the wrong stadium.
 
    `time` is "day" or "night" (TeamOS.game.atmosphere); anything else is day.
+   A venue with one light shows it by the other too, unless it is marked
+   `nightOnly`: then a day game there gets the stand-in.
    Reads TEAM_ART (leagues/college-football-art.js). Names no team. Teams are
    shown by their official marks, never helmets (decision 0046). */
 
@@ -26,7 +28,10 @@ TeamOS.art = (function () {
 
   function photo(entry, time, key, neutral) {
     if (!entry) return null;
-    var shot = entry[time === "night" ? "night" : "day"] || entry.day || entry.night;
+    // A venue marked `nightOnly` lends its night photo to no day game: day
+    // keeps the stand-in (Kansas State, David 2026-12-04). Others without a
+    // day photo still show their night one rather than nothing.
+    var shot = entry[time === "night" ? "night" : "day"] || entry.day || (time === "night" || !entry.nightOnly ? entry.night : null);
     if (!shot || !shot.widths || !shot.widths.length) return null;
     var w = shot.widths.slice().sort(function (a, b) { return a - b; });
     return {

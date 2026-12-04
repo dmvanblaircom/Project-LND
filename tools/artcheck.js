@@ -45,6 +45,13 @@ var away = A.venue({ venue: "ohio stadium", home: false }, "day");
 ok(away && away.key === "ohio-stadium", "an away game: the opponent's stadium, whatever the spelling's case");
 ok(A.venue({ venue: "The Horseshoe" }, "day").key === "ohio-stadium", "any of the venue's listed names");
 ok(A.venue({ venue: "Ohio Stadium" }, "night").time === "day", "a venue with no night photo shows its day one rather than nothing");
+// nightOnly (Kansas State, David 2026-12-04): its night photo for night games only
+var KN = load({ venues: { "bsfs": { label: "BSFS", names: ["BSFS"], nightOnly: true, night: shot("assets/venues/bsfs/night-{w}.webp", "F, CC BY 4.0") },
+                          "lit": { label: "Lit", names: ["Lit"], night: shot("assets/venues/lit/night-{w}.webp", "G, CC BY 4.0") },
+                          neutral: ART.venues.neutral } });
+ok(KN.venue({ venue: "BSFS" }, "night").key === "bsfs" && KN.venue({ venue: "BSFS" }, "day").key === "neutral",
+   "a venue marked nightOnly: its photo under the lights, the stand-in by day");
+ok(KN.venue({ venue: "Lit" }, "day").key === "lit", "an unmarked venue with only a night photo still shows it by day");
 var neutral = A.venue({ venue: "Gillette Stadium", neutral: true }, "night");
 ok(neutral && neutral.key === "neutral" && neutral.neutral && /neutral\/night/.test(neutral.src), "a venue Suite has no photo of: the stand-in, by the same light");
 ok(A.venue({ venue: "" }, "day").key === "neutral" && A.venue(null, "day").key === "neutral", "no venue named: the stand-in");

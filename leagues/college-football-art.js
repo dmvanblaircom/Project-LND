@@ -818,6 +818,13 @@ var TEAM_ART = (function (W) { return {
       day: { path: "assets/venues/dix-stadium/day-{w}.webp", widths: W, focus: "48% 50%",
         credit: { author: "JonRidinger", license: "CC BY-SA 3.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0", url: "https://commons.wikimedia.org/wiki/File:Dix_Stadium_west.JPG", changes: "cropped, resized" } }
     },
+    // a night photo only, and marked nightOnly: day games here keep the
+    // stand-in rather than a lit stadium at noon (David, 2026-12-04)
+    "bill-snyder-family-stadium": {
+      label: "Bill Snyder Family Stadium", names: ["Bill Snyder Family Stadium", "KSU Stadium"], nightOnly: true,
+      night: { path: "assets/venues/bill-snyder-family-stadium/night-{w}.webp", widths: W, focus: "50% 52%",
+        credit: { author: "Dawson Wagner (Wagnair Media)", license: "CC BY 4.0", licenseUrl: "https://creativecommons.org/licenses/by/4.0", url: "https://commons.wikimedia.org/wiki/File:Stripe_out_Game_at_Bill_Snyder_Family_Stadium_01.jpg", changes: "resized" } }
+    },
     // cropped clear of the stair railing on the right, so 1440 wide at most
     "centennial-bank-stadium": {
       label: "Centennial Bank Stadium", names: ["Centennial Bank Stadium"],
