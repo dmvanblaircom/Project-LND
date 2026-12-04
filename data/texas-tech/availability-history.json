@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "team": "texas-tech",
- "updated": "2026-12-04T03:08:41.219637+00:00",
+ "updated": "2026-12-04T23:38:32.613053+00:00",
  "reports": [
   {
    "schema": 1,
@@ -498,10 +498,10 @@
    "sourceLabel": "Big12Sports.com",
    "pdf": null,
    "parser": 1,
-   "fetchedAt": "2026-12-04T03:08:41.219637+00:00",
+   "fetchedAt": "2026-12-04T23:38:32.613053+00:00",
    "reported": true,
-   "effectiveAt": "2026-12-03",
-   "heading": "Update 2",
+   "effectiveAt": "2026-12-04",
+   "heading": "Game Day",
    "kickoffDate": "2026-12-04",
    "game": "vs. Utah",
    "players": [
@@ -517,20 +517,6 @@
      "no": "21",
      "name": "Miquel Dingle Jr.",
      "status": "out-game",
-     "detail": ""
-    },
-    {
-     "pos": "OLB",
-     "no": "32",
-     "name": "LaDamion Guyton",
-     "status": "probable",
-     "detail": ""
-    },
-    {
-     "pos": "LB",
-     "no": "40",
-     "name": "Wesley Smith",
-     "status": "probable",
      "detail": ""
     }
    ],
