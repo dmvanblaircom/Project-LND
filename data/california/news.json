@@ -1,7 +1,16 @@
 {
  "team": "california",
- "updated": "2026-12-04T15:07:53.624095+00:00",
+ "updated": "2026-12-04T17:37:57.324539+00:00",
  "items": [
+  {
+   "title": "Three Honored On All-ACC Football Teams",
+   "link": "https://calbears.com/news/2026/12/4/three-honored-on-all-acc-football-teams",
+   "source": "Cal Athletics",
+   "summary": "<img alt=\"2026 All-ACC\" src=\"https://calbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/4/ACC-Honors-Web.jpg\" /><br /><br />Davies, Hendricks and Lopa Garner Conference Accolades",
+   "image": "https://calbears.com/images/2026/12/4/ACC-Honors-Web.jpg?width=800",
+   "sourceLogo": "https://calbears.com/favicon.ico",
+   "published": "2026-12-04T17:00:00+00:00"
+  },
   {
    "title": "Cal Football Defensive Coordinator Hot Board 1.0",
    "link": "https://on3.com/sites/golden-bear-report/news/cal-football-defensive-coordinator-hot-board-1-0/",
@@ -289,15 +298,6 @@
    "image": "https://calbears.com/images/2026/11/21/11-21-26_BIG_GAME_NEWS-1.jpg?width=800",
    "sourceLogo": "https://calbears.com/favicon.ico",
    "published": "2026-11-22T04:09:00+00:00"
-  },
-  {
-   "title": "The Big Game: A Capsule Look",
-   "link": "https://calbears.com/news/2026/11/20/football-the-big-game-a-capsule-look",
-   "source": "Cal Athletics",
-   "summary": "<img alt=\"Inside Cal Football: The Big Game - A Capsule Look\" src=\"https://calbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/19/Inside_Cal_FB_Feature_WebCAPSULE.jpg\" /><br /><br />Memorable Moments From The Last 51 Years Of The Big Game",
-   "image": "https://calbears.com/images/2026/11/19/Inside_Cal_FB_Feature_WebCAPSULE.jpg?width=800",
-   "sourceLogo": "https://calbears.com/favicon.ico",
-   "published": "2026-11-20T18:00:00+00:00"
   }
  ]
 }
