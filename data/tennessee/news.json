@@ -1,7 +1,16 @@
 {
  "team": "tennessee",
- "updated": "2026-12-04T17:08:05.736374+00:00",
+ "updated": "2026-12-04T18:08:14.355909+00:00",
  "items": [
+  {
+   "title": "WATCH: The DeSean Bishop Story",
+   "link": "https://utsports.com/news/2026/12/4/football-watch-the-desean-bishop-story",
+   "source": "Tennessee Athletics",
+   "summary": "<img alt=\"The DeSean Bishop Story - Thumbnail\" src=\"https://utsports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/4/The-Desean-Bishop-Story-A1.jpg\" /><br /><br />",
+   "image": "https://utsports.com/images/2026/12/4/The-Desean-Bishop-Story-A1.jpg?width=800",
+   "sourceLogo": "https://utsports.com/favicon.ico",
+   "published": "2026-12-04T17:40:00+00:00"
+  },
   {
    "title": "How the Big 12 Championship Game could affect Tennessee in College Football Playoff",
    "link": "https://on3.com/teams/tennessee-volunteers/news/tennessee-football-cfp-ranking-opponent-schedule-big-12/",
@@ -460,15 +469,6 @@
    "image": "https://utsports.com/images/2026/11/25/FB_Preview_BSI_Vanderbilt.jpeg?width=800",
    "sourceLogo": "https://utsports.com/favicon.ico",
    "published": "2026-11-27T14:00:00+00:00"
-  },
-  {
-   "title": "Vols in the NFL \u2013 Week 11",
-   "link": "https://utsports.com/news/2026/11/25/football-vols-in-the-nfl-week-11",
-   "source": "Tennessee Athletics",
-   "summary": "<img alt=\"Vols in the NFL\" src=\"https://utsports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2021/2/3/Vols_In_The_NFL_Web_Header_2021(2).jpg\" /><br /><br />KNOXVILLE, Tenn. \u2013 Former Tennessee quarterback Joe Milton III earned his first career NFL victory Sunday, leading the Philadelphia Eagles to a win over Pittsburgh with 141 passing yards, while rookie cornerback Jermod McCoy made his first career NFL start for the Las Vegas Raiders to highlight Week 11 action for former Vols in the National Football League.",
-   "image": "https://utsports.com/images/2021/2/3/Vols_In_The_NFL_Web_Header_2021(2).jpg?width=800",
-   "sourceLogo": "https://utsports.com/favicon.ico",
-   "published": "2026-11-25T21:00:00+00:00"
   }
  ]
 }
