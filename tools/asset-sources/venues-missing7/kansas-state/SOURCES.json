@@ -1,0 +1,31 @@
+{
+  "slug": "kansas-state",
+  "venue": "Bill Snyder Family Stadium",
+  "files": [
+    {
+      "file": "night.jpg",
+      "commons_page": "https://commons.wikimedia.org/wiki/File:Stripe_out_Game_at_Bill_Snyder_Family_Stadium_01.jpg",
+      "original_width": 2048,
+      "original_height": 1152,
+      "width": 2048,
+      "height": 1152,
+      "license_short_name": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "author": "Dawson Wagner (Wagnair Media)",
+      "credit_line": "\"Stripe out Game at Bill Snyder Family Stadium 01.jpg\" by Dawson Wagner, CC BY 4.0, via Wikimedia Commons",
+      "year": 2025,
+      "day_or_night": "night",
+      "aerial": true,
+      "field_rows": [540, 850],
+      "note": "Drone behind an end zone during the 30 Aug 2025 stripe-out game; full lit bowl rows ~345-875, field rows ~540-850 of 1152 (47-74%). Already 16:9; a crop of rows ~100-1050 centres the bowl. Shows the enclosed current bowl. Native 2048 px. A night photo only: no qualifying DAY photo was found (see day_misses)."
+    }
+  ],
+  "day_misses": [
+    {"file": "BSFS from Vanier to the Shamrock zone.jpg", "why": "5462x4096 CC BY-SA 4.0, Ksuwildkat, 6 Sep 2025, bright day, full bowl, current stadium. Rejected: the field sits at rows ~68-95% and a stair railing and seated fans cross the near half of the field from row ~72% down; the best 16:9 crop (rows 1024-4096) still puts the field at 57-100% with the railing over it. This is the 'foreground railing' photo from the last run."},
+    {"file": "BSFS from the Shamrock zone toward Vanier.jpg", "why": "4032x3024 CC BY-SA 4.0, same day; fans' heads fill the bottom ~40% and the field is a narrow wedge."},
+    {"file": "BSFS from Vanier to the Shamrock zone version 2.jpg", "why": "3770x2827 CC BY-SA 4.0, same day; faces and a railing in the foreground."},
+    {"file": "Bill Snyder Stadium.JPG", "why": "2256x1360 public domain, 2007, clean elevated view, but predates the West Stadium Center and the end-zone builds that enclosed the bowl; does not show the current stadium."},
+    {"file": "Flickr: Tony Webster, 23 May 2025 (photos 54558381009, 54558529165, 54558741364, 55006276713)", "why": "Originals 8587-9504 px, CC BY 2.0 / CC BY 4.0 confirmed on the Flickr pages (flickr.com/photos/diversey/<id>). Not on Commons. Could not be viewed or downloaded: live.staticflickr.com refuses this network (HTTP 403), so composition is unchecked. Best lead for a day photo; import to Commons or download elsewhere and review."},
+    {"file": "Flickr: Ken Lund, 14 Sep 2019 set (e.g. 48735461262, 48734949633, 48735458792)", "why": "5184 px originals, CC BY-SA 2.0 confirmed on the pages; same download block, composition unchecked."}
+  ]
+}

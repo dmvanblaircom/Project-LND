@@ -1,0 +1,29 @@
+{
+  "slug": "kent-state",
+  "venue": "Dix Stadium (Zoeller Field)",
+  "files": [
+    {
+      "file": "day.jpg",
+      "commons_page": "https://commons.wikimedia.org/wiki/File:Dix_Stadium_west.JPG",
+      "original_width": 3264,
+      "original_height": 2448,
+      "width": 3264,
+      "height": 2448,
+      "license_short_name": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "author": "JonRidinger",
+      "credit_line": "\"Dix Stadium west.JPG\" by JonRidinger, CC BY-SA 3.0, via Wikimedia Commons",
+      "year": 2014,
+      "day_or_night": "day",
+      "aerial": false,
+      "field_rows": [1490, 2080],
+      "note": "Empty stadium, blue sky, from the field-level south-east corner toward the west stands and press box; no people. West stands rows ~980-1490, playing surface rows ~1490-2080 of 2448, sideline apron/dirt below. Best 16:9 crop: full width, rows ~500-2336 (3264x1836) puts stands at 26-54% and the field at 54-86%, i.e. the field sits slightly below the 25-70% target because the photo is field level. Goalpost at far left edge. 2014; the west stands/press box are unchanged as far as Commons shows, but not verified against 2026."
+    }
+  ],
+  "closest_misses": [
+    {"file": "Dix Stadium panorama.jpg", "why": "8016x2494 CC BY-SA 3.0, 2014, empty, from the south end-zone wall; curved panorama with the end-zone wordmark filling rows 62-100% and railings at both sides. Usable alternate if a wide panoramic look is wanted."},
+    {"file": "Dix Stadium North.JPG", "why": "3264x2448 CC BY-SA 3.0, 2014, elevated from the north bleachers, but empty aluminium bleachers fill the bottom-right third."},
+    {"file": "DixStadium084.JPG / DixStadium086.JPG", "why": "2576x1932 CC BY 3.0, 2008 game day; fans' heads and faces in the foreground (the last run's rejection)."},
+    {"file": "Dix Stadium 2012.JPG", "why": "2048x1536 CC BY-SA 4.0, game day, field level with band members and staff in the foreground."}
+  ]
+}

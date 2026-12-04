@@ -1,0 +1,29 @@
+{
+  "slug": "sam-houston",
+  "venue": "Elliott T. Bowers Stadium",
+  "files": [
+    {
+      "file": "day.jpg",
+      "commons_page": "https://commons.wikimedia.org/wiki/File:Bowers_stadium_huntsville_tx_2014.jpg",
+      "original_width": 1793,
+      "original_height": 1195,
+      "width": 1793,
+      "height": 1195,
+      "license_short_name": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "author": "Larry D. Moore",
+      "credit_line": "\"Bowers stadium huntsville tx 2014.jpg\" by Larry D. Moore, CC BY 4.0, via Wikimedia Commons",
+      "year": 2014,
+      "day_or_night": "day",
+      "aerial": false,
+      "field_rows": [740, 1015],
+      "note": "Clear blue sky, empty stadium, low elevated view from the south-east corner across the BEARKATS end zone to the west stands and press box. Stands rows ~420-740, field rows ~740-1015 of 1195, running track rows ~1015-1195 with some track equipment on the end zone. Best 16:9 crop rows ~186-1195 (1793x1009): stands 23-55%, field 55-82%, track at the bottom. 1793 px native, above the 1600 floor. 2014: the stadium still had its running track then; check whether the bowl has changed since before shipping."
+    }
+  ],
+  "closest_misses": [
+    {"file": "Sam Houston State's Bowers Stadium Away Side.JPG", "why": "1824x1368 CC BY-SA 4.0, Greenstrat, 2016, elevated view of the east stands; usable framing but a track meet with athletes on the end zone, and the field sits at 64-100%."},
+    {"file": "Bowers Stadium.png", "why": "1000x750, hazy, mostly running track (the last run's only find)."},
+    {"file": "Sam Houston State's Bowers Stadium Grandstand Facade.JPG", "why": "3648x2736 CC BY-SA 4.0, exterior facade only."},
+    {"file": "Flickr: Elizabeth Albert, 'Bowers Stadium' (4986484669)", "why": "3872x2592 CC BY 2.0 (confirmed on the page), Sept 2010 night game; not on Commons and not viewable here (live.staticflickr.com refused)."}
+  ]
+}

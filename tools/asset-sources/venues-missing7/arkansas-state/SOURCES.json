@@ -1,0 +1,29 @@
+{
+  "slug": "arkansas-state",
+  "venue": "Centennial Bank Stadium",
+  "files": [
+    {
+      "file": "day.jpg",
+      "commons_page": "https://commons.wikimedia.org/wiki/File:Centennial_Bank_Stadium.jpg",
+      "original_width": 2000,
+      "original_height": 1126,
+      "width": 2000,
+      "height": 1126,
+      "license_short_name": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author": "SkythrillASU",
+      "credit_line": "\"Centennial Bank Stadium.jpg\" by SkythrillASU, CC BY-SA 4.0, via Wikimedia Commons",
+      "year": 2019,
+      "day_or_night": "day",
+      "aerial": false,
+      "field_rows": [405, 650],
+      "note": "A-State vs SMU, 31 Aug 2019, golden-hour sun from the north-east corner across the field to the press-box tower and east stands. Field rows ~405-650 of 1126 (36-58%), already 16:9. Faults: a curved stair railing covers the right ~27% of the frame (x >= ~1460) including part of the end zone, and rocks/waterfall fill the bottom-left 40%. Clean crop: x 0-1440, rows ~120-930 (1440x810) puts the field at ~35-65%. **That clean crop is only 1440 px wide, below the 1600 floor**; accepted because no larger qualifying photo exists. Distant crowd backs, no identifiable faces."
+    }
+  ],
+  "closest_misses": [
+    {"file": "Centennial Bank Stadium at A-State.jpg", "why": "3884x1874 CC BY-SA 4.0, 2019, exterior gateway facade only."},
+    {"file": "Arkansas State - Field View.jpg", "why": "1600x1200 CC0, 2008, clean empty view but field at 55-90% and it is 18 years old and predates later renovations."},
+    {"file": "ArkSt. facing Northwest.jpg", "why": "1600x1200 CC BY-SA 3.0, old Indian Stadium era, goalpost dominates, field at the bottom."},
+    {"file": "Arkansas State vs Troy .jpg", "why": "4032x3024 CC BY-SA 4.0, 2017 night, telephoto of players on the field; no bowl."}
+  ]
+}
