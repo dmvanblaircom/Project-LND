@@ -22,6 +22,9 @@
        model.art       { zone, atmosphere }
        model.hero      { game, reason, weather }   game is a normalized Game
        model.news      NewsItem[] | null (still loading); wire items removed
+       model.newsSides null, or in game week { side: "us"|"them", usAbbr, abbr,
+                       name, state, items: NewsItem[] | null } - the switch
+                       between our stories and the opponent's
        model.wire      TeamOS.wire items, newest first, or []
        model.actions   { matchup: href, availability: { href, external } }
        model.schedule  Game[] (the preview), heroId, nextId
@@ -111,9 +114,30 @@ Suite.home = (function () {
 
   // ---- news ----------------------------------------------------------------
 
-  function newsHtml(items, team) {
+  // In game week a switch reads, for example, ND | MSU: our stories by
+  // default, the opponent's on a tap, never the two mixed (David,
+  // 2026-12-04). View All is ours: there is no full list of theirs.
+  function newsSwitch(x) {
+    var sides = [["us", x.usAbbr], ["them", x.abbr || x.name]];
+    return '<div class="seg-light seg-mini news-sides" role="group" aria-label="Whose stories">' + sides.map(function (s) {
+      return '<button type="button" data-news-side="' + s[0] + '" aria-pressed="' + (x.side === s[0]) + '">' + esc(s[1]) + "</button>";
+    }).join("") + "</div>";
+  }
+
+  function newsHtml(items, team, sides) {
+    var them = !!sides && sides.side === "them";
     var head = '<div class="sec-head"><h2 class="sec-title" id="newsHead">Latest News</h2>' +
-               '<a class="sec-link" href="#news">View All' + CHEVRON + "</a></div>";
+               // theirs keeps the link's room, so the switch does not jump under the finger
+               (them ? '<span class="sec-link sec-link-held" aria-hidden="true">View All' + CHEVRON + "</span>"
+                     : '<a class="sec-link" href="#news">View All' + CHEVRON + "</a>") + "</div>" +
+               (sides ? newsSwitch(sides) : "");
+    if (them) {
+      var who = sides.name || sides.abbr;
+      items = sides.items;
+      if (sides.state === "failed" && !items) return head + '<p class="sec-quiet">' + esc(who) + "\u2019s stories didn\u2019t load. Try again in a moment.</p>";
+      if (items == null) return head + '<p class="sec-quiet">Loading ' + esc(who) + "\u2019s latest stories\u2026</p>";
+      if (!items.length) return head + '<p class="sec-quiet">No ' + esc(who) + " stories right now.</p>";
+    }
     if (items == null) return head + '<p class="sec-quiet">Loading the latest stories…</p>';
     if (!items.length) return head + '<p class="sec-quiet">No stories right now.</p>';
     var now = Date.now();
@@ -355,7 +379,7 @@ Suite.home = (function () {
       milestone: milestoneHtml(m.milestone, m.team),
       actions: actionsHtml(m.actions),
       wire: wireHtml(m.wire),
-      news: newsHtml(m.news, m.team),
+      news: newsHtml(m.news, m.team, m.newsSides),
       schedule: scheduleHtml(m.schedule, m.heroId, m.nextId),
       outlook: outlookHtml(m.outlook),
       recruiting: Suite.prospects.recruiting(m.recruits, "home"),

@@ -1477,6 +1477,66 @@ function mergeNews(){
 function loadNews(force){
   return Promise.all(newsSources().map(function(src){ return loadNewsSource(src, force); }));
 }
+// The opponent's stories, behind a switch in Home's Latest News (David,
+// 2026-12-04: "within the same section but make a toggle to view their
+// articles"). Never merged into ours: their ESPN feed by their provider id,
+// plus their beat-news snapshot when the file is stamped as theirs (0049's
+// rule). Read only once a fan asks for them, for this week's opponent - the
+// game-week rule Availability, Matchup and Stats use. It notes no source:
+// their freshness is not ours.
+var NEWS_OPP={ key:null, items:null, state:null, at:0, p:null };
+// The fan's pick holds for the opponent it was made for: next week's opens
+// on ours again, and theirs is read only on a new tap (Codex, #305).
+HOME.newsSide={ side:"us", key:null };
+function oppNewsKey(){
+  var o=oppAvailGame();
+  return o && o.game.oppProviderId ? o.game.id+":"+o.game.oppProviderId : null;
+}
+function newsSideShown(){
+  var k=oppNewsKey();
+  return k && HOME.newsSide.side==="them" && HOME.newsSide.key===k ? "them" : "us";
+}
+function loadOppNews(force){
+  var o=oppAvailGame(), key=oppNewsKey();
+  if(!key) return;
+  if(NEWS_OPP.key!==key) NEWS_OPP={ key:key, items:null, state:null, at:0, p:null };  // another week: nothing carries over
+  var st=NEWS_OPP;
+  if(st.p || (!force && st.state==="ok" && Date.now()-st.at < NEWS_AGAIN)) return;
+  var espn=TeamOS.espn.newsUrl({ sources:{ espn:{ teamId:String(o.game.oppProviderId) } } });
+  var beat=o.team && TeamOS.snapshots.of(o.team.id, "beatNews");
+  st.state=st.items ? "ok" : "loading";
+  var a=fetchJSON(espn).then(function(r){ return r.data && Array.isArray(r.data.articles) ? TeamOS.espn.news(r.data) : null; }, function(){ return null; });
+  var b=beat ? fetchJSON(beat.file+"?t="+Date.now()).then(function(r){
+    var d=r.data;
+    return d && TeamOS.snapshots.stampedFor(o.team.id, d) && Array.isArray(d.items) ? d.items.map(beatItem) : null;
+  }, function(){ return null; }) : Promise.resolve(null);
+  st.p=Promise.all([a, b]).then(function(x){
+    st.p=null;
+    if(x[0]==null && x[1]==null){ if(!st.items) st.state="failed"; }     // a failed update keeps what was shown
+    else { st.items=newsList((x[0]||[]).concat(x[1]||[])); st.state="ok"; st.at=Date.now(); }
+    if(NEWS_OPP===st) paintHomeKeepingNewsFocus();
+  });
+}
+// The stories arrive after the tap: the redraw keeps the switch's focus.
+function paintHomeKeepingNewsFocus(){
+  var a=document.activeElement, side=a && a.closest && a.closest("#screenHome") ? a.getAttribute("data-news-side") : null;
+  paintHome();
+  var b=side && document.querySelector('#screenHome [data-news-side="'+side+'"]');
+  if(b && document.activeElement!==b) b.focus({ preventScroll:true });
+}
+// Home's switch: none without a game-week opponent; ours unless the fan
+// picked theirs.
+function newsSidesModel(){
+  var o=oppAvailGame();
+  if(!o || !o.game.oppProviderId) return null;
+  var key=o.game.id+":"+o.game.oppProviderId, mine=NEWS_OPP.key===key;
+  return { side: newsSideShown(),
+           usAbbr: TEAM.abbreviation || TEAM.name,
+           abbr: o.game.oppAbbr || (o.team && o.team.abbr) || o.game.oppName || "",
+           name: (o.team && o.team.name) || o.game.oppName || "",
+           state: mine ? NEWS_OPP.state || "loading" : "loading",
+           items: mine && NEWS_OPP.items ? NEWS_OPP.items.slice(0,3) : null };
+}
 // What News displays, for its one page-level state (0024 §13): a source
 // that failed to update but still has stories is old; one that never had
 // any is absent, and no age is invented for it.
@@ -1576,7 +1636,7 @@ function offseasonModel(now){
 // 2026-11-19): the team's stories whose headline reports a status change
 // (TeamOS.wire.classify), at most three from the last 72 hours, newest first;
 // the rest are Latest News, never the same story in both. Only the team's own
-// feed: the opponent's stories in game week are not loaded on Home today.
+// feed: the opponent's stories are behind Latest News' switch, never in the wire.
 var WIRE_SHOWN=3, WIRE_HOURS=72;
 function splitWire(now){
   var all=NEWS.items, out={ items:[], news:HOME.news };
@@ -1706,6 +1766,7 @@ function paintHome(){
     // The Wire and Latest News: the wire's stories are not repeated in the news
     wire: homeWire.items,
     news: homeWire.news,
+    newsSides: newsSidesModel(),
     actions: homeActions(),
     nextId: nextGameId(S.games, now),
     season: homeSeason(g),
@@ -1969,6 +2030,21 @@ document.addEventListener("click", function(e){
   var dy=again.getBoundingClientRect().top-top;
   if(dy) window.scrollBy(0, dy);
 });
+// Latest News' switch on Home: ours or this week's opponent's stories. As
+// with the toggle above, the pressed button keeps its place and its focus.
+document.addEventListener("click", function(e){
+  var b=e.target.closest ? e.target.closest("#screenHome [data-news-side]") : null;
+  if(!b) return;
+  var side=b.getAttribute("data-news-side")==="them" ? "them" : "us", top=b.getBoundingClientRect().top;
+  HOME.newsSide={ side:side, key:oppNewsKey() };
+  if(side==="them") loadOppNews();
+  paintHome();
+  var again=document.querySelector('#screenHome [data-news-side="'+side+'"]');
+  if(!again) return;
+  again.focus({ preventScroll:true });
+  var dy=again.getBoundingClientRect().top-top;
+  if(dy) window.scrollBy(0, dy);
+});
 
 /* ---------- schedule ---------- */
 // Schedule is canonical (suite/schedule.js; decision 0022 #8): the season in
@@ -2071,7 +2147,7 @@ function showScreen(route){
   $("screenSchedule").hidden=!sched;
   $("screenRoster").hidden=!roster;
   $("screenOutlook").hidden=route.screen!=="outlook";
-  if(home){ paintHome(); loadNews(); }
+  if(home){ paintHome(); loadNews(); if(newsSideShown()==="them") loadOppNews(); }
   if(route.screen==="outlook") paintOutlook();
   if(MORE_HOSTS[route.screen]){ askVersion(); paintMore(); if(route.screen==="news") loadNews(); if(route.screen==="stats"){ if(route.view==="players") loadPlayers(); else loadStats(); } }
   if(game) paintGame();
