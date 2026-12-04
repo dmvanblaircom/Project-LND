@@ -24,7 +24,9 @@ function spTable(first) {
   return names.slice(0, 25).map(function (n, i) { return { rank: i + 1, team: n, id: id[n], rating: Math.round((28 - i * 1.7) * 10) / 10 }; });
 }
 var SP_WEEKS = [{ id: "w7", label: "Week 7", seen: "2026-10-13T15:00:00Z" }, { id: "w7-2026-10-15", label: "Week 7", seen: "2026-10-15T15:00:00Z" },
-                { id: "w8", label: "Week 8", seen: "2026-10-20T15:00:00Z" }];
+                { id: "w8", label: "Week 8", seen: "2026-10-20T15:00:00Z" },
+                // kept earlier, with weeks 4-6 never kept between (as SP+ 10-13 in 2026)
+                { id: "w3", label: "Week 3", seen: "2026-09-15T15:00:00Z" }];
 
 fs.mkdirSync(shots, { recursive: true });
 (async function () {
@@ -118,9 +120,12 @@ fs.mkdirSync(shots, { recursive: true });
     // FPI's picker is still on screen until SP+ is drawn: wait for SP+'s own.
     await o.page.waitForFunction(function () { return document.querySelector('#rkWeek[data-source="sp-plus"]'); }, null, { timeout: 8000 });
     s = await state(o.page);
-    ok(s.options.length === 3 && /^Week 8 \(latest\)$/.test(s.options[0]) && /^Week 7 · Oct 15$/.test(s.options[1]) && /^Week 7 · Oct 13$/.test(s.options[2]) &&
-       s.first.indexOf("Ohio State") === 0,
+    ok(s.options.length === 5 && /^Week 8 \(latest\)$/.test(s.options[0]) && /^Week 7 · Oct 15$/.test(s.options[1]) && /^Week 7 · Oct 13$/.test(s.options[2]) &&
+       /^Week 3$/.test(s.options[4]) && s.first.indexOf("Ohio State") === 0,
        "SP+: the weeks the edge API kept, the current one by default; two of one name told apart by their day (" + s.options.join(" | ") + ")");
+    var gapOpt = await o.page.evaluate(function () { var x = document.querySelectorAll("#rkWeek option")[3]; return x ? { text: x.textContent, off: x.disabled } : null; });
+    ok(gapOpt && gapOpt.text === "Weeks 4\u20136 \u00b7 not available" && gapOpt.off,
+       "SP+: weeks never kept are said where they fall, and can't be picked (" + (gapOpt && gapOpt.text) + ")");
     ok(o.st.spWeek.length === 0, "SP+'s earlier weeks are not read before one is picked");
     await o.page.selectOption("#rkWeek", "w7");
     await o.page.waitForFunction(function () { var f = document.querySelector("#screenTop25 .rk-table tbody .rk-name"); return f && /Notre Dame/.test(f.textContent); }, null, { timeout: 8000 });

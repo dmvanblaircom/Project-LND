@@ -242,6 +242,17 @@ Suite.top25 = (function () {
   // Each week by its name alone (David, 2026-10-21: "just say week 7");
   // the date only tells apart two weeks of the same name (SP+ moving twice
   // in one week).
+  // Weeks that were never kept are said, not skipped over: between two kept
+  // regular-season weeks, the missing ones are a line that can't be picked
+  // (SP+ weeks 10-13 of 2026; CFBD keeps only the latest table, Bill,
+  // 2026-12-03).
+  function weekNo(x) { var n = /^w(\d+)(?:-|$)/.exec(String(x && x.id || "")); return n ? +n[1] : null; }
+  function gap(newer, older) {
+    var a = weekNo(older), b = weekNo(newer);
+    if (a == null || b == null || b - a < 2) return "";
+    var span = b - a === 2 ? "Week " + (a + 1) : "Weeks " + (a + 1) + "\u2013" + (b - 1);
+    return '<option disabled value="">' + esc(span + " \u00b7 not available") + "</option>";
+  }
   function weekPick(m, key) {
     var w = m.weeks || [];
     if (w.length < 2) return "";
@@ -251,7 +262,8 @@ Suite.top25 = (function () {
       w.map(function (x, i) {
         var d = named[x.label] > 1 && x.date ? new Date(x.date) : null;
         var day = d && !isNaN(d) ? " · " + d.toLocaleDateString([], { month: "short", day: "numeric" }) : "";
-        return '<option value="' + esc(i === 0 ? "" : x.id) + '"' + (x.id === m.week ? " selected" : "") + ">" +
+        return (i ? gap(w[i - 1], x) : "") +
+               '<option value="' + esc(i === 0 ? "" : x.id) + '"' + (x.id === m.week ? " selected" : "") + ">" +
                esc(x.label + day + (i === 0 ? " (latest)" : "")) + "</option>";
       }).join("") + "</select></div>";
   }
