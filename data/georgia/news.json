@@ -1,6 +1,6 @@
 {
  "team": "georgia",
- "updated": "2026-12-03T23:08:07.571400+00:00",
+ "updated": "2026-12-04T00:07:52.538859+00:00",
  "items": [
   {
    "title": "Steve Sarkisian seeing seeds of Georgia's consistency, blooming at Texas",
@@ -46,6 +46,15 @@
    "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/11/10182221/2026-11-08T031133Z_78624708_MT1USATODAY30309024_RTRMADP_3_NCAA-FOOTBALL-GEORGIA-AT-MISSISSIPPI.jpg",
    "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
    "published": "2026-12-03T20:02:24+00:00"
+  },
+  {
+   "title": "Listen to Bulldogs Live presented by Wells Fargo Tonight at 7PM",
+   "link": "https://georgiadogs.com/news/2026/12/3/football-listen-to-bulldogs-live-presented-by-wells-fargo",
+   "source": "Georgia Athletics",
+   "summary": "<img alt=\"25FB Bulldogs Live with Kirby Smart\" src=\"https://georgiadogs.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2025/8/5/25FB_BulldogsLive_Smart2.jpg\" /><br /><br />Kirby Smart will join \"Voice of the Dawgs\" Jeff Dantzler during this week's Bulldogs Live presented by Wells Fargo live at 7:06 p.m.",
+   "image": "https://georgiadogs.com/images/2025/8/5/25FB_BulldogsLive_Smart2.jpg?width=800",
+   "sourceLogo": "https://georgiadogs.com/favicon.ico",
+   "published": "2026-12-03T18:00:00+00:00"
   },
   {
    "title": "Five Georgia signees most likely to play in year one",
@@ -442,15 +451,6 @@
    "image": "https://georgiadogs.com/images/2026/11/30/26FB_GameDay_SECChamp.jpg?width=800",
    "sourceLogo": "https://georgiadogs.com/favicon.ico",
    "published": "2026-11-30T14:21:00+00:00"
-  },
-  {
-   "title": "Defense Caps Stellar Regular Season With Shutout",
-   "link": "https://georgiadogs.com/news/2026/11/28/football-defense-caps-stellar-regular-season-with-shutout",
-   "source": "Georgia Athletics",
-   "summary": "<img alt=\"26FB Frierson Feature - Georgia Tech\" src=\"https://georgiadogs.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/28/26FB_FriersonFeature_GT.jpg\" /><br /><br />Georgia's defense shut out Tech on Saturday, and held four of its last five opponents to 8 points or less",
-   "image": "https://georgiadogs.com/images/2026/11/28/26FB_FriersonFeature_GT.jpg?width=800",
-   "sourceLogo": "https://georgiadogs.com/favicon.ico",
-   "published": "2026-11-29T01:20:00+00:00"
   }
  ]
 }
