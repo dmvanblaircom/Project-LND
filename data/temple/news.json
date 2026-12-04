@@ -1,7 +1,16 @@
 {
  "team": "temple",
- "updated": "2026-12-03T22:08:02.240779+00:00",
+ "updated": "2026-12-04T15:08:04.321677+00:00",
  "items": [
+  {
+   "title": "The Scoop: S12, E18 - Temple's football makeover begins",
+   "link": "https://on3.com/sites/owl-scoop/news/the-scoop-s12-e18-temples-football-makeover-begins/",
+   "source": "OwlScoop",
+   "summary": "On this week's podcast, we talked about new offensive coordinator Nunzio Campanile, a split Temple hoops day against Villanova, and some of the Owls' 2027 football recruits.",
+   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/04090607/download-3.png",
+   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
+   "published": "2026-12-04T15:07:44+00:00"
+  },
   {
    "title": "Temple's 2027 class has a distinct South Jersey flavor",
    "link": "https://on3.com/sites/owl-scoop/news/temples-2027-class-has-a-distinct-south-jersey-flavor/",
@@ -217,15 +226,6 @@
    "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/11/17153223/Temple-afi-hookly-1-1.png",
    "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
    "published": "2026-11-18T13:00:00+00:00"
-  },
-  {
-   "title": "Temple adds Pleasantville playmaker Raliel Wiggins to 2027 class",
-   "link": "https://on3.com/sites/owl-scoop/news/temple-adds-pleasantville-playmaker-raliel-wiggins-to-2027-class/",
-   "source": "OwlScoop",
-   "summary": "Wiggins spoke with OwlScoop about his decision to commit to Temple, where he will be paired with his current high school teammate, Ta'kiesse Barnes.",
-   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/11/16174645/Raliel-Wiggins.png",
-   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
-   "published": "2026-11-17T07:00:00+00:00"
   }
  ]
 }
