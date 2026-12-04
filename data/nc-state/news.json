@@ -1,7 +1,16 @@
 {
  "team": "nc-state",
- "updated": "2026-12-04T21:07:59.571929+00:00",
+ "updated": "2026-12-04T22:08:13.181964+00:00",
  "items": [
+  {
+   "title": "NC State's Popo Aguirre Receives First Team All-ACC Honors",
+   "link": "https://www.si.com/college/ncstate/football/nc-state-popo-aguirre-receives-first-team-all-acc-honors?utm_source=RSS",
+   "source": "NC State On SI",
+   "summary": "NC State\u2019s Popo Aguirre (LB) earned conference honors today, earning a spot on the All-ACC Defensive First Team.",
+   "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4856,h_2731,x_0,y_112/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_wolfpack/01m91e4k9m5g5psm3f5p.jpg",
+   "sourceLogo": "https://images2.minutemediacdn.com/image/upload/v1720431406/SI/ON_SI-Favicon_B_96x96_3.ico",
+   "published": "2026-12-04T21:33:45+00:00"
+  },
   {
    "title": "The Run Down: NC State's new offensive line coach produces strong rushing numbers",
    "link": "https://on3.com/teams/nc-state-wolfpack/news/the-run-down-nc-states-new-offensive-line-coach-produces-strong-rushing-numbers/",
@@ -379,15 +388,6 @@
    "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4747,h_2670,x_0,y_83/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_wolfpack/01m6y9v3p8g9j563mbc1.jpg",
    "sourceLogo": "https://images2.minutemediacdn.com/image/upload/v1720431406/SI/ON_SI-Favicon_B_96x96_3.ico",
    "published": "2026-11-09T00:44:07+00:00"
-  },
-  {
-   "title": "NC State Get Rocked by Nate Sheppard and Duke: Now What For the Wolfpack?",
-   "link": "https://www.si.com/college/ncstate/football/nc-state-loses-to-duke-now-what-for-the-wolfpack?utm_source=RSS",
-   "source": "NC State On SI",
-   "summary": "Duke\u2019s Nate Sheppard had a field day at Carter-Finley Stadium on Saturday. We take a look back at what went wrong for the Wolfpack.",
-   "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4842,h_2723,x_0,y_350/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_wolfpack/01m6vvcqcprdmsvwwc7d.jpg",
-   "sourceLogo": "https://images2.minutemediacdn.com/image/upload/v1720431406/SI/ON_SI-Favicon_B_96x96_3.ico",
-   "published": "2026-11-07T22:35:03+00:00"
   }
  ]
 }
