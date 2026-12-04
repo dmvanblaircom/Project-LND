@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2229",
  "classYear": 2027,
- "listed": 20,
+ "listed": 19,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -29,8 +29,8 @@
    "city": "Philadelphia",
    "state": "MS",
    "grade": 74,
-   "rank": 84,
-   "positionRank": 20,
+   "rank": 86,
+   "positionRank": 21,
    "stateRank": 10,
    "status": "Signed"
   },
@@ -42,8 +42,8 @@
    "city": "Booneville",
    "state": "MS",
    "grade": 74,
-   "rank": 114,
-   "positionRank": 10,
+   "rank": 122,
+   "positionRank": 13,
    "stateRank": 13,
    "status": "Signed"
   },
@@ -55,8 +55,8 @@
    "city": "Jacksonville",
    "state": "NC",
    "grade": 74,
-   "rank": 115,
-   "positionRank": 5,
+   "rank": 123,
+   "positionRank": 6,
    "stateRank": 1,
    "status": "Signed"
   },
@@ -191,19 +191,6 @@
    "status": "Signed"
   },
   {
-   "id": "274491",
-   "name": "Jaylen Thanis",
-   "position": "DT",
-   "highSchool": "Carol City High School",
-   "city": "Miami",
-   "state": "FL",
-   "grade": 43,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Verbal"
-  },
-  {
    "id": "275128",
    "name": "Justus Payne",
    "position": "DT",
@@ -269,5 +256,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-03T08:40Z"
+ "fetchedAt": "2026-12-04T05:40Z"
 }
