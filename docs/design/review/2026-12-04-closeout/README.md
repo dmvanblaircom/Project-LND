@@ -101,7 +101,7 @@ See **Test results** at the end. In brief:
 
 - **`teams-390.jpg`:** Ohio State, Texas Tech, Oregon, UCLA, Navy and UConn in Team Style, and Ohio State in Suite Style.
 - **`venues-390.jpg`:** Notre Dame at home by day and live at night, Notre Dame at Ohio Stadium, and the stand-in for an unknown venue.
-- **Every PR:** 12 colour-extreme teams render Home and Game in the real app (`teamcheck`, `tools/teamsets/extremes.txt`).
+- **Every PR that touches the app, from #285 on:** 12 colour-extreme teams render Home and Game in the real app (`teamcheck`, `tools/teamsets/extremes.txt`). `tools/select-checks.js` skips it on docs-only PRs such as #301.
 - **All 138 teams** run after look-changing merges and on Thursdays in season (`teams.yml`).
 - **`herocontrastcheck`:** every word on every stage at WCAG AA for 138 teams, over the real photos by day and night.
 - **Fallbacks:**
