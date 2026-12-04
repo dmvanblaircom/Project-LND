@@ -1485,11 +1485,20 @@ function loadNews(force){
 // game-week rule Availability, Matchup and Stats use. It notes no source:
 // their freshness is not ours.
 var NEWS_OPP={ key:null, items:null, state:null, at:0, p:null };
-HOME.newsSide="us";
-function loadOppNews(force){
+// The fan's pick holds for the opponent it was made for: next week's opens
+// on ours again, and theirs is read only on a new tap (Codex, #305).
+HOME.newsSide={ side:"us", key:null };
+function oppNewsKey(){
   var o=oppAvailGame();
-  if(!o || !o.game.oppProviderId) return;
-  var key=o.game.id+":"+o.game.oppProviderId;
+  return o && o.game.oppProviderId ? o.game.id+":"+o.game.oppProviderId : null;
+}
+function newsSideShown(){
+  var k=oppNewsKey();
+  return k && HOME.newsSide.side==="them" && HOME.newsSide.key===k ? "them" : "us";
+}
+function loadOppNews(force){
+  var o=oppAvailGame(), key=oppNewsKey();
+  if(!key) return;
   if(NEWS_OPP.key!==key) NEWS_OPP={ key:key, items:null, state:null, at:0, p:null };  // another week: nothing carries over
   var st=NEWS_OPP;
   if(st.p || (!force && st.state==="ok" && Date.now()-st.at < NEWS_AGAIN)) return;
@@ -1521,7 +1530,7 @@ function newsSidesModel(){
   var o=oppAvailGame();
   if(!o || !o.game.oppProviderId) return null;
   var key=o.game.id+":"+o.game.oppProviderId, mine=NEWS_OPP.key===key;
-  return { side: HOME.newsSide==="them" ? "them" : "us",
+  return { side: newsSideShown(),
            usAbbr: TEAM.abbreviation || TEAM.name,
            abbr: o.game.oppAbbr || (o.team && o.team.abbr) || o.game.oppName || "",
            name: (o.team && o.team.name) || o.game.oppName || "",
@@ -2027,7 +2036,7 @@ document.addEventListener("click", function(e){
   var b=e.target.closest ? e.target.closest("#screenHome [data-news-side]") : null;
   if(!b) return;
   var side=b.getAttribute("data-news-side")==="them" ? "them" : "us", top=b.getBoundingClientRect().top;
-  HOME.newsSide=side;
+  HOME.newsSide={ side:side, key:oppNewsKey() };
   if(side==="them") loadOppNews();
   paintHome();
   var again=document.querySelector('#screenHome [data-news-side="'+side+'"]');
@@ -2138,7 +2147,7 @@ function showScreen(route){
   $("screenSchedule").hidden=!sched;
   $("screenRoster").hidden=!roster;
   $("screenOutlook").hidden=route.screen!=="outlook";
-  if(home){ paintHome(); loadNews(); if(HOME.newsSide==="them") loadOppNews(); }
+  if(home){ paintHome(); loadNews(); if(newsSideShown()==="them") loadOppNews(); }
   if(route.screen==="outlook") paintOutlook();
   if(MORE_HOSTS[route.screen]){ askVersion(); paintMore(); if(route.screen==="news") loadNews(); if(route.screen==="stats"){ if(route.view==="players") loadPlayers(); else loadStats(); } }
   if(game) paintGame();
