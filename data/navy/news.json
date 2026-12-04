@@ -1,7 +1,16 @@
 {
  "team": "navy",
- "updated": "2026-12-03T00:07:59.574362+00:00",
+ "updated": "2026-12-04T04:08:01.872538+00:00",
  "items": [
+  {
+   "title": "The Charlotte Debrief",
+   "link": "https://on3.com/sites/the-mid-report/news/the-charlotte-debrief/",
+   "source": "The Mid Report",
+   "summary": "The frustrating part of Navy's win over Charlotte wasn't that it was close. It was why it was close. On the other hand, the Navy offense showed something we haven't seen much of this season: the ability to put together long, sustained scoring drives without relying on the big play.",
+   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/03214952/Screenshot-2026-12-03-at-10.48.12-PM-e1796356284200.png",
+   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
+   "published": "2026-12-04T03:57:50+00:00"
+  },
   {
    "title": "CBS to Air Documentary Commemorating the 100th Anniversary of the Historic 1926 Army-Navy Game",
    "link": "https://navysports.com/news/2026/12/2/football-cbs-to-air-documentary-commemorating-the-100th-anniversary-of-the-historic-1926-army-navy-game.aspx",
@@ -217,15 +226,6 @@
    "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/11/08140112/DSC_1169.jpeg",
    "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
    "published": "2026-11-09T19:00:00+00:00"
-  },
-  {
-   "title": "Navy vs Temple - Pregame Photo Gallery",
-   "link": "https://on3.com/sites/the-mid-report/news/navy-vs-temple-pregame-photo-gallery/",
-   "source": "The Mid Report",
-   "summary": "Pregame photos from the Mids\u2019 game vs the Temple Owls on Saturday, Nov 7, 2026, as seen through the lens of staff photographer Alison Althouse.",
-   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/11/08100824/DSC_1072.jpeg",
-   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
-   "published": "2026-11-08T19:00:00+00:00"
   }
  ]
 }
