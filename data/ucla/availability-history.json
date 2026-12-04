@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "team": "ucla",
- "updated": "2026-12-03T12:08:52.449475+00:00",
+ "updated": "2026-12-04T01:08:49.504323+00:00",
  "reports": [
   {
    "schema": 1,
@@ -715,10 +715,10 @@
    "sourceLabel": "BigTen.org",
    "pdf": null,
    "parser": 1,
-   "fetchedAt": "2026-12-03T12:08:52.449475+00:00",
+   "fetchedAt": "2026-12-04T01:08:49.504323+00:00",
    "reported": true,
-   "effectiveAt": "2026-12-02",
-   "heading": "Initial",
+   "effectiveAt": "2026-12-03",
+   "heading": "Update 1",
    "kickoffDate": "2026-12-05",
    "game": "vs. Indiana",
    "players": [
