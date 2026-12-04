@@ -72,7 +72,7 @@ async function open(browser, base, opts) {
                                        timezoneId: "America/New_York", locale: "en-US", deviceScaleFactor: 1,
                                        reducedMotion: opts.still ? "reduce" : "no-preference" });
   var page = await ctx.newPage();
-  await page.clock.setSystemTime(new Date(FIXTURE_NOW));
+  await page.clock.setSystemTime(new Date(opts.now || FIXTURE_NOW));   // opts.now: another week of the same fixtures
   await page.addInitScript(function (st) {
     try { localStorage.setItem("suite-style", st); } catch (e) {}
     // Game's model, to repaint Game in each state
