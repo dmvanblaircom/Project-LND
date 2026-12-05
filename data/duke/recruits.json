@@ -43,7 +43,7 @@
    "state": "TX",
    "grade": 79,
    "rank": null,
-   "positionRank": 52,
+   "positionRank": 53,
    "stateRank": 69,
    "status": "Signed"
   },
@@ -121,7 +121,7 @@
    "state": "TX",
    "grade": 77,
    "rank": null,
-   "positionRank": 85,
+   "positionRank": 86,
    "stateRank": 117,
    "status": "Signed"
   },
@@ -213,7 +213,7 @@
    "grade": 76,
    "rank": null,
    "positionRank": 88,
-   "stateRank": 36,
+   "stateRank": 37,
    "status": "Signed"
   },
   {
@@ -226,7 +226,7 @@
    "grade": 75,
    "rank": null,
    "positionRank": 85,
-   "stateRank": 50,
+   "stateRank": 51,
    "status": "Signed"
   },
   {
@@ -243,5 +243,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-03T08:40Z"
+ "fetchedAt": "2026-12-05T02:10Z"
 }

@@ -82,7 +82,7 @@
    "state": "GA",
    "grade": 77,
    "rank": null,
-   "positionRank": 86,
+   "positionRank": 87,
    "stateRank": 115,
    "status": "Signed"
   },
@@ -148,7 +148,7 @@
    "grade": 75,
    "rank": null,
    "positionRank": 118,
-   "stateRank": 49,
+   "stateRank": 50,
    "status": "Signed"
   },
   {
@@ -160,7 +160,7 @@
    "state": "NJ",
    "grade": 75,
    "rank": null,
-   "positionRank": 119,
+   "positionRank": 120,
    "stateRank": 37,
    "status": "Signed"
   },
@@ -172,7 +172,7 @@
    "city": "Highland",
    "state": "UT",
    "grade": 74,
-   "rank": 134,
+   "rank": 135,
    "positionRank": 18,
    "stateRank": 3,
    "status": "Signed"
@@ -211,8 +211,8 @@
    "city": "Orem",
    "state": "UT",
    "grade": 73,
-   "rank": 198,
-   "positionRank": 13,
+   "rank": 200,
+   "positionRank": 14,
    "stateRank": 5,
    "status": "Signed"
   },
@@ -269,5 +269,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-04T05:09Z"
+ "fetchedAt": "2026-12-05T02:09Z"
 }

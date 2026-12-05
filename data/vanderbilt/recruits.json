@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "238",
  "classYear": 2027,
- "listed": 20,
+ "listed": 21,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -61,6 +61,19 @@
    "status": "Signed"
   },
   {
+   "id": "267522",
+   "name": "Jermaine Cobbins",
+   "position": "CB",
+   "highSchool": "Springfield High School",
+   "city": "Springfield",
+   "state": "TN",
+   "grade": 80,
+   "rank": null,
+   "positionRank": 30,
+   "stateRank": 15,
+   "status": "Verbal"
+  },
+  {
    "id": "260736",
    "name": "Matt Williams",
    "position": "CB",
@@ -69,7 +82,7 @@
    "state": "VA",
    "grade": 80,
    "rank": null,
-   "positionRank": 32,
+   "positionRank": 33,
    "stateRank": 6,
    "status": "Signed"
   },
@@ -226,7 +239,7 @@
    "grade": 74,
    "rank": null,
    "positionRank": 129,
-   "stateRank": 54,
+   "stateRank": 55,
    "status": "Signed"
   },
   {
@@ -252,7 +265,7 @@
    "grade": 72,
    "rank": null,
    "positionRank": 35,
-   "stateRank": 77,
+   "stateRank": 78,
    "status": "Verbal"
   },
   {
@@ -269,5 +282,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-03T08:43Z"
+ "fetchedAt": "2026-12-05T02:14Z"
 }

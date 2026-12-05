@@ -107,7 +107,7 @@
    "city": "DeSoto",
    "state": "TX",
    "grade": 74,
-   "rank": 110,
+   "rank": 111,
    "positionRank": 5,
    "stateRank": 7,
    "status": "Signed"
@@ -250,11 +250,11 @@
    "city": "Baton Rouge",
    "state": "LA",
    "grade": 4,
-   "rank": 269,
+   "rank": 271,
    "positionRank": null,
    "stateRank": null,
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-04T05:12Z"
+ "fetchedAt": "2026-12-05T02:13Z"
 }

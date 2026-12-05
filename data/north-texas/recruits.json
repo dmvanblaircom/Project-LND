@@ -146,7 +146,7 @@
    "city": "Galveston",
    "state": "TX",
    "grade": 73,
-   "rank": 222,
+   "rank": 224,
    "positionRank": 17,
    "stateRank": 21,
    "status": "Verbal"
@@ -251,7 +251,7 @@
    "state": "TX",
    "grade": 73,
    "rank": null,
-   "positionRank": 176,
+   "positionRank": 177,
    "stateRank": 238,
    "status": "Signed"
   },
@@ -277,7 +277,7 @@
    "state": "TX",
    "grade": 73,
    "rank": null,
-   "positionRank": 171,
+   "positionRank": 172,
    "stateRank": 234,
    "status": "Signed"
   },
@@ -386,5 +386,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-04T05:11Z"
+ "fetchedAt": "2026-12-05T02:12Z"
 }

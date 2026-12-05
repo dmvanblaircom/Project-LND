@@ -109,7 +109,7 @@
    "grade": 79,
    "rank": null,
    "positionRank": 32,
-   "stateRank": 16,
+   "stateRank": 17,
    "status": "Signed"
   },
   {
@@ -121,7 +121,7 @@
    "state": "GA",
    "grade": 79,
    "rank": null,
-   "positionRank": 49,
+   "positionRank": 50,
    "stateRank": 64,
    "status": "Signed"
   },
@@ -148,7 +148,7 @@
    "grade": 78,
    "rank": null,
    "positionRank": 40,
-   "stateRank": 22,
+   "stateRank": 23,
    "status": "Signed"
   },
   {
@@ -161,7 +161,7 @@
    "grade": 78,
    "rank": null,
    "positionRank": 58,
-   "stateRank": 24,
+   "stateRank": 25,
    "status": "Signed"
   },
   {
@@ -187,7 +187,7 @@
    "grade": 76,
    "rank": null,
    "positionRank": 58,
-   "stateRank": 32,
+   "stateRank": 33,
    "status": "Signed"
   },
   {
@@ -226,7 +226,7 @@
    "grade": 75,
    "rank": null,
    "positionRank": 72,
-   "stateRank": 41,
+   "stateRank": 42,
    "status": "Signed"
   },
   {
@@ -239,7 +239,7 @@
    "grade": 74,
    "rank": null,
    "positionRank": 145,
-   "stateRank": 58,
+   "stateRank": 59,
    "status": "Signed"
   },
   {
@@ -269,5 +269,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-03T08:42Z"
+ "fetchedAt": "2026-12-05T02:13Z"
 }

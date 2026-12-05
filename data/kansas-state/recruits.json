@@ -56,7 +56,7 @@
    "state": "TX",
    "grade": 79,
    "rank": null,
-   "positionRank": 47,
+   "positionRank": 48,
    "stateRank": 63,
    "status": "Signed"
   },
@@ -265,7 +265,7 @@
    "grade": 75,
    "rank": null,
    "positionRank": 48,
-   "stateRank": 39,
+   "stateRank": 40,
    "status": "Signed"
   },
   {
@@ -303,7 +303,7 @@
    "state": "TX",
    "grade": 75,
    "rank": null,
-   "positionRank": 137,
+   "positionRank": 138,
    "stateRank": 180,
    "status": "Signed"
   },
@@ -315,7 +315,7 @@
    "city": "Topeka",
    "state": "KS",
    "grade": 74,
-   "rank": 129,
+   "rank": 130,
    "positionRank": 8,
    "stateRank": 1,
    "status": "Signed"
@@ -329,7 +329,7 @@
    "state": "GA",
    "grade": 74,
    "rank": null,
-   "positionRank": 147,
+   "positionRank": 148,
    "stateRank": 161,
    "status": "Signed"
   },
@@ -367,7 +367,7 @@
    "city": "Miami",
    "state": "OK",
    "grade": 73,
-   "rank": 181,
+   "rank": 182,
    "positionRank": 15,
    "stateRank": 7,
    "status": "Signed"
@@ -386,5 +386,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-04T05:10Z"
+ "fetchedAt": "2026-12-05T02:11Z"
 }

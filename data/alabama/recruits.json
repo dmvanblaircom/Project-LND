@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "333",
  "classYear": 2027,
- "listed": 23,
+ "listed": 24,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -100,6 +100,19 @@
    "status": "Verbal"
   },
   {
+   "id": "274624",
+   "name": "David Giwa",
+   "position": "OG",
+   "highSchool": null,
+   "city": "Kennesaw",
+   "state": "GA",
+   "grade": 79,
+   "rank": 4,
+   "positionRank": 1,
+   "stateRank": 1,
+   "status": "Signed"
+  },
+  {
    "id": "274627",
    "name": "Hayden Lowe",
    "position": "DE",
@@ -173,7 +186,7 @@
    "state": "GA",
    "grade": 77,
    "rank": null,
-   "positionRank": 87,
+   "positionRank": 88,
    "stateRank": 116,
    "status": "Signed"
   },
@@ -212,7 +225,7 @@
    "state": "AL",
    "grade": 76,
    "rank": null,
-   "positionRank": 112,
+   "positionRank": 113,
    "stateRank": 52,
    "status": "Signed"
   },
@@ -304,9 +317,9 @@
    "grade": 74,
    "rank": null,
    "positionRank": 84,
-   "stateRank": 57,
+   "stateRank": 58,
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-04T05:09Z"
+ "fetchedAt": "2026-12-05T02:09Z"
 }

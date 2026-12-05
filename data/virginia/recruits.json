@@ -30,7 +30,7 @@
    "state": "FL",
    "grade": 77,
    "rank": null,
-   "positionRank": 79,
+   "positionRank": 80,
    "stateRank": 92,
    "status": "Signed"
   },
@@ -121,7 +121,7 @@
    "state": "VA",
    "grade": 76,
    "rank": null,
-   "positionRank": 114,
+   "positionRank": 115,
    "stateRank": 29,
    "status": "Signed"
   },
@@ -191,5 +191,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-03T08:43Z"
+ "fetchedAt": "2026-12-05T02:14Z"
 }

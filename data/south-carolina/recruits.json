@@ -161,7 +161,7 @@
    "grade": 79,
    "rank": null,
    "positionRank": 20,
-   "stateRank": 19,
+   "stateRank": 20,
    "status": "Signed"
   },
   {
@@ -173,7 +173,7 @@
    "state": "GA",
    "grade": 79,
    "rank": null,
-   "positionRank": 45,
+   "positionRank": 46,
    "stateRank": 56,
    "status": "Signed"
   },
@@ -269,5 +269,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-03T08:42Z"
+ "fetchedAt": "2026-12-05T02:13Z"
 }

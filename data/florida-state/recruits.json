@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "52",
  "classYear": 2027,
- "listed": 19,
+ "listed": 18,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -72,19 +72,6 @@
    "positionRank": 43,
    "stateRank": 34,
    "status": "Signed"
-  },
-  {
-   "id": "274624",
-   "name": "David Giwa",
-   "position": "OG",
-   "highSchool": null,
-   "city": "Kennesaw",
-   "state": "GA",
-   "grade": 79,
-   "rank": 4,
-   "positionRank": 1,
-   "stateRank": 1,
-   "status": "Verbal"
   },
   {
    "id": "264887",
@@ -256,5 +243,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-04T05:10Z"
+ "fetchedAt": "2026-12-05T02:10Z"
 }

@@ -120,7 +120,7 @@
    "city": "Pensacola",
    "state": "FL",
    "grade": 75,
-   "rank": 72,
+   "rank": 73,
    "positionRank": 7,
    "stateRank": 8,
    "status": "Signed"
@@ -147,7 +147,7 @@
    "state": "CA",
    "grade": 75,
    "rank": null,
-   "positionRank": 140,
+   "positionRank": 141,
    "stateRank": 116,
    "status": "Signed"
   },
@@ -185,9 +185,9 @@
    "city": "Long Beach",
    "state": "CA",
    "grade": 74,
-   "rank": 130,
+   "rank": 131,
    "positionRank": 9,
-   "stateRank": 21,
+   "stateRank": 22,
    "status": "Signed"
   },
   {
@@ -217,5 +217,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-04T05:10Z"
+ "fetchedAt": "2026-12-05T02:11Z"
 }

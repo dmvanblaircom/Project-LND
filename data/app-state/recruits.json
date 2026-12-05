@@ -30,7 +30,7 @@
    "state": "GA",
    "grade": 78,
    "rank": null,
-   "positionRank": 58,
+   "positionRank": 59,
    "stateRank": 86,
    "status": "Signed"
   },
@@ -43,7 +43,7 @@
    "state": "SC",
    "grade": 77,
    "rank": null,
-   "positionRank": 89,
+   "positionRank": 90,
    "stateRank": 14,
    "status": "Signed"
   },
@@ -82,7 +82,7 @@
    "state": "FL",
    "grade": 76,
    "rank": null,
-   "positionRank": 105,
+   "positionRank": 106,
    "stateRank": 113,
    "status": "Signed"
   },
@@ -95,7 +95,7 @@
    "state": "GA",
    "grade": 75,
    "rank": null,
-   "positionRank": 134,
+   "positionRank": 135,
    "stateRank": 153,
    "status": "Signed"
   },
@@ -133,7 +133,7 @@
    "city": "Lewisville",
    "state": "TX",
    "grade": 74,
-   "rank": 163,
+   "rank": 164,
    "positionRank": 15,
    "stateRank": 13,
    "status": "Signed"
@@ -160,7 +160,7 @@
    "state": "GA",
    "grade": 74,
    "rank": null,
-   "positionRank": 164,
+   "positionRank": 165,
    "stateRank": 183,
    "status": "Signed"
   },
@@ -269,5 +269,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-04T05:09Z"
+ "fetchedAt": "2026-12-05T02:09Z"
 }

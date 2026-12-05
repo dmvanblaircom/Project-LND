@@ -134,7 +134,7 @@
    "state": "FL",
    "grade": 79,
    "rank": null,
-   "positionRank": 46,
+   "positionRank": 47,
    "stateRank": 44,
    "status": "Signed"
   },
@@ -269,5 +269,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-03T08:41Z"
+ "fetchedAt": "2026-12-05T02:12Z"
 }

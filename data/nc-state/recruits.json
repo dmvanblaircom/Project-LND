@@ -108,7 +108,7 @@
    "state": "NC",
    "grade": 77,
    "rank": null,
-   "positionRank": 80,
+   "positionRank": 81,
    "stateRank": 30,
    "status": "Signed"
   },
@@ -282,5 +282,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-03T08:41Z"
+ "fetchedAt": "2026-12-05T02:12Z"
 }

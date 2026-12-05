@@ -57,7 +57,7 @@
    "grade": 75,
    "rank": null,
    "positionRank": 17,
-   "stateRank": 40,
+   "stateRank": 41,
    "status": "Signed"
   },
   {
@@ -68,7 +68,7 @@
    "city": "Mansfield",
    "state": "TX",
    "grade": 74,
-   "rank": 117,
+   "rank": 118,
    "positionRank": 9,
    "stateRank": 10,
    "status": "Signed"
@@ -109,7 +109,7 @@
    "grade": 73,
    "rank": null,
    "positionRank": 132,
-   "stateRank": 68,
+   "stateRank": 69,
    "status": "Verbal"
   },
   {
@@ -134,7 +134,7 @@
    "state": "FL",
    "grade": 73,
    "rank": null,
-   "positionRank": 181,
+   "positionRank": 182,
    "stateRank": 209,
    "status": "Signed"
   },
@@ -161,7 +161,7 @@
    "grade": 72,
    "rank": null,
    "positionRank": 203,
-   "stateRank": 76,
+   "stateRank": 77,
    "status": "Signed"
   },
   {
@@ -321,5 +321,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-04T05:13Z"
+ "fetchedAt": "2026-12-05T02:14Z"
 }

@@ -160,7 +160,7 @@
    "state": "NC",
    "grade": 78,
    "rank": null,
-   "positionRank": 61,
+   "positionRank": 62,
    "stateRank": 24,
    "status": "Signed"
   },
@@ -173,7 +173,7 @@
    "state": "OH",
    "grade": 77,
    "rank": null,
-   "positionRank": 88,
+   "positionRank": 89,
    "stateRank": 34,
    "status": "Signed"
   },
@@ -212,7 +212,7 @@
    "state": "MD",
    "grade": 77,
    "rank": null,
-   "positionRank": 75,
+   "positionRank": 76,
    "stateRank": 23,
    "status": "Signed"
   },
@@ -230,5 +230,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-03T08:40Z"
+ "fetchedAt": "2026-12-05T02:11Z"
 }

@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "166",
  "classYear": 2027,
- "listed": 6,
+ "listed": 5,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -16,7 +16,7 @@
    "city": "Tipp City",
    "state": "OH",
    "grade": 74,
-   "rank": 161,
+   "rank": 162,
    "positionRank": 6,
    "stateRank": 3,
    "status": "Verbal"
@@ -33,19 +33,6 @@
    "positionRank": 67,
    "stateRank": 2,
    "status": "Signed"
-  },
-  {
-   "id": "274602",
-   "name": "Brayden Mendoza",
-   "position": "OT",
-   "highSchool": "Chandler High School",
-   "city": "Chandler",
-   "state": "AZ",
-   "grade": 43,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Verbal"
   },
   {
    "id": "273238",
@@ -87,5 +74,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-04T05:11Z"
+ "fetchedAt": "2026-12-05T02:12Z"
 }

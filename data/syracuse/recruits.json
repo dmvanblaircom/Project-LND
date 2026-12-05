@@ -95,7 +95,7 @@
    "state": "PA",
    "grade": 77,
    "rank": null,
-   "positionRank": 69,
+   "positionRank": 70,
    "stateRank": 25,
    "status": "Signed"
   },
@@ -308,5 +308,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-03T08:42Z"
+ "fetchedAt": "2026-12-05T02:13Z"
 }

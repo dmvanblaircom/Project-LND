@@ -82,7 +82,7 @@
    "state": "CO",
    "grade": 77,
    "rank": null,
-   "positionRank": 71,
+   "positionRank": 72,
    "stateRank": 5,
    "status": "Signed"
   },
@@ -321,5 +321,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-03T08:41Z"
+ "fetchedAt": "2026-12-05T02:12Z"
 }

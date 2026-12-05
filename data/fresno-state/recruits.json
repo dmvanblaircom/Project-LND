@@ -42,9 +42,9 @@
    "city": "Huntington Beach",
    "state": "CA",
    "grade": 74,
-   "rank": 87,
+   "rank": 88,
    "positionRank": 10,
-   "stateRank": 14,
+   "stateRank": 15,
    "status": "Signed"
   },
   {
@@ -55,9 +55,9 @@
    "city": "Bakersfield",
    "state": "CA",
    "grade": 74,
-   "rank": 126,
+   "rank": 127,
    "positionRank": 7,
-   "stateRank": 20,
+   "stateRank": 21,
    "status": "Signed"
   },
   {
@@ -120,9 +120,9 @@
    "city": "Brentwood",
    "state": "CA",
    "grade": 73,
-   "rank": 232,
+   "rank": 234,
    "positionRank": 41,
-   "stateRank": 43,
+   "stateRank": 44,
    "status": "Signed"
   },
   {
@@ -347,5 +347,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-04T05:10Z"
+ "fetchedAt": "2026-12-05T02:10Z"
 }

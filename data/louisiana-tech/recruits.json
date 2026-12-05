@@ -29,7 +29,7 @@
    "city": "Edna",
    "state": "TX",
    "grade": 75,
-   "rank": 60,
+   "rank": 61,
    "positionRank": 8,
    "stateRank": 3,
    "status": "Signed"
@@ -42,7 +42,7 @@
    "city": "Baton Rouge",
    "state": "LA",
    "grade": 74,
-   "rank": 88,
+   "rank": 89,
    "positionRank": 22,
    "stateRank": 3,
    "status": "Signed"
@@ -55,7 +55,7 @@
    "city": "Sparks",
    "state": "NV",
    "grade": 74,
-   "rank": 119,
+   "rank": 120,
    "positionRank": 12,
    "stateRank": 5,
    "status": "Signed"
@@ -68,7 +68,7 @@
    "city": "Saint Petersburg",
    "state": "FL",
    "grade": 74,
-   "rank": 119,
+   "rank": 120,
    "positionRank": 7,
    "stateRank": 11,
    "status": "Signed"
@@ -83,7 +83,7 @@
    "grade": 73,
    "rank": null,
    "positionRank": 118,
-   "stateRank": 69,
+   "stateRank": 70,
    "status": "Signed"
   },
   {
@@ -94,8 +94,8 @@
    "city": "Ackerman",
    "state": "MS",
    "grade": 72,
-   "rank": 266,
-   "positionRank": 19,
+   "rank": 268,
+   "positionRank": 20,
    "stateRank": 49,
    "status": "Signed"
   },
@@ -211,7 +211,7 @@
    "city": "Claremont",
    "state": "CA",
    "grade": 4,
-   "rank": 269,
+   "rank": 271,
    "positionRank": null,
    "stateRank": null,
    "status": "Signed"
@@ -224,11 +224,11 @@
    "city": "Madison",
    "state": "MS",
    "grade": 4,
-   "rank": 269,
+   "rank": 271,
    "positionRank": null,
    "stateRank": null,
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-04T05:11Z"
+ "fetchedAt": "2026-12-05T02:11Z"
 }

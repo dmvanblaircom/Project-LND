@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2032",
  "classYear": 2027,
- "listed": 18,
+ "listed": 17,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -22,19 +22,6 @@
    "status": "Signed"
   },
   {
-   "id": "273626",
-   "name": "Xzavier Pfister",
-   "position": "DE",
-   "highSchool": "Brookwood High School",
-   "city": "Snellville",
-   "state": "GA",
-   "grade": 74,
-   "rank": null,
-   "positionRank": 155,
-   "stateRank": 177,
-   "status": "Verbal"
-  },
-  {
    "id": "272994",
    "name": "Braiden Howard",
    "position": "CB",
@@ -43,7 +30,7 @@
    "state": "AL",
    "grade": 73,
    "rank": null,
-   "positionRank": 174,
+   "positionRank": 175,
    "stateRank": 76,
    "status": "Signed"
   },
@@ -57,7 +44,7 @@
    "grade": 73,
    "rank": null,
    "positionRank": 99,
-   "stateRank": 70,
+   "stateRank": 71,
    "status": "Signed"
   },
   {
@@ -243,5 +230,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-04T05:09Z"
+ "fetchedAt": "2026-12-05T02:09Z"
 }

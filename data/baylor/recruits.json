@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "239",
  "classYear": 2027,
- "listed": 19,
+ "listed": 20,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -178,6 +178,19 @@
    "status": "Signed"
   },
   {
+   "id": "274490",
+   "name": "Dalton Walker",
+   "position": "RB",
+   "highSchool": "Elkhart High School",
+   "city": "Elkhart",
+   "state": "TX",
+   "grade": 73,
+   "rank": null,
+   "positionRank": 127,
+   "stateRank": 228,
+   "status": "Signed"
+  },
+  {
    "id": "272648",
    "name": "Ethan Boyd",
    "position": "OG",
@@ -256,5 +269,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-04T05:09Z"
+ "fetchedAt": "2026-12-05T02:09Z"
 }

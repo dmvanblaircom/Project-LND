@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "16",
  "classYear": 2027,
- "listed": 24,
+ "listed": 26,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -68,9 +68,9 @@
    "city": "San Bruno",
    "state": "CA",
    "grade": 74,
-   "rank": 92,
+   "rank": 93,
    "positionRank": 7,
-   "stateRank": 17,
+   "stateRank": 18,
    "status": "Signed"
   },
   {
@@ -95,7 +95,7 @@
    "state": "CA",
    "grade": 74,
    "rank": null,
-   "positionRank": 150,
+   "positionRank": 151,
    "stateRank": 122,
    "status": "Signed"
   },
@@ -107,9 +107,9 @@
    "city": "Gilroy",
    "state": "CA",
    "grade": 73,
-   "rank": 257,
-   "positionRank": 24,
-   "stateRank": 45,
+   "rank": 259,
+   "positionRank": 25,
+   "stateRank": 46,
    "status": "Signed"
   },
   {
@@ -230,6 +230,32 @@
    "status": "Signed"
   },
   {
+   "id": "273422",
+   "name": "Jaylin Jones",
+   "position": "DE",
+   "highSchool": "Westfield High School",
+   "city": "Houston",
+   "state": "TX",
+   "grade": 43,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
+  },
+  {
+   "id": "273421",
+   "name": "Jordin Jones",
+   "position": "OLB",
+   "highSchool": "Westfield High School",
+   "city": "Houston",
+   "state": "TX",
+   "grade": 43,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
+  },
+  {
    "id": "273540",
    "name": "Kamareion Bell",
    "position": "S",
@@ -321,5 +347,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-04T05:12Z"
+ "fetchedAt": "2026-12-05T02:13Z"
 }

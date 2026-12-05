@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "259",
  "classYear": 2027,
- "listed": 23,
+ "listed": 22,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -82,7 +82,7 @@
    "state": "GA",
    "grade": 80,
    "rank": null,
-   "positionRank": 37,
+   "positionRank": 38,
    "stateRank": 49,
    "status": "Signed"
   },
@@ -122,7 +122,7 @@
    "grade": 79,
    "rank": null,
    "positionRank": 20,
-   "stateRank": 17,
+   "stateRank": 18,
    "status": "Signed"
   },
   {
@@ -137,19 +137,6 @@
    "positionRank": 45,
    "stateRank": 16,
    "status": "Signed"
-  },
-  {
-   "id": "268541",
-   "name": "Austin Barrett",
-   "position": "CB",
-   "highSchool": "Paramus Catholic High School",
-   "city": "Paramus",
-   "state": "NJ",
-   "grade": 78,
-   "rank": null,
-   "positionRank": 55,
-   "stateRank": 15,
-   "status": "Verbal"
   },
   {
    "id": "271656",
@@ -173,7 +160,7 @@
    "state": "GA",
    "grade": 78,
    "rank": null,
-   "positionRank": 54,
+   "positionRank": 55,
    "stateRank": 76,
    "status": "Signed"
   },
@@ -308,5 +295,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-03T08:43Z"
+ "fetchedAt": "2026-12-05T02:14Z"
 }

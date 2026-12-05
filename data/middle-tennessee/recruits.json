@@ -5,9 +5,22 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2393",
  "classYear": 2027,
- "listed": 14,
+ "listed": 15,
  "committedElsewhere": 0,
  "recruits": [
+  {
+   "id": "271287",
+   "name": "Dallas Pauldo",
+   "position": "DE",
+   "highSchool": "Rockvale High School",
+   "city": "Rockvale",
+   "state": "TN",
+   "grade": 78,
+   "rank": null,
+   "positionRank": 68,
+   "stateRank": 24,
+   "status": "Signed"
+  },
   {
    "id": "274889",
    "name": "Isaiah Bird-Winston",
@@ -16,7 +29,7 @@
    "city": "Minneapolis",
    "state": "MN",
    "grade": 74,
-   "rank": 82,
+   "rank": 83,
    "positionRank": 4,
    "stateRank": 2,
    "status": "Signed"
@@ -57,7 +70,7 @@
    "grade": 73,
    "rank": null,
    "positionRank": 238,
-   "stateRank": 67,
+   "stateRank": 68,
    "status": "Signed"
   },
   {
@@ -70,7 +83,7 @@
    "grade": 73,
    "rank": null,
    "positionRank": 14,
-   "stateRank": 72,
+   "stateRank": 73,
    "status": "Signed"
   },
   {
@@ -191,5 +204,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-04T05:11Z"
+ "fetchedAt": "2026-12-05T02:11Z"
 }

@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "130",
  "classYear": 2027,
- "listed": 25,
+ "listed": 26,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -160,9 +160,22 @@
    "state": "CA",
    "grade": 80,
    "rank": null,
-   "positionRank": 33,
+   "positionRank": 34,
    "stateRank": 29,
    "status": "Signed"
+  },
+  {
+   "id": "266362",
+   "name": "Troy Bowens",
+   "position": "DE",
+   "highSchool": "Sutter Union High School",
+   "city": "Sutter",
+   "state": "CA",
+   "grade": 80,
+   "rank": null,
+   "positionRank": 39,
+   "stateRank": 32,
+   "status": "Verbal"
   },
   {
    "id": "266384",
@@ -264,7 +277,7 @@
    "state": "UT",
    "grade": 75,
    "rank": null,
-   "positionRank": 121,
+   "positionRank": 122,
    "stateRank": 26,
    "status": "Signed"
   },
@@ -334,5 +347,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-03T08:41Z"
+ "fetchedAt": "2026-12-05T02:11Z"
 }

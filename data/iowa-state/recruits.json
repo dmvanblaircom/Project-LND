@@ -134,7 +134,7 @@
    "state": "FL",
    "grade": 76,
    "rank": null,
-   "positionRank": 110,
+   "positionRank": 111,
    "stateRank": 119,
    "status": "Signed"
   },
@@ -172,7 +172,7 @@
    "city": "Austin",
    "state": "TX",
    "grade": 74,
-   "rank": 118,
+   "rank": 119,
    "positionRank": 11,
    "stateRank": 11,
    "status": "Signed"
@@ -252,7 +252,7 @@
    "grade": 74,
    "rank": null,
    "positionRank": 10,
-   "stateRank": 63,
+   "stateRank": 64,
    "status": "Signed"
   },
   {
@@ -321,5 +321,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-04T05:10Z"
+ "fetchedAt": "2026-12-05T02:11Z"
 }

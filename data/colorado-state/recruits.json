@@ -43,7 +43,7 @@
    "state": "CA",
    "grade": 76,
    "rank": null,
-   "positionRank": 113,
+   "positionRank": 114,
    "stateRank": 94,
    "status": "Signed"
   },
@@ -269,5 +269,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-04T05:09Z"
+ "fetchedAt": "2026-12-05T02:10Z"
 }

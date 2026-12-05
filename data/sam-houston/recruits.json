@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2534",
  "classYear": 2027,
- "listed": 15,
+ "listed": 14,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -33,19 +33,6 @@
    "positionRank": 217,
    "stateRank": 287,
    "status": "Signed"
-  },
-  {
-   "id": "274617",
-   "name": "Trevor Golightly",
-   "position": "QB-PP",
-   "highSchool": "Edgewood High School",
-   "city": "Edgewood",
-   "state": "TX",
-   "grade": 71,
-   "rank": null,
-   "positionRank": 105,
-   "stateRank": 289,
-   "status": "Verbal"
   },
   {
    "id": "273718",
@@ -198,11 +185,11 @@
    "city": "San Jose",
    "state": "CA",
    "grade": 4,
-   "rank": 269,
+   "rank": 271,
    "positionRank": null,
    "stateRank": null,
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-04T05:12Z"
+ "fetchedAt": "2026-12-05T02:13Z"
 }

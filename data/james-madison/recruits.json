@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "256",
  "classYear": 2027,
- "listed": 20,
+ "listed": 21,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -243,6 +243,19 @@
    "status": "Signed"
   },
   {
+   "id": "273465",
+   "name": "Jamon Holmes",
+   "position": "RB",
+   "highSchool": "Whitmer High School",
+   "city": "Toledo",
+   "state": "OH",
+   "grade": 72,
+   "rank": null,
+   "positionRank": 159,
+   "stateRank": 89,
+   "status": "Signed"
+  },
+  {
    "id": "274482",
    "name": "Simon Fassberg",
    "position": "QB-PP",
@@ -269,5 +282,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-04T05:10Z"
+ "fetchedAt": "2026-12-05T02:11Z"
 }

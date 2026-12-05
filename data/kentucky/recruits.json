@@ -329,7 +329,7 @@
    "state": "AL",
    "grade": 77,
    "rank": null,
-   "positionRank": 82,
+   "positionRank": 83,
    "stateRank": 42,
    "status": "Signed"
   },
@@ -342,8 +342,8 @@
    "state": "TN",
    "grade": 77,
    "rank": null,
-   "positionRank": 74,
-   "stateRank": 30,
+   "positionRank": 75,
+   "stateRank": 31,
    "status": "Signed"
   },
   {
@@ -380,7 +380,7 @@
    "city": "Nelsonville",
    "state": "OH",
    "grade": 74,
-   "rank": 151,
+   "rank": 152,
    "positionRank": 21,
    "stateRank": 2,
    "status": "Signed"
@@ -399,5 +399,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-04T05:10Z"
+ "fetchedAt": "2026-12-05T02:11Z"
 }

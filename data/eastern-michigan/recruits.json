@@ -29,7 +29,7 @@
    "city": "Lansing",
    "state": "MI",
    "grade": 74,
-   "rank": 174,
+   "rank": 175,
    "positionRank": 34,
    "stateRank": 2,
    "status": "Signed"
@@ -55,7 +55,7 @@
    "city": "Houston",
    "state": "TX",
    "grade": 73,
-   "rank": 196,
+   "rank": 198,
    "positionRank": 23,
    "stateRank": 17,
    "status": "Signed"
@@ -68,8 +68,8 @@
    "city": "Columbia",
    "state": "MO",
    "grade": 73,
-   "rank": 218,
-   "positionRank": 18,
+   "rank": 220,
+   "positionRank": 19,
    "stateRank": 5,
    "status": "Signed"
   },
@@ -295,5 +295,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-04T05:09Z"
+ "fetchedAt": "2026-12-05T02:10Z"
 }

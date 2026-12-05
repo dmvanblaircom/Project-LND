@@ -19,7 +19,7 @@
    "rank": 28,
    "positionRank": 7,
    "stateRank": 6,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "261531",
@@ -160,7 +160,7 @@
    "state": "WA",
    "grade": 79,
    "rank": null,
-   "positionRank": 51,
+   "positionRank": 52,
    "stateRank": 5,
    "status": "Signed"
   },
@@ -334,5 +334,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-03T08:43Z"
+ "fetchedAt": "2026-12-05T02:14Z"
 }

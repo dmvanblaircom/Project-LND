@@ -160,7 +160,7 @@
    "state": "AL",
    "grade": 74,
    "rank": null,
-   "positionRank": 159,
+   "positionRank": 160,
    "stateRank": 67,
    "status": "Signed"
   },
@@ -199,7 +199,7 @@
    "state": "AL",
    "grade": 73,
    "rank": null,
-   "positionRank": 183,
+   "positionRank": 184,
    "stateRank": 83,
    "status": "Verbal"
   },
@@ -264,7 +264,7 @@
    "state": "NC",
    "grade": 72,
    "rank": null,
-   "positionRank": 195,
+   "positionRank": 196,
    "stateRank": 64,
    "status": "Signed"
   },
@@ -278,7 +278,7 @@
    "grade": 72,
    "rank": null,
    "positionRank": 143,
-   "stateRank": 75,
+   "stateRank": 76,
    "status": "Signed"
   },
   {
@@ -334,5 +334,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-03T08:40Z"
+ "fetchedAt": "2026-12-05T02:10Z"
 }

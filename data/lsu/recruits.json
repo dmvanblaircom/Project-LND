@@ -251,7 +251,7 @@
    "state": "AL",
    "grade": 76,
    "rank": null,
-   "positionRank": 104,
+   "positionRank": 105,
    "stateRank": 50,
    "status": "Signed"
   },
@@ -289,8 +289,8 @@
    "city": "Amory",
    "state": "MS",
    "grade": 74,
-   "rank": 84,
-   "positionRank": 5,
+   "rank": 85,
+   "positionRank": 6,
    "stateRank": 9,
    "status": "Signed"
   },
@@ -334,5 +334,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-04T05:11Z"
+ "fetchedAt": "2026-12-05T02:11Z"
 }

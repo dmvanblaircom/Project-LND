@@ -29,7 +29,7 @@
    "city": "Henderson",
    "state": "NV",
    "grade": 73,
-   "rank": 237,
+   "rank": 239,
    "positionRank": 24,
    "stateRank": 9,
    "status": "Signed"
@@ -42,9 +42,9 @@
    "city": "Fresno",
    "state": "CA",
    "grade": 73,
-   "rank": 257,
+   "rank": 259,
    "positionRank": 5,
-   "stateRank": 45,
+   "stateRank": 46,
    "status": "Signed"
   },
   {
@@ -69,7 +69,7 @@
    "state": "AZ",
    "grade": 73,
    "rank": null,
-   "positionRank": 184,
+   "positionRank": 185,
    "stateRank": 43,
    "status": "Signed"
   },
@@ -237,11 +237,11 @@
    "city": "Denver",
    "state": "CO",
    "grade": 4,
-   "rank": 269,
+   "rank": 271,
    "positionRank": null,
    "stateRank": null,
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-04T05:11Z"
+ "fetchedAt": "2026-12-05T02:12Z"
 }

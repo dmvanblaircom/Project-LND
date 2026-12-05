@@ -82,7 +82,7 @@
    "state": "OH",
    "grade": 73,
    "rank": null,
-   "positionRank": 172,
+   "positionRank": 173,
    "stateRank": 70,
    "status": "Signed"
   },
@@ -282,5 +282,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-03T08:41Z"
+ "fetchedAt": "2026-12-05T02:12Z"
 }

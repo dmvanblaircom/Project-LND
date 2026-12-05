@@ -48,19 +48,6 @@
    "status": "Signed"
   },
   {
-   "id": "272945",
-   "name": "A.J. Phillips",
-   "position": "TE-Y",
-   "highSchool": "Franklin High School",
-   "city": "Franklin",
-   "state": "TX",
-   "grade": 73,
-   "rank": null,
-   "positionRank": 28,
-   "stateRank": 255,
-   "status": "Verbal"
-  },
-  {
    "id": "273634",
    "name": "Caleb Peagler",
    "position": "RB",
@@ -74,19 +61,6 @@
    "status": "Verbal"
   },
   {
-   "id": "274490",
-   "name": "Dalton Walker",
-   "position": "RB",
-   "highSchool": "Elkhart High School",
-   "city": "Elkhart",
-   "state": "TX",
-   "grade": 73,
-   "rank": null,
-   "positionRank": 127,
-   "stateRank": 228,
-   "status": "Verbal"
-  },
-  {
    "id": "273145",
    "name": "Simon Johnson-Watson",
    "position": "OT",
@@ -97,6 +71,32 @@
    "rank": null,
    "positionRank": 172,
    "stateRank": 275,
+   "status": "Signed"
+  },
+  {
+   "id": "275201",
+   "name": "Albert Parker",
+   "position": "S",
+   "highSchool": "Timpson High School",
+   "city": "Timpson",
+   "state": "TX",
+   "grade": 43,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
+  },
+  {
+   "id": "275202",
+   "name": "Josh Johnson",
+   "position": "S",
+   "highSchool": "Davenport High School",
+   "city": "San Antonio",
+   "state": "TX",
+   "grade": 43,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
    "status": "Signed"
   },
   {
@@ -120,11 +120,11 @@
    "city": "East Bernard",
    "state": "TX",
    "grade": 4,
-   "rank": 269,
+   "rank": 271,
    "positionRank": null,
    "stateRank": null,
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-04T05:13Z"
+ "fetchedAt": "2026-12-05T02:14Z"
 }

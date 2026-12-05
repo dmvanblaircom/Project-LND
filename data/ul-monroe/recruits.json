@@ -16,7 +16,7 @@
    "city": "Ocean Springs",
    "state": "MS",
    "grade": 74,
-   "rank": 175,
+   "rank": 176,
    "positionRank": 14,
    "stateRank": 25,
    "status": "Signed"
@@ -29,7 +29,7 @@
    "city": "Garden City",
    "state": "KS",
    "grade": 73,
-   "rank": 188,
+   "rank": 189,
    "positionRank": 7,
    "stateRank": 3,
    "status": "Signed"
@@ -42,7 +42,7 @@
    "city": "Corsicana",
    "state": "TX",
    "grade": 73,
-   "rank": 199,
+   "rank": 201,
    "positionRank": 18,
    "stateRank": 18,
    "status": "Signed"
@@ -55,7 +55,7 @@
    "city": "Oklahoma City",
    "state": "OK",
    "grade": 73,
-   "rank": 227,
+   "rank": 229,
    "positionRank": 22,
    "stateRank": 8,
    "status": "Signed"
@@ -68,8 +68,8 @@
    "city": "Olive Branch",
    "state": "MS",
    "grade": 73,
-   "rank": 232,
-   "positionRank": 12,
+   "rank": 234,
+   "positionRank": 13,
    "stateRank": 37,
    "status": "Signed"
   },
@@ -81,7 +81,7 @@
    "city": "Tyler",
    "state": "TX",
    "grade": 73,
-   "rank": 256,
+   "rank": 258,
    "positionRank": 20,
    "stateRank": 25,
    "status": "Signed"
@@ -120,7 +120,7 @@
    "city": "Brooklyn Park",
    "state": "MN",
    "grade": 4,
-   "rank": 269,
+   "rank": 271,
    "positionRank": null,
    "stateRank": null,
    "status": "Signed"
@@ -152,5 +152,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-04T05:13Z"
+ "fetchedAt": "2026-12-05T02:14Z"
 }

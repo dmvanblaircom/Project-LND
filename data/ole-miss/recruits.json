@@ -148,7 +148,7 @@
    "grade": 80,
    "rank": null,
    "positionRank": 30,
-   "stateRank": 15,
+   "stateRank": 16,
    "status": "Signed"
   },
   {
@@ -278,7 +278,7 @@
    "grade": 77,
    "rank": null,
    "positionRank": 10,
-   "stateRank": 27,
+   "stateRank": 28,
    "status": "Signed"
   },
   {
@@ -303,7 +303,7 @@
    "state": "LA",
    "grade": 76,
    "rank": null,
-   "positionRank": 102,
+   "positionRank": 103,
    "stateRank": 31,
    "status": "Signed"
   },
@@ -330,7 +330,7 @@
    "grade": 74,
    "rank": null,
    "positionRank": 63,
-   "stateRank": 53,
+   "stateRank": 54,
    "status": "Signed"
   },
   {
@@ -342,10 +342,10 @@
    "state": "MS",
    "grade": 74,
    "rank": null,
-   "positionRank": 153,
+   "positionRank": 154,
    "stateRank": 39,
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-04T05:12Z"
+ "fetchedAt": "2026-12-05T02:12Z"
 }

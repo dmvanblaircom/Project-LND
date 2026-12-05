@@ -29,7 +29,7 @@
    "city": "Lawrenceville",
    "state": "GA",
    "grade": 74,
-   "rank": 113,
+   "rank": 114,
    "positionRank": 15,
    "stateRank": 10,
    "status": "Signed"
@@ -42,7 +42,7 @@
    "city": "Powder Springs",
    "state": "GA",
    "grade": 74,
-   "rank": 148,
+   "rank": 149,
    "positionRank": 14,
    "stateRank": 13,
    "status": "Signed"
@@ -55,7 +55,7 @@
    "city": "Rockmart",
    "state": "GA",
    "grade": 74,
-   "rank": 172,
+   "rank": 173,
    "positionRank": 33,
    "stateRank": 15,
    "status": "Signed"
@@ -69,7 +69,7 @@
    "state": "AL",
    "grade": 74,
    "rank": null,
-   "positionRank": 166,
+   "positionRank": 167,
    "stateRank": 72,
    "status": "Signed"
   },
@@ -81,7 +81,7 @@
    "city": "Saint Louis",
    "state": "MO",
    "grade": 73,
-   "rank": 179,
+   "rank": 180,
    "positionRank": 13,
    "stateRank": 3,
    "status": "Signed"
@@ -94,7 +94,7 @@
    "city": "Greenville",
    "state": "MS",
    "grade": 73,
-   "rank": 184,
+   "rank": 185,
    "positionRank": 16,
    "stateRank": 27,
    "status": "Signed"
@@ -107,7 +107,7 @@
    "city": "Courtland",
    "state": "MS",
    "grade": 73,
-   "rank": 197,
+   "rank": 199,
    "positionRank": 24,
    "stateRank": 32,
    "status": "Signed"
@@ -159,8 +159,8 @@
    "city": "Terry",
    "state": "MS",
    "grade": 72,
-   "rank": 262,
-   "positionRank": 25,
+   "rank": 264,
+   "positionRank": 26,
    "stateRank": 46,
    "status": "Signed"
   },
@@ -172,8 +172,8 @@
    "city": "Clarksdale",
    "state": "MS",
    "grade": 72,
-   "rank": 265,
-   "positionRank": 26,
+   "rank": 267,
+   "positionRank": 27,
    "stateRank": 48,
    "status": "Signed"
   },
@@ -185,8 +185,8 @@
    "city": "Mobile",
    "state": "AL",
    "grade": 72,
-   "rank": 267,
-   "positionRank": 27,
+   "rank": 269,
+   "positionRank": 28,
    "stateRank": 16,
    "status": "Signed"
   },
@@ -321,5 +321,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-04T05:10Z"
+ "fetchedAt": "2026-12-05T02:11Z"
 }

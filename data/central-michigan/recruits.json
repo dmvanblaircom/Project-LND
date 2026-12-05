@@ -16,7 +16,7 @@
    "city": "Oklahoma City",
    "state": "OK",
    "grade": 74,
-   "rank": 108,
+   "rank": 109,
    "positionRank": 9,
    "stateRank": 3,
    "status": "Signed"
@@ -29,7 +29,7 @@
    "city": "Champaign",
    "state": "IL",
    "grade": 74,
-   "rank": 109,
+   "rank": 110,
    "positionRank": 10,
    "stateRank": 3,
    "status": "Signed"
@@ -42,7 +42,7 @@
    "city": "El Paso",
    "state": "TX",
    "grade": 73,
-   "rank": 195,
+   "rank": 197,
    "positionRank": 17,
    "stateRank": 16,
    "status": "Signed"
@@ -55,8 +55,8 @@
    "city": "Iowa City",
    "state": "IA",
    "grade": 73,
-   "rank": 252,
-   "positionRank": 14,
+   "rank": 254,
+   "positionRank": 15,
    "stateRank": 4,
    "status": "Signed"
   },
@@ -230,5 +230,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-04T05:09Z"
+ "fetchedAt": "2026-12-05T02:09Z"
 }

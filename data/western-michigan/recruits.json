@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2711",
  "classYear": 2027,
- "listed": 18,
+ "listed": 15,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -16,9 +16,9 @@
    "city": "Rohnert Park",
    "state": "CA",
    "grade": 74,
-   "rank": 145,
+   "rank": 146,
    "positionRank": 27,
-   "stateRank": 25,
+   "stateRank": 26,
    "status": "Verbal"
   },
   {
@@ -29,8 +29,8 @@
    "city": "Allentown",
    "state": "PA",
    "grade": 73,
-   "rank": 212,
-   "positionRank": 14,
+   "rank": 214,
+   "positionRank": 15,
    "stateRank": 4,
    "status": "Verbal"
   },
@@ -43,7 +43,7 @@
    "state": "GA",
    "grade": 73,
    "rank": null,
-   "positionRank": 187,
+   "positionRank": 188,
    "stateRank": 216,
    "status": "Verbal"
   },
@@ -56,21 +56,8 @@
    "state": "GA",
    "grade": 73,
    "rank": null,
-   "positionRank": 189,
+   "positionRank": 190,
    "stateRank": 220,
-   "status": "Verbal"
-  },
-  {
-   "id": "273465",
-   "name": "Jamon Holmes",
-   "position": "RB",
-   "highSchool": "Whitmer High School",
-   "city": "Toledo",
-   "state": "OH",
-   "grade": 72,
-   "rank": null,
-   "positionRank": 159,
-   "stateRank": 89,
    "status": "Verbal"
   },
   {
@@ -191,19 +178,6 @@
    "status": "Signed"
   },
   {
-   "id": "272468",
-   "name": "Sam Schmidt",
-   "position": "OT",
-   "highSchool": "West De Pere High School",
-   "city": "De Pere",
-   "state": "WI",
-   "grade": 43,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Verbal"
-  },
-  {
    "id": "273150",
    "name": "Travion Callaway",
    "position": "ATH",
@@ -228,20 +202,7 @@
    "positionRank": null,
    "stateRank": null,
    "status": "Signed"
-  },
-  {
-   "id": "273463",
-   "name": "Vinnie Feliciano",
-   "position": "RB",
-   "highSchool": "Mercyhurst Preparatory School",
-   "city": "Erie",
-   "state": "PA",
-   "grade": 43,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-04T05:13Z"
+ "fetchedAt": "2026-12-05T02:14Z"
 }

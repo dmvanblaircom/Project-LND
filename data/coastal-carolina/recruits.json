@@ -121,7 +121,7 @@
    "state": "AL",
    "grade": 72,
    "rank": null,
-   "positionRank": 193,
+   "positionRank": 194,
    "stateRank": 90,
    "status": "Verbal"
   },
@@ -204,5 +204,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-04T05:09Z"
+ "fetchedAt": "2026-12-05T02:10Z"
 }

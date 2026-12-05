@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "356",
  "classYear": 2027,
- "listed": 16,
+ "listed": 17,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -71,7 +71,7 @@
    "rank": 10,
    "positionRank": 2,
    "stateRank": 3,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "261494",
@@ -82,7 +82,7 @@
    "state": "FL",
    "grade": 77,
    "rank": null,
-   "positionRank": 73,
+   "positionRank": 74,
    "stateRank": 82,
    "status": "Signed"
   },
@@ -136,6 +136,19 @@
    "rank": null,
    "positionRank": 48,
    "stateRank": 35,
+   "status": "Signed"
+  },
+  {
+   "id": "275200",
+   "name": "Sky Maileoi",
+   "position": "OG",
+   "highSchool": null,
+   "city": "Ontario",
+   "state": "CA",
+   "grade": 75,
+   "rank": 52,
+   "positionRank": 5,
+   "stateRank": 10,
    "status": "Signed"
   },
   {
@@ -217,5 +230,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-03T08:40Z"
+ "fetchedAt": "2026-12-05T02:10Z"
 }

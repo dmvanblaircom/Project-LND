@@ -30,7 +30,7 @@
    "state": "CA",
    "grade": 80,
    "rank": null,
-   "positionRank": 38,
+   "positionRank": 39,
    "stateRank": 33,
    "status": "Signed"
   },
@@ -69,7 +69,7 @@
    "state": "CA",
    "grade": 78,
    "rank": null,
-   "positionRank": 57,
+   "positionRank": 58,
    "stateRank": 51,
    "status": "Signed"
   },
@@ -217,5 +217,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-03T08:39Z"
+ "fetchedAt": "2026-12-05T02:09Z"
 }

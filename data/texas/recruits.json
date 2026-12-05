@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "251",
  "classYear": 2027,
- "listed": 24,
+ "listed": 25,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -212,7 +212,7 @@
    "state": "TX",
    "grade": 79,
    "rank": null,
-   "positionRank": 39,
+   "positionRank": 40,
    "stateRank": 53,
    "status": "Signed"
   },
@@ -251,7 +251,7 @@
    "state": "TX",
    "grade": 79,
    "rank": null,
-   "positionRank": 53,
+   "positionRank": 54,
    "stateRank": 73,
    "status": "Signed"
   },
@@ -279,6 +279,19 @@
    "rank": null,
    "positionRank": 3,
    "stateRank": 74,
+   "status": "Signed"
+  },
+  {
+   "id": "272464",
+   "name": "Jeovanni Henley",
+   "position": "S",
+   "highSchool": "Junipero Serra High School",
+   "city": "San Mateo",
+   "state": "CA",
+   "grade": 78,
+   "rank": null,
+   "positionRank": 52,
+   "stateRank": 47,
    "status": "Signed"
   },
   {
@@ -321,5 +334,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-03T08:42Z"
+ "fetchedAt": "2026-12-05T02:13Z"
 }

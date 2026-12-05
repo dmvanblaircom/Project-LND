@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "26",
  "classYear": 2027,
- "listed": 24,
+ "listed": 25,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -85,6 +85,19 @@
    "positionRank": 21,
    "stateRank": 24,
    "status": "Signed"
+  },
+  {
+   "id": "266373",
+   "name": "Dane Weber",
+   "position": "QB-PP",
+   "highSchool": "Chaparral High School",
+   "city": "Temecula",
+   "state": "CA",
+   "grade": 80,
+   "rank": 273,
+   "positionRank": 18,
+   "stateRank": 25,
+   "status": "Verbal"
   },
   {
    "id": "266358",
@@ -277,7 +290,7 @@
    "state": "PA",
    "grade": 76,
    "rank": null,
-   "positionRank": 91,
+   "positionRank": 92,
    "stateRank": 30,
    "status": "Signed"
   },
@@ -321,5 +334,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-03T08:42Z"
+ "fetchedAt": "2026-12-05T02:14Z"
 }

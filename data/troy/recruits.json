@@ -42,7 +42,7 @@
    "city": "Belleville",
    "state": "IL",
    "grade": 74,
-   "rank": 79,
+   "rank": 80,
    "positionRank": 11,
    "stateRank": 2,
    "status": "Signed"
@@ -55,7 +55,7 @@
    "city": "Loxley",
    "state": "AL",
    "grade": 74,
-   "rank": 83,
+   "rank": 84,
    "positionRank": 20,
    "stateRank": 6,
    "status": "Signed"
@@ -68,8 +68,8 @@
    "city": "Decatur",
    "state": "GA",
    "grade": 74,
-   "rank": 95,
-   "positionRank": 6,
+   "rank": 96,
+   "positionRank": 7,
    "stateRank": 9,
    "status": "Signed"
   },
@@ -81,7 +81,7 @@
    "city": "Laurel",
    "state": "MS",
    "grade": 74,
-   "rank": 111,
+   "rank": 112,
    "positionRank": 5,
    "stateRank": 12,
    "status": "Signed"
@@ -94,7 +94,7 @@
    "city": "Greenwood",
    "state": "MS",
    "grade": 74,
-   "rank": 133,
+   "rank": 134,
    "positionRank": 2,
    "stateRank": 15,
    "status": "Signed"
@@ -107,7 +107,7 @@
    "city": "Ellisville",
    "state": "MS",
    "grade": 74,
-   "rank": 142,
+   "rank": 143,
    "positionRank": 7,
    "stateRank": 17,
    "status": "Signed"
@@ -159,7 +159,7 @@
    "city": "Drew",
    "state": "MS",
    "grade": 73,
-   "rank": 193,
+   "rank": 195,
    "positionRank": 16,
    "stateRank": 30,
    "status": "Signed"
@@ -172,8 +172,8 @@
    "city": "Gulfport",
    "state": "MS",
    "grade": 73,
-   "rank": 209,
-   "positionRank": 10,
+   "rank": 211,
+   "positionRank": 11,
    "stateRank": 34,
    "status": "Signed"
   },
@@ -185,8 +185,8 @@
    "city": "Mobile",
    "state": "AL",
    "grade": 73,
-   "rank": 219,
-   "positionRank": 19,
+   "rank": 221,
+   "positionRank": 20,
    "stateRank": 11,
    "status": "Signed"
   },
@@ -198,8 +198,8 @@
    "city": "Tuscaloosa",
    "state": "AL",
    "grade": 73,
-   "rank": 243,
-   "positionRank": 23,
+   "rank": 245,
+   "positionRank": 24,
    "stateRank": 14,
    "status": "Verbal"
   },
@@ -211,7 +211,7 @@
    "city": "Gulfport",
    "state": "MS",
    "grade": 73,
-   "rank": 246,
+   "rank": 248,
    "positionRank": 42,
    "stateRank": 41,
    "status": "Signed"
@@ -237,7 +237,7 @@
    "city": "Columbus",
    "state": "MS",
    "grade": 72,
-   "rank": 263,
+   "rank": 265,
    "positionRank": 15,
    "stateRank": 47,
    "status": "Signed"
@@ -250,7 +250,7 @@
    "city": "Pensacola",
    "state": "FL",
    "grade": 72,
-   "rank": 264,
+   "rank": 266,
    "positionRank": 31,
    "stateRank": 15,
    "status": "Signed"
@@ -425,5 +425,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-04T05:12Z"
+ "fetchedAt": "2026-12-05T02:14Z"
 }

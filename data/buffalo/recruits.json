@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2084",
  "classYear": 2027,
- "listed": 18,
+ "listed": 19,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -18,7 +18,7 @@
    "grade": 74,
    "rank": null,
    "positionRank": 146,
-   "stateRank": 65,
+   "stateRank": 66,
    "status": "Signed"
   },
   {
@@ -43,7 +43,7 @@
    "state": "PA",
    "grade": 73,
    "rank": null,
-   "positionRank": 185,
+   "positionRank": 186,
    "stateRank": 44,
    "status": "Signed"
   },
@@ -230,6 +230,19 @@
    "status": "Signed"
   },
   {
+   "id": "273463",
+   "name": "Vinnie Feliciano",
+   "position": "RB",
+   "highSchool": "Mercyhurst Preparatory School",
+   "city": "Erie",
+   "state": "PA",
+   "grade": 43,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Verbal"
+  },
+  {
    "id": "272784",
    "name": "William Butler",
    "position": "DE",
@@ -243,5 +256,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-03T08:39Z"
+ "fetchedAt": "2026-12-05T02:09Z"
 }

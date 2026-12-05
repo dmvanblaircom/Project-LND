@@ -56,7 +56,7 @@
    "state": "NV",
    "grade": 71,
    "rank": null,
-   "positionRank": 197,
+   "positionRank": 198,
    "stateRank": 19,
    "status": "Signed"
   },
@@ -133,11 +133,11 @@
    "city": "Riverton",
    "state": "UT",
    "grade": 4,
-   "rank": 269,
+   "rank": 271,
    "positionRank": null,
    "stateRank": null,
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-04T05:10Z"
+ "fetchedAt": "2026-12-05T02:10Z"
 }

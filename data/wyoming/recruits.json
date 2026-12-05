@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2751",
  "classYear": 2027,
- "listed": 20,
+ "listed": 21,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -55,7 +55,7 @@
    "city": "Lawton",
    "state": "OK",
    "grade": 74,
-   "rank": 158,
+   "rank": 159,
    "positionRank": 18,
    "stateRank": 6,
    "status": "Signed"
@@ -256,6 +256,19 @@
    "status": "Signed"
   },
   {
+   "id": "272468",
+   "name": "Sam Schmidt",
+   "position": "OT",
+   "highSchool": "West De Pere High School",
+   "city": "De Pere",
+   "state": "WI",
+   "grade": 43,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Verbal"
+  },
+  {
    "id": "273506",
    "name": "Thomas Prescott",
    "position": "TE-Y",
@@ -269,5 +282,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-04T05:13Z"
+ "fetchedAt": "2026-12-05T02:15Z"
 }

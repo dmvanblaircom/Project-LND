@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "5",
  "classYear": 2027,
- "listed": 10,
+ "listed": 11,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -20,6 +20,19 @@
    "positionRank": 32,
    "stateRank": 118,
    "status": "Verbal"
+  },
+  {
+   "id": "274630",
+   "name": "Mansour Ali",
+   "position": "OT",
+   "highSchool": null,
+   "city": "Sumrall",
+   "state": "MS",
+   "grade": 75,
+   "rank": 37,
+   "positionRank": 4,
+   "stateRank": 2,
+   "status": "Signed"
   },
   {
    "id": "273611",
@@ -55,8 +68,8 @@
    "city": "New Iberia",
    "state": "LA",
    "grade": 73,
-   "rank": 216,
-   "positionRank": 17,
+   "rank": 218,
+   "positionRank": 18,
    "stateRank": 10,
    "status": "Signed"
   },
@@ -139,5 +152,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-04T05:12Z"
+ "fetchedAt": "2026-12-05T02:14Z"
 }

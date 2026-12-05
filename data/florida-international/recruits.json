@@ -29,7 +29,7 @@
    "city": "Philadelphia",
    "state": "MS",
    "grade": 74,
-   "rank": 86,
+   "rank": 87,
    "positionRank": 21,
    "stateRank": 10,
    "status": "Signed"
@@ -42,7 +42,7 @@
    "city": "Booneville",
    "state": "MS",
    "grade": 74,
-   "rank": 122,
+   "rank": 123,
    "positionRank": 13,
    "stateRank": 13,
    "status": "Signed"
@@ -55,7 +55,7 @@
    "city": "Jacksonville",
    "state": "NC",
    "grade": 74,
-   "rank": 123,
+   "rank": 124,
    "positionRank": 6,
    "stateRank": 1,
    "status": "Signed"
@@ -82,7 +82,7 @@
    "state": "FL",
    "grade": 74,
    "rank": null,
-   "positionRank": 163,
+   "positionRank": 164,
    "stateRank": 182,
    "status": "Signed"
   },
@@ -256,5 +256,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-04T05:40Z"
+ "fetchedAt": "2026-12-05T02:10Z"
 }

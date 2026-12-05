@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "277",
  "classYear": 2027,
- "listed": 26,
+ "listed": 25,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -61,19 +61,6 @@
    "status": "Signed"
   },
   {
-   "id": "261914",
-   "name": "Trevoris Finley",
-   "position": "DE",
-   "highSchool": "Carol City High School",
-   "city": "Miami",
-   "state": "FL",
-   "grade": 78,
-   "rank": null,
-   "positionRank": 82,
-   "stateRank": 66,
-   "status": "Verbal"
-  },
-  {
    "id": "268364",
    "name": "Brock Burrus",
    "position": "WR",
@@ -121,7 +108,7 @@
    "state": "PA",
    "grade": 77,
    "rank": null,
-   "positionRank": 77,
+   "positionRank": 78,
    "stateRank": 27,
    "status": "Signed"
   },
@@ -186,7 +173,7 @@
    "state": "AL",
    "grade": 76,
    "rank": null,
-   "positionRank": 100,
+   "positionRank": 101,
    "stateRank": 48,
    "status": "Signed"
   },
@@ -347,5 +334,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-04T05:13Z"
+ "fetchedAt": "2026-12-05T02:14Z"
 }

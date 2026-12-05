@@ -30,7 +30,7 @@
    "state": "KY",
    "grade": 73,
    "rank": null,
-   "positionRank": 179,
+   "positionRank": 180,
    "stateRank": 24,
    "status": "Signed"
   },
@@ -191,5 +191,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-03T08:39Z"
+ "fetchedAt": "2026-12-05T02:09Z"
 }

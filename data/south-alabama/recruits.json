@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "6",
  "classYear": 2027,
- "listed": 31,
+ "listed": 30,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -29,23 +29,10 @@
    "city": "Hoover",
    "state": "AL",
    "grade": 75,
-   "rank": 74,
+   "rank": 75,
    "positionRank": 8,
    "stateRank": 5,
    "status": "Signed"
-  },
-  {
-   "id": "274888",
-   "name": "Daniel Watkins",
-   "position": "ILB",
-   "highSchool": null,
-   "city": "Brandon",
-   "state": "MS",
-   "grade": 74,
-   "rank": 80,
-   "positionRank": 2,
-   "stateRank": 8,
-   "status": "Verbal"
   },
   {
    "id": "275154",
@@ -55,7 +42,7 @@
    "city": "Houston",
    "state": "TX",
    "grade": 74,
-   "rank": 102,
+   "rank": 103,
    "positionRank": 24,
    "stateRank": 6,
    "status": "Signed"
@@ -68,7 +55,7 @@
    "city": "New Orleans",
    "state": "LA",
    "grade": 74,
-   "rank": 105,
+   "rank": 106,
    "positionRank": 26,
    "stateRank": 4,
    "status": "Signed"
@@ -81,7 +68,7 @@
    "city": "Hattiesburg",
    "state": "MS",
    "grade": 74,
-   "rank": 173,
+   "rank": 174,
    "positionRank": 13,
    "stateRank": 24,
    "status": "Signed"
@@ -94,7 +81,7 @@
    "city": "Gainesville",
    "state": "FL",
    "grade": 73,
-   "rank": 178,
+   "rank": 179,
    "positionRank": 36,
    "stateRank": 12,
    "status": "Signed"
@@ -107,7 +94,7 @@
    "city": "Opelika",
    "state": "AL",
    "grade": 73,
-   "rank": 183,
+   "rank": 184,
    "positionRank": 9,
    "stateRank": 10,
    "status": "Signed"
@@ -120,7 +107,7 @@
    "city": "Pearl",
    "state": "MS",
    "grade": 73,
-   "rank": 235,
+   "rank": 237,
    "positionRank": 18,
    "stateRank": 39,
    "status": "Signed"
@@ -225,7 +212,7 @@
    "state": "LA",
    "grade": 71,
    "rank": null,
-   "positionRank": 198,
+   "positionRank": 199,
    "stateRank": 63,
    "status": "Signed"
   },
@@ -412,5 +399,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-04T05:12Z"
+ "fetchedAt": "2026-12-05T02:13Z"
 }

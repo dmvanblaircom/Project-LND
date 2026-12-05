@@ -55,7 +55,7 @@
    "city": "Baton Rouge",
    "state": "LA",
    "grade": 75,
-   "rank": 52,
+   "rank": 53,
    "positionRank": 13,
    "stateRank": 2,
    "status": "Signed"
@@ -81,7 +81,7 @@
    "city": "Gretna",
    "state": "LA",
    "grade": 74,
-   "rank": 139,
+   "rank": 140,
    "positionRank": 10,
    "stateRank": 6,
    "status": "Signed"
@@ -269,5 +269,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-04T05:12Z"
+ "fetchedAt": "2026-12-05T02:13Z"
 }

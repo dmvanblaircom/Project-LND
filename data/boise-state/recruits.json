@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "68",
  "classYear": 2027,
- "listed": 19,
+ "listed": 20,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -134,7 +134,7 @@
    "state": "AZ",
    "grade": 75,
    "rank": null,
-   "positionRank": 122,
+   "positionRank": 123,
    "stateRank": 27,
    "status": "Signed"
   },
@@ -146,7 +146,7 @@
    "city": "Waianae",
    "state": "HI",
    "grade": 74,
-   "rank": 99,
+   "rank": 100,
    "positionRank": 4,
    "stateRank": 2,
    "status": "Signed"
@@ -160,7 +160,7 @@
    "state": "GA",
    "grade": 74,
    "rank": null,
-   "positionRank": 158,
+   "positionRank": 159,
    "stateRank": 174,
    "status": "Signed"
   },
@@ -188,6 +188,19 @@
    "rank": null,
    "positionRank": 134,
    "stateRank": 45,
+   "status": "Signed"
+  },
+  {
+   "id": "275203",
+   "name": "Omar White",
+   "position": "DT",
+   "highSchool": null,
+   "city": "Cordele",
+   "state": "GA",
+   "grade": 73,
+   "rank": 194,
+   "positionRank": 13,
+   "stateRank": 17,
    "status": "Signed"
   },
   {
@@ -256,5 +269,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-04T05:09Z"
+ "fetchedAt": "2026-12-05T02:09Z"
 }

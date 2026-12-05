@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "25",
  "classYear": 2027,
- "listed": 21,
+ "listed": 20,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -74,19 +74,6 @@
    "status": "Signed"
   },
   {
-   "id": "266373",
-   "name": "Dane Weber",
-   "position": "QB-PP",
-   "highSchool": "Chaparral High School",
-   "city": "Temecula",
-   "state": "CA",
-   "grade": 80,
-   "rank": 273,
-   "positionRank": 18,
-   "stateRank": 25,
-   "status": "Verbal"
-  },
-  {
    "id": "266423",
    "name": "DaJohn Yarborough",
    "position": "OG",
@@ -152,19 +139,6 @@
    "status": "Signed"
   },
   {
-   "id": "272464",
-   "name": "Jeovanni Henley",
-   "position": "S",
-   "highSchool": "Junipero Serra High School",
-   "city": "San Mateo",
-   "state": "CA",
-   "grade": 78,
-   "rank": null,
-   "positionRank": 52,
-   "stateRank": 47,
-   "status": "Verbal"
-  },
-  {
    "id": "274857",
    "name": "Matthias Nenadovic",
    "position": "TE-H",
@@ -188,6 +162,19 @@
    "rank": null,
    "positionRank": 61,
    "stateRank": 62,
+   "status": "Signed"
+  },
+  {
+   "id": "271289",
+   "name": "Jayden Agberodiola",
+   "position": "DT",
+   "highSchool": "Rockvale High School",
+   "city": "Rockvale",
+   "state": "TN",
+   "grade": 77,
+   "rank": null,
+   "positionRank": 65,
+   "stateRank": 30,
    "status": "Signed"
   },
   {
@@ -282,5 +269,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-03T08:39Z"
+ "fetchedAt": "2026-12-05T02:09Z"
 }

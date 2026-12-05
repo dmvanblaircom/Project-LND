@@ -120,9 +120,9 @@
    "city": "Stockbridge",
    "state": "GA",
    "grade": 72,
-   "rank": 260,
-   "positionRank": 17,
-   "stateRank": 20,
+   "rank": 262,
+   "positionRank": 18,
+   "stateRank": 21,
    "status": "Signed"
   },
   {
@@ -308,5 +308,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-04T05:10Z"
+ "fetchedAt": "2026-12-05T02:10Z"
 }

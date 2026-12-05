@@ -17,7 +17,7 @@
    "state": "IN",
    "grade": 75,
    "rank": null,
-   "positionRank": 138,
+   "positionRank": 139,
    "stateRank": 24,
    "status": "Verbal"
   },
@@ -30,7 +30,7 @@
    "state": "IL",
    "grade": 75,
    "rank": null,
-   "positionRank": 124,
+   "positionRank": 125,
    "stateRank": 40,
    "status": "Verbal"
   },
@@ -43,7 +43,7 @@
    "state": "OH",
    "grade": 75,
    "rank": null,
-   "positionRank": 145,
+   "positionRank": 146,
    "stateRank": 54,
    "status": "Signed"
   },
@@ -107,7 +107,7 @@
    "city": "Milwaukee",
    "state": "WI",
    "grade": 73,
-   "rank": 259,
+   "rank": 261,
    "positionRank": 27,
    "stateRank": 3,
    "status": "Signed"
@@ -347,5 +347,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-04T05:11Z"
+ "fetchedAt": "2026-12-05T02:12Z"
 }

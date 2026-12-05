@@ -55,7 +55,7 @@
    "city": "Natchez",
    "state": "MS",
    "grade": 74,
-   "rank": 164,
+   "rank": 165,
    "positionRank": 30,
    "stateRank": 21,
    "status": "Signed"
@@ -81,7 +81,7 @@
    "city": "Cooper",
    "state": "TX",
    "grade": 73,
-   "rank": 239,
+   "rank": 241,
    "positionRank": 19,
    "stateRank": 23,
    "status": "Signed"
@@ -94,9 +94,9 @@
    "city": "Albany",
    "state": "GA",
    "grade": 73,
-   "rank": 241,
-   "positionRank": 22,
-   "stateRank": 18,
+   "rank": 243,
+   "positionRank": 23,
+   "stateRank": 19,
    "status": "Signed"
   },
   {
@@ -147,7 +147,7 @@
    "state": "TX",
    "grade": 73,
    "rank": null,
-   "positionRank": 178,
+   "positionRank": 179,
    "stateRank": 244,
    "status": "Signed"
   },
@@ -187,7 +187,7 @@
    "grade": 71,
    "rank": null,
    "positionRank": 103,
-   "stateRank": 79,
+   "stateRank": 80,
    "status": "Signed"
   },
   {
@@ -419,7 +419,7 @@
    "city": "Flora",
    "state": "MS",
    "grade": 4,
-   "rank": 269,
+   "rank": 271,
    "positionRank": null,
    "stateRank": null,
    "status": "Signed"
@@ -432,7 +432,7 @@
    "city": "Arlington",
    "state": "TX",
    "grade": 4,
-   "rank": 269,
+   "rank": 271,
    "positionRank": null,
    "stateRank": null,
    "status": "Signed"
@@ -445,7 +445,7 @@
    "city": "New Orleans",
    "state": "LA",
    "grade": 4,
-   "rank": 269,
+   "rank": 271,
    "positionRank": null,
    "stateRank": null,
    "status": "Signed"
@@ -458,11 +458,11 @@
    "city": "Brentwood",
    "state": "TN",
    "grade": 4,
-   "rank": 269,
+   "rank": 271,
    "positionRank": null,
    "stateRank": null,
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-04T05:11Z"
+ "fetchedAt": "2026-12-05T02:12Z"
 }

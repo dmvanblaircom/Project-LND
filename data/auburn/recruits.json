@@ -161,7 +161,7 @@
    "grade": 79,
    "rank": null,
    "positionRank": 70,
-   "stateRank": 21,
+   "stateRank": 22,
    "status": "Signed"
   },
   {
@@ -213,7 +213,7 @@
    "grade": 78,
    "rank": null,
    "positionRank": 63,
-   "stateRank": 25,
+   "stateRank": 26,
    "status": "Signed"
   },
   {
@@ -238,7 +238,7 @@
    "state": "FL",
    "grade": 77,
    "rank": null,
-   "positionRank": 76,
+   "positionRank": 77,
    "stateRank": 87,
    "status": "Signed"
   },
@@ -278,7 +278,7 @@
    "grade": 76,
    "rank": null,
    "positionRank": 75,
-   "stateRank": 31,
+   "stateRank": 32,
    "status": "Signed"
   },
   {
@@ -290,7 +290,7 @@
    "state": "FL",
    "grade": 76,
    "rank": null,
-   "positionRank": 98,
+   "positionRank": 99,
    "stateRank": 108,
    "status": "Signed"
   },
@@ -321,5 +321,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-03T08:39Z"
+ "fetchedAt": "2026-12-05T02:09Z"
 }

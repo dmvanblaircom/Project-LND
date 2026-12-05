@@ -225,7 +225,7 @@
    "state": "MS",
    "grade": 76,
    "rank": null,
-   "positionRank": 103,
+   "positionRank": 104,
    "stateRank": 29,
    "status": "Signed"
   },
@@ -317,7 +317,7 @@
    "grade": 76,
    "rank": null,
    "positionRank": 74,
-   "stateRank": 35,
+   "stateRank": 36,
    "status": "Signed"
   },
   {
@@ -347,5 +347,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-03T08:41Z"
+ "fetchedAt": "2026-12-05T02:11Z"
 }

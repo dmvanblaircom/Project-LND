@@ -31,7 +31,7 @@
    "grade": 76,
    "rank": null,
    "positionRank": 64,
-   "stateRank": 37,
+   "stateRank": 38,
    "status": "Signed"
   },
   {
@@ -42,7 +42,7 @@
    "city": "Oxford",
    "state": "MS",
    "grade": 75,
-   "rank": 53,
+   "rank": 54,
    "positionRank": 14,
    "stateRank": 4,
    "status": "Signed"
@@ -56,8 +56,8 @@
    "state": "TN",
    "grade": 75,
    "rank": null,
-   "positionRank": 133,
-   "stateRank": 47,
+   "positionRank": 134,
+   "stateRank": 48,
    "status": "Signed"
   },
   {
@@ -70,7 +70,7 @@
    "grade": 75,
    "rank": null,
    "positionRank": 80,
-   "stateRank": 45,
+   "stateRank": 46,
    "status": "Signed"
   },
   {
@@ -126,5 +126,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-04T05:11Z"
+ "fetchedAt": "2026-12-05T02:11Z"
 }

@@ -134,7 +134,7 @@
    "state": "CA",
    "grade": 74,
    "rank": null,
-   "positionRank": 151,
+   "positionRank": 152,
    "stateRank": 126,
    "status": "Signed"
   },
@@ -173,7 +173,7 @@
    "state": "CA",
    "grade": 74,
    "rank": null,
-   "positionRank": 152,
+   "positionRank": 153,
    "stateRank": 131,
    "status": "Signed"
   },
@@ -185,8 +185,8 @@
    "city": "Monmouth",
    "state": "OR",
    "grade": 73,
-   "rank": 255,
-   "positionRank": 16,
+   "rank": 257,
+   "positionRank": 17,
    "stateRank": 3,
    "status": "Signed"
   },
@@ -199,7 +199,7 @@
    "state": "FL",
    "grade": 73,
    "rank": null,
-   "positionRank": 168,
+   "positionRank": 169,
    "stateRank": 188,
    "status": "Signed"
   },
@@ -264,7 +264,7 @@
    "state": "OR",
    "grade": 72,
    "rank": null,
-   "positionRank": 191,
+   "positionRank": 192,
    "stateRank": 8,
    "status": "Signed"
   },
@@ -308,5 +308,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-04T05:12Z"
+ "fetchedAt": "2026-12-05T02:13Z"
 }

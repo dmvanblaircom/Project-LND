@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "120",
  "classYear": 2027,
- "listed": 14,
+ "listed": 12,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -35,19 +35,6 @@
    "status": "Verbal"
   },
   {
-   "id": "271287",
-   "name": "Dallas Pauldo",
-   "position": "DE",
-   "highSchool": "Rockvale High School",
-   "city": "Rockvale",
-   "state": "TN",
-   "grade": 78,
-   "rank": null,
-   "positionRank": 68,
-   "stateRank": 23,
-   "status": "Verbal"
-  },
-  {
    "id": "265615",
    "name": "Emerson Lewis",
    "position": "CB",
@@ -56,7 +43,7 @@
    "state": "GA",
    "grade": 78,
    "rank": null,
-   "positionRank": 59,
+   "positionRank": 60,
    "stateRank": 87,
    "status": "Signed"
   },
@@ -84,19 +71,6 @@
    "rank": null,
    "positionRank": 83,
    "stateRank": 76,
-   "status": "Verbal"
-  },
-  {
-   "id": "271289",
-   "name": "Jayden Agberodiola",
-   "position": "DT",
-   "highSchool": "Rockvale High School",
-   "city": "Rockvale",
-   "state": "TN",
-   "grade": 77,
-   "rank": null,
-   "positionRank": 65,
-   "stateRank": 29,
    "status": "Verbal"
   },
   {
@@ -135,7 +109,7 @@
    "grade": 76,
    "rank": null,
    "positionRank": 49,
-   "stateRank": 38,
+   "stateRank": 39,
    "status": "Verbal"
   },
   {
@@ -173,7 +147,7 @@
    "state": "VA",
    "grade": 75,
    "rank": null,
-   "positionRank": 138,
+   "positionRank": 139,
    "stateRank": 33,
    "status": "Signed"
   },
@@ -191,5 +165,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-03T08:41Z"
+ "fetchedAt": "2026-12-05T02:11Z"
 }

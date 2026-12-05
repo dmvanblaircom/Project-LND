@@ -70,7 +70,7 @@
    "grade": 75,
    "rank": null,
    "positionRank": 52,
-   "stateRank": 46,
+   "stateRank": 47,
    "status": "Signed"
   },
   {
@@ -282,5 +282,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-03T08:40Z"
+ "fetchedAt": "2026-12-05T02:10Z"
 }

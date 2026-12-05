@@ -56,7 +56,7 @@
    "state": "MS",
    "grade": 78,
    "rank": null,
-   "positionRank": 63,
+   "positionRank": 64,
    "stateRank": 16,
    "status": "Signed"
   },
@@ -121,7 +121,7 @@
    "state": "TX",
    "grade": 76,
    "rank": null,
-   "positionRank": 107,
+   "positionRank": 108,
    "stateRank": 142,
    "status": "Signed"
   },
@@ -185,7 +185,7 @@
    "city": "Pearl",
    "state": "MS",
    "grade": 74,
-   "rank": 169,
+   "rank": 170,
    "positionRank": 6,
    "stateRank": 23,
    "status": "Signed"
@@ -226,7 +226,7 @@
    "grade": 74,
    "rank": null,
    "positionRank": 104,
-   "stateRank": 62,
+   "stateRank": 63,
    "status": "Signed"
   },
   {
@@ -239,7 +239,7 @@
    "grade": 74,
    "rank": null,
    "positionRank": 130,
-   "stateRank": 55,
+   "stateRank": 56,
    "status": "Signed"
   },
   {
@@ -291,7 +291,7 @@
    "grade": 73,
    "rank": null,
    "positionRank": 64,
-   "stateRank": 66,
+   "stateRank": 67,
    "status": "Signed"
   },
   {
@@ -321,5 +321,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-04T05:09Z"
+ "fetchedAt": "2026-12-05T02:09Z"
 }

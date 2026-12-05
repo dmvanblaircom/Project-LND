@@ -186,7 +186,7 @@
    "state": "MD",
    "grade": 80,
    "rank": null,
-   "positionRank": 30,
+   "positionRank": 31,
    "stateRank": 6,
    "status": "Signed"
   },
@@ -251,7 +251,7 @@
    "state": "GA",
    "grade": 79,
    "rank": null,
-   "positionRank": 50,
+   "positionRank": 51,
    "stateRank": 66,
    "status": "Signed"
   },
@@ -369,7 +369,7 @@
    "grade": 70,
    "rank": null,
    "positionRank": 112,
-   "stateRank": 85,
+   "stateRank": 86,
    "status": "Signed"
   },
   {
@@ -386,5 +386,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-03T08:40Z"
+ "fetchedAt": "2026-12-05T02:10Z"
 }

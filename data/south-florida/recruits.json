@@ -109,7 +109,7 @@
    "grade": 77,
    "rank": null,
    "positionRank": 94,
-   "stateRank": 28,
+   "stateRank": 29,
    "status": "Signed"
   },
   {
@@ -134,7 +134,7 @@
    "state": "FL",
    "grade": 76,
    "rank": null,
-   "positionRank": 111,
+   "positionRank": 112,
    "stateRank": 120,
    "status": "Signed"
   },
@@ -200,7 +200,7 @@
    "grade": 74,
    "rank": null,
    "positionRank": 71,
-   "stateRank": 64,
+   "stateRank": 65,
    "status": "Signed"
   },
   {
@@ -347,5 +347,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-04T05:12Z"
+ "fetchedAt": "2026-12-05T02:13Z"
 }

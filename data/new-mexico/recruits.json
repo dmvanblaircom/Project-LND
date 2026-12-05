@@ -43,7 +43,7 @@
    "state": "TX",
    "grade": 76,
    "rank": null,
-   "positionRank": 93,
+   "positionRank": 94,
    "stateRank": 125,
    "status": "Signed"
   },
@@ -108,7 +108,7 @@
    "state": "GA",
    "grade": 73,
    "rank": null,
-   "positionRank": 173,
+   "positionRank": 174,
    "stateRank": 189,
    "status": "Signed"
   },
@@ -308,5 +308,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-04T05:11Z"
+ "fetchedAt": "2026-12-05T02:12Z"
 }

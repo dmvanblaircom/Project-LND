@@ -43,7 +43,7 @@
    "state": "CA",
    "grade": 75,
    "rank": null,
-   "positionRank": 132,
+   "positionRank": 133,
    "stateRank": 111,
    "status": "Signed"
   },
@@ -68,7 +68,7 @@
    "city": "Gresham",
    "state": "OR",
    "grade": 74,
-   "rank": 81,
+   "rank": 82,
    "positionRank": 12,
    "stateRank": 2,
    "status": "Signed"
@@ -133,9 +133,9 @@
    "city": "Clovis",
    "state": "CA",
    "grade": 73,
-   "rank": 214,
-   "positionRank": 15,
-   "stateRank": 38,
+   "rank": 216,
+   "positionRank": 16,
+   "stateRank": 39,
    "status": "Signed"
   },
   {
@@ -199,7 +199,7 @@
    "state": "CA",
    "grade": 73,
    "rank": null,
-   "positionRank": 180,
+   "positionRank": 181,
    "stateRank": 163,
    "status": "Signed"
   },
@@ -328,11 +328,11 @@
    "city": "Las Vegas",
    "state": "NV",
    "grade": 4,
-   "rank": 269,
+   "rank": 271,
    "positionRank": null,
    "stateRank": null,
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-04T05:13Z"
+ "fetchedAt": "2026-12-05T02:14Z"
 }

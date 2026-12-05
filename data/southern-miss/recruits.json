@@ -17,7 +17,7 @@
    "state": "MS",
    "grade": 77,
    "rank": null,
-   "positionRank": 67,
+   "positionRank": 68,
    "stateRank": 19,
    "status": "Signed"
   },
@@ -81,7 +81,7 @@
    "city": "Dallas",
    "state": "TX",
    "grade": 74,
-   "rank": 101,
+   "rank": 102,
    "positionRank": 23,
    "stateRank": 5,
    "status": "Signed"
@@ -94,7 +94,7 @@
    "city": "San Antonio",
    "state": "TX",
    "grade": 74,
-   "rank": 115,
+   "rank": 116,
    "positionRank": 7,
    "stateRank": 8,
    "status": "Signed"
@@ -107,7 +107,7 @@
    "city": "Katy",
    "state": "TX",
    "grade": 74,
-   "rank": 116,
+   "rank": 117,
    "positionRank": 8,
    "stateRank": 9,
    "status": "Signed"
@@ -120,7 +120,7 @@
    "city": "Starkville",
    "state": "MS",
    "grade": 74,
-   "rank": 127,
+   "rank": 128,
    "positionRank": 2,
    "stateRank": 14,
    "status": "Signed"
@@ -133,7 +133,7 @@
    "city": "Carriere",
    "state": "MS",
    "grade": 74,
-   "rank": 140,
+   "rank": 141,
    "positionRank": 11,
    "stateRank": 16,
    "status": "Signed"
@@ -146,7 +146,7 @@
    "city": "New Orleans",
    "state": "LA",
    "grade": 74,
-   "rank": 143,
+   "rank": 144,
    "positionRank": 8,
    "stateRank": 7,
    "status": "Signed"
@@ -160,7 +160,7 @@
    "state": "MS",
    "grade": 74,
    "rank": null,
-   "positionRank": 156,
+   "positionRank": 157,
    "stateRank": 40,
    "status": "Signed"
   },
@@ -172,9 +172,9 @@
    "city": "Napa",
    "state": "CA",
    "grade": 73,
-   "rank": 191,
+   "rank": 192,
    "positionRank": 8,
-   "stateRank": 35,
+   "stateRank": 36,
    "status": "Signed"
   },
   {
@@ -185,8 +185,8 @@
    "city": "Tupelo",
    "state": "MS",
    "grade": 73,
-   "rank": 194,
-   "positionRank": 8,
+   "rank": 196,
+   "positionRank": 9,
    "stateRank": 31,
    "status": "Signed"
   },
@@ -198,8 +198,8 @@
    "city": "Pearl",
    "state": "MS",
    "grade": 73,
-   "rank": 213,
-   "positionRank": 11,
+   "rank": 215,
+   "positionRank": 12,
    "stateRank": 35,
    "status": "Signed"
   },
@@ -211,7 +211,7 @@
    "city": "Maben",
    "state": "MS",
    "grade": 73,
-   "rank": 234,
+   "rank": 236,
    "positionRank": 23,
    "stateRank": 38,
    "status": "Signed"
@@ -224,8 +224,8 @@
    "city": "Philadelphia",
    "state": "MS",
    "grade": 73,
-   "rank": 249,
-   "positionRank": 13,
+   "rank": 251,
+   "positionRank": 14,
    "stateRank": 42,
    "status": "Signed"
   },
@@ -237,7 +237,7 @@
    "city": "Columbus",
    "state": "MS",
    "grade": 73,
-   "rank": 253,
+   "rank": 255,
    "positionRank": 45,
    "stateRank": 43,
    "status": "Signed"
@@ -250,8 +250,8 @@
    "city": "Summit",
    "state": "MS",
    "grade": 73,
-   "rank": 254,
-   "positionRank": 15,
+   "rank": 256,
+   "positionRank": 16,
    "stateRank": 44,
    "status": "Signed"
   },
@@ -276,8 +276,8 @@
    "city": "Ackerman",
    "state": "MS",
    "grade": 72,
-   "rank": 261,
-   "positionRank": 18,
+   "rank": 263,
+   "positionRank": 19,
    "stateRank": 45,
    "status": "Signed"
   },
@@ -438,5 +438,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-04T05:12Z"
+ "fetchedAt": "2026-12-05T02:13Z"
 }
