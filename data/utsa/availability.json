@@ -7,13 +7,27 @@
  "sourceLabel": "TheAmerican.org",
  "pdf": null,
  "parser": 1,
- "fetchedAt": "2026-11-28T11:38:36.273687+00:00",
+ "fetchedAt": "2026-12-05T23:08:44.330303+00:00",
  "reported": true,
- "effectiveAt": "2026-11-27",
+ "effectiveAt": "2026-12-05",
  "heading": "Game Day",
- "kickoffDate": "2026-11-27",
- "game": "vs. Tulsa",
+ "kickoffDate": "2026-12-05",
+ "game": "North Texas",
  "players": [
+  {
+   "pos": "WR",
+   "no": "0",
+   "name": "David Amador II",
+   "status": "out-game",
+   "detail": ""
+  },
+  {
+   "pos": "WR",
+   "no": "4",
+   "name": "Mekhi Anderson",
+   "status": "questionable",
+   "detail": ""
+  },
   {
    "pos": "S",
    "no": "12",
@@ -60,13 +74,6 @@
    "pos": "RB",
    "no": "28",
    "name": "A'Marion Peterson",
-   "status": "questionable",
-   "detail": ""
-  },
-  {
-   "pos": "LB",
-   "no": "34",
-   "name": "James Walley Jr.",
    "status": "questionable",
    "detail": ""
   }

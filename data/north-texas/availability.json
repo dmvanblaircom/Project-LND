@@ -7,25 +7,18 @@
  "sourceLabel": "TheAmerican.org",
  "pdf": null,
  "parser": 1,
- "fetchedAt": "2026-11-29T11:38:31.940486+00:00",
+ "fetchedAt": "2026-12-05T23:08:39.349929+00:00",
  "reported": true,
- "effectiveAt": "2026-11-28",
+ "effectiveAt": "2026-12-05",
  "heading": "Game Day",
- "kickoffDate": "2026-11-28",
- "game": "vs. UAB",
+ "kickoffDate": "2026-12-05",
+ "game": "UTSA",
  "players": [
   {
    "pos": "WR",
    "no": "0",
    "name": "Corri Milliner",
    "status": "out-game",
-   "detail": ""
-  },
-  {
-   "pos": "RB",
-   "no": "1",
-   "name": "Jahiem White",
-   "status": "questionable",
    "detail": ""
   },
   {
@@ -71,20 +64,6 @@
    "detail": ""
   },
   {
-   "pos": "TE",
-   "no": "17",
-   "name": "Brec Long",
-   "status": "out-game",
-   "detail": ""
-  },
-  {
-   "pos": "S",
-   "no": "22",
-   "name": "Julian Knox Sr.",
-   "status": "out-game",
-   "detail": ""
-  },
-  {
    "pos": "CB",
    "no": "27",
    "name": "Zach Johnson",
@@ -103,6 +82,13 @@
    "no": "40",
    "name": "Kailer Pettijohn",
    "status": "out-game",
+   "detail": ""
+  },
+  {
+   "pos": "K",
+   "no": "48",
+   "name": "Michael Taylor II",
+   "status": "questionable",
    "detail": ""
   },
   {
