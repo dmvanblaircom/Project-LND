@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "team": "wake-forest",
- "updated": "2026-12-05T01:08:35.990649+00:00",
+ "updated": "2026-12-05T15:08:27.507482+00:00",
  "reports": [
   {
    "schema": 1,
@@ -463,10 +463,10 @@
    "sourceLabel": "TheACC.com",
    "pdf": null,
    "parser": 1,
-   "fetchedAt": "2026-12-05T01:08:35.990649+00:00",
+   "fetchedAt": "2026-12-05T15:08:27.507482+00:00",
    "reported": true,
-   "effectiveAt": "2026-12-04",
-   "heading": "Update 2",
+   "effectiveAt": "2026-12-05",
+   "heading": "Game Day",
    "kickoffDate": "2026-12-05",
    "game": "vs. Miami",
    "players": [
