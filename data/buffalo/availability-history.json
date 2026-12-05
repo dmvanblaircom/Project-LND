@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "team": "buffalo",
- "updated": "2026-11-28T11:38:26.417379+00:00",
+ "updated": "2026-12-05T16:08:26.870104+00:00",
  "reports": [
   {
    "schema": 1,
@@ -1261,6 +1261,53 @@
      "pos": "OL",
      "no": "75",
      "name": "Ahmaan Thomas",
+     "status": "out-game",
+     "detail": ""
+    },
+    {
+     "pos": "DT",
+     "no": "96",
+     "name": "Charlton Goodell",
+     "status": "out-game",
+     "detail": ""
+    }
+   ],
+   "current": true
+  },
+  {
+   "schema": 1,
+   "team": "buffalo",
+   "capability": "availability",
+   "tier": "official",
+   "sourceUrl": "https://getsomemaction.com/sports/football",
+   "sourceLabel": "GetSomeMACtion.com",
+   "pdf": null,
+   "parser": 1,
+   "fetchedAt": "2026-12-05T16:08:26.870104+00:00",
+   "reported": true,
+   "effectiveAt": "2026-12-05",
+   "heading": "Game Day",
+   "kickoffDate": "2026-12-05",
+   "game": "Toledo",
+   "players": [
+    {
+     "pos": "CB",
+     "no": "8",
+     "name": "Ramari Taylor",
+     "status": "out-game",
+     "detail": ""
+    },
+    {
+     "pos": "QB",
+     "no": "16",
+     "name": "Elijah Holmes",
+     "status": "out-game",
+     "detail": ""
+    },
+    {
+     "pos": "S",
+     "no": "38",
+     "name": "Dylan Cleary",
      "status": "out-game",
      "detail": ""
     },
