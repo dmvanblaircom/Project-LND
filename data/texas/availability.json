@@ -7,20 +7,13 @@
  "sourceLabel": "SECsports.com",
  "pdf": null,
  "parser": 1,
- "fetchedAt": "2026-12-05T01:39:11.605215+00:00",
+ "fetchedAt": "2026-12-05T19:38:26.250880+00:00",
  "reported": true,
- "effectiveAt": "2026-12-04",
- "heading": "Update 2",
+ "effectiveAt": "2026-12-05",
+ "heading": "Game Day",
  "kickoffDate": "2026-12-05",
  "game": "vs. Georgia",
  "players": [
-  {
-   "pos": "EDG",
-   "no": "1",
-   "name": "Colin Simmons",
-   "status": "questionable",
-   "detail": ""
-  },
   {
    "pos": "RB",
    "no": "2",
@@ -36,31 +29,10 @@
    "detail": ""
   },
   {
-   "pos": "EDG",
-   "no": "19",
-   "name": "Zina Umeozulu",
-   "status": "probable",
-   "detail": ""
-  },
-  {
-   "pos": "OL",
-   "no": "73",
-   "name": "Brandon Baker",
-   "status": "questionable",
-   "detail": ""
-  },
-  {
    "pos": "OL",
    "no": "74",
    "name": "Trevor Goosby",
    "status": "out-game",
-   "detail": ""
-  },
-  {
-   "pos": "OL",
-   "no": "77",
-   "name": "Andre Cojoe",
-   "status": "questionable",
    "detail": ""
   },
   {

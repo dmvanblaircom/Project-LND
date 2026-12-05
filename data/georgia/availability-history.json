@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "team": "georgia",
- "updated": "2026-12-05T01:39:05.604859+00:00",
+ "updated": "2026-12-05T19:38:20.944739+00:00",
  "reports": [
   {
    "schema": 1,
@@ -491,10 +491,10 @@
    "sourceLabel": "SECsports.com",
    "pdf": null,
    "parser": 1,
-   "fetchedAt": "2026-12-05T01:39:05.604859+00:00",
+   "fetchedAt": "2026-12-05T19:38:20.944739+00:00",
    "reported": true,
-   "effectiveAt": "2026-12-04",
-   "heading": "Update 2",
+   "effectiveAt": "2026-12-05",
+   "heading": "Game Day",
    "kickoffDate": "2026-12-05",
    "game": "vs. Texas",
    "players": [
@@ -502,14 +502,14 @@
      "pos": "RB",
      "no": "3",
      "name": "Nate Frazier",
-     "status": "questionable",
+     "status": "gtd",
      "detail": ""
     },
     {
      "pos": "WR",
      "no": "8",
      "name": "Landon Roldan",
-     "status": "questionable",
+     "status": "gtd",
      "detail": ""
     },
     {
@@ -537,7 +537,7 @@
      "pos": "OL",
      "no": "74",
      "name": "Drew Bobo",
-     "status": "questionable",
+     "status": "gtd",
      "detail": ""
     }
    ],
