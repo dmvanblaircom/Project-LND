@@ -7,20 +7,13 @@
  "sourceLabel": "TheACC.com",
  "pdf": null,
  "parser": 1,
- "fetchedAt": "2026-12-04T01:08:50.653084+00:00",
+ "fetchedAt": "2026-12-05T01:08:35.990649+00:00",
  "reported": true,
- "effectiveAt": "2026-12-03",
- "heading": "Update 1",
+ "effectiveAt": "2026-12-04",
+ "heading": "Update 2",
  "kickoffDate": "2026-12-05",
  "game": "vs. Miami",
  "players": [
-  {
-   "pos": "QB",
-   "no": "3",
-   "name": "Gio Lopez",
-   "status": "probable",
-   "detail": ""
-  },
   {
    "pos": "RB",
    "no": "4",
@@ -32,14 +25,7 @@
    "pos": "DB",
    "no": "6",
    "name": "Rushaun Tongue",
-   "status": "doubtful",
-   "detail": ""
-  },
-  {
-   "pos": "DL",
-   "no": "11",
-   "name": "Langston Hardy",
-   "status": "probable",
+   "status": "out-game",
    "detail": ""
   },
   {
@@ -47,20 +33,6 @@
    "no": "15",
    "name": "Devin Cook",
    "status": "out-game",
-   "detail": ""
-  },
-  {
-   "pos": "LB",
-   "no": "21",
-   "name": "Aiden Hall",
-   "status": "probable",
-   "detail": ""
-  },
-  {
-   "pos": "OL",
-   "no": "55",
-   "name": "Tolu Olajide",
-   "status": "probable",
    "detail": ""
   },
   {
