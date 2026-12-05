@@ -7,10 +7,10 @@
  "sourceLabel": "SECsports.com",
  "pdf": null,
  "parser": 1,
- "fetchedAt": "2026-12-04T01:38:44.630038+00:00",
+ "fetchedAt": "2026-12-05T01:39:11.605215+00:00",
  "reported": true,
- "effectiveAt": "2026-12-03",
- "heading": "Update 1",
+ "effectiveAt": "2026-12-04",
+ "heading": "Update 2",
  "kickoffDate": "2026-12-05",
  "game": "vs. Georgia",
  "players": [
@@ -39,7 +39,7 @@
    "pos": "EDG",
    "no": "19",
    "name": "Zina Umeozulu",
-   "status": "questionable",
+   "status": "probable",
    "detail": ""
   },
   {
