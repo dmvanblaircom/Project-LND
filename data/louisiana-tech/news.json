@@ -1,7 +1,16 @@
 {
  "team": "louisiana-tech",
- "updated": "2026-12-04T13:07:55.591685+00:00",
+ "updated": "2026-12-05T04:38:01.199891+00:00",
  "items": [
+  {
+   "title": "Bulldogs Fall to Georgia Southern in Sun Belt Championship",
+   "link": "https://latechsports.com/news/2026/12/4/football-bulldogs-fall-to-georgia-southern-in-sun-belt-championship",
+   "source": "LA Tech Athletics",
+   "summary": "<img alt=\"Trey Kukuk at Georgia Southern in SBC Championship Game\" src=\"https://latechsports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/4/story_image_SBC_champ_recap.png\" /><br /><br />STATESBORO, Ga. -- Louisiana Tech fell to Georgia Southern, 41-17, in the 2026 Sun Belt Football Championship Game in front of 26,236 fans at Allen E. Paulson Stadium on Friday night.",
+   "image": "https://latechsports.com/images/2026/12/4/story_image_SBC_champ_recap.png?width=800",
+   "sourceLogo": "https://latechsports.com/favicon.ico",
+   "published": "2026-12-05T04:20:00+00:00"
+  },
   {
    "title": "GAME DAY PRIMER: Louisiana Tech vs Georgia Southern (Sun Belt Championship)",
    "link": "https://on3.com/sites/bleed-tech-blue/news/game-day-primer-louisiana-tech-vs-georgia-southern-sun-belt-championship/",
@@ -217,15 +226,6 @@
    "image": "https://latechsports.com/images/2026/11/19/story_image_FB_preview_Ark_State.png?width=800",
    "sourceLogo": "https://latechsports.com/favicon.ico",
    "published": "2026-11-19T21:42:00+00:00"
-  },
-  {
-   "title": "Know Before You Go | Arkansas State Gameday Guide",
-   "link": "https://latechsports.com/news/2026/11/18/football-know-before-you-go-arkansas-state-gameday-guide",
-   "source": "LA Tech Athletics",
-   "summary": "<img alt=\"KBYG | Arkansas State Release Hero\" src=\"https://latechsports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/17/Game_6_KBYG_16x9.png\" /><br /><br />RUSTON |\u00a0One more Saturday at The Joe. One more opportunity to celebrate the people who make Louisiana Tech special.",
-   "image": "https://latechsports.com/images/2026/11/17/Game_6_KBYG_16x9.png?width=800",
-   "sourceLogo": "https://latechsports.com/favicon.ico",
-   "published": "2026-11-18T15:00:00+00:00"
   }
  ]
 }
