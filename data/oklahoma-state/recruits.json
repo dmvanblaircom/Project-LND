@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "197",
  "classYear": 2027,
- "listed": 26,
+ "listed": 28,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -19,6 +19,19 @@
    "rank": 211,
    "positionRank": 16,
    "stateRank": 6,
+   "status": "Signed"
+  },
+  {
+   "id": "265793",
+   "name": "Luke Babin",
+   "position": "QB-PP",
+   "highSchool": "Barbers Hill High",
+   "city": "Mont Belvieu",
+   "state": "TX",
+   "grade": 80,
+   "rank": null,
+   "positionRank": 20,
+   "stateRank": 45,
    "status": "Signed"
   },
   {
@@ -217,6 +230,19 @@
    "status": "Signed"
   },
   {
+   "id": "273536",
+   "name": "Noah Johnson",
+   "position": "S",
+   "highSchool": "Smithson Valley High School",
+   "city": "Spring Branch",
+   "state": "TX",
+   "grade": 76,
+   "rank": null,
+   "positionRank": 112,
+   "stateRank": 133,
+   "status": "Signed"
+  },
+  {
    "id": "268658",
    "name": "T.J. Lewis",
    "position": "RB",
@@ -347,5 +373,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-05T02:12Z"
+ "fetchedAt": "2026-12-05T22:43Z"
 }

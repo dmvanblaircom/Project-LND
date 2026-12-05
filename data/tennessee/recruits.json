@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2633",
  "classYear": 2027,
- "listed": 20,
+ "listed": 21,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -267,7 +267,20 @@
    "positionRank": 2,
    "stateRank": 30,
    "status": "Signed"
+  },
+  {
+   "id": "275204",
+   "name": "Quinn Smith",
+   "position": "ATH",
+   "highSchool": "Blessed Trinity High School",
+   "city": "Roswell",
+   "state": "GA",
+   "grade": 44,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-05T02:13Z"
+ "fetchedAt": "2026-12-05T22:45Z"
 }

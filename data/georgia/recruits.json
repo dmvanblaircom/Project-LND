@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "61",
  "classYear": 2027,
- "listed": 29,
+ "listed": 30,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -347,6 +347,19 @@
    "status": "Signed"
   },
   {
+   "id": "267348",
+   "name": "Harrison Luke",
+   "position": "S",
+   "highSchool": "North Oconee High School",
+   "city": "Bogart",
+   "state": "GA",
+   "grade": 77,
+   "rank": null,
+   "positionRank": 74,
+   "stateRank": 99,
+   "status": "Verbal"
+  },
+  {
    "id": "262548",
    "name": "Jakeyveon Parker",
    "position": "RB",
@@ -386,5 +399,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-05T02:10Z"
+ "fetchedAt": "2026-12-05T22:41Z"
 }

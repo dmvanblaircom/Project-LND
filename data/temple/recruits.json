@@ -5,9 +5,22 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "218",
  "classYear": 2027,
- "listed": 20,
+ "listed": 21,
  "committedElsewhere": 0,
  "recruits": [
+  {
+   "id": "261470",
+   "name": "Larry Moon III",
+   "position": "CB",
+   "highSchool": "IMG Academy",
+   "city": "Bradenton",
+   "state": "FL",
+   "grade": 81,
+   "rank": 252,
+   "positionRank": 28,
+   "stateRank": 25,
+   "status": "Signed"
+  },
   {
    "id": "271319",
    "name": "Caleb Saint Fleur",
@@ -269,5 +282,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-05T02:13Z"
+ "fetchedAt": "2026-12-05T22:45Z"
 }

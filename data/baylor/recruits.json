@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "239",
  "classYear": 2027,
- "listed": 20,
+ "listed": 19,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -139,19 +139,6 @@
    "status": "Signed"
   },
   {
-   "id": "273536",
-   "name": "Noah Johnson",
-   "position": "S",
-   "highSchool": "Smithson Valley High School",
-   "city": "Spring Branch",
-   "state": "TX",
-   "grade": 76,
-   "rank": null,
-   "positionRank": 112,
-   "stateRank": 133,
-   "status": "Verbal"
-  },
-  {
    "id": "272653",
    "name": "Cadriann Olds",
    "position": "DE",
@@ -269,5 +256,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-05T02:09Z"
+ "fetchedAt": "2026-12-05T22:39Z"
 }

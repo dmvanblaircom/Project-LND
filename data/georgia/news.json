@@ -1,7 +1,16 @@
 {
  "team": "georgia",
- "updated": "2026-12-05T21:37:53.759769+00:00",
+ "updated": "2026-12-05T22:37:54.567937+00:00",
  "items": [
+  {
+   "title": "Listen to Bulldogs Brunch Live Sunday at 10AM",
+   "link": "https://georgiadogs.com/news/2026/12/5/football-listen-to-bulldogs-brunch",
+   "source": "Georgia Athletics",
+   "summary": "<img alt=\"Bulldog Brunch\" src=\"https://georgiadogs.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/9/2/26FB_BulldogsBrunch.jpg\" /><br /><br />Listen to this week's Bulldog Brunch presented by East Georgia Cancer Coalition live at 10:06 a.m. featuring Jeff Dantzler, Kevin Butler, and Eric Zeier.",
+   "image": "https://georgiadogs.com/images/2026/9/2/26FB_BulldogsBrunch.jpg?width=800",
+   "sourceLogo": "https://georgiadogs.com/favicon.ico",
+   "published": "2026-12-05T22:00:00+00:00"
+  },
   {
    "title": "SEC Championship Game Live Thread",
    "link": "https://www.dawgsports.com/georgia-bulldogs-football/39892/sec-championship-game-live-thread",
@@ -442,15 +451,6 @@
    "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_5070,h_2851,x_0,y_27/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/dawgs_daily/01m8sbp2p9vd2ts1e9yw.jpg",
    "sourceLogo": "https://images2.minutemediacdn.com/image/upload/v1720431406/SI/ON_SI-Favicon_B_96x96_3.ico",
    "published": "2026-12-01T17:53:00+00:00"
-  },
-  {
-   "title": "Kirby Smart All Access - Georgia Tech",
-   "link": "https://georgiadogs.com/news/2026/11/30/football-kirby-smart-all-access-georgia-tech",
-   "source": "Georgia Athletics",
-   "summary": "<img alt=\"Kirby Smart All Access - Georgia Tech\" src=\"https://georgiadogs.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/30/KSAA_GT_16x9.png\" /><br /><br />Watch this week's Kirby Smart All Access presented by Piedmont Healthcare and get highlights and more from Georgia's win over Georgia Tech!",
-   "image": "https://georgiadogs.com/images/2026/11/30/KSAA_GT_16x9.png?width=800",
-   "sourceLogo": "https://georgiadogs.com/favicon.ico",
-   "published": "2026-12-01T01:00:00+00:00"
   }
  ]
 }

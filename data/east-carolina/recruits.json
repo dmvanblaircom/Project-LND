@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "151",
  "classYear": 2027,
- "listed": 25,
+ "listed": 26,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -19,6 +19,19 @@
    "rank": null,
    "positionRank": 44,
    "stateRank": 15,
+   "status": "Signed"
+  },
+  {
+   "id": "275016",
+   "name": "Nasir Braxton",
+   "position": "DE",
+   "highSchool": "Decatur High School",
+   "city": "Decatur",
+   "state": "GA",
+   "grade": 78,
+   "rank": null,
+   "positionRank": 79,
+   "stateRank": 96,
    "status": "Signed"
   },
   {
@@ -334,5 +347,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-05T02:10Z"
+ "fetchedAt": "2026-12-05T22:40Z"
 }

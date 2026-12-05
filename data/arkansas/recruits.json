@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "8",
  "classYear": 2027,
- "listed": 24,
+ "listed": 25,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -111,6 +111,19 @@
    "positionRank": 121,
    "stateRank": 134,
    "status": "Signed"
+  },
+  {
+   "id": "264851",
+   "name": "Jeremiah Dent",
+   "position": "RB",
+   "highSchool": "Marion High School",
+   "city": "Marion",
+   "state": "AR",
+   "grade": 76,
+   "rank": null,
+   "positionRank": 78,
+   "stateRank": 4,
+   "status": "Verbal"
   },
   {
    "id": "272902",
@@ -321,5 +334,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-05T02:09Z"
+ "fetchedAt": "2026-12-05T22:39Z"
 }

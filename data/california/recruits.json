@@ -5,9 +5,22 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "25",
  "classYear": 2027,
- "listed": 20,
+ "listed": 21,
  "committedElsewhere": 0,
  "recruits": [
+  {
+   "id": "268321",
+   "name": "Charles Davis",
+   "position": "WR",
+   "highSchool": "Westlake High School",
+   "city": "Westlake Village",
+   "state": "CA",
+   "grade": 85,
+   "rank": 46,
+   "positionRank": 11,
+   "stateRank": 5,
+   "status": "Verbal"
+  },
   {
    "id": "261603",
    "name": "Demare Dezeurn",
@@ -269,5 +282,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-05T02:09Z"
+ "fetchedAt": "2026-12-05T22:40Z"
 }
