@@ -109,6 +109,40 @@ ok(B.seedOf(seeds, "145") === 6 && B.seedOf(seeds, "87") === null, "seedOf: Ole 
        "the committee's pairings, the undecided sides by where they come from, and the failure said (" + s.tbd.slice(0, 2).join(", ") + ")");
     await o.ctx.close();
 
+    console.log("Kept fresh, and never in a loop (Codex, #310)");
+    // A live title game: the open view picks up the next score by itself.
+    var live = JSON.parse(BOARD);
+    live.events.forEach(function (ev) {
+      var c = ev.competitions[0];
+      if (!/National Championship/.test(((c.notes || [])[0] || {}).headline || "")) return;
+      c.status = { clock: 600, displayClock: "10:00", period: 2, type: { state: "in", completed: false, description: "In Progress", detail: "10:00 - 2nd", shortDetail: "10:00 - 2nd" } };
+      c.competitors.forEach(function (x) { x.score = x.team.abbreviation === "IU" ? "7" : "3"; x.winner = false; });
+    });
+    var LIVE = JSON.stringify(live);
+    o = await open("ole-miss", [[/\/rankings(\?|$)/, RANK], [/seasontype=3&week=1/, LIVE]]); page = o.page;
+    await go(page, "#top25/playoff");
+    await page.waitForFunction(function () { return [].some.call(document.querySelectorAll("#screenTop25 .bk-round:last-child .bk-score"), function (x) { return x.textContent === "7"; }); }, null, { timeout: 15000 }).catch(function () {});
+    var asked = 0;
+    await page.route(/seasontype=3&week=1/, function (r) { asked++; return r.fulfill({ status: 200, contentType: "application/json", headers: { "access-control-allow-origin": "*" }, body: LIVE.replace(/"score":"7"/g, '"score":"14"') }); });
+    // the page's clock is the harness's: a minute on, twice, so the
+    // minute's tick runs past the one-minute freshness of a live board
+    for (var k = 0; k < 2; k++) await page.clock.runFor(61e3).catch(function (e) { console.log("  (clock: " + e.message.split("\n")[0] + ")"); });
+    var moved = await page.waitForFunction(function () { return [].some.call(document.querySelectorAll("#screenTop25 .bk-round:last-child .bk-score"), function (x) { return x.textContent === "14"; }); }, null, { timeout: 15000 }).then(function () { return true; }, function () { return false; });
+    ok(moved && asked >= 1, "the open Playoff view reads the board again while a game is live: 7 became 14 (" + asked + " reads)");
+    await o.ctx.close();
+
+    // the rankings unreadable from the first request: each failure repaints
+    // Home, and the repaint must not ask again at once
+    var reads = 0;
+    o = await stage.open(browser, base, { team: "ole-miss", width: 390, screen: "home", still: true, now: NOW,
+                                          answers: [[/\/rankings(\?|$)/, "not json"], [/seasontype=3&week=1/, BOARD]] });
+    page = o.page;
+    page.on("request", function (r) { if (/\/rankings(\?|$)/.test(r.url())) reads++; });
+    await page.evaluate(function () { location.hash = "#home"; window.dispatchEvent(new Event("resize")); });
+    await page.waitForTimeout(4000);
+    ok(reads <= 2, "a failed rankings read from Home waits before the next, not a request per repaint (" + reads + " in 4 s)");
+    await o.ctx.close();
+
     console.log("Before Selection Day");
     o = await open("ole-miss", []); page = o.page;
     await page.waitForTimeout(2000);

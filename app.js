@@ -510,7 +510,7 @@ function venuePoint(g){
 // The polls move once or twice a week: fetched on entry when an hour old.
 // Until the network answers, the last good copies (the worker's) are drawn,
 // so the screen opens offline; those are never fed back into the live state.
-var T25={ polls:null, seeds:null, cachedGames:null, at:0, pollsFailed:false, gamesFailed:false };
+var T25={ polls:null, seeds:null, failedAt:0, cachedGames:null, at:0, pollsFailed:false, gamesFailed:false };
 
 // W07: predictive ratings, one entry per source, each with its own load,
 // saved copy, retry clock and failure (handoff 2026-10-14): SP+ failing never
@@ -876,7 +876,7 @@ function loadRankings(){
   T25.p=get(TeamOS.espn.rankingsUrl(), function(d){ return !!d && Array.isArray(d.rankings); }).then(function(d){
     T25.polls=TeamOS.espn.rankings(d, TEAM_CONFIG); takeSeeds(d); T25.at=Date.now(); T25.pollsFailed=false;
     return { key:"rankings", outcome:outcomeOf("rankings") };
-  }).catch(function(){ T25.pollsFailed=true; return { key:"rankings", outcome:"failed" }; })
+  }).catch(function(){ T25.pollsFailed=true; T25.failedAt=Date.now(); return { key:"rankings", outcome:"failed" }; })
     .then(function(r){ T25.p=null; paintTop25(); paintHome(); return r; });
   return T25.p;
 }
@@ -914,9 +914,14 @@ function bracketModel(){
 }
 // Home's Bracket action needs the seeds: in the playoff months only, the
 // rankings are read from Home too (at most hourly, as Around reads them).
+// A failed rankings read is asked again in ten minutes, never at once by the
+// repaint the failure causes: Home's callers asked on every paint, so an
+// unreadable answer became a request loop (Codex, #310; the offseason's
+// caller had the same loop before the bracket).
+function rankingsFailedLately(){ return Date.now()-(T25.failedAt||0) < 10*60e3; }
 function homeNeedsSeeds(now){
   var m=now.getMonth();
-  if(!(m===11 || m===0) || T25.p || Date.now()-T25.at < HOUR) return;
+  if(!(m===11 || m===0) || T25.p || Date.now()-T25.at < HOUR || rankingsFailedLately()) return;
   loadRankings();
 }
 
@@ -1654,7 +1659,7 @@ function offseasonModel(now){
     league:window.LEAGUE_CALENDAR,next:OFFSEASON.nextOutcome,now:now});
   // The nav needs the rankings feed whenever the offseason can be on: from
   // a season card through August, when the preseason poll ends it.
-  if((model || now.getMonth()<8) && T25.polls==null && !T25.p) loadRankings();
+  if((model || now.getMonth()<8) && T25.polls==null && !T25.p && !rankingsFailedLately()) loadRankings();
   if(Suite.nav && Suite.nav.setSeasonNav){
     // The nav follows the league's calendar, not this team or the season
     // year (offseason UI contract, "Seasonal navigation"): Game stays
@@ -3068,6 +3073,10 @@ function lateKickoffDue(next, now, lastAt){
 }
 setInterval(function(){
   if(document.hidden) return;
+  // The Playoff view keeps its own board fresh while it is open: a minute
+  // while a playoff game is on, half an hour otherwise (loadBracket decides;
+  // Codex, #310: it was read only on entering the view).
+  if(!$("screenTop25").hidden && Suite.nav.current().view==="playoff") loadBracket();
   if(somethingLive()) return;                      // the live poller is already refreshing
 
   if(lateKickoffDue(S.next, Date.now(), LATE_KICKOFF.at)){
