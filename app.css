@@ -586,10 +586,14 @@ html[data-style="suite"] .bar-context{border-color:#B8845A}
 .gh-team.is-loser .gh-score{font-weight:500;color:var(--s-on-dark-2)}
 /* Score and football share a measured group; an absolutely positioned
    ball used to intrude into HALFTIME at 320px in Ohio State's wider type. */
-.gh-ball{flex:none;width:1.1rem;height:1.1rem}
+/* the possession football: a lighter leather with a white rim, as on Home's
+   down-and-distance line, so it reads on every team colour (dark brown was
+   lost on Indiana's crimson, David 2026-12-06) */
+.poss-ball{flex:none;width:1.4rem;height:1.4rem}
+.poss-ball ellipse{fill:#B07A47;stroke:rgba(255,255,255,.9);stroke-width:1.2}
+.poss-ball path{fill:none;stroke:#fff;stroke-width:1.2;stroke-linecap:round}
+/* beside the score on Game's header, on the side toward the middle */
 .gh-team.them .gh-ball{order:-1}
-.gh-ball ellipse{fill:var(--s-football)}
-.gh-ball path{fill:none;stroke:var(--s-on-dark);stroke-width:1.2;stroke-linecap:round}
 /* Top 25: the football leads the score of the side with the ball. */
 .tg-ball{width:1.1rem;height:1.1rem;margin-right:.35rem;vertical-align:-.1em}
 .tg-ball ellipse{fill:var(--s-football)}
@@ -806,15 +810,18 @@ html[data-style="suite"] .bar-context{border-color:#B8845A}
    final, and the label's wide tracking spread across the whole header -
    records read "4 - 0" (live scan #9). */
 .gh-final-label{font-family:var(--t-font-display);font-weight:700;font-size:1.3rem;letter-spacing:.24em;text-transform:uppercase}
-.game-head .gc-situation{margin-top:.3rem !important}
+/* down and distance: its own line under the score, the header's width */
+.game-head .gc-situation{max-width:calc(100% - 1.5rem);margin:.6rem auto 0 !important}
 /* the halftime line: a sentence, under the score at full width, wrapping */
 .game-head .gc-situation.gh-half{width:auto;max-width:calc(100% - 1.5rem);margin:.6rem auto 0 !important;text-align:center;justify-content:center}
 .game-head .gc-situation.gh-half span{white-space:normal}
 
 .game-tabs{display:flex;margin:0 calc(-1 * (var(--gutter) + env(safe-area-inset-left,0px)));background:var(--s-surface);border-bottom:1px solid var(--s-line)}
-.game-tabs a{position:relative;display:flex;flex:1;align-items:center;justify-content:center;min-height:3rem;padding:0 .3rem;color:var(--s-muted);font-family:var(--t-font-display);font-weight:700;font-size:1.05rem;text-decoration:none;white-space:nowrap}
+.game-tabs a{position:relative;display:flex;flex:1 1 auto;align-items:center;justify-content:center;min-height:3rem;padding:0 .6rem;color:var(--s-muted);font-family:var(--t-font-display);font-weight:700;font-size:1.05rem;text-decoration:none;white-space:nowrap}
 .game-tabs a[aria-current="page"]{color:var(--t-surface)}
-.game-tabs a[aria-current="page"]::after{content:"";position:absolute;left:12%;right:12%;bottom:0;height:3px;border-radius:3px 3px 0 0;background:var(--t-accent)}
+/* the bar sits under the label, in the accent that reads on white (Indiana's
+   cream accent all but vanished, David 2026-12-06) */
+.game-tabs a[aria-current="page"]::after{content:"";position:absolute;left:.6rem;right:.6rem;bottom:0;height:3px;border-radius:3px 3px 0 0;background:var(--t-accent-on-light)}
 .game-tabs a:focus-visible{outline:3px solid var(--t-surface);outline-offset:-3px}
 
 .game-schedule{display:flex;justify-content:flex-end;margin-top:.5rem}
@@ -1600,10 +1607,8 @@ a.ab-name:focus-visible{outline:3px solid var(--t-surface);outline-offset:2px;bo
   .tg-odds{padding-left:0;border-left:0}
   .gh-team .mark{--mark:2.6rem}
   .gh-score{font-size:2.4rem}
-  .game-tabs a{font-size:.95rem}
-  /* the header's centre column is narrow: down & distance over the spot */
-  .game-head .gc-situation{flex-direction:column;align-items:center;padding:.25rem .7rem;font-size:1rem}
-  .game-head .gc-situation span + span{margin:.15rem 0 0;padding:.15rem 0 0;border-left:0;border-top:1px solid rgba(255,255,255,.35)}
+  .game-tabs a{padding:0 .35rem;font-size:.9rem}
+  .game-tabs a[aria-current="page"]::after{left:.35rem;right:.35rem}
 }
 
 /* ====================================================================
@@ -1931,7 +1936,9 @@ html:not([data-choosing]),html:not([data-choosing]) body{overscroll-behavior-y:c
   font-size:clamp(2.6rem,17cqi,4.75rem);line-height:.9;font-variant-numeric:tabular-nums;letter-spacing:-.01em}
 .sb-score .sb-n{min-width:1.1ch;text-align:center}
 /* the side with the ball: one quiet bar under its score, said in words below */
-.sb-score.has-ball::after{content:"";position:absolute;left:50%;bottom:-.45rem;width:1.8rem;height:3px;margin-left:-.9rem;border-radius:2px;background:var(--r-signal-accent)}
+/* on Home's stage the football sits just under the number, where it takes
+   no room: beside it, it narrowed the names at 320 and moved the clock */
+.sb-score .poss-ball{position:absolute;left:50%;top:100%;width:1.15rem;height:1.15rem;margin:.05rem 0 0 -.575rem}
 /* a final: the higher score stands forward, the other steps back - the same
    for a win and a loss (0041) */
 .sb-team.is-loser .sb-name,.sb-score.is-loser{color:var(--r-stage-ink-2)}
