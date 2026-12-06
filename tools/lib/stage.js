@@ -104,7 +104,10 @@ async function open(browser, base, opts) {
     }, 5);
   }, opts.style || "team");
   await page.route("**/*", async function (route) {
-    var url = route.request().url(), body = responseFor(url);
+    // opts.answers: [[RegExp, body]] a check puts ahead of the fixtures, in
+    // place from the first request (e.g. December's rankings, with seeds)
+    var url = route.request().url(), own = (opts.answers || []).filter(function (a) { return a[0].test(url); })[0];
+    var body = own ? own[1] : responseFor(url);
     if (body) return route.fulfill({ status: 200, contentType: "application/json", body: body });
     if (url.startsWith(base)) return route.continue();
     if (/^https:\/\/fonts\.(googleapis|gstatic)\.com\//.test(url)) return route.continue();

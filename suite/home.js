@@ -26,7 +26,8 @@
                        name, state, items: NewsItem[] | null } - the switch
                        between our stories and the opponent's
        model.wire      TeamOS.wire items, newest first, or []
-       model.actions   { matchup: href, availability: { href, external } }
+       model.actions   { matchup: href, availability: { href, external },
+                         bracket: { href, sub } in the playoff field }
        model.schedule  Game[] (the preview), heroId, nextId
        model.outlook   TeamOS.outlook.metrics() output
        model.season    { record, rank, rankLabel, metrics } - Season Context
@@ -260,7 +261,9 @@ Suite.home = (function () {
   // tile size the bandage read as a dot and the crutch as a cross.
   var ICON = {
     matchup: '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><text x="12" y="16.6" text-anchor="middle" font-size="12.5" font-weight="800" fill="currentColor" stroke="none" style="font-family:var(--t-font-display);letter-spacing:.02em">VS</text></svg>',
-    availability: '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10" cy="8" r="5"/><path d="M2 21a8 8 0 0 1 13.292-6"/><path d="m16 19 2 2 4-4"/></svg>'
+    availability: '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10" cy="8" r="5"/><path d="M2 21a8 8 0 0 1 13.292-6"/><path d="m16 19 2 2 4-4"/></svg>',
+    // two pairs meeting, then one line on: a bracket (drawn for Suite)
+    bracket: '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 4h6v6H3"/><path d="M3 14h6v6H3"/><path d="M9 7h4v10H9"/><path d="M13 12h8"/></svg>'
   };
   function actionsHtml(a) {
     if (!a) return "";
@@ -268,6 +271,8 @@ Suite.home = (function () {
     if (a.matchup) items.push({ k: "matchup", href: a.matchup, t: "Matchup", s: "How the teams compare" });
     if (a.availability) items.push({ k: "availability", href: a.availability.href, ext: a.availability.external,
                                      t: "Availability", s: a.availability.sub || "Who is in and who is out" });
+    // In the playoff field: the bracket, with the team's seed (decision 0051)
+    if (a.bracket) items.push({ k: "bracket", href: a.bracket.href, t: "Bracket", s: a.bracket.sub });
     if (!items.length) return "";
     return '<nav class="qa" aria-label="Quick actions">' + items.map(function (x) {
       return '<a class="qa-item card qa-' + x.k + '" href="' + esc(x.href) + '"' + (x.ext ? ' target="_blank" rel="noopener noreferrer"' : "") + ">" +

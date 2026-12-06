@@ -1255,6 +1255,39 @@ html.sheet-open,html.sheet-open body{overflow:hidden}
 .rk-rec,.rk-prev{width:3.2rem;color:var(--s-ink-2)}
 .rk-trend{width:3.3rem}
 .rk-table tr.mine{background:var(--t-accent-tint-soft)}
+/* ---- Around: the playoff bracket (decision 0051) ----
+   Rounds stack on a phone and stand side by side from 64rem. The selected
+   team's matchup carries the same tint and edge as its row in Games. */
+.bk{container:bk / inline-size;margin-top:var(--s-space-4)}
+.bk-rounds{display:grid;gap:var(--s-space-5)}
+.bk-title{margin:0 0 var(--s-space-2)}
+.bk-list{display:grid;gap:var(--s-space-3);margin:0;padding:0;list-style:none}
+.bk-match{padding:.55rem .8rem .65rem}
+.bk-match.mine{background:var(--t-accent-tint-soft);box-shadow:inset 4px 0 0 var(--t-accent)}
+.bk-side{display:grid;grid-template-columns:1.5rem auto minmax(0,1fr) auto;align-items:center;gap:.5rem;min-height:2.3rem;font-family:var(--t-font-display);font-weight:700;color:var(--s-ink)}
+.bk-side .mark{--mark:1.6rem}
+.bk-seed{font-family:var(--s-font-score);font-variant-numeric:tabular-nums;color:var(--s-muted);text-align:center}
+.bk-name{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bk-score{font-family:var(--s-font-score);font-variant-numeric:tabular-nums;font-size:1.15rem}
+.bk-side.is-lost{color:var(--s-muted);font-weight:500}
+.bk-side.is-won .bk-score{color:var(--t-accent-on-light)}
+.bk-side.is-tbd{grid-template-columns:1.5rem minmax(0,1fr);color:var(--s-muted);font-weight:500}
+.bk-meta{display:flex;flex-wrap:wrap;align-items:center;gap:.2rem .6rem;margin:.35rem 0 0;padding-top:.4rem;border-top:1px solid var(--s-line);font-size:var(--s-type-sm);color:var(--s-muted)}
+.bk-champ{display:flex;align-items:center;gap:.6rem;margin-bottom:var(--s-space-4);padding:.8rem 1rem}
+.bk-champ .mark{--mark:2rem}
+.bk-champ-k{font-family:var(--t-font-display);font-weight:700;font-size:var(--s-type-sm);letter-spacing:.06em;text-transform:uppercase;color:var(--s-muted)}
+.bk-champ-n{font-family:var(--t-font-display);font-weight:700;font-size:1.2rem;color:var(--s-ink)}
+/* by the bracket's own width, not the screen's: Around's desktop column is
+   ~37rem, where four rounds side by side cut every name short */
+@container bk (min-width:32rem){
+  .bk-list{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .bk-round:last-child .bk-list{grid-template-columns:minmax(0,1fr)}
+}
+@container bk (min-width:60rem){
+  .bk-rounds{grid-template-columns:repeat(4,minmax(0,1fr));align-items:stretch}
+  .bk-round{display:flex;flex-direction:column}
+  .bk-round .bk-list{flex:1;grid-template-columns:minmax(0,1fr);align-content:space-around}
+}
 .rk-table tr.mine td:first-child{box-shadow:inset 4px 0 0 var(--t-accent)}
 .rk-table tr.mine .rk-name{font-weight:700}
 .rk-move{font-weight:700;white-space:nowrap}

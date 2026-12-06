@@ -429,8 +429,12 @@ TeamOS.espn = (function () {
       status:  (qb && qb.status) || gs.status, hasStarted: gs.hasStarted, period: qb ? qb.period : gs.period, clock: qb ? qb.clock : gs.clock,
       detail:  qb ? qb.detail : str(st.shortDetail),
       venue:   comp.venue ? str(comp.venue.fullName) : "",
+      // where the venue is: "Norman, OK", or "" when ESPN gives no address
+      city:    comp.venue && comp.venue.address ? [str(comp.venue.address.city), str(comp.venue.address.state)].filter(Boolean).join(", ") : "",
       // under a roof: true, false, or null when ESPN does not say
       indoor:  comp.venue && typeof comp.venue.indoor === "boolean" ? comp.venue.indoor : null,
+      // a bowl or playoff round, from ESPN's note (stageOf), or null
+      stage:   stageOf(comp),
       net:     broadcast(comp),
       odds:    odds(comp),
       home:    leagueSide(home),
@@ -465,7 +469,15 @@ TeamOS.espn = (function () {
   }
   // ESPN's rankings endpoint returns FCS, Division II and Division III polls
   // alongside the FBS ones. Keep only the three that bear on an FBS team.
+  // The committee's seeding of the playoff field (from Selection Day): ESPN
+  // publishes it beside the polls as "College Football Playoff Seedings",
+  // type "tournament", 12 entries. It is the bracket's, not a ranking.
+  function isSeedings(r){
+    var n=((r&&r.shortName||"")+" "+(r&&r.name||"")).toLowerCase();
+    return !!r && (String(r.type||"").toLowerCase()==="tournament" || /\bseed/.test(n));
+  }
   function isFBS(r){
+    if(isSeedings(r)) return false;
     var n=((r.shortName||"")+" "+(r.name||"")+" "+(r.type||"")+" "+
            (r.headline||"")).toLowerCase();
     if(/\bfcs\b|division\s*(ii|iii|2|3)\b|\bd-?ii+\b|\bd-?[23]\b|naia|juco|junior college/.test(n))
@@ -1599,6 +1611,31 @@ TeamOS.espn = (function () {
     // then on a team with no postseason game has none (TeamOS.season.phase).
     // A game listed before selection names a placeholder, not a team, and
     // does not count. null when the payload says nothing either way.
+    // ESPN's rankings payload -> the playoff field as seeded by the
+    // committee: [{ seed, providerId, name, abbr, record }], seed 1 first;
+    // null until the seedings are published (Selection Day). Nothing is
+    // projected: no seedings, no field.
+    cfpSeeds: function(json){
+      var r=((json&&json.rankings)||[]).filter(isSeedings)[0];
+      if(!r || !(r.ranks||[]).length) return null;
+      var out=r.ranks.map(function(x){
+        var t=x.team||{}, seed=Number(x.current);
+        // named as Rankings names the same entry: the rankings payload's
+        // team has nickname/location ("Indiana"), not a display name
+        return { seed:seed, providerId:idOf(t), name:str(t.nickname||t.location||t.name||t.shortDisplayName), abbr:t.abbreviation ? str(t.abbreviation) : null,
+                 record:x.recordSummary ? str(x.recordSummary) : null };
+      }).filter(function(x){ return Number.isInteger(x.seed) && x.seed>0 && x.providerId; });
+      out.sort(function(a,b){ return a.seed-b.seed; });
+      return out.length ? out : null;
+    },
+    // The league's postseason board (postseasonBoardUrl) -> its playoff
+    // games as LeagueGames, each with its stage (round, bowl). Bowls and
+    // other games are left out.
+    playoffGames: function(json, config){
+      return ((json&&json.events)||[]).map(function(ev){ return leagueGame(ev, config); })
+        .filter(function(g){ return g.stage && g.stage.kind==="playoff"; });
+    },
+
     postseasonSelected: function(payload){
       var evs=(payload&&payload.events)||null;
       if(!evs) return null;

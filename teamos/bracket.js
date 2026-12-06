@@ -1,0 +1,105 @@
+/* TeamOS - the College Football Playoff bracket (David, 2026-12-06:
+   "I want to see the playoff bracket somewhere in suite now that CFP seeds
+   have been picked"; decision 0051).
+
+   Built from three things, none of them invented:
+     seeds    the committee's seeding (TeamOS.espn.cfpSeeds) - no seeds, no
+              bracket: nothing is projected before Selection Day
+     games    the league's playoff games (TeamOS.espn.playoffGames), each
+              with its round; a matchup takes the game its known teams play
+     format   the league's pairings (leagues/college-football.js,
+              LEAGUE_PLAYOFF) - which seeds meet, and whose winner meets whom
+
+   A side is known when its seed is (the first round, and the top seeds in
+   the quarterfinals) or when the game that feeds it has a final score. An
+   unknown side says where it comes from ("8/9"), never a guess.
+
+     TeamOS.bracket.build(seeds, games, format, mine) ->
+       null, or {
+         rounds:   [{ name, matchups: [Matchup] }], in the format's order
+         champion: Side | null
+         mine:     the selected team's Side in the field, or null
+       }
+     Matchup: { a: Side|null, b: Side|null, from: [where each unknown side
+                comes from: "8/9", or the feeding game's bowl],
+                game: LeagueGame|null, winner: "a"|"b"|null }
+     Side:    { seed, providerId, name, abbr, record, mine, score }
+
+     TeamOS.bracket.seedOf(seeds, providerId) -> the seed, or null
+
+   Names no team. */
+
+var TeamOS = TeamOS || {};
+
+TeamOS.bracket = (function () {
+  "use strict";
+
+  function seedOf(seeds, id) {
+    var s = (seeds || []).filter(function (x) { return x.providerId === String(id); })[0];
+    return s ? s.seed : null;
+  }
+
+  function build(seeds, games, format, mine) {
+    if (!format || !seeds || seeds.length < format.teams) return null;
+    var bySeed = {}, me = mine == null ? null : String(mine);
+    seeds.forEach(function (s) { bySeed[s.seed] = s; });
+    for (var n = 1; n <= format.teams; n++) if (!bySeed[n]) return null;   // a field with a gap is not a field
+
+    function side(seed) {
+      var s = bySeed[seed];
+      return { seed: s.seed, providerId: s.providerId, name: s.name, abbr: s.abbr, record: s.record, mine: s.providerId === me, score: null };
+    }
+    function ids(g) { return [g.home && g.home.providerId, g.away && g.away.providerId]; }
+    // the game of this round that either known side plays in
+    function gameFor(round, a, b) {
+      var known = [a, b].filter(Boolean).map(function (x) { return x.providerId; });
+      if (!known.length) return null;
+      return (games || []).filter(function (g) {
+        return g.stage && g.stage.round === round && ids(g).some(function (id) { return known.indexOf(id) >= 0; });
+      })[0] || null;
+    }
+    function scoreFor(g, id) {
+      if (!g) return null;
+      var s = g.home && g.home.providerId === id ? g.home : g.away && g.away.providerId === id ? g.away : null;
+      return s && s.score != null && s.score !== "" ? s.score : null;
+    }
+    function match(round, a, b, from) {
+      var m = { a: a ? Object.assign({}, a) : null, b: b ? Object.assign({}, b) : null, from: from, game: null, winner: null };
+      m.game = gameFor(round, m.a, m.b);
+      if (m.game && m.game.state !== "pre") {
+        if (m.a) m.a.score = scoreFor(m.game, m.a.providerId);
+        if (m.b) m.b.score = scoreFor(m.game, m.b.providerId);
+      }
+      if (m.game && m.game.state === "post" && m.a && m.b && m.a.score != null && m.b.score != null) {
+        var x = Number(m.a.score), y = Number(m.b.score);
+        if (isFinite(x) && isFinite(y) && x !== y) m.winner = x > y ? "a" : "b";
+      }
+      return m;
+    }
+    function won(m) { return m.winner ? Object.assign({}, m[m.winner], { score: null }) : null; }
+    function label(m) { return [m.a, m.b].map(function (x, i) { return x ? String(x.seed) : m.from ? m.from[i] : "?"; }).join("/"); }
+    // where a later round's side comes from: the bowl that game is played
+    // in once it is listed ("Rose Bowl"), else the seeds that can reach it
+    function source(m) { return m.game && m.game.stage && m.game.stage.bowl ? m.game.stage.bowl : label(m); }
+
+    var first = format.firstRound.map(function (p) { return match(format.rounds[0], side(p[0]), side(p[1]), null); });
+    var quarter = format.quarterfinals.map(function (p) {
+      return match(format.rounds[1], side(p[0]), won(first[p[1]]), [String(p[0]), label(first[p[1]])]);
+    });
+    var semi = format.semifinals.map(function (p) {
+      return match(format.rounds[2], won(quarter[p[0]]), won(quarter[p[1]]), [source(quarter[p[0]]), source(quarter[p[1]])]);
+    });
+    var final = match(format.rounds[3], won(semi[0]), won(semi[1]), [source(semi[0]), source(semi[1])]);
+
+    var myself = null;
+    if (me) seeds.forEach(function (s) { if (s.providerId === me) myself = side(s.seed); });
+    return {
+      rounds: [{ name: format.rounds[0], matchups: first }, { name: format.rounds[1], matchups: quarter },
+               { name: format.rounds[2], matchups: semi }, { name: format.rounds[3], matchups: [final] }],
+      champion: won(final),
+      mine: myself
+    };
+  }
+
+  return { build: build, seedOf: seedOf };
+})();
