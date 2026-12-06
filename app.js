@@ -1735,7 +1735,7 @@ function paintHome(){
   }
   // asked first: a new game or kickoff clears the last answer for this paint
   if(g) loadHomeWeather(g);
-  var wx = g && HOME.weatherFor===g.id ? HOME.weather : null;
+  var wx = weatherOf(g);
   var zone = (wx && wx.zone) || TeamOS.game.venueZone(g||{}, TEAM.timeZone);
   var espnId=TEAM_CONFIG.sources.espn.teamId;
   var complete=!!(offseason && offseason.phase.state==="complete");
@@ -1815,7 +1815,15 @@ function scheduleFailed(){
 // Weather is tertiary (0024 §2): a kickoff forecast before a game, current
 // conditions during one, nothing when there is no answer. One request per
 // game per half hour.
+// Weather is for the conditions the game is played in (David, 2026-12-06:
+// "it could be a tornado and pouring rain ... and the game would be perfect
+// conditions inside"). A venue the scoreboard calls indoor gets none: not
+// asked for, not shown. Unknown (null) is not indoor.
+function weatherOf(g){
+  return g && g.indoor!==true && HOME.weatherFor===g.id ? HOME.weather : null;
+}
 function loadHomeWeather(g){
+  if(g.indoor===true) return;
   var ms=new Date(g.date)-Date.now(), live=TeamOS.game.underWay(g);
   if(!g.timeSet && !live) return;
   if(!live && (ms<-3*HOUR || ms>16*24*HOUR)) return;
@@ -1931,9 +1939,9 @@ function gameModel(V, g, lc, view, base){
     oppMark:function(id){ return TeamOS.espn.mark(id, true); },
     photo:ID.art, game:g, detail:V.gd, lifecycle:lc, base:base,
     view: view || lc.defaultView, preview:V.preview, side:V.side, open:V.open,
-    weather: g && HOME.weatherFor===g.id ? HOME.weather : null, now:new Date(),
+    weather: weatherOf(g), now:new Date(),
     // rain or snow on the header, only from fresh conditions at an open venue (brief §6.2)
-    weatherFx: g && HOME.weatherFor===g.id ? TeamOS.weather.effect(HOME.weather, g, HOME.weatherOk, Date.now()) : null,
+    weatherFx: weatherOf(g) ? TeamOS.weather.effect(HOME.weather, g, HOME.weatherOk, Date.now()) : null,
     // this game's facts from the week's notes: only the game they were written for
     notes: TeamOS.notes.forGame(NOTES.model, g),
     // where the program posts its game notes, for the fan to read them there

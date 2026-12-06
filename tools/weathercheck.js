@@ -43,7 +43,7 @@ function forecast() {
     if (/geocoding-api\.open-meteo/.test(u)) return json(JSON.stringify({ results: [{ latitude: 40.43, longitude: -86.92, country_code: "US", admin1: "Indiana" }] }));
     if (/api\.open-meteo/.test(u)) { st.asked++; if (st.hold) { st.held.push(function () { json(forecast()); }); return; } return json(forecast()); }
     if (/\/teams\/87\/schedule/.test(u)) return json(PRE);
-    if (/\/scoreboard/.test(u)) return json(st.live ? BOARD : '{"events":[]}');
+    if (/\/scoreboard/.test(u)) return json(st.board || (st.live ? BOARD : '{"events":[]}'));
     if (/\/rankings/.test(u)) return json(fixture("espn-rankings-sep20.json"));
     return route.abort();
   });
@@ -66,6 +66,22 @@ function forecast() {
     st.held.splice(0).forEach(function (f) { f(); });
     await page.waitForFunction(function (t) { var w = document.querySelector("#screenHome .sf-wx .sf-v"); return w && w.textContent.indexOf(t + "°F") === 0; }, NOW_F, { timeout: 10000 }).catch(function () {});
     ok(new RegExp("^" + NOW_F + "°F").test(await wx() || ""), "then the conditions at the venue now (" + await wx() + ")");
+
+    // Indoors (David, 2026-12-06: weather at Lucas Oil is "irrelevant"): the
+    // scoreboard calls the venue indoor, and the weather goes - on Home and
+    // on Game's header - and is not asked for again.
+    var IN = JSON.parse(BOARD);
+    IN.events.forEach(function (e) { var c = e.competitions[0]; c.venue = Object.assign({}, c.venue, { indoor: true }); });
+    st.board = JSON.stringify(IN); asked = st.asked;
+    await page.clock.fastForward(31 * 60e3);
+    await page.clock.runFor(60e3);
+    await page.waitForFunction(function () { return !document.querySelector("#screenHome .sf-wx"); }, null, { timeout: 15000 }).catch(function () {});
+    ok(await wx() === null && !(await page.evaluate(function () { return !!document.querySelector("#screenHome .sf-wx"); })),
+       "an indoor venue: no weather on Home (" + await wx() + ")");
+    await page.evaluate(function () { location.hash = "#game"; });
+    await page.waitForFunction(function () { return document.querySelector("#screenGame .game-head"); }, null, { timeout: 15000 });
+    ok(!(await page.evaluate(function () { return !!document.querySelector("#screenGame .gh-wx"); })), "nor on Game's header");
+    ok(st.asked === asked, "and the venue's weather is not asked for (" + (st.asked - asked) + " requests)");
     ok(!errors.length, "no page errors (" + errors.join(" | ") + ")");
   } finally {
     await browser.close(); server.close();
