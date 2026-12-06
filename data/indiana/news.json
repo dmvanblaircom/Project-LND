@@ -1,9 +1,18 @@
 {
  "team": "indiana",
- "updated": "2026-12-06T04:07:53.717125+00:00",
+ "updated": "2026-12-06T04:37:51.852101+00:00",
  "items": [
   {
-   "title": "Live Game Blog: Indiana-24 UCLA-14 Q4",
+   "title": "Indiana goes back-to-back and wins 2026 Big Ten Championship",
+   "link": "https://on3.com/teams/indiana-hoosiers/news/indiana-goes-back-to-back-and-wins-2026-big-ten-championship/",
+   "source": "On3",
+   "summary": "The Indiana football program has gone back-to-back and won the 2026 Big Ten Championship, taking down UCLA on Saturday night.",
+   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/05223017/2026-12-06T021612Z_1116169048_MT1USATODAY30522961_RTRMADP_3_NCAA-FOOTBALL-BIG-TEN-CHAMPIONSHIP-UCLA-AT-INDIANA-e1796531443512.jpg",
+   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
+   "published": "2026-12-06T04:33:01+00:00"
+  },
+  {
+   "title": "Live Game Blog: Indiana-31 UCLA-21 FINAL",
    "link": "https://on3.com/teams/indiana-hoosiers/news/live-game-blog-indiana-vs-ucla/",
    "source": "On3",
    "summary": "Live updates, news, stats, and note from the Big Ten championship.",
@@ -381,24 +390,6 @@
    "published": "2026-12-03T01:20:16+00:00"
   },
   {
-   "title": "Initial availability report is positive for Hoosiers ahead of Big Ten Championship",
-   "link": "https://on3.com/teams/indiana-hoosiers/news/initial-availability-report-is-positive-for-hoosiers-ahead-of-big-ten-championship/",
-   "source": "On3",
-   "summary": "With three days until kickoff in Indianapolis, the initial availability report has been released for the 2026 Big Ten Championship Game between Indiana and UCLA. It was a fairly positive update for the Hoosiers, with less names included than the previous few weeks. Offensive linemen Joe Brunner and Bray Lynch, along with long snapper Drew [&#8230;]",
-   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/02190442/2026-11-15T063508Z_1806686590_MT1USATODAY30384312_RTRMADP_3_INDIANA-S-KHOBIE-MARTIN-28-RUNS-DURING-THE-INDIANA-VERSUS.jpg",
-   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
-   "published": "2026-12-03T01:05:13+00:00"
-  },
-  {
-   "title": "Film Review: Breaking down the biggest plays from Indiana's win over Purdue",
-   "link": "https://on3.com/teams/indiana-hoosiers/news/film-review-breaking-down-the-biggest-plays-from-indianas-win-over-purdue/",
-   "source": "On3",
-   "summary": "This is premium content.",
-   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/02185020/2026-11-29T024944Z_1027305153_MT1USATODAY30471296_RTRMADP_3_NCAA-FOOTBALL-PURDUE-AT-INDIANA-1-e1796259315272.jpg",
-   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
-   "published": "2026-12-03T00:45:08+00:00"
-  },
-  {
    "title": "Indiana football flips former SMU commit Elijajuan Houston",
    "link": "https://www.idsnews.com/article/2026/12/indiana-football-smu-houston-2027-commit-signing-iu",
    "source": "Indiana Daily Student",
@@ -541,6 +532,15 @@
    "image": "https://snworksceo.imgix.net/ids/f3d6beef-a4c8-4b48-b6b2-c6d35d4f1552.sized-1000x1000.jpg?w=800&h=800",
    "sourceLogo": null,
    "published": "2026-11-30T22:20:28+00:00"
+  },
+  {
+   "title": "Cignetti, Chesney's similar coaching paths collide in Big Ten Championship Game",
+   "link": "https://www.idsnews.com/article/2026/11/indiana-football-ucla-cignetti-chesney-big-ten-championship-iu",
+   "source": "Indiana Daily Student",
+   "summary": "<div><p><span data-contrast=\"auto\">Before Curt Cignetti transformed Indiana football into a yearly College Football Playoff contender, the head coach spent years climbing through the college football ranks. His first head coaching job came at Division II Indiana University of Pennsylvania, followed by stops at Football Championship Subdivision programs in Elon University and James Madison University. </span><span data-ccp-props=\"{}\"></span></p></div><div><p><span data-contrast=\"auto\">UCLA head coach Bob Chesney knows that road, too. </span><span data-ccp-props=\"{}\"></span></p></div><div><p><sp",
+   "image": "https://snworksceo.imgix.net/ids/ce5f3de9-0f44-420d-840d-caf4bc474066.sized-1000x1000.jpg?w=800&h=800",
+   "sourceLogo": null,
+   "published": "2026-11-29T22:55:21+00:00"
   }
  ]
 }
