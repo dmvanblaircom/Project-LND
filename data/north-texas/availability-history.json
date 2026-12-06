@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "team": "north-texas",
- "updated": "2026-12-05T23:08:39.349929+00:00",
+ "updated": "2026-12-06T11:38:32.999978+00:00",
  "reports": [
   {
    "schema": 1,
@@ -920,12 +920,12 @@
    "sourceLabel": "TheAmerican.org",
    "pdf": null,
    "parser": 1,
-   "fetchedAt": "2026-12-05T23:08:39.349929+00:00",
+   "fetchedAt": "2026-12-06T11:38:32.999978+00:00",
    "reported": true,
    "effectiveAt": "2026-12-05",
    "heading": "Game Day",
    "kickoffDate": "2026-12-05",
-   "game": "UTSA",
+   "game": "at UTSA",
    "players": [
     {
      "pos": "WR",
