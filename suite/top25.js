@@ -3,9 +3,10 @@
    the fan's Suite
    (reference 07; decisions 0024 §5, §6, 0025).
 
-   Two peer views, both routes:
+   Peer views, all routes:
      #top25                       Games: this week's games with a ranked side
      #top25/games/<event id>      ...with one game open in a sheet over them
+     #top25/playoff               Playoff: the CFP bracket, from Selection Day
      #top25/rankings[/<source>[/<week>]]   Rankings: CFP | AP | Coaches | FPI | SP+, all 25
                                   rows, any kept week (model.weeks, model.week)
 
@@ -17,7 +18,12 @@
    here fetches, reads a provider payload or names a team.
 
      Suite.top25.paint(host, model)
-       model.view      "games" | "rankings"
+       model.view      "games" | "rankings" | "playoff"
+       model.playoff   true once the committee has seeded the field: the
+                       Playoff view is offered (decision 0051)
+       model.bracket   TeamOS.bracket.build() output, on the Playoff view
+       model.bracketGames, model.bracketFailed  the playoff games read, and
+                       whether reading them failed
        model.poll      the poll asked for by the route ("ap", "cfp", ...) or null
        model.calendar  TeamOS.season.calendar(): the next CFP rankings show and
                        Selection Day, from the league's published calendar
@@ -52,9 +58,10 @@ Suite.top25 = (function () {
 
   function quiet(text) { return '<p class="sec-quiet">' + esc(text) + "</p>"; }
 
-  function strip(view) {
+  function strip(view, playoff) {
     return '<nav class="game-tabs view-tabs" aria-label="Top 25 views">' +
-      [["games", "Games", "#top25"], ["rankings", "Rankings", "#top25/rankings"]].map(function (v) {
+      [["games", "Games", "#top25"], ["rankings", "Rankings", "#top25/rankings"]]
+        .concat(playoff ? [["playoff", "Playoff", "#top25/playoff"]] : []).map(function (v) {
         return '<a href="' + v[2] + '"' + (v[0] === view ? ' aria-current="page"' : "") + ">" + v[1] + "</a>";
       }).join("") + "</nav>";
   }
@@ -590,6 +597,68 @@ Suite.top25 = (function () {
   }
 
 
+  // ---- Playoff (decision 0051) ---------------------------------------------------
+  // The bracket as the committee seeded it, round by round: each matchup's
+  // two sides with their seeds, the score once there is one and the winner
+  // marked, then when, where and on what channel. A side not yet decided
+  // says which game decides it ("8/9 winner", "Rose Bowl winner"). On a
+  // phone the rounds stack; on a desktop they stand side by side.
+  var ROUND_TITLE = { "First Round": "First Round", Quarterfinal: "Quarterfinals", Semifinal: "Semifinals",
+                      "National Championship": "National Championship" };
+
+  function bkSide(m, x, from, state) {
+    if (!x) return '<div class="bk-side is-tbd"><span class="bk-seed" aria-hidden="true"></span>' +
+                   '<span class="bk-name">' + esc(from) + " winner</span></div>";
+    return '<div class="bk-side' + (state ? " is-" + state : "") + (x.mine ? " mine" : "") + '">' +
+             '<span class="bk-seed"><span class="sr-only">Seed </span>' + esc(x.seed) + "</span>" +
+             ui.mark(x.providerId ? m.mark(x.providerId) : null, x.name, x.abbr, "plain") +
+             '<span class="bk-name">' + esc(x.name) + (x.mine ? '<span class="sr-only"> (selected team)</span>' : "") +
+               (state === "won" ? '<span class="sr-only"> (won)</span>' : "") + "</span>" +
+             (x.score != null ? '<span class="bk-score">' + esc(x.score) + "</span>" : "") +
+           "</div>";
+  }
+
+  function bkMeta(g) {
+    if (!g) return "";
+    var where = (g.stage && g.stage.bowl) || g.venue;
+    // the town, unless the bowl names the place or the venue's own name
+    // already carries it ("Memorial Stadium (Norman, OK)")
+    var town = g.stage && g.stage.bowl ? "" : g.city && where.indexOf(g.city.split(",")[0]) < 0 ? g.city : "";
+    var site = [where, town].filter(Boolean).join(" \u00B7 ");
+    var when = g.state === "in" || g.state === "post" ? status(g) : (function () {
+      var ko = ui.kickoff(g.date, g.timeSet);
+      return '<span class="tg-when">' + esc(ko.day + (ko.time ? " \u00B7 " + ko.time : "")) + "</span>" +
+             (g.net ? '<span class="tg-net">' + esc(g.net) + "</span>" : "");
+    })();
+    return '<p class="bk-meta">' + when + (site ? '<span class="bk-site">' + esc(site) + "</span>" : "") + "</p>";
+  }
+
+  function bkMatch(m, x) {
+    var a = x.winner === "a" ? "won" : x.winner === "b" ? "lost" : "";
+    var b = x.winner === "b" ? "won" : x.winner === "a" ? "lost" : "";
+    var mine = (x.a && x.a.mine) || (x.b && x.b.mine);
+    return '<li class="bk-match card' + (mine ? " mine" : "") + '">' +
+             bkSide(m, x.a, x.from ? x.from[0] : "", a) + bkSide(m, x.b, x.from ? x.from[1] : "", b) + bkMeta(x.game) +
+           "</li>";
+  }
+
+  function playoff(m) {
+    var b = m.bracket;
+    if (!b) return quiet("The playoff field has not been seeded yet.");
+    var champ = b.champion
+      ? '<section class="bk-champ card"><span class="bk-champ-k">National Champion</span>' +
+          ui.mark(b.champion.providerId ? m.mark(b.champion.providerId) : null, b.champion.name, b.champion.abbr, "plain") +
+          '<span class="bk-champ-n">' + esc(b.champion.name) + "</span></section>"
+      : "";
+    var note = m.bracketFailed && !m.bracketGames
+      ? quiet("Game times and scores didn't load. The seeds and pairings are the committee's.") : "";
+    return '<div class="bk">' + champ + note + '<div class="bk-rounds">' + b.rounds.map(function (r, i) {
+      return '<section class="bk-round" aria-labelledby="bkR' + i + '"><h2 class="sec-title bk-title" id="bkR' + i + '">' +
+               esc(ROUND_TITLE[r.name] || r.name) + "</h2>" +
+             '<ol class="bk-list">' + r.matchups.map(function (x) { return bkMatch(m, x); }).join("") + "</ol></section>";
+    }).join("") + "</div></div>";
+  }
+
   // ---- mount -------------------------------------------------------------------
 
   function paint(host, m) {
@@ -599,10 +668,10 @@ Suite.top25 = (function () {
                        '<div data-t25="outlook" class="t25-outlook"></div><div data-t25="body" class="t25-body"></div>';
       last = {};
     }
-    var html = { fresh: ui.freshBanner(m.fresh), strip: strip(m.view),
+    var html = { fresh: ui.freshBanner(m.fresh), strip: strip(m.view, m.playoff),
                  // The team's Season Outlook leads Around's Games (David, 2026-11-05)
-                 outlook: m.view === "rankings" ? "" : outlookCard(m.outlook),
-                 body: m.view === "rankings" ? rankings(m) : games(m) };
+                 outlook: m.view === "games" ? outlookCard(m.outlook) : "",
+                 body: m.view === "rankings" ? rankings(m) : m.view === "playoff" ? playoff(m) : games(m) };
     ["fresh", "strip", "outlook", "body"].forEach(function (k) {
       if (last[k] === html[k]) return;
       ui.fill(host.querySelector('[data-t25="' + k + '"]'), html[k]);

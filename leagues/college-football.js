@@ -76,3 +76,22 @@ var LEAGUE_CONFERENCES = {
   "Southeastern Conference":   "SEC",
   "Sun Belt Conference":       "Sun Belt"
 };
+
+/* The College Football Playoff's bracket: 12 teams, as the committee seeds
+   them (collegefootballplayoff.com, format from the 2025 season: the four
+   highest seeds open in the quarterfinals). League data, not code: the
+   bracket model (TeamOS.bracket) reads the pairings from here, and a format
+   change is a change here.
+
+   firstRound     the seeds that meet, higher seed at home
+   quarterfinals  [seed, first-round game]: the seed meets that game's winner
+   semifinals     [quarterfinal, quarterfinal]: their winners meet
+   Rounds are named as ESPN's notes name them (TeamOS.espn stageOf). */
+var LEAGUE_PLAYOFF = {
+  league: "college-football",
+  teams: 12,
+  rounds: ["First Round", "Quarterfinal", "Semifinal", "National Championship"],
+  firstRound: [[8, 9], [5, 12], [7, 10], [6, 11]],
+  quarterfinals: [[1, 0], [4, 1], [2, 2], [3, 3]],
+  semifinals: [[0, 1], [2, 3]]
+};

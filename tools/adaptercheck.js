@@ -202,7 +202,7 @@ eq(Object.keys(TeamOS.espn.teamStatus(teamFixture)), ["rank","record"], "exactly
 
 // ---- scoreboard ----
 var sbFixture = JSON.parse(read("tools/fixtures/espn-scoreboard.json"));
-var LG = ["id","date","timeSet","state","status","hasStarted","period","clock","detail","venue","indoor","net","odds","home","away","mine","live"];
+var LG = ["id","date","timeSet","state","status","hasStarted","period","clock","detail","venue","city","indoor","stage","net","odds","home","away","mine","live"];
 var SIDE_LG = ["name","abbr","providerId","rank","record","score"];
 var LGLEAK = /competitions|competitors|curatedRank|homeAway|shortDetail|situation|downDistanceText|geoBroadcasts|displayName|espn/i;
 
@@ -825,7 +825,7 @@ eq([hf("Tiger Stadium (LA)", "Tiger Stadium (LA)"), hf("notre dame stadium", "No
 // ---- exports ----
 console.log("exports");
 eq(Object.keys(TeamOS.espn).sort(),
-   ["gameDetail","gameOdds","joinSeason","mark","matchupBetter","news","newsUrl","postseasonBoardUrl","postseasonSelected","postseasonUrl","rankings","rankingsHistory","rankingsUrl","roster","rosterUrl","schedule","scheduleUrl","scoreLines","scoreboard","scoreboardUrl","seasonStats","seasonStatsUrl","seasonTypeFor","summaryFinal","summaryUrl","teamPostseasonUrl","teamScheduleUrl","teamSchool","teamSeason","teamStatsUrl","teamStatus","teamUrl","homeField"].concat(["boxNames","leadersUrl","namedLeaders","seasonLeaders"]).sort(),
+   ["gameDetail","gameOdds","joinSeason","mark","matchupBetter","news","newsUrl","postseasonBoardUrl","postseasonSelected","postseasonUrl","rankings","rankingsHistory","rankingsUrl","roster","rosterUrl","schedule","scheduleUrl","scoreLines","scoreboard","scoreboardUrl","seasonStats","seasonStatsUrl","seasonTypeFor","summaryFinal","summaryUrl","teamPostseasonUrl","teamScheduleUrl","teamSchool","teamSeason","teamStatsUrl","teamStatus","teamUrl","homeField"].concat(["boxNames","leadersUrl","namedLeaders","seasonLeaders"]).concat(["cfpSeeds","playoffGames"]).sort(),
    "exactly the documented functions");
 
 console.log("mark");
@@ -1690,6 +1690,22 @@ var OFF = TeamOS.season.offseason;
 // which still carried the committee's Selection Day release (Dec 7: Notre
 // Dame No. 11). Notre Dame declined its bowl, so its postseason is empty.
 var CFPFEED = TeamOS.espn.rankings(JSON.parse(read("tools/fixtures/espn-rankings-cfp-20260114.json")), TEAM_CONFIG);
+
+// ---- the playoff bracket's inputs (decision 0051) ----
+var CFPRAW = JSON.parse(read("tools/fixtures/espn-rankings-cfp-20260114.json"));
+var SEEDS = TeamOS.espn.cfpSeeds(CFPRAW);
+eq(SEEDS.map(function (x) { return x.seed + " " + x.abbr; }).join(","), "1 IU,2 OSU,3 UGA,4 TTU,5 ORE,6 MISS,7 TA&M,8 OU,9 ALA,10 MIA,11 TULN,12 JMU",
+   "cfpSeeds: the committee's 12, seed 1 first (2025-26, real payload)");
+eq([SEEDS[0].name, SEEDS[0].providerId, SEEDS[0].record], ["Indiana", "84", "13-0"], "named as Rankings names the entry, with the id and record");
+eq(TeamOS.espn.cfpSeeds(JSON.parse(read("tools/fixtures/espn-rankings-sep20.json"))), null, "no seedings published: no field, nothing projected");
+eq(CFPFEED.filter(function (q) { return q.key === "CFP"; })[0].ranks.length, 25, "the seedings never stand in for the committee's top 25 in Rankings");
+eq(CFPFEED.map(function (q) { return q.key; }).join(","), "CFP,AP,Coaches", "and are not a poll of their own");
+var PGAMES = TeamOS.espn.playoffGames(JSON.parse(read("tools/fixtures/espn-scoreboard-postboard-2025.json")), TEAM_CONFIG);
+eq(PGAMES.length, 11, "playoffGames: the board's 11 playoff games, bowls left out");
+eq(PGAMES.map(function (g) { return g.stage.round; }).filter(function (r, i, a) { return a.indexOf(r) === i; }).join(","),
+   "First Round,Quarterfinal,Semifinal,National Championship", "each with its round");
+eq([PGAMES[0].city, PGAMES.filter(function (g) { return g.stage.round === "Quarterfinal"; })[0].stage.bowl],
+   ["Norman, OK", "Goodyear Cotton Bowl Classic"], "the town, and the bowl a round is played in");
 var LG25 = { seasons: { "2025": [{ kind: "selection", start: "2025-12-07T12:00:00-05:00", end: "2025-12-07T15:00:00-05:00", on: "ESPN" }] } };
 var waiting = P({ games: ndRegOnly, now: D("2025-12-01T12:00:00Z") });
 var before = CFPFEED.map(function (q) { return Object.assign({}, q, { released: "2025-11-30T08:00Z" }); });
