@@ -7400,6 +7400,217 @@
       "firstPlace": 0
      }
     ]
+   },
+   {
+    "id": "w15",
+    "type": 2,
+    "week": 15,
+    "label": "Week 15",
+    "name": "Playoff Committee Rankings",
+    "date": "2026-12-06T08:00Z",
+    "updated": "2026-12-06T21:06Z",
+    "ranks": [
+     {
+      "rank": 1,
+      "previous": 1,
+      "id": "61",
+      "record": "12-1",
+      "points": 0.0,
+      "firstPlace": 0
+     },
+     {
+      "rank": 2,
+      "previous": 2,
+      "id": "254",
+      "record": "13-0",
+      "points": 0.0,
+      "firstPlace": 0
+     },
+     {
+      "rank": 3,
+      "previous": 4,
+      "id": "87",
+      "record": "11-1",
+      "points": 0.0,
+      "firstPlace": 0
+     },
+     {
+      "rank": 4,
+      "previous": 7,
+      "id": "154",
+      "record": "12-1",
+      "points": 0.0,
+      "firstPlace": 0
+     },
+     {
+      "rank": 5,
+      "previous": 3,
+      "id": "251",
+      "record": "10-3",
+      "points": 0.0,
+      "firstPlace": 0
+     },
+     {
+      "rank": 6,
+      "previous": 5,
+      "id": "2633",
+      "record": "10-2",
+      "points": 0.0,
+      "firstPlace": 0
+     },
+     {
+      "rank": 7,
+      "previous": 6,
+      "id": "2390",
+      "record": "11-2",
+      "points": 0.0,
+      "firstPlace": 0
+     },
+     {
+      "rank": 8,
+      "previous": 8,
+      "id": "252",
+      "record": "10-2",
+      "points": 0.0,
+      "firstPlace": 0
+     },
+     {
+      "rank": 9,
+      "previous": 11,
+      "id": "84",
+      "record": "11-2",
+      "points": 0.0,
+      "firstPlace": 0
+     },
+     {
+      "rank": 10,
+      "previous": 9,
+      "id": "2641",
+      "record": "11-2",
+      "points": 0.0,
+      "firstPlace": 0
+     },
+     {
+      "rank": 11,
+      "previous": 10,
+      "id": "2294",
+      "record": "10-2",
+      "points": 0.0,
+      "firstPlace": 0
+     },
+     {
+      "rank": 12,
+      "previous": 12,
+      "id": "30",
+      "record": "9-3",
+      "points": 0.0,
+      "firstPlace": 0
+     },
+     {
+      "rank": 13,
+      "previous": 13,
+      "id": "333",
+      "record": "9-3",
+      "points": 0.0,
+      "firstPlace": 0
+     },
+     {
+      "rank": 14,
+      "previous": 15,
+      "id": "201",
+      "record": "8-4",
+      "points": 0.0,
+      "firstPlace": 0
+     },
+     {
+      "rank": 15,
+      "previous": 14,
+      "id": "26",
+      "record": "10-3",
+      "points": 0.0,
+      "firstPlace": 0
+     },
+     {
+      "rank": 16,
+      "previous": 16,
+      "id": "12",
+      "record": "9-3",
+      "points": 0.0,
+      "firstPlace": 0
+     },
+     {
+      "rank": 17,
+      "previous": 17,
+      "id": "2483",
+      "record": "8-4",
+      "points": 0.0,
+      "firstPlace": 0
+     },
+     {
+      "rank": 18,
+      "previous": 18,
+      "id": "248",
+      "record": "9-3",
+      "points": 0.0,
+      "firstPlace": 0
+     },
+     {
+      "rank": 19,
+      "previous": 19,
+      "id": "57",
+      "record": "8-4",
+      "points": 0.0,
+      "firstPlace": 0
+     },
+     {
+      "rank": 20,
+      "previous": 20,
+      "id": "194",
+      "record": "8-4",
+      "points": 0.0,
+      "firstPlace": 0
+     },
+     {
+      "rank": 21,
+      "previous": 21,
+      "id": "145",
+      "record": "8-4",
+      "points": 0.0,
+      "firstPlace": 0
+     },
+     {
+      "rank": 22,
+      "previous": 22,
+      "id": "264",
+      "record": "8-4",
+      "points": 0.0,
+      "firstPlace": 0
+     },
+     {
+      "rank": 23,
+      "previous": 23,
+      "id": "2",
+      "record": "8-4",
+      "points": 0.0,
+      "firstPlace": 0
+     },
+     {
+      "rank": 24,
+      "previous": 24,
+      "id": "96",
+      "record": "8-4",
+      "points": 0.0,
+      "firstPlace": 0
+     },
+     {
+      "rank": 25,
+      "previous": 25,
+      "id": "275",
+      "record": "8-4",
+      "points": 0.0,
+      "firstPlace": 0
+     }
+    ]
    }
   ]
  },
