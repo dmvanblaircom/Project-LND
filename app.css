@@ -592,8 +592,8 @@ html[data-style="suite"] .bar-context{border-color:#B8845A}
 .poss-ball{flex:none;width:1.4rem;height:1.4rem}
 .poss-ball ellipse{fill:#B07A47;stroke:rgba(255,255,255,.9);stroke-width:1.2}
 .poss-ball path{fill:none;stroke:#fff;stroke-width:1.2;stroke-linecap:round}
-/* beside the score, on the side toward the middle: Game's header and Home's stage alike */
-.gh-team.them .gh-ball,.sb-score-them .poss-ball{order:-1}
+/* beside the score on Game's header, on the side toward the middle */
+.gh-team.them .gh-ball{order:-1}
 /* Top 25: the football leads the score of the side with the ball. */
 .tg-ball{width:1.1rem;height:1.1rem;margin-right:.35rem;vertical-align:-.1em}
 .tg-ball ellipse{fill:var(--s-football)}
@@ -1936,7 +1936,9 @@ html:not([data-choosing]),html:not([data-choosing]) body{overscroll-behavior-y:c
   font-size:clamp(2.6rem,17cqi,4.75rem);line-height:.9;font-variant-numeric:tabular-nums;letter-spacing:-.01em}
 .sb-score .sb-n{min-width:1.1ch;text-align:center}
 /* the side with the ball: one quiet bar under its score, said in words below */
-.sb-score .poss-ball{margin:0 .2rem}
+/* on Home's stage the football sits just under the number, where it takes
+   no room: beside it, it narrowed the names at 320 and moved the clock */
+.sb-score .poss-ball{position:absolute;left:50%;top:100%;width:1.15rem;height:1.15rem;margin:.05rem 0 0 -.575rem}
 /* a final: the higher score stands forward, the other steps back - the same
    for a win and a loss (0041) */
 .sb-team.is-loser .sb-name,.sb-score.is-loser{color:var(--r-stage-ink-2)}
