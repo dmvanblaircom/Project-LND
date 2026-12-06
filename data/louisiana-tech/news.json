@@ -1,7 +1,25 @@
 {
  "team": "louisiana-tech",
- "updated": "2026-12-06T13:37:58.283229+00:00",
+ "updated": "2026-12-06T20:08:04.237797+00:00",
  "items": [
+  {
+   "title": "Louisiana Tech Accepts Bid to Face Memphis in First Responder Bowl",
+   "link": "https://on3.com/sites/bleed-tech-blue/news/louisiana-tech-accepts-bid-to-face-memphis-in-first-responder-bowl/",
+   "source": "Bleed Tech Blue",
+   "summary": "Louisiana Tech will play Memphis in the 2027 SERVPRO First Responder Bowl on Saturday, January 2, at 2:30 p.m. CT on ABC.",
+   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/06131622/McRae.webp",
+   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
+   "published": "2026-12-06T20:05:38+00:00"
+  },
+  {
+   "title": "Bulldogs Set to Face Memphis in SERVPRO First Responder Bowl",
+   "link": "https://latechsports.com/news/2026/12/6/football-bulldogs-set-to-face-memphis-in-servpro-first-responder-bowl",
+   "source": "LA Tech Athletics",
+   "summary": "<img alt=\"Bowl Bound story image\" src=\"https://latechsports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/6/26_FB_Bowl_Announcement-16x9.png\" /><br /><br />RUSTON \u2013 Following a nine-win campaign and a Sun Belt West Division championship in its first season back in the league, the Louisiana Tech football team has accepted an invitation to face Memphis in the SERVPRO First Responder Bowl on Saturday, Jan. 2, at 2:30 p.m. CT. The game will be played at Gerald J. Ford Stadium in Dallas, Texas, home site of the SMU Mustangs.",
+   "image": "https://latechsports.com/images/2026/12/6/26_FB_Bowl_Announcement-16x9.png?width=800",
+   "sourceLogo": "https://latechsports.com/favicon.ico",
+   "published": "2026-12-06T20:00:00+00:00"
+  },
   {
    "title": "Louisiana Tech Looks for First Road Win at Jacksonville State",
    "link": "https://on3.com/sites/bleed-tech-blue/news/louisiana-tech-looks-for-first-road-win-at-jacksonville-state/",
@@ -165,15 +183,6 @@
    "published": "2026-12-02T11:30:00+00:00"
   },
   {
-   "title": "Stat Attack - Georgia Southern (Again)",
-   "link": "https://on3.com/sites/bleed-tech-blue/news/stat-attack-georgia-southern-again/",
-   "source": "Bleed Tech Blue",
-   "summary": "What do the numbers say about how Louisiana Tech fares in a rematch with Georgia Southern with a conference championship on the line?",
-   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/01075802/Untitled.png",
-   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
-   "published": "2026-12-01T15:00:00+00:00"
-  },
-  {
    "title": "Bulldogs Fall to Georgia Southern in Regular-Season Finale",
    "link": "https://latechsports.com/news/2026/11/28/football-bulldogs-fall-to-georgia-southern-in-regular-season-finale",
    "source": "LA Tech Athletics",
@@ -217,15 +226,6 @@
    "image": "https://latechsports.com/images/2026/11/21/story_image_A_State_recap.png?width=800",
    "sourceLogo": "https://latechsports.com/favicon.ico",
    "published": "2026-11-22T04:51:00+00:00"
-  },
-  {
-   "title": "Preview: LA Tech vs. Arkansas State",
-   "link": "https://latechsports.com/news/2026/11/19/football-preview-la-tech-vs-arkansas-state",
-   "source": "LA Tech Athletics",
-   "summary": "<img alt=\"Rayshun Hurt\" src=\"https://latechsports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/19/story_image_FB_preview_Ark_State.png\" /><br /><br />RUSTON -- Louisiana Tech returns home on Saturday as the Bulldogs welcome Arkansas State for their final home game of the regular season, celebrating Senior Day at Origin Bank Field at Joe Aillet Stadium.",
-   "image": "https://latechsports.com/images/2026/11/19/story_image_FB_preview_Ark_State.png?width=800",
-   "sourceLogo": "https://latechsports.com/favicon.ico",
-   "published": "2026-11-19T21:42:00+00:00"
   }
  ]
 }
