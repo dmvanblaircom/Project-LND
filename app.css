@@ -789,7 +789,9 @@ html[data-style="suite"] .bar-context{border-color:#B8845A}
 /* Once there is a score, the short name on a phone - the same rule and the
    same width as Home's stage (.sb.is-scoring, @container sb 34rem), so the
    two screens never name a team differently (David, 2026-12-06) */
-.game-head{container:gh / inline-size}
+/* the header's inner area, inside the gutters: the width Home's .sb has
+   inside the stage's, so both switch at the same screen width (Codex, #309) */
+.gh-inner{container:gh / inline-size}
 .game-head.is-scoring .gh-full{display:none}
 .game-head.is-scoring .gh-abbr{display:inline}
 @container gh (min-width:34rem){

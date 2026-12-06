@@ -13,7 +13,8 @@ function ok(c, msg) { count++; if (!c) fails++; console.log((c ? "  ok   " : "  
   var base = "http://127.0.0.1:" + server.address().port;
   var b = await chromium.launch({ headless: true, executablePath: process.env.PW_CHROMIUM || undefined });
   try {
-    for (var team of ["indiana", "ohio-state"]) for (var w of [320, 393, 1280]) for (var st of ["live", "final-win"]) {
+    // 544-576: where a container measured outside the gutters split them (Codex, #309)
+    for (var team of ["indiana", "ohio-state"]) for (var w of [320, 393, 520, 544, 560, 576, 600, 640, 720, 1280]) for (var st of ["live", "final-win"]) {
       var got = {};
       for (var scr of ["home", "game"]) {
         var o = await stage.open(b, base, { team: team, width: w, screen: scr, still: true });
