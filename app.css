@@ -786,6 +786,18 @@ html[data-style="suite"] .bar-context{border-color:#B8845A}
 .gh-name{max-width:100%;margin-top:.45rem !important;overflow:hidden;white-space:nowrap;font-family:var(--t-font-display);font-weight:700;font-size:1rem;letter-spacing:.02em;text-transform:uppercase}
 .gh-abbr,.fit-abbr .gh-full{display:none}
 .fit-abbr .gh-abbr{display:inline}
+/* Once there is a score, the short name on a phone - the same rule and the
+   same width as Home's stage (.sb.is-scoring, @container sb 34rem), so the
+   two screens never name a team differently (David, 2026-12-06) */
+.game-head{container:gh / inline-size}
+.game-head.is-scoring .gh-full{display:none}
+.game-head.is-scoring .gh-abbr{display:inline}
+@container gh (min-width:34rem){
+  .game-head.is-scoring .gh-full{display:inline}
+  .game-head.is-scoring .gh-abbr{display:none}
+  .game-head.is-scoring .fit-abbr .gh-full{display:none}
+  .game-head.is-scoring .fit-abbr .gh-abbr{display:inline}
+}
 .fit-tight .gh-name{font-size:.9rem;letter-spacing:0}
 .gh-record{font-size:.9rem;color:var(--s-on-dark-2);font-family:var(--s-font-score);font-weight:var(--s-num-secondary);font-variant-numeric:tabular-nums}
 .gh-center{display:flex;flex-direction:column;align-items:center;gap:.25rem;min-width:0;text-align:center}
