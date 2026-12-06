@@ -6132,6 +6132,217 @@
       "firstPlace": 0
      }
     ]
+   },
+   {
+    "id": "w15",
+    "type": 2,
+    "week": 15,
+    "label": "Week 15",
+    "name": "AFCA Coaches Poll",
+    "date": "2026-12-06T08:00Z",
+    "updated": "2026-12-06T20:07Z",
+    "ranks": [
+     {
+      "rank": 1,
+      "previous": 1,
+      "id": "61",
+      "record": "12-1",
+      "points": 1740.0,
+      "firstPlace": 61
+     },
+     {
+      "rank": 2,
+      "previous": 2,
+      "id": "254",
+      "record": "13-0",
+      "points": 1684.0,
+      "firstPlace": 8
+     },
+     {
+      "rank": 3,
+      "previous": 3,
+      "id": "87",
+      "record": "11-1",
+      "points": 1599.0,
+      "firstPlace": 1
+     },
+     {
+      "rank": 4,
+      "previous": 7,
+      "id": "154",
+      "record": "12-1",
+      "points": 1524.0,
+      "firstPlace": 0
+     },
+     {
+      "rank": 5,
+      "previous": 6,
+      "id": "2633",
+      "record": "10-2",
+      "points": 1358.0,
+      "firstPlace": 0
+     },
+     {
+      "rank": 6,
+      "previous": 4,
+      "id": "2390",
+      "record": "11-2",
+      "points": 1324.0,
+      "firstPlace": 0
+     },
+     {
+      "rank": 7,
+      "previous": 9,
+      "id": "84",
+      "record": "11-2",
+      "points": 1318.0,
+      "firstPlace": 0
+     },
+     {
+      "rank": 8,
+      "previous": 5,
+      "id": "251",
+      "record": "10-3",
+      "points": 1306.0,
+      "firstPlace": 0
+     },
+     {
+      "rank": 9,
+      "previous": 8,
+      "id": "2641",
+      "record": "11-2",
+      "points": 1181.0,
+      "firstPlace": 0
+     },
+     {
+      "rank": 10,
+      "previous": 10,
+      "id": "252",
+      "record": "10-2",
+      "points": 1179.0,
+      "firstPlace": 0
+     },
+     {
+      "rank": 11,
+      "previous": 11,
+      "id": "2294",
+      "record": "10-2",
+      "points": 1100.0,
+      "firstPlace": 0
+     },
+     {
+      "rank": 12,
+      "previous": 12,
+      "id": "30",
+      "record": "9-3",
+      "points": 941.0,
+      "firstPlace": 0
+     },
+     {
+      "rank": 13,
+      "previous": 13,
+      "id": "333",
+      "record": "9-3",
+      "points": 913.0,
+      "firstPlace": 0
+     },
+     {
+      "rank": 14,
+      "previous": 14,
+      "id": "26",
+      "record": "10-3",
+      "points": 745.0,
+      "firstPlace": 0
+     },
+     {
+      "rank": 15,
+      "previous": 15,
+      "id": "12",
+      "record": "9-3",
+      "points": 727.0,
+      "firstPlace": 0
+     },
+     {
+      "rank": 16,
+      "previous": 16,
+      "id": "248",
+      "record": "9-3",
+      "points": 627.0,
+      "firstPlace": 0
+     },
+     {
+      "rank": 17,
+      "previous": 17,
+      "id": "145",
+      "record": "8-4",
+      "points": 507.0,
+      "firstPlace": 0
+     },
+     {
+      "rank": 18,
+      "previous": 18,
+      "id": "201",
+      "record": "8-4",
+      "points": 467.0,
+      "firstPlace": 0
+     },
+     {
+      "rank": 19,
+      "previous": 19,
+      "id": "57",
+      "record": "8-4",
+      "points": 424.0,
+      "firstPlace": 0
+     },
+     {
+      "rank": 20,
+      "previous": 21,
+      "id": "2483",
+      "record": "8-4",
+      "points": 340.0,
+      "firstPlace": 0
+     },
+     {
+      "rank": 21,
+      "previous": 22,
+      "id": "264",
+      "record": "8-4",
+      "points": 322.0,
+      "firstPlace": 0
+     },
+     {
+      "rank": 22,
+      "previous": 20,
+      "id": "194",
+      "record": "8-4",
+      "points": 321.0,
+      "firstPlace": 0
+     },
+     {
+      "rank": 23,
+      "previous": 23,
+      "id": "68",
+      "record": "11-2",
+      "points": 299.0,
+      "firstPlace": 0
+     },
+     {
+      "rank": 24,
+      "previous": 24,
+      "id": "96",
+      "record": "8-4",
+      "points": 220.0,
+      "firstPlace": 0
+     },
+     {
+      "rank": 25,
+      "previous": 25,
+      "id": "2",
+      "record": "8-4",
+      "points": 193.0,
+      "firstPlace": 0
+     }
+    ]
    }
   ],
   "cfp": [
