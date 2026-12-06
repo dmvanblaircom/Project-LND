@@ -166,7 +166,10 @@ Suite.game = (function () {
     // The stadium the game is played in, as on Home (David, 2026-11-20); the
     // team's art when Suite has no photograph.
     var bd = Suite.scoreboard && Suite.scoreboard.backdrop ? Suite.scoreboard.backdrop(m) : null;
-    return '<section class="game-head on-dark gh-' + st + (bd ? bd.cls : "") + '" aria-label="' + esc(summary(m, st)) + '">' +
+    // Once there is a score the names go short on a phone, as on Home's
+    // stage (David, 2026-12-06: "#11 IU" on Home, "#11 Indiana" here)
+    var scoring = st === "live" || st === "paused" || (st === "final" && TeamOS.game.scored(g));
+    return '<section class="game-head on-dark gh-' + st + (scoring ? " is-scoring" : "") + (bd ? bd.cls : "") + '" aria-label="' + esc(summary(m, st)) + '">' +
              (bd ? bd.html : ui.art({ photo: m.photo, name: m.team.name, abbr: m.team.abbr, markUrl: m.team.markUrl })) +
              // what is falling at the venue now, over the photograph and
              // under the light that keeps the text readable (brief §6.2)
