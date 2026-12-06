@@ -101,7 +101,7 @@ Suite.game = (function () {
     var scored = st === "live" || st === "paused" || (st === "final" && TeamOS.game.scored(g));
     return '<div class="gh-team ' + (us ? "us" : "them") + Suite.home.scoreTone(g, us) + '">' + mark +
              (scored ? '<span class="gh-score">' + esc(score == null ? "0" : score) +
-               (hasBall(m, us, st) ? ui.ball("gh-ball") + '<span class="sr-only"> (has the ball)</span>' : "") + "</span>" : "") +
+               (hasBall(m, us, st) ? ui.ball("gh-ball poss-ball") + '<span class="sr-only"> (has the ball)</span>' : "") + "</span>" : "") +
              // The short name, and the abbreviation fit() swaps in for BOTH
              // sides when either name will not fit whole (never an ellipsis).
              '<p class="gh-name">' + (rank ? '<span class="gc-rank">#' + rank + "</span> " : "") +
@@ -126,7 +126,7 @@ Suite.game = (function () {
   function header(m) {
     var g = m.game, st = state(g), ko = ui.kickoff(g.date, g.timeSet);
     var where = g.neutral ? "Neutral site" : g.home ? "Home vs" : "Away at";
-    var center = "", halfLine = "";
+    var center = "", halfLine = "", sitLine = "";
     if (st === "upcoming" || st === "delayed" || st === "postponed" || st === "canceled") {
       var when = st === "postponed" ? Suite.home.newDate(g) : st === "canceled" ? ko.day : ko.full;
       center = '<div class="gh-center">' +
@@ -150,7 +150,10 @@ Suite.game = (function () {
       var half = TeamOS.game.halftime(g);
       // the badge says Halftime; the clock line does not repeat it
       var clock = st === "final" || half ? "" : '<p class="gh-clock">' + esc([ordinal(g.period), g.clock].filter(Boolean).join(" · ")) + "</p>";
-      var sit = (st === "live" || st === "paused") && !half && g.situation && g.situation.short
+      // Down and distance at the spot: on its own line under the score, the
+      // header's full width. In the centre column it ran into the
+      // opponent's name ("1st & Goal | UCLA 2", David's iPhone 2026-12-06).
+      sitLine = (st === "live" || st === "paused") && !half && g.situation && g.situation.short
         ? '<p class="gc-situation"><span>' + esc(g.situation.short) + "</span>" + (g.situation.spot ? "<span>" + esc(g.situation.spot) + "</span>" : "") + "</p>"
         : "";
       // at halftime, who gets the ball: Home's words (David, 2026-11-25), on
@@ -158,7 +161,7 @@ Suite.game = (function () {
       halfLine = half && g.situation && g.situation.receives
         ? '<p class="gc-situation gh-half"><span>' + esc(g.situation.receives === "us" ? m.team.name : g.oppName) + " gets the ball to start the 2nd half</span></p>"
         : "";
-      center = '<div class="gh-center">' + top + clock + sit + "</div>";
+      center = '<div class="gh-center">' + top + clock + "</div>";
     }
     // The stadium the game is played in, as on Home (David, 2026-11-20); the
     // team's art when Suite has no photograph.
@@ -170,7 +173,7 @@ Suite.game = (function () {
              (m.weatherFx === "rain" || m.weatherFx === "snow" ? '<div class="wx-fx wx-' + m.weatherFx + '" aria-hidden="true"></div>' : "") +
              '<div class="gh-inner">' +
                '<div class="gh-row" aria-hidden="true">' + teamBlock(m, true, st) + center + teamBlock(m, false, st) + "</div>" +
-               (halfLine ? '<div aria-hidden="true">' + halfLine + "</div>" : "") +
+               (halfLine || sitLine ? '<div aria-hidden="true">' + (halfLine || sitLine) + "</div>" : "") +
                // The countdown under the matchup, the hero's full width: in
                // the middle column its labels ran together in a wider face
                // ("HOURSMINUTES", David 2026-10-07).

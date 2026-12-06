@@ -52,6 +52,27 @@ function measure(which){
       "No page overflow (Game halftime)":document.documentElement.scrollWidth<=innerWidth+1
     };
   }
+  if(which==="gamelive"){
+    // Live, the longest down and distance at a long spot (David's iPhone,
+    // 2026-12-06: "UCLA 2" ran into "#14 UCLA"; the tabs crowded the edge)
+    show("screenGame");
+    var goal=Object.assign({},g,{period:2,clock:"9:33",us:3,them:7,usRank:11,oppRank:14,situation:{possession:"us",short:"1st & Goal",spot:"UCLA 2"}});
+    game(G,{team:team,oppMark:function(){return "";},game:goal,detail:null,lifecycle:TeamOS.game.lifecycle(goal),view:TeamOS.game.lifecycle(goal).defaultView,side:"us",open:{},now:new Date("2026-10-10T21:00:00Z")});
+    var sit=G.querySelector(".gc-situation"),gn=[].slice.call(G.querySelectorAll(".gh-name")),tabs=[].slice.call(G.querySelectorAll(".game-tabs a"));
+    var on=G.querySelector('.game-tabs a[aria-current="page"]');
+    return {
+      "Game live: down and distance stays inside its pill":!!sit&&[].every.call(sit.querySelectorAll("span"),function(x){var r=rectText(x),b=sit.getBoundingClientRect();return r.left>=b.left-.5&&r.right<=b.right+.5;}),
+      "Game live: down and distance clear of both names":!!sit&&gn.length===2&&gn.every(function(n){return !hit(rectText(sit),rectText(n));}),
+      "Game tabs: every label inside its tab and on the screen":tabs.length>0&&tabs.every(function(a){var r=rectText(a),b=a.getBoundingClientRect();return r.left>=b.left-.5&&r.right<=b.right+.5&&r.left>=-.5&&r.right<=innerWidth+.5;}),
+      "Game tabs: the active bar sits under its label":!!on&&(function(){var a=getComputedStyle(on,"::after"),b=on.getBoundingClientRect(),r=rectText(on),l=b.left+parseFloat(a.left),rt=b.right-parseFloat(a.right);return l<=r.left+16&&rt>=r.right-16&&l>=b.left-.5;})(),
+      "Game tabs: the active bar stands out on the strip (3:1)":!!on&&(function(){
+        function rgb(c){var m=/rgba?\(([^)]+)\)/.exec(c);return m?m[1].split(",").map(parseFloat):[255,255,255];}
+        function lum(c){return 0.2126*ch(c[0])+0.7152*ch(c[1])+0.0722*ch(c[2]);function ch(v){v/=255;return v<=.03928?v/12.92:Math.pow((v+.055)/1.055,2.4);}}
+        var bar=lum(rgb(getComputedStyle(on,"::after").backgroundColor)),ground=lum(rgb(getComputedStyle(on.parentNode).backgroundColor));
+        return (Math.max(bar,ground)+.05)/(Math.min(bar,ground)+.05)>=3;})(),
+      "No page overflow (Game live)":document.documentElement.scrollWidth<=innerWidth+1
+    };
+  }
   show("screenTop25");
   Suite.top25.paint(T,{view:"games",games:[{id:"ranked",date:g.date,state:"in",status:"live",detail:"3:15 · 2nd",home:{name:"Tennessee",abbr:"TENN",rank:15,record:"4-1",score:21},away:{name:"South Carolina",abbr:"SC",rank:22,record:"4-1",score:14},live:{}}],mark:function(){return "";},now:new Date(g.date)});
   return {
@@ -65,21 +86,22 @@ function measure(which){
   var base="http://127.0.0.1:"+server.address().port;
   var browser=await chromium.launch({headless:true,executablePath:process.env.PW_CHROMIUM||undefined}),failures=[],count=0;
   try {
-    for(var team of ["notre-dame","ohio-state"])for(var style of ["team","suite"]){
+    // Indiana: the widest display face and a cream accent (David's iPhone, 2026-12-06)
+    for(var team of ["notre-dame","ohio-state","indiana"])for(var style of ["team","suite"]){
       var o=await stage.open(browser,base,{team:team,style:style,width:390,screen:"home",still:true});
       if(!o.ready){failures.push([team,style,"the app never drew Home"].join(" | "));await o.ctx.close();continue;}
       var page=o.page;
       await stage.hold(page);
       for(var width of [320,375,390,768,1280]){
         await page.setViewportSize({width:width,height:1000});
-        for(var which of ["live","next","half","top25"]){
+        for(var which of ["live","next","half","gamelive","top25"]){
           await page.evaluate(measure,which);
           await page.evaluate(function(){return document.fonts.ready;});
           await page.evaluate(function(){window.dispatchEvent(new Event("resize"));});
           // measured after the resize settles, painted the same way again
           var checks=await page.evaluate(measure,which);
           Object.keys(checks).forEach(function(k){count++;if(!checks[k])failures.push([team,style,width,k].join(" | "));});
-          if(style==="team"&&(width===320||width===390)&&(which==="live"||which==="half"))
+          if(style==="team"&&(width===320||width===390)&&(which==="live"||which==="half"||which==="gamelive"))
             await page.screenshot({path:path.join(shots,team+"-"+width+"-"+which+".png"),fullPage:true});
         }
       }

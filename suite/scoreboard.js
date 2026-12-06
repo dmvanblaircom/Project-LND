@@ -87,8 +87,13 @@ Suite.scoreboard = (function () {
   function score(m, us, st) {
     var g = m.game, v = us ? g.us : g.them;
     if (!shows(st, g)) return "";
-    return '<p class="sb-score sb-score-' + (us ? "us" : "them") + tone(g, us) + (ball(g, us, st) ? " has-ball" : "") +
-             '" data-side="' + (us ? "us" : "them") + '"><span class="sb-n">' + esc(v == null ? "0" : v) + "</span></p>";
+    // Who has the ball: the football beside the score, as on Game's header
+    // (David, 2026-12-06: "it should be the same"), on the side toward the
+    // middle.
+    var has = ball(g, us, st);
+    return '<p class="sb-score sb-score-' + (us ? "us" : "them") + tone(g, us) + (has ? " has-ball" : "") +
+             '" data-side="' + (us ? "us" : "them") + '"><span class="sb-n">' + esc(v == null ? "0" : v) + "</span>" +
+             (has ? ui.ball("poss-ball") : "") + "</p>";
   }
 
   function middle(m, st) {
