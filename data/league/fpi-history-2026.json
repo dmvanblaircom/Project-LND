@@ -19308,7 +19308,7 @@
     "seasonType": 2,
     "week": 14,
     "weekText": "Week 14",
-    "sourceUpdated": "2026-12-06T09:00Z",
+    "sourceUpdated": "2026-12-06T06:14Z",
     "teams": [
      {
       "espnId": "61",
@@ -19320,8 +19320,8 @@
       "record": "12-1",
       "odds": {
        "playoff": 100.0,
-       "title": 32.8,
-       "titleGame": 49.3,
+       "title": 32.7,
+       "titleGame": 48.5,
        "conference": 100.0,
        "winOut": 0.0
       },
@@ -19331,7 +19331,7 @@
       },
       "prev": {
        "playoff": 100.0,
-       "title": 32.7
+       "title": 32.8
       }
      },
      {
@@ -19344,8 +19344,8 @@
       "record": "11-1",
       "odds": {
        "playoff": 100.0,
-       "title": 22.9,
-       "titleGame": 40.2,
+       "title": 23.0,
+       "titleGame": 40.7,
        "conference": 0.0,
        "winOut": 0.0
       },
@@ -19355,7 +19355,7 @@
       },
       "prev": {
        "playoff": 100.0,
-       "title": 23.0
+       "title": 22.9
       }
      },
      {
@@ -19392,7 +19392,7 @@
       "record": "10-3",
       "odds": {
        "playoff": 100.0,
-       "title": 12.9,
+       "title": 12.5,
        "titleGame": 27.1,
        "conference": 0.0,
        "winOut": 0.0
@@ -19403,7 +19403,7 @@
       },
       "prev": {
        "playoff": 100.0,
-       "title": 12.5
+       "title": 12.9
       }
      },
      {
@@ -19416,8 +19416,8 @@
       "record": "11-2",
       "odds": {
        "playoff": 100.0,
-       "title": 7.8,
-       "titleGame": 17.3,
+       "title": 7.9,
+       "titleGame": 17.0,
        "conference": 0.0,
        "winOut": 0.0
       },
@@ -19427,7 +19427,7 @@
       },
       "prev": {
        "playoff": 100.0,
-       "title": 7.9
+       "title": 7.8
       }
      },
      {
@@ -19464,8 +19464,8 @@
       "record": "12-1",
       "odds": {
        "playoff": 100.0,
-       "title": 6.2,
-       "titleGame": 15.4,
+       "title": 6.5,
+       "titleGame": 15.9,
        "conference": 100.0,
        "winOut": 0.0
       },
@@ -19475,7 +19475,7 @@
       },
       "prev": {
        "playoff": 100.0,
-       "title": 6.5
+       "title": 6.2
       }
      },
      {
@@ -19488,8 +19488,8 @@
       "record": "11-2",
       "odds": {
        "playoff": 100.0,
-       "title": 3.2,
-       "titleGame": 7.9,
+       "title": 3.1,
+       "titleGame": 8.0,
        "conference": 100.0,
        "winOut": 0.0
       },
@@ -19499,7 +19499,7 @@
       },
       "prev": {
        "playoff": 100.0,
-       "title": 3.1
+       "title": 3.2
       }
      },
      {
@@ -19536,8 +19536,8 @@
       "record": "13-0",
       "odds": {
        "playoff": 100.0,
-       "title": 6.5,
-       "titleGame": 19.2,
+       "title": 6.8,
+       "titleGame": 19.6,
        "conference": 100.0,
        "winOut": 0.0
       },
@@ -19547,7 +19547,7 @@
       },
       "prev": {
        "playoff": 100.0,
-       "title": 6.8
+       "title": 6.5
       }
      },
      {
@@ -19584,8 +19584,8 @@
       "record": "10-2",
       "odds": {
        "playoff": 100.0,
-       "title": 3.4,
-       "titleGame": 10.0,
+       "title": 3.3,
+       "titleGame": 9.6,
        "conference": 0.0,
        "winOut": 0.0
       },
@@ -19595,7 +19595,7 @@
       },
       "prev": {
        "playoff": 100.0,
-       "title": 3.3
+       "title": 3.4
       }
      },
      {
@@ -19631,9 +19631,9 @@
       "rankChange": 0,
       "record": "11-2",
       "odds": {
-       "playoff": 94.5,
-       "title": 1.4,
-       "titleGame": 3.9,
+       "playoff": 94.6,
+       "title": 1.2,
+       "titleGame": 3.6,
        "conference": 0.0,
        "winOut": 0.0
       },
@@ -19642,8 +19642,8 @@
        "losses": 2.0
       },
       "prev": {
-       "playoff": 94.6,
-       "title": 1.2
+       "playoff": 94.5,
+       "title": 1.4
       }
      },
      {
@@ -19656,8 +19656,8 @@
       "record": "10-2",
       "odds": {
        "playoff": 100.0,
-       "title": 1.2,
-       "titleGame": 3.7,
+       "title": 1.3,
+       "titleGame": 3.9,
        "conference": 0.0,
        "winOut": 0.0
       },
@@ -19667,7 +19667,7 @@
       },
       "prev": {
        "playoff": 100.0,
-       "title": 1.3
+       "title": 1.2
       }
      },
      {
@@ -19680,8 +19680,8 @@
       "record": "10-2",
       "odds": {
        "playoff": 100.0,
-       "title": 1.5,
-       "titleGame": 5.3,
+       "title": 1.7,
+       "titleGame": 5.4,
        "conference": 0.0,
        "winOut": 0.0
       },
@@ -19691,7 +19691,7 @@
       },
       "prev": {
        "playoff": 100.0,
-       "title": 1.7
+       "title": 1.5
       }
      },
      {
@@ -19703,7 +19703,7 @@
       "rankChange": 0,
       "record": "9-3",
       "odds": {
-       "playoff": 5.5,
+       "playoff": 5.4,
        "title": 0.0,
        "titleGame": 0.1,
        "conference": 0.0,
@@ -19714,7 +19714,7 @@
        "losses": 3.0
       },
       "prev": {
-       "playoff": 5.4,
+       "playoff": 5.5,
        "title": 0.0
       }
      },
@@ -19771,7 +19771,7 @@
       "name": "Nebraska",
       "abbr": "NEB",
       "rank": 20,
-      "rating": 13.6,
+      "rating": 13.5,
       "rankChange": 0,
       "record": "7-5",
       "odds": {
@@ -20183,9 +20183,9 @@
       "rankChange": -2,
       "record": "11-2",
       "odds": {
-       "playoff": 93.8,
+       "playoff": 93.6,
        "title": 0.1,
-       "titleGame": 0.7,
+       "titleGame": 0.6,
        "conference": 100.0,
        "winOut": 0.0
       },
@@ -20194,7 +20194,7 @@
        "losses": 2.0
       },
       "prev": {
-       "playoff": 93.6,
+       "playoff": 93.8,
        "title": 0.1
       }
      },
@@ -20799,36 +20799,12 @@
       }
      },
      {
-      "espnId": "235",
-      "name": "Memphis",
-      "abbr": "MEM",
-      "rank": 63,
-      "rating": 1.0,
-      "rankChange": 0,
-      "record": "8-4",
-      "odds": {
-       "playoff": 0.0,
-       "title": 0.0,
-       "titleGame": 0.0,
-       "conference": 0.0,
-       "winOut": 0.0
-      },
-      "projected": {
-       "wins": 8.0,
-       "losses": 4.0
-      },
-      "prev": {
-       "playoff": 0.0,
-       "title": 0.0
-      }
-     },
-     {
       "espnId": "277",
       "name": "West Virginia",
       "abbr": "WVU",
-      "rank": 64,
+      "rank": 63,
       "rating": 1.0,
-      "rankChange": 0,
+      "rankChange": 1,
       "record": "5-7",
       "odds": {
        "playoff": 0.0,
@@ -20840,6 +20816,30 @@
       "projected": {
        "wins": 5.0,
        "losses": 7.0
+      },
+      "prev": {
+       "playoff": 0.0,
+       "title": 0.0
+      }
+     },
+     {
+      "espnId": "235",
+      "name": "Memphis",
+      "abbr": "MEM",
+      "rank": 64,
+      "rating": 1.0,
+      "rankChange": -1,
+      "record": "8-4",
+      "odds": {
+       "playoff": 0.0,
+       "title": 0.0,
+       "titleGame": 0.0,
+       "conference": 0.0,
+       "winOut": 0.0
+      },
+      "projected": {
+       "wins": 8.0,
+       "losses": 4.0
       },
       "prev": {
        "playoff": 0.0,
@@ -21095,7 +21095,7 @@
       "rankChange": 1,
       "record": "11-2",
       "odds": {
-       "playoff": 6.2,
+       "playoff": 6.4,
        "title": 0.0,
        "titleGame": 0.0,
        "conference": 100.0,
@@ -21106,7 +21106,7 @@
        "losses": 2.0
       },
       "prev": {
-       "playoff": 6.4,
+       "playoff": 6.2,
        "title": 0.0
       }
      },
@@ -22623,7 +22623,7 @@
       }
      }
     ],
-    "fetchedAt": "2026-12-06T10:07Z"
+    "fetchedAt": "2026-12-06T11:07Z"
    }
   }
  ]
