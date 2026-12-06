@@ -332,6 +332,15 @@ var hd2 = headHtml(Object.assign({}, liveG, { situation: { possession: "them" } 
 ok(/gh-team them[\s\S]*gh-ball/.test(hd2) && !/gh-team us">[^]*?gh-ball[^]*?gh-team them/.test(hd2),
    "the league's live state wins when it has one: Purdue's side");
 ok(!/gh-ball/.test(headHtml(Object.assign({}, liveG, { state: "post", status: "final" })) ), "no football once it is over");
+// Home's stage shows possession the same way as Game's header: the same
+// football beside the score (David, 2026-12-06), not a bar under it.
+(function () {
+  var g = Object.assign({}, liveG, { situation: { possession: "them", short: "3rd & 4", spot: "ND 41" } });
+  var gh = headHtml(g), hh = homeHero(g);
+  ok(/sb-score-them[^"]*has-ball[^>]*>[\s\S]*?poss-ball/.test(hh) && (hh.match(/class="poss-ball"/g) || []).length === 1,
+     "Home: one football, beside the score of the side with the ball");
+  ok(/gh-team them[\s\S]*poss-ball/.test(gh), "Game: the same football (poss-ball) on the same side");
+})();
 
 // ---- the weather and the line sit under the game, not in a corner (David, 2026-10-01) ----
 console.log("Game header: the weather and the line are one row under the game");
