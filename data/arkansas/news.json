@@ -1,7 +1,16 @@
 {
  "team": "arkansas",
- "updated": "2026-12-07T18:07:51.924956+00:00",
+ "updated": "2026-12-07T19:37:49.374884+00:00",
  "items": [
+  {
+   "title": "REPORT: Arkansas not retaining defensive coordinator Ron Roberts",
+   "link": "https://on3.com/sites/hawg-beat/news/arkansas-not-retaining-defensive-coordinator-ron-roberts/",
+   "source": "HawgBeat",
+   "summary": "Arkansas has fired defensive coordinator Ron Roberts.",
+   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/10/06160322/Rob.jpg",
+   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
+   "published": "2026-12-07T19:23:27+00:00"
+  },
   {
    "title": "REPORTS: Arkansas hires ACC defensive coordinator for same position",
    "link": "https://on3.com/sites/hawg-beat/news/arkansas-hires-acc-defensive-coordinator-for-same-position/",
@@ -253,15 +262,6 @@
    "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/09/19142053/SUCKS.jpg",
    "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
    "published": "2026-12-03T18:30:00+00:00"
-  },
-  {
-   "title": "WATCH: Ryan Silverfield recaps National Signing Day",
-   "link": "https://on3.com/sites/hawg-beat/news/watch-ryan-silverfield-recaps-national-signing-day/",
-   "source": "HawgBeat",
-   "summary": "Hear from Arkansas head football coach Ryan Silverfield after the Razorbacks inked 24 signatures on 2027 National Signing Day.",
-   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/02140858/Ryan-Silverfield.jpeg",
-   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
-   "published": "2026-12-02T20:09:37+00:00"
   }
  ]
 }
