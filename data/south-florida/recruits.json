@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "58",
  "classYear": 2027,
- "listed": 26,
+ "listed": 27,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -191,6 +191,19 @@
    "status": "Signed"
   },
   {
+   "id": "271392",
+   "name": "Jordan Cason",
+   "position": "WR",
+   "highSchool": "Bradford High School",
+   "city": "Starke",
+   "state": "FL",
+   "grade": 74,
+   "rank": null,
+   "positionRank": 212,
+   "stateRank": 162,
+   "status": "Signed"
+  },
+  {
    "id": "272615",
    "name": "Khori Faulkner",
    "position": "ILB",
@@ -347,5 +360,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-05T02:13Z"
+ "fetchedAt": "2026-12-07T15:44Z"
 }

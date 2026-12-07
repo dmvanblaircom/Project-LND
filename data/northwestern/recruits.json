@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "77",
  "classYear": 2027,
- "listed": 24,
+ "listed": 23,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -256,19 +256,6 @@
    "status": "Signed"
   },
   {
-   "id": "271392",
-   "name": "Jordan Cason",
-   "position": "WR",
-   "highSchool": "Bradford High School",
-   "city": "Starke",
-   "state": "FL",
-   "grade": 74,
-   "rank": null,
-   "positionRank": 212,
-   "stateRank": 162,
-   "status": "Verbal"
-  },
-  {
    "id": "268710",
    "name": "Wyatt Frey",
    "position": "TE-H",
@@ -321,5 +308,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-05T02:12Z"
+ "fetchedAt": "2026-12-07T15:43Z"
 }

@@ -1,7 +1,16 @@
 {
  "team": "akron",
- "updated": "2026-12-03T23:08:03.108682+00:00",
+ "updated": "2026-12-07T15:39:57.716503+00:00",
  "items": [
+  {
+   "title": "WATCH LIVE: Tim Tyrrell Introduction",
+   "link": "https://gozips.com/news/2026/12/7/football-watch-live-tim-tyrrell-introduction",
+   "source": "Akron Athletics",
+   "summary": "<img alt=\"Coach Tyrrell Presser Graphic\" src=\"https://gozips.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/7/IMG_5914.jpeg\" /><br /><br />",
+   "image": "https://gozips.com/images/2026/12/7/IMG_5914.jpeg?width=800",
+   "sourceLogo": "https://gozips.com/favicon.ico",
+   "published": "2026-12-07T15:08:00+00:00"
+  },
   {
    "title": "Football Announces Early Signing Class of 11",
    "link": "https://gozips.com/news/2026/12/3/football-announces-early-signing-class-of-11",
@@ -82,15 +91,6 @@
    "image": "https://gozips.com/images/2026/11/3/DSC_4990.JPG?width=800",
    "sourceLogo": "https://gozips.com/favicon.ico",
    "published": "2026-11-04T04:26:00+00:00"
-  },
-  {
-   "title": "Fall Back Football Sale!",
-   "link": "https://gozips.com/news/2026/10/30/fall-back-football-sale",
-   "source": "Akron Athletics",
-   "summary": "<img alt=\"FB Celebration vs. Kent State \u2014 2025\" src=\"https://gozips.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/10/30/DSC_2853_01.jpg\" /><br /><br />AKRON, Ohio \u2014 Turn Back the Clocks. Turn Up the Savings!",
-   "image": "https://gozips.com/images/2026/10/30/DSC_2853_01.jpg?width=800",
-   "sourceLogo": "https://gozips.com/favicon.ico",
-   "published": "2026-10-30T21:08:00+00:00"
   }
  ]
 }

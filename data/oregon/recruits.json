@@ -58,7 +58,7 @@
    "rank": 70,
    "positionRank": 3,
    "stateRank": 4,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "266349",
@@ -425,5 +425,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-05T02:12Z"
+ "fetchedAt": "2026-12-07T15:43Z"
 }

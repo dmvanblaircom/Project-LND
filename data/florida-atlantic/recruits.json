@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2226",
  "classYear": 2027,
- "listed": 21,
+ "listed": 18,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -35,19 +35,6 @@
    "status": "Signed"
   },
   {
-   "id": "271145",
-   "name": "Sebastian Blue",
-   "position": "DT",
-   "highSchool": "Trinity High School",
-   "city": "Louisville",
-   "state": "KY",
-   "grade": 79,
-   "rank": null,
-   "positionRank": 42,
-   "stateRank": 6,
-   "status": "Signed"
-  },
-  {
    "id": "273405",
    "name": "Lee Camel",
    "position": "TE-H",
@@ -71,19 +58,6 @@
    "rank": null,
    "positionRank": 52,
    "stateRank": 47,
-   "status": "Signed"
-  },
-  {
-   "id": "272482",
-   "name": "Dominick Harvey",
-   "position": "WR",
-   "highSchool": "Buchholz High School",
-   "city": "Gainesville",
-   "state": "FL",
-   "grade": 75,
-   "rank": null,
-   "positionRank": 192,
-   "stateRank": 145,
    "status": "Signed"
   },
   {
@@ -191,19 +165,6 @@
    "status": "Signed"
   },
   {
-   "id": "271756",
-   "name": "Brody Bartee",
-   "position": "QB-PP",
-   "highSchool": "Ridge Point High School",
-   "city": "Missouri City",
-   "state": "TX",
-   "grade": 70,
-   "rank": null,
-   "positionRank": 111,
-   "stateRank": 291,
-   "status": "Signed"
-  },
-  {
    "id": "273198",
    "name": "Jermaine Walker",
    "position": "WR",
@@ -282,5 +243,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-05T02:10Z"
+ "fetchedAt": "2026-12-07T15:42Z"
 }

@@ -5,9 +5,22 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2636",
  "classYear": 2027,
- "listed": 9,
+ "listed": 12,
  "committedElsewhere": 0,
  "recruits": [
+  {
+   "id": "271145",
+   "name": "Sebastian Blue",
+   "position": "DT",
+   "highSchool": "Trinity High School",
+   "city": "Louisville",
+   "state": "KY",
+   "grade": 79,
+   "rank": null,
+   "positionRank": 42,
+   "stateRank": 6,
+   "status": "Signed"
+  },
   {
    "id": "259426",
    "name": "Jordan Smith",
@@ -20,6 +33,19 @@
    "positionRank": 67,
    "stateRank": 160,
    "status": "Signed"
+  },
+  {
+   "id": "272482",
+   "name": "Dominick Harvey",
+   "position": "WR",
+   "highSchool": "Buchholz High School",
+   "city": "Gainesville",
+   "state": "FL",
+   "grade": 75,
+   "rank": null,
+   "positionRank": 192,
+   "stateRank": 145,
+   "status": "Verbal"
   },
   {
    "id": "271747",
@@ -74,6 +100,19 @@
    "status": "Signed"
   },
   {
+   "id": "271756",
+   "name": "Brody Bartee",
+   "position": "QB-PP",
+   "highSchool": "Ridge Point High School",
+   "city": "Missouri City",
+   "state": "TX",
+   "grade": 70,
+   "rank": null,
+   "positionRank": 111,
+   "stateRank": 291,
+   "status": "Verbal"
+  },
+  {
    "id": "275201",
    "name": "Albert Parker",
    "position": "S",
@@ -126,5 +165,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-05T02:14Z"
+ "fetchedAt": "2026-12-07T15:45Z"
 }

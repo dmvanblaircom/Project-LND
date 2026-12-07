@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "256",
  "classYear": 2027,
- "listed": 21,
+ "listed": 22,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -45,6 +45,19 @@
    "rank": null,
    "positionRank": 141,
    "stateRank": 24,
+   "status": "Signed"
+  },
+  {
+   "id": "273805",
+   "name": "Jordan Matthewson",
+   "position": "OLB",
+   "highSchool": "Martin County High School",
+   "city": "Williamston",
+   "state": "NC",
+   "grade": 76,
+   "rank": null,
+   "positionRank": 75,
+   "stateRank": 37,
    "status": "Signed"
   },
   {
@@ -282,5 +295,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-05T02:11Z"
+ "fetchedAt": "2026-12-07T15:42Z"
 }
