@@ -771,6 +771,16 @@ html[data-style="suite"] .bar-context{border-color:#B8845A}
    more toward the tabs, and each group of words on its own shade (0052;
    it was an even 62-80% veil, which hid the stadium) */
 .game-head.has-photo .stage-art{background:linear-gradient(180deg,rgba(var(--t-abyss-rgb),.12),rgba(var(--t-abyss-rgb),.12) 55%,rgba(var(--t-abyss-rgb),.5))}
+/* over the photograph, small words take the header's own ink, as Home's
+   board does (2026-11-26): the rank and the series in the team's accent
+   fell under AA over bright stands for Notre Dame, Memphis and Suite Style,
+   and gold at 14px cannot reach 4.5:1 on a ground that still shows the stadium
+   (tools/gameheadcheck.js, 2026-12-07 - on main too, under the old veil);
+   the down and distance gets a solid ground, as Home's does (Codex, #312) */
+.game-head.has-photo .gc-rank{color:inherit}
+.game-head.has-photo .gh-series{color:var(--r-stage-ink-2)}
+.game-head.has-photo .gc-situation{background:rgba(var(--t-abyss-rgb),.88)}
+.game-head.has-photo .gh-countdown > span{background:rgba(var(--t-abyss-rgb),.88)}
 .gh-inner{position:relative;z-index:1;padding:.9rem calc(var(--gutter) + env(safe-area-inset-right,0px)) 1.2rem calc(var(--gutter) + env(safe-area-inset-left,0px))}
 /* The weather and the line: one centred row under the game, two equal
    halves either side of a rule (David, 2026-10-01). */

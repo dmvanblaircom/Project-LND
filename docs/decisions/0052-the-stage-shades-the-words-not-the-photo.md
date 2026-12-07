@@ -23,7 +23,10 @@ The stadium photograph sat under tints that covered the whole frame. They kept e
 - **Marks keep the photograph behind them.**
   - Each team's shade starts under its mark.
   - The initials shown before a logo loads get their own 74% ground.
-- **Pills keep their solid grounds** (0041).
+- **Pills keep their solid grounds** (0041). Game's down and distance and its countdown get the same 88% ground.
+- **On Game's photo header, small words take the header's ink:** the rank and the trophy line. This matches the fix Home's board got on 2026-11-26.
+  - In the team's accent colour they fell below AA over bright stands for Notre Dame, Memphis and Suite Style.
+  - This was already true on main, under the old veil: `gameheadcheck` found 239 failures there.
 - **Same rules for every team and venue.**
   - The colour is each team's own abyss, so Team Style and Suite Style both work with no conditional.
   - Home, away, neutral site, the stand-in, day and night all follow the same rules.
@@ -33,6 +36,8 @@ The stadium photograph sat under tints that covered the whole frame. They kept e
 - `tools/herocontrastcheck.js`: every word on every stage at AA for all 138 teams, in both styles.
   - It covers day and night, pregame, live and final, and the desktop width.
   - The 12 colour-extreme teams and Suite Style are drawn over every venue photograph.
+- `tools/gameheadcheck.js` (new): Game's real header over every venue photo by day, pregame and live with down and distance, for Texas, Notre Dame, Alabama, Memphis and Suite Style. Every word is at AA.
+  - The existing check drew only the scoreboard's Game variant, never this header.
 - The auditor removes text shadows before it measures. The shade is a real ground behind the words, not a glow on the letters.
 - Before and after pictures are on the PR.
 
