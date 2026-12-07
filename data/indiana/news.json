@@ -1,7 +1,16 @@
 {
  "team": "indiana",
- "updated": "2026-12-07T09:38:00.544779+00:00",
+ "updated": "2026-12-07T12:07:53.350044+00:00",
  "items": [
+  {
+   "title": "PHOTOS: Indiana football win the Big Ten Championship",
+   "link": "https://www.idsnews.com/article/2026/12/photos-indiana-football-big-ten-championship",
+   "source": "Indiana Daily Student",
+   "summary": "",
+   "image": "https://snworksceo.imgix.net/ids/c3f7e7c2-1c1b-4de5-ae51-ec0c99fcc64f.sized-1000x1000.jpg?w=800&h=800",
+   "sourceLogo": null,
+   "published": "2026-12-07T12:00:00+00:00"
+  },
   {
    "title": "Podcast: The Point After w/Andy Graham: Indiana 31 UCLA 21",
    "link": "https://hoosierhuddle.com/2026/12/06/podcast-the-point-after-w-andy-graham-indiana-31-ucla-21/",
@@ -532,15 +541,6 @@
    "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_5208,h_2929,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/hoosiers_now/01m90mngc17jh6czd4m0.jpg",
    "sourceLogo": "https://images2.minutemediacdn.com/image/upload/v1720431406/SI/ON_SI-Favicon_B_96x96_3.ico",
    "published": "2026-12-04T18:37:57+00:00"
-  },
-  {
-   "title": "Leibfried, Young Linemen Rise to Challenge",
-   "link": "https://iuhoosiers.com/news/2026/12/4/football-leibfried-young-linemen-rise-to-challenge-PETE",
-   "source": "Indiana Athletics",
-   "summary": "<img alt=\"BLOOMINGTON, IN - September 20, 2025 - offensive lineman Austin Leibfried #70 of the Indiana Hoosiers during the game between the Illinois Fighting Illini and the Indiana Hoosiers at Merchants Bank Field at Memorial Stadium in Bloomington, IN. Photo By Luke Miller/Indiana Athletics\" src=\"https://iuhoosiers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/9/10/20250920_FB_Illinois_LJM_5212_THKf6.JPG\" /><br /><br />",
-   "image": "https://iuhoosiers.com/images/2026/9/10/20250920_FB_Illinois_LJM_5212_THKf6.JPG?width=800",
-   "sourceLogo": "https://iuhoosiers.com/favicon.ico",
-   "published": "2026-12-04T12:00:00+00:00"
   }
  ]
 }
