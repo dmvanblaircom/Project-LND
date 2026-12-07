@@ -782,11 +782,65 @@ function paintTop25(){
 // screen reader stay in the sheet. Close, Escape or the dimmed page goes
 // Back when the board opened it, and replaces the address when a link did.
 var SHEET={ id:null, detail:{}, failed:{}, timer:null, fromBoard:false, lastRoute:null };
+// A Playoff card opens the same sheet at #top25/playoff/<event id>, over the
+// bracket (decision 0051), with the game's matchup below its info.
 function sheetId(route){
-  return route && route.screen==="top25" && route.view==="games" && /^[0-9]+$/.test(route.path[1]||"") ? route.path[1] : null;
+  return route && route.screen==="top25" && (route.view==="games" || route.view==="playoff") && /^[0-9]+$/.test(route.path[1]||"") ? route.path[1] : null;
 }
 function sheetGame(id){
-  return (SB.games||T25.cachedGames||[]).filter(function(g){ return String(g.id)===String(id); })[0]||null;
+  var same=function(g){ return String(g.id)===String(id); };
+  // the league board's copy when it has the game (fresher while live), else the playoff board's
+  return (SB.games||T25.cachedGames||[]).filter(same)[0] || (BRACKET.games||[]).filter(same)[0] || null;
+}
+// The playoff game's stage - its round and bowl - and its town, from the
+// playoff board, for a sheet opened on a game the league board also carries
+function playoffGame(id){ return (BRACKET.games||[]).filter(function(g){ return String(g.id)===String(id); })[0]||null; }
+
+// A playoff game's matchup: seed, record and CFP ranking from what Around
+// already holds; points scored and allowed per game from each team's
+// schedule (two requests per team, kept for the session); yards allowed
+// and turnover margin from the league's season figures (no ESPN request).
+// What has not come yet is left out, never shown as 0.
+var MATCH={ lines:{}, figures:null, asked:{} };
+function seasonLines(pid){
+  if(MATCH.lines.hasOwnProperty(pid)) return MATCH.lines[pid];
+  var p=Promise.all([get(TeamOS.espn.teamScheduleUrl(pid)), get(TeamOS.espn.teamPostseasonUrl(pid)).catch(function(){ return null; })])
+    .then(function(r){ return TeamOS.espn.scoreLines(TeamOS.espn.joinSeason(r[0], r[1]), pid); },
+          function(){ delete MATCH.lines[pid]; return null; });       // a failure is asked again next time
+  MATCH.lines[pid]=p;
+  return p;
+}
+var MATCH_DONE={};
+function matchupSide(pid){
+  var seed=(T25.seeds||[]).filter(function(x){ return x.providerId===String(pid); })[0]||null;
+  var cfp=(T25.polls||[]).filter(function(p){ return p.key==="CFP"; })[0];
+  var row=cfp ? (cfp.ranks||[]).filter(function(r){ return r.providerId===String(pid); })[0] : null;
+  var done=MATCH_DONE[pid]||{};
+  var fig=MATCH.figures ? TeamOS.fbs.teamRow(MATCH.figures, pid, seasonYear()) : null;
+  var ya=fig ? TeamOS.fbs.yardsAllowed(fig) : null, to=fig ? TeamOS.fbs.turnovers(fig) : null;
+  return { seed: seed ? seed.seed : null, record: seed ? seed.record : row ? row.record : null,
+           cfpRank: row && typeof row.rank==="number" ? row.rank : null,
+           ppg: done.ppg!=null ? done.ppg : null, papg: done.papg!=null ? done.papg : null,
+           yardsAllowed: ya && ya.rush!=null && ya.pass!=null ? Math.round((ya.rush+ya.pass)*10)/10 : null,
+           turnoverMargin: to ? to.margin : null };
+}
+function loadMatchup(g){
+  [g.away.providerId, g.home.providerId].forEach(function(pid){
+    if(!pid || MATCH.asked[pid]) return;
+    MATCH.asked[pid]=true;
+    seasonLines(pid).then(function(lines){
+      if(lines) MATCH_DONE[pid]={ ppg:TeamOS.season.pointsPerGame(lines), papg:TeamOS.season.pointsAllowedPerGame(lines) };
+      else delete MATCH.asked[pid];
+      paintSheet();
+    });
+  });
+  if(!MATCH.figures) seasonFigures().then(function(snap){ if(snap){ MATCH.figures=snap; paintSheet(); } });
+}
+function sheetMatchup(g){
+  var pg=g && playoffGame(g.id);
+  if(!pg || !g.away.providerId || !g.home.providerId) return null;
+  loadMatchup(g);
+  return TeamOS.bracket.matchupRows(matchupSide(g.away.providerId), matchupSide(g.home.providerId));
 }
 function loadSheet(id){
   var g=sheetGame(id);
@@ -806,12 +860,16 @@ function sheetHost(){
 }
 function paintSheet(){
   var id=SHEET.id;
-  Suite.top25.sheet(sheetHost(), id ? { game:sheetGame(id), detail:SHEET.detail[id]||null, failed:!!SHEET.failed[id],
+  var g=id ? sheetGame(id) : null, pg=id ? playoffGame(id) : null;
+  Suite.top25.sheet(sheetHost(), id ? { game:g, detail:SHEET.detail[id]||null, failed:!!SHEET.failed[id],
+                                       // a playoff game: its round and bowl, its town, and its matchup
+                                       stage: pg ? pg.stage : null, city: pg ? pg.city : "", matchup: sheetMatchup(g),
                                        mark:function(pid){ return TeamOS.espn.mark(pid, false); } } : null);
 }
 function closeSheet(){
   if(!SHEET.id) return;
-  if(SHEET.fromBoard) history.back(); else Suite.nav.replace("top25", ["games"]);
+  var view=Suite.nav.current().view==="playoff" ? "playoff" : "games";
+  if(SHEET.fromBoard) history.back(); else Suite.nav.replace("top25", [view]);
 }
 function syncSheet(route){
   var id=sheetId(route), was=SHEET.id, prev=SHEET.lastRoute;
@@ -822,7 +880,7 @@ function syncSheet(route){
   ["appBar","main","navbar"].forEach(function(k){ var el=$(k); if(el){ if(id) el.setAttribute("inert",""); else el.removeAttribute("inert"); } });
   document.documentElement.classList.toggle("sheet-open", !!id);
   if(id){
-    SHEET.fromBoard=!!prev && prev.screen==="top25" && prev.view==="games" && !sheetId(prev);
+    SHEET.fromBoard=!!prev && prev.screen==="top25" && prev.view===route.view && !sheetId(prev);
     paintSheet(); loadSheet(id);
     var t=document.querySelector("#sheetHost .sh-title"); if(t) t.focus({ preventScroll:true });
     SHEET.timer=setInterval(function(){
@@ -831,8 +889,9 @@ function syncSheet(route){
     }, 30000);
   } else {
     paintSheet();
-    // Back on the board: focus returns to the row that opened it.
-    var row=was && document.querySelector('#screenTop25 a[href="#top25/games/'+was+'"]');
+    // Back on the board or the bracket: focus returns to the row or card
+    // that opened it (Codex, #311: a Playoff card was never found).
+    var row=was && document.querySelector('#screenTop25 a[href="#top25/games/'+was+'"], #screenTop25 a[href="#top25/playoff/'+was+'"]');
     if(row && route && route.screen==="top25") row.focus({ preventScroll:true });
   }
 }

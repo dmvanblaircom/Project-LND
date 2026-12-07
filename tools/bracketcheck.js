@@ -25,12 +25,12 @@ function line(m) {
 console.log("TeamOS.bracket: the 2025-26 playoff, as it was played");
 var b = B.build(seeds, games, ctx.FORMAT, "145");
 ok(b.rounds.map(function (r) { return r.name + ":" + r.matchups.length; }).join(",") === "First Round:4,Quarterfinal:4,Semifinal:2,National Championship:1", "four rounds of 4, 4, 2 and 1");
-ok(b.rounds[0].matchups.map(line).join(" | ") === "8 OU 24 v 9 ALA 34* | 5 ORE 51* v 12 JMU 34 | 7 TA&M 3 v 10 MIA 10* | 6 MISS 41* v 11 TULN 10", "the first round: 8-9, 5-12, 7-10, 6-11, scores and winners");
-ok(b.rounds[1].matchups.map(line).join(" | ") === "1 IU 38* v 9 ALA 3 | 4 TTU 0 v 5 ORE 23* | 2 OSU 14 v 10 MIA 24* | 3 UGA 34 v 6 MISS 39*", "the quarterfinals: each top seed meets its first-round winner");
-ok(b.rounds[2].matchups.map(line).join(" | ") === "1 IU 56* v 5 ORE 22 | 10 MIA 31* v 6 MISS 27", "the semifinals: 1/8/9 meets 4/5/12, 2/7/10 meets 3/6/11");
+ok(b.rounds[0].matchups.map(line).join(" | ") === "8 OU 24 v 9 ALA 34* | 7 TA&M 3 v 10 MIA 10* | 6 MISS 41* v 11 TULN 10 | 5 ORE 51* v 12 JMU 34", "the first round: 8-9, 5-12, 7-10, 6-11, scores and winners, in kickoff order (Fri night, then Sat noon, 3:30, 7:30)");
+ok(b.rounds[1].matchups.map(line).join(" | ") === "2 OSU 14 v 10 MIA 24* | 4 TTU 0 v 5 ORE 23* | 1 IU 38* v 9 ALA 3 | 3 UGA 34 v 6 MISS 39*", "the quarterfinals: each top seed meets its first-round winner, in kickoff order");
+ok(b.rounds[2].matchups.map(line).join(" | ") === "10 MIA 31* v 6 MISS 27 | 1 IU 56* v 5 ORE 22", "the semifinals: 2/7/10 meets 3/6/11 (Fiesta, Jan 8), 1/8/9 meets 4/5/12 (Peach, Jan 9)");
 ok(line(b.rounds[3].matchups[0]) === "1 IU 27* v 10 MIA 21" && b.champion.abbr === "IU", "the title game, and Indiana the champion");
-ok(b.rounds[1].matchups[0].game.stage.bowl === "Rose Bowl", "each matchup carries its game: the Rose Bowl");
-ok(b.mine && b.mine.seed === 6 && b.rounds[0].matchups[3].a.mine && b.rounds[2].matchups[1].b.mine, "the selected team (Ole Miss, 6) is marked wherever it plays");
+ok(b.rounds[1].matchups[2].game.stage.bowl === "Rose Bowl", "each matchup carries its game: the Rose Bowl");
+ok(b.mine && b.mine.seed === 6 && b.rounds[0].matchups[2].a.mine && b.rounds[2].matchups[0].b.mine, "the selected team (Ole Miss, 6) is marked wherever it plays");
 
 console.log("Selection Day: seeded, the first round set, nothing played");
 var pre = games.filter(function (g) { return /First Round|Quarterfinal/.test(g.stage.round); }).map(function (g) {
@@ -38,12 +38,19 @@ var pre = games.filter(function (g) { return /First Round|Quarterfinal/.test(g.s
 });
 var p = B.build(seeds, pre, ctx.FORMAT, null);
 ok(p.rounds[0].matchups.every(function (m) { return m.a && m.b && m.a.score == null && !m.winner && m.game; }), "the first round: both seeds, the game, no score");
-ok(p.rounds[1].matchups.map(line).join(" | ") === "1 IU v (8/9) | 4 TTU v (5/12) | 2 OSU v (7/10) | 3 UGA v (6/11)", "the quarterfinals: the top seed, and where the other side comes from");
+ok(p.rounds[1].matchups.map(line).join(" | ") === "2 OSU v (7/10) | 4 TTU v (5/12) | 1 IU v (8/9) | 3 UGA v (6/11)", "the quarterfinals: the top seed, and where the other side comes from");
 ok(p.rounds[2].matchups.map(line).join(" | ") === "(Rose Bowl) v (Capital One Orange Bowl) | (Goodyear Cotton Bowl Classic) v (Allstate Sugar Bowl)",
-   "the semifinals: each side named by the bowl that decides it");
+   "the semifinals: each side named by the bowl that decides it; games not listed yet keep the bracket's order");
 ok(!p.champion && p.mine === null, "no champion, and no selected team in the field");
 var none = B.build(seeds, [], ctx.FORMAT, null);
 ok(none && none.rounds[0].matchups.every(function (m) { return m.a && m.b && !m.game; }), "no games read yet: the committee's pairings still stand");
+
+console.log("A playoff game's matchup");
+var rows = B.matchupRows({ seed: 11, record: "11-2", cfpRank: 20, ppg: 20.3, papg: 24.6, yardsAllowed: 415.2, turnoverMargin: -8 },
+                         { seed: 6, record: "11-1", cfpRank: 6, ppg: 36, papg: 25.3, yardsAllowed: null, turnoverMargin: -2 });
+ok(rows.map(function (r) { return r.key + ":" + r.better; }).join(",") === "seed:home,record:null,cfpRank:home,ppg:home,papg:away,yardsAllowed:null,turnoverMargin:home",
+   "each row marks the better side: the lower seed and ranking and points allowed, the higher scoring and margin; a record, or a missing figure, marks none");
+ok(B.matchupRows({}, {}).length === 0 && B.matchupRows({ ppg: 30 }, {}).length === 1, "a row with no figure on either side is left out");
 
 console.log("Nothing projected");
 ok(B.build(null, games, ctx.FORMAT, null) === null, "no seeds: no bracket");
@@ -90,6 +97,28 @@ ok(B.seedOf(seeds, "145") === 6 && B.seedOf(seeds, "87") === null, "seedOf: Ole 
     ok(s.tabs === "Games,Rankings,Playoff" && s.hash === "#top25/playoff", "Around offers Games | Rankings | Playoff (" + s.tabs + ")");
     ok(s.rounds === 4 && s.matches === 11 && s.champ === "Indiana", "Playoff: four rounds, 11 matchups, the champion (" + s.champ + ")");
     ok(s.mine === 3, "the team's three matchups are marked (" + s.mine + ")");
+    // a card opens the game's sheet: game info and the matchup (David, 2026-12-06)
+    var links = await page.evaluate(function () { return document.querySelectorAll("#screenTop25 .bk-link").length; });
+    ok(links === 11, "every listed game's card is a link (" + links + ")");
+    await page.evaluate(function () {
+      [].filter.call(document.querySelectorAll("#screenTop25 .bk-link"), function (a) { return /Sugar/.test(a.textContent); })[0].click();
+    });
+    await page.waitForFunction(function () { return document.querySelector("#sheetHost:not([hidden]) .sh-mu li"); }, null, { timeout: 15000 }).catch(function () {});
+    var sh = await page.evaluate(function () {
+      return { hash: location.hash, heads: [].map.call(document.querySelectorAll("#sheetHost .sh-h"), function (h) { return h.textContent; }),
+               facts: [].map.call(document.querySelectorAll("#sheetHost .sh-facts dt"), function (d) { return d.textContent + "=" + d.nextElementSibling.textContent; }),
+               rows: [].map.call(document.querySelectorAll("#sheetHost .sh-mu-k"), function (k) { return k.textContent; }) };
+    });
+    ok(/^#top25\/playoff\/\d+$/.test(sh.hash) && sh.heads.indexOf("Game info") >= 0 && sh.heads.indexOf("Matchup") >= 0,
+       "the Sugar Bowl card opens its sheet over the bracket, with Game info and Matchup (" + sh.heads.join(", ") + ")");
+    ok(sh.facts.indexOf("Round=Quarterfinal \u00b7 Allstate Sugar Bowl") >= 0 && sh.facts.indexOf("Location=New Orleans, LA") >= 0,
+       "the round and bowl, and where it is played (" + sh.facts.filter(function (f) { return /Round|Venue|Location/.test(f); }).join(" / ") + ")");
+    ok(sh.rows.slice(0, 3).join(",") === "Seed,Record,CFP ranking", "the matchup opens with seed, record and CFP ranking (" + sh.rows.join(", ") + ")");
+    await page.evaluate(function () { document.querySelector("#sheetHost .sh-close").click(); });
+    await page.waitForTimeout(800);
+    ok(await page.evaluate(function () { return location.hash === "#top25/playoff" && document.getElementById("sheetHost").hidden; }), "closing it returns to the bracket");
+    ok(await page.evaluate(function () { var a = document.activeElement; return !!a && a.classList.contains("bk-link") && /Sugar/.test(a.textContent); }),
+       "with focus back on the card that opened it (Codex, #311)");
     await o.ctx.close();
 
     o = await open("notre-dame", SEEDED); page = o.page;

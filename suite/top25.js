@@ -515,15 +515,41 @@ Suite.top25 = (function () {
     return sheetSection("Leaders", '<div class="sh-ld-head" aria-hidden="true"><span>' + sideMark(m, g.away) + esc(abbr(g.away)) + "</span><span>" +
       sideMark(m, g.home) + esc(abbr(g.home)) + '</span></div><ul class="sh-ld">' + rows + "</ul>");
   }
-  function sheetBefore(g) {
-    var ko = ui.kickoff(g.date, g.timeSet), facts = [["Kickoff", ko.full]];
+  function sheetBefore(g, m) {
+    var ko = ui.kickoff(g.date, g.timeSet), facts = [];
+    // a playoff game says which round, and the bowl it is played in
+    if (m && m.stage && m.stage.round) facts.push(["Round", [m.stage.round, m.stage.bowl].filter(Boolean).join(" \u00B7 ")]);
+    facts.push(["Kickoff", ko.full]);
     if (g.net) facts.push(["TV", g.net]);
     if (g.odds && (g.odds.line || g.odds.total != null))
       facts.push(["Line", [g.odds.line, g.odds.total != null ? "O/U " + g.odds.total : ""].filter(Boolean).join(" · ")]);
     if (g.venue) facts.push(["Venue", g.venue]);
+    if (m && m.city && (!g.venue || g.venue.indexOf(m.city.split(",")[0]) < 0)) facts.push(["Location", m.city]);
     return sheetSection("Game info", '<dl class="sh-facts">' + facts.map(function (f) {
       return "<dt>" + esc(f[0]) + "</dt><dd>" + esc(f[1]) + "</dd>";
     }).join("") + "</dl>");
+  }
+
+  // A playoff game's matchup (decision 0051): the two teams side by side,
+  // the better figure marked; rows Suite has no figure for are left out.
+  function sheetMatchup(m, g) {
+    var rows = m.matchup;
+    if (!rows) return "";
+    if (!rows.length) return sheetSection("Matchup", '<p class="sec-quiet">Loading the matchup…</p>');
+    function val(r, v) {
+      if (v == null) return "\u2014";
+      if (r.key === "turnoverMargin") return (v > 0 ? "+" : "") + v;
+      if (r.key === "seed" || r.key === "cfpRank") return "No. " + v;
+      return typeof v === "number" ? v.toFixed(1).replace(/\.0$/, "") : String(v);
+    }
+    function cell(r, side) {
+      var on = r.better === side;
+      return '<span class="sh-mu-v' + (on ? " is-better" : "") + '">' + esc(val(r, r[side])) + (on ? '<span class="sr-only"> (better)</span>' : "") + "</span>";
+    }
+    return sheetSection("Matchup", '<div class="sh-ld-head" aria-hidden="true"><span>' + sideMark(m, g.away) + esc(abbr(g.away)) + "</span><span>" +
+      sideMark(m, g.home) + esc(abbr(g.home)) + '</span></div><ul class="sh-mu">' + rows.map(function (r) {
+        return '<li><span class="sh-mu-k">' + esc(r.label) + "</span>" + cell(r, "away") + cell(r, "home") + "</li>";
+      }).join("") + "</ul>");
   }
 
   function sheetHtml(m) {
@@ -533,12 +559,14 @@ Suite.top25 = (function () {
     var head = '<div class="sh-score card" aria-hidden="true"><span class="tg-sides">' + side(m, g.away, g, fin ? as > hs : null) + side(m, g.home, g, fin ? hs > as : null) +
                '</span><span class="tg-status">' + status(g) + "</span></div>" + '<p class="sr-only">' + esc(summary(g)) + "</p>";
     var body;
-    if (g.state === "pre") body = sheetBefore(g);
+    if (g.state === "pre") body = sheetBefore(g, m) + sheetMatchup(m, g);
     else {
       // last plays before the score by quarter (David, 2026-10-24)
       var more = sheetSituation(m, m.detail, g) + sheetPlays(m.detail, g) + sheetLinescore(m.detail, g) + sheetLeaders(m, m.detail, g);
       body = m.detail ? (more || '<p class="sec-quiet">No details published for this game yet.</p>')
            : sheetSituation(m, null, g) + '<p class="sec-quiet">' + (m.failed ? "The box score didn’t load. It is asked for again while this is open." : "Loading the box score…") + "</p>";
+      // a playoff game, under way or over: where it is played, and the matchup
+      if (m.stage) body += sheetBefore(g, m) + sheetMatchup(m, g);
     }
     return head + body;
   }
@@ -637,8 +665,11 @@ Suite.top25 = (function () {
     var a = x.winner === "a" ? "won" : x.winner === "b" ? "lost" : "";
     var b = x.winner === "b" ? "won" : x.winner === "a" ? "lost" : "";
     var mine = (x.a && x.a.mine) || (x.b && x.b.mine);
-    return '<li class="bk-match card' + (mine ? " mine" : "") + '">' +
-             bkSide(m, x.a, x.from ? x.from[0] : "", a) + bkSide(m, x.b, x.from ? x.from[1] : "", b) + bkMeta(x.game) +
+    var inner = bkSide(m, x.a, x.from ? x.from[0] : "", a) + bkSide(m, x.b, x.from ? x.from[1] : "", b) + bkMeta(x.game);
+    // a listed game opens its sheet: game info and the matchup (David, 2026-12-06)
+    return '<li class="bk-match card' + (mine ? " mine" : "") + (x.game ? " has-game" : "") + '">' +
+             (x.game ? '<a class="bk-link" href="#top25/playoff/' + esc(x.game.id) + '">' + inner +
+                       '<span class="sr-only"> Open game info and matchup.</span>' + CHEVRON + "</a>" : inner) +
            "</li>";
   }
 

@@ -1211,6 +1211,14 @@ html.sheet-open,html.sheet-open body{overflow:hidden}
 .sh-ld-n{font-family:var(--s-font-score);font-weight:var(--s-num-primary);font-size:1.5rem;line-height:1.15;font-variant-numeric:tabular-nums;color:var(--s-ink)}
 .sh-ld-u{font-size:.8rem;font-weight:700;color:var(--s-ink-2)}
 .sh-ld-line{font-size:.85rem;color:var(--s-ink-2)}
+/* a playoff game's matchup: the figure under each team's column, the
+   better one in the team's accent */
+.sh-mu{list-style:none;margin:0;padding:0}
+.sh-mu li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:.9rem;row-gap:.1rem;padding:.55rem 0}
+.sh-mu li + li{border-top:1px solid var(--s-line)}
+.sh-mu-k{grid-column:1 / -1;font-size:.82rem;color:var(--s-muted)}
+.sh-mu-v{font-family:var(--s-font-score);font-variant-numeric:tabular-nums;font-size:1.05rem;color:var(--s-ink)}
+.sh-mu-v.is-better{color:var(--t-accent-on-light);font-weight:var(--s-num-primary)}
 .sh-facts{display:grid;grid-template-columns:auto minmax(0,1fr);gap:.35rem .9rem;margin:0 0 .5rem}
 .sh-facts dt{font-size:.88rem;color:var(--s-muted)}
 .sh-facts dd{margin:0;font-weight:600;color:var(--s-ink)}
@@ -1264,6 +1272,12 @@ html.sheet-open,html.sheet-open body{overflow:hidden}
 .bk-list{display:grid;gap:var(--s-space-3);margin:0;padding:0;list-style:none}
 .bk-match{padding:.55rem .8rem .65rem}
 .bk-match.mine{background:var(--t-accent-tint-soft);box-shadow:inset 4px 0 0 var(--t-accent)}
+/* a listed game's card opens its sheet: the whole card is the link */
+.bk-match.has-game{padding:0}
+.bk-link{position:relative;display:block;padding:.55rem 2.1rem .65rem .8rem;border-radius:inherit;color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent}
+.bk-link .chev{position:absolute;top:50%;right:.55rem;transform:translateY(-50%)}
+.bk-link:focus-visible{outline:3px solid var(--t-surface);outline-offset:2px}
+@media (hover:hover){.bk-link:hover .bk-name{text-decoration:underline}}
 .bk-side{display:grid;grid-template-columns:1.5rem auto minmax(0,1fr) auto;align-items:center;gap:.5rem;min-height:2.3rem;font-family:var(--t-font-display);font-weight:700;color:var(--s-ink)}
 .bk-side .mark{--mark:1.6rem}
 .bk-seed{font-family:var(--s-font-score);font-variant-numeric:tabular-nums;color:var(--s-muted);text-align:center}

@@ -17,6 +17,18 @@
   - Before Selection Day there is no Playoff view, and its address goes to Games.
   - A side not yet decided says which game decides it: "8/9 winner", then the bowl, "Rose Bowl winner". The model never guesses.
 
+## Added 2026-12-06 (David: "make the cards clickable and open up a game info and match up screen", "order the cards by kickoff time")
+
+- **Each round's cards are in kickoff order.** A matchup whose game is not listed yet follows, in the bracket's order.
+- **A card with a listed game opens its sheet over the bracket** (`#top25/playoff/<event id>`). It is the same sheet as Around's Games, with two additions for a playoff game:
+  - **Game info:** round and bowl, kickoff, TV, line, venue and the town (when the venue's name does not already carry it).
+  - **Matchup:** seed, record, CFP ranking, points scored and allowed per game, yards allowed per game and turnover margin, side by side, with the better figure marked (`TeamOS.bracket.matchupRows`).
+    - Points per game come from each team's schedule: two requests per team, kept for the session.
+    - Yards and turnovers come from the league's season figures file, with no ESPN request.
+    - A figure Suite does not have is left out, never shown as 0.
+- Live and final games keep the sheet's scoring, score by quarter and leaders, with Game info and Matchup below.
+- Closing the sheet returns to the bracket.
+
 ## How
 
 | Piece | Where | What |

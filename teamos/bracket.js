@@ -26,6 +26,8 @@
      Side:    { seed, providerId, name, abbr, record, mine, score }
 
      TeamOS.bracket.seedOf(seeds, providerId) -> the seed, or null
+     TeamOS.bracket.matchupRows(away, home) -> a playoff game's matchup rows
+     TeamOS.bracket.byKickoff(matchups) -> a round's matchups by kickoff
 
    Names no team. */
 
@@ -94,12 +96,46 @@ TeamOS.bracket = (function () {
     var myself = null;
     if (me) seeds.forEach(function (s) { if (s.providerId === me) myself = side(s.seed); });
     return {
-      rounds: [{ name: format.rounds[0], matchups: first }, { name: format.rounds[1], matchups: quarter },
-               { name: format.rounds[2], matchups: semi }, { name: format.rounds[3], matchups: [final] }],
+      rounds: [{ name: format.rounds[0], matchups: byKickoff(first) }, { name: format.rounds[1], matchups: byKickoff(quarter) },
+               { name: format.rounds[2], matchups: byKickoff(semi) }, { name: format.rounds[3], matchups: [final] }],
       champion: won(final),
       mine: myself
     };
   }
 
-  return { build: build, seedOf: seedOf };
+  // A playoff game's matchup, side by side (David, 2026-12-06: "make the
+  // cards clickable and open up a game info and match up screen"). Each side
+  // is what Suite knows of the team - { seed, record, cfpRank, ppg, papg,
+  // yardsAllowed, turnoverMargin }, null where it does not - and each row
+  // says which side is better where "better" means something (a record does
+  // not). Rows with no figure on either side are left out.
+  //   matchupRows(away, home) -> [{ key, label, away, home, better: "away"|"home"|null }]
+  var ROWS = [
+    ["seed", "Seed", "low"], ["record", "Record", null], ["cfpRank", "CFP ranking", "low"],
+    ["ppg", "Points per game", "high"], ["papg", "Points allowed per game", "low"],
+    ["yardsAllowed", "Yards allowed per game", "low"], ["turnoverMargin", "Turnover margin", "high"]
+  ];
+  function matchupRows(away, home) {
+    away = away || {}; home = home || {};
+    return ROWS.map(function (r) {
+      var a = away[r[0]], h = home[r[0]], better = null;
+      if (r[2] && typeof a === "number" && typeof h === "number" && a !== h)
+        better = (r[2] === "low" ? a < h : a > h) ? "away" : "home";
+      return { key: r[0], label: r[1], away: a == null ? null : a, home: h == null ? null : h, better: better };
+    }).filter(function (r) { return r.away != null || r.home != null; });
+  }
+
+  // Each round's matchups in kickoff order (David, 2026-12-06: "order the
+  // cards by kickoff time"): a matchup with a game by its date, a matchup
+  // whose game is not listed yet after them, in the bracket's order.
+  function byKickoff(matchups) {
+    return matchups.map(function (m, i) { return { m: m, i: i, t: m.game ? Date.parse(m.game.date) : NaN }; })
+      .sort(function (x, y) {
+        var a = isNaN(x.t), b = isNaN(y.t);
+        if (a !== b) return a ? 1 : -1;
+        return (a || x.t === y.t) ? x.i - y.i : x.t - y.t;
+      }).map(function (x) { return x.m; });
+  }
+
+  return { build: build, seedOf: seedOf, matchupRows: matchupRows, byKickoff: byKickoff };
 })();
