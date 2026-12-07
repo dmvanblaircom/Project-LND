@@ -889,8 +889,9 @@ function syncSheet(route){
     }, 30000);
   } else {
     paintSheet();
-    // Back on the board: focus returns to the row that opened it.
-    var row=was && document.querySelector('#screenTop25 a[href="#top25/games/'+was+'"]');
+    // Back on the board or the bracket: focus returns to the row or card
+    // that opened it (Codex, #311: a Playoff card was never found).
+    var row=was && document.querySelector('#screenTop25 a[href="#top25/games/'+was+'"], #screenTop25 a[href="#top25/playoff/'+was+'"]');
     if(row && route && route.screen==="top25") row.focus({ preventScroll:true });
   }
 }

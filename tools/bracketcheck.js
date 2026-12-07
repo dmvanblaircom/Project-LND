@@ -117,6 +117,8 @@ ok(B.seedOf(seeds, "145") === 6 && B.seedOf(seeds, "87") === null, "seedOf: Ole 
     await page.evaluate(function () { document.querySelector("#sheetHost .sh-close").click(); });
     await page.waitForTimeout(800);
     ok(await page.evaluate(function () { return location.hash === "#top25/playoff" && document.getElementById("sheetHost").hidden; }), "closing it returns to the bracket");
+    ok(await page.evaluate(function () { var a = document.activeElement; return !!a && a.classList.contains("bk-link") && /Sugar/.test(a.textContent); }),
+       "with focus back on the card that opened it (Codex, #311)");
     await o.ctx.close();
 
     o = await open("notre-dame", SEEDED); page = o.page;
