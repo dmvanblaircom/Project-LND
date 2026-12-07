@@ -6,8 +6,8 @@
  "sourceUrl": "https://www.espn.com/college-football/fpi",
  "season": 2026,
  "seasonType": 2,
- "week": 14,
- "weekText": "Week 14",
+ "week": 15,
+ "weekText": "Week 15",
  "sourceUpdated": "2026-12-07T09:00Z",
  "teams": [
   {
@@ -3323,5 +3323,5 @@
    }
   }
  ],
- "fetchedAt": "2026-12-07T13:07Z"
+ "fetchedAt": "2026-12-07T13:37Z"
 }
