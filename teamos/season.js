@@ -379,8 +379,17 @@ TeamOS.season = (function () {
     return { kind: "complete", record: p.record };
   }
 
+  // This team's next game on the league's postseason board - a bowl or a
+  // playoff game it is in (LeagueGame.mine), still to come by the season's
+  // own rule, so a postponed bowl still counts (Codex, #313) - or null.
+  function onBoard(board, now) {
+    var t = (now instanceof Date ? now : new Date(now == null ? Date.now() : now)).getTime();
+    return dated((board || []).filter(function (g) { return g && g.mine && toCome(g, t); }))[0] || null;
+  }
+
   return {
     between: between,
+    onBoard: onBoard,
     calendar: calendar,
     standingPolls: standingPolls,
 

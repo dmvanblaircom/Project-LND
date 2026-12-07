@@ -93,6 +93,15 @@ var bb = SE.between({ phase: post, next: null, board: bowlBoard, teamId: ME });
 ok(/^Pinstripe Bowl · vs Rutgers · \w+, \w+ \d+$/.test(LINE(bb)), "a bowl from the board: bowl, opponent, day (" + LINE(bb) + ")");
 eq(LINE(SE.between({ phase: post })), "Next game to be announced", "in, and nothing more known");
 
+// ---- the board: our next game on it, by the season's own rule ----
+var bnow = new Date("2026-12-20T12:00:00Z");
+ok(SE.onBoard([bowlBoard], bnow) === bowlBoard, "our bowl still to come is on the board");
+var postponed = Object.assign({}, bowlBoard, { state: "post", status: "postponed" });
+ok(SE.onBoard([postponed], bnow) === postponed, "a postponed bowl, dated ahead, still counts (Codex, #313)");
+ok(SE.onBoard([Object.assign({}, bowlBoard, { state: "post", status: "final" })], bnow) === null, "a played one does not");
+ok(SE.onBoard([Object.assign({}, bowlBoard, { status: "canceled", state: "post" })], bnow) === null, "nor a canceled one");
+ok(SE.onBoard([Object.assign({}, bowlBoard, { mine: false })], bnow) === null, "nor someone else's");
+
 // ---- after: out, a bowl played, champion, not picked ----
 function ended(last) { return SE.phase({ games: regular.concat([last]), now: new Date("2027-01-03T12:00:00Z") }); }
 eq(LINE(SE.between({ phase: ended(g({ date: "2027-01-01T21:00:00Z", postseason: true, won: false, stage: { kind: "playoff", round: "Quarterfinal", bowl: "Rose Bowl", last: false } })) })),

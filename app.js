@@ -1754,12 +1754,7 @@ function loadOffseasonSelection(year){
 // This team's next bowl or playoff game on the league's board, still to
 // come, or null; true from entered() when that or a playoff seed says the
 // team is in the postseason its own schedule does not list yet.
-function boardGame(now){
-  var t=now.getTime();
-  return (OFFSEASON.board[seasonYear()]||[]).filter(function(g){
-    return g.mine && g.state!=="post" && Date.parse(g.date)>=t-4*HOUR;
-  }).sort(function(a,b){ return Date.parse(a.date)-Date.parse(b.date); })[0]||null;
-}
+function boardGame(now){ return TeamOS.season.onBoard(OFFSEASON.board[seasonYear()], now); }
 function entered(now){
   var me=String(TEAM_CONFIG.sources.espn.teamId);
   if(boardGame(now)) return true;
