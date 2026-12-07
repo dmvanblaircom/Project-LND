@@ -1631,6 +1631,12 @@ TeamOS.espn = (function () {
     // The league's postseason board (postseasonBoardUrl) -> its playoff
     // games as LeagueGames, each with its stage (round, bowl). Bowls and
     // other games are left out.
+    // ... and every bowl and playoff game on it, for where a team is headed
+    // before its own schedule lists the game (TeamOS.season.between).
+    postseasonGames: function(json, config){
+      return ((json&&json.events)||[]).map(function(ev){ return leagueGame(ev, config); })
+        .filter(function(g){ return g.stage && (g.stage.kind==="playoff" || g.stage.kind==="bowl"); });
+    },
     playoffGames: function(json, config){
       return ((json&&json.events)||[]).map(function(ev){ return leagueGame(ev, config); })
         .filter(function(g){ return g.stage && g.stage.kind==="playoff"; });

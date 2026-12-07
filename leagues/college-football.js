@@ -86,12 +86,16 @@ var LEAGUE_CONFERENCES = {
    firstRound     the seeds that meet, higher seed at home
    quarterfinals  [seed, first-round game]: the seed meets that game's winner
    semifinals     [quarterfinal, quarterfinal]: their winners meet
-   Rounds are named as ESPN's notes name them (TeamOS.espn stageOf). */
+   Rounds are named as ESPN's notes name them (TeamOS.espn stageOf).
+   bowlWins       the wins that make a team bowl eligible (six): under it,
+                  Suite calls the season complete once the regular season
+                  ends rather than awaiting a bowl (David, 2026-12-07) */
 var LEAGUE_PLAYOFF = {
   league: "college-football",
   teams: 12,
   rounds: ["First Round", "Quarterfinal", "Semifinal", "National Championship"],
   firstRound: [[8, 9], [5, 12], [7, 10], [6, 11]],
   quarterfinals: [[1, 0], [4, 1], [2, 2], [3, 3]],
-  semifinals: [[0, 1], [2, 3]]
+  semifinals: [[0, 1], [2, 3]],
+  bowlWins: 6
 };

@@ -175,6 +175,8 @@ Suite.game = (function () {
              // under the light that keeps the text readable (brief §6.2)
              (m.weatherFx === "rain" || m.weatherFx === "snow" ? '<div class="wx-fx wx-' + m.weatherFx + '" aria-hidden="true"></div>' : "") +
              '<div class="gh-inner">' +
+               // the last game played, while the next is not on the schedule
+               (m.noNext ? '<p class="gh-next">' + esc(betweenLine(m.between) || "Next game to be announced") + "</p>" : "") +
                '<div class="gh-row" aria-hidden="true">' + teamBlock(m, true, st) + center + teamBlock(m, false, st) + "</div>" +
                (halfLine || sitLine ? '<div aria-hidden="true">' + (halfLine || sitLine) + "</div>" : "") +
                // The countdown under the matchup, the hero's full width: in
@@ -695,5 +697,34 @@ Suite.game = (function () {
   // game opened from Schedule (model.base).
   function base(m) { return m.base || "#game"; }
 
-  return { paint: paint, sides: sides };
+  // Where the season stands while no game is listed to come, in one line
+  // (TeamOS.season.between; David, 2026-12-07: "Something that doesn't just
+  // say \"not scheduled\" when they are in the playoff"). "" for nothing.
+  function winnerOf(f) {
+    if (!f) return "TBD";
+    var sides = (f.a || "TBD") + "\u2013" + (f.b || "TBD");
+    return "winner of " + (f.bowl ? f.bowl + " (" + sides + ")" : sides);
+  }
+  function dash(rec) { return String(rec || "").replace(/-/g, "\u2013"); }
+  function betweenLine(b) {
+    if (!b) return "";
+    var day = function (iso) { return iso ? ui.kickoff(iso).day : ""; };
+    var join = function (parts) { return parts.filter(Boolean).join(" \u00B7 "); };
+    switch (b.kind) {
+      case "awaiting":
+        return join(["Awaiting bowl & Playoff selection",
+                     b.selection ? (b.selection.live ? "On now" : day(b.selection.start)) : ""]);
+      case "complete": return join(["Season complete", dash(b.record)]);
+      case "playoff":
+        return join(["CFP " + b.round, b.bowl, "vs " + (b.opp ? b.opp.name : winnerOf(b.from)), day(b.date)]);
+      case "bowl": return join([b.bowl || "Bowl game", b.opp ? "vs " + b.opp : "", day(b.date)]);
+      case "postseason": return "Next game to be announced";
+      case "out": return join(["Season over", "Lost in the CFP " + b.round]);
+      case "bowl-result": return join(["Season complete", b.bowl ? (b.won ? "Won the " : "Lost the ") + b.bowl : ""]);
+      case "champion": return "National champions";
+    }
+    return "";
+  }
+
+  return { paint: paint, sides: sides, betweenLine: betweenLine, winnerOf: winnerOf };
 })();

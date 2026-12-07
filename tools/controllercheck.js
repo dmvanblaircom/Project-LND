@@ -88,6 +88,7 @@ function fakeCaches() {
       "function hasEvents(){ return true; } function outcomeOf(){ return 'network'; } function say(){}",
       "function startAuto(){} function paintScheduleScreen(){} function paintHome(){ painted.push('home'); } function paintGame(){} function paintTop25(){} function statsInputsChanged(){}",
       "function warmTabs(){} function applyGameRules(){ rules++; }",
+      "function undecidedNames(g){ return { games:g, changed:false }; } function wantBracketFor(){}",
       slowSummary ? "var release; function summaryFor(){ return new Promise(function(r){ release=r; }); }"
                   : "function summaryFor(){ return Promise.resolve({}); }"].join("\n"), c);
     vm.runInContext(lift("refreshSchedule"), c);

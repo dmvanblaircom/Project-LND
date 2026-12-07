@@ -97,8 +97,12 @@ Suite.home = (function () {
     // The season's own composition (S2/S4) stands on the same stadium, so
     // the end of a season looks like Suite, not like a different app.
     var seasonHero = Suite.offseason && Suite.offseason.hero(m.offseason);
+    // waiting on a postseason game its schedule does not list yet: where the
+    // season stands, in Game's words (David, 2026-12-07)
+    var waiting = !seasonHero && !g && m.between && Suite.game && Suite.game.betweenLine ? Suite.game.betweenLine(m.between) : "";
     var body = seasonHero || (!g && h.reason === "none"
-      ? '<p class="stage-empty">No games on the schedule yet</p>' : "");
+      ? '<p class="stage-empty">No games on the schedule yet</p>'
+      : waiting ? '<p class="stage-next">' + esc(waiting) + "</p>" : "");
     // season-over with nothing to show: TeamOS chooses no hero game, and the
     // stage carries the program's identity alone - an INTERIM rendering until
     // Product defines the end-of-season design. Do not build on it.
