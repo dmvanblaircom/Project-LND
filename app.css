@@ -767,9 +767,10 @@ html[data-style="suite"] .bar-context{border-color:#B8845A}
 .game-head p{margin:0}
 /* Game's header in front of the venue's photograph (as Home's stage) */
 .game-head.has-photo{--photo-h:100%;background:var(--r-stage-3)}
-/* Game's words stand across the whole photograph, so it sits under an even
-   veil of the team's abyss rather than Home's glow (decision 0041) */
-.game-head.has-photo .stage-art{background:linear-gradient(180deg,rgba(var(--t-abyss-rgb),.62),rgba(var(--t-abyss-rgb),.8))}
+/* Game's words stand across the whole photograph: a light veil, a little
+   more toward the tabs, and each group of words on its own shade (0052;
+   it was an even 62-80% veil, which hid the stadium) */
+.game-head.has-photo .stage-art{background:linear-gradient(180deg,rgba(var(--t-abyss-rgb),.12),rgba(var(--t-abyss-rgb),.12) 55%,rgba(var(--t-abyss-rgb),.5))}
 .gh-inner{position:relative;z-index:1;padding:.9rem calc(var(--gutter) + env(safe-area-inset-right,0px)) 1.2rem calc(var(--gutter) + env(safe-area-inset-left,0px))}
 /* The weather and the line: one centred row under the game, two equal
    halves either side of a rule (David, 2026-10-01). */
@@ -1879,10 +1880,11 @@ html:not([data-choosing]),html:not([data-choosing]) body{overscroll-behavior-y:c
    colour reads roles (--r-*), so Team Style and Suite Style light it
    differently with no conditional. Layout follows the stage's own width.
 
-   The text floor (decision 0041): the photograph fades into the team's
-   abyss before the first line of text, and the pill on
-   the photo carries its own solid ground. Measured from the pixels for
-   every team in both styles by tools/herocontrastcheck.js.
+   The text floor (decisions 0041, 0052): the photograph stays clear and
+   each group of words carries its own soft shade, so the stadium reads
+   around and between them; the pill carries its own solid ground.
+   Measured from the pixels for every team in both styles by
+   tools/herocontrastcheck.js.
    ==================================================================== */
 /* Suite Style's own detail: champagne, never the action colour (0041). */
 [data-style="suite"]{--r-stage-detail:rgba(212,184,150,.5);--r-stage-mark:#D4B896;--r-stage-glow-rgb:212,184,150}
@@ -1918,22 +1920,41 @@ html:not([data-choosing]),html:not([data-choosing]) body{overscroll-behavior-y:c
 @keyframes wx-snow-a{from{transform:translate3d(0,0,0)}to{transform:translate3d(160px,150px,0)}}
 @keyframes wx-snow-b{from{transform:translate3d(0,0,0)}to{transform:translate3d(-210px,240px,0)}}
 @media (prefers-reduced-motion: reduce){.wx-fx::before,.wx-fx::after{animation:none}}
-.art-night .stage-img{filter:brightness(.92) saturate(1.05)}
-.art-day .stage-img{filter:brightness(.86) saturate(1.04)}
-/* the team's light, rising from the field into the stands, and a veil at
-   the top so the header and the pill sit clean */
+.art-night .stage-img{filter:saturate(1.05)}
+.art-day .stage-img{filter:saturate(1.04)}
+/* the team's light, rising from the field into the stands; a light veil
+   over the whole photograph, a little more under the header; and the
+   photograph's foot fading into the team's abyss, where the stage's lower
+   words sit (David, 2026-12-07: "I want to be able to see more of the hero
+   image"; 0052) */
 .stage-art{position:absolute;inset:0;z-index:-1;pointer-events:none;
-  background:linear-gradient(180deg,rgba(var(--t-abyss-rgb),.55) 0,rgba(var(--t-abyss-rgb),0) 5.5rem),
-             /* the floor the words stand on: the photograph darkens into the
-                team's abyss from a third of the way down, so the names, scores
-                and status below the stands always read (0041) */
-             linear-gradient(180deg,rgba(var(--t-abyss-rgb),0) calc(var(--photo-h) * .26),rgba(var(--t-abyss-rgb),.62) calc(var(--photo-h) * .5),rgba(var(--t-abyss-rgb),.86) calc(var(--photo-h) * .78)),
-             radial-gradient(70% 34% at 50% calc(var(--photo-h) * .72),rgba(var(--r-stage-glow-rgb),.22),transparent 72%),
-             /* a soft plate under the scoreboard: the board sits in the band
-                where the photograph stays clear, and over a bright stand or
-                sky its words fell under AA (2026-11-26, measured over the
-                photos at last); the field stays in view around it */
-             radial-gradient(68% 28% at 50% calc(var(--photo-h) * .40),rgba(var(--t-abyss-rgb),.76),rgba(var(--t-abyss-rgb),.5) 55%,transparent 100%)}
+  background:linear-gradient(180deg,rgba(var(--t-abyss-rgb),.4) 0,rgba(var(--t-abyss-rgb),.12) 4rem),
+             linear-gradient(180deg,rgba(var(--t-abyss-rgb),0) calc(var(--photo-h) * .55),rgba(var(--t-abyss-rgb),.6) calc(var(--photo-h) * .95)),
+             radial-gradient(70% 34% at 50% calc(var(--photo-h) * .72),rgba(var(--r-stage-glow-rgb),.16),transparent 72%)}
+/* The words' own shade (0052): each group of words on the photograph -
+   names, scores, the clock, the lines under the board - sits on a soft,
+   wide-feathered shade of the team's abyss that follows its own box, so the
+   stadium stays in view around and between them. The marks keep the
+   photograph behind them (their initials carry their own ground). The
+   auditor removes text shadows before it measures, so this shade, not a
+   glow on the letters, is what carries AA. */
+.stage .sb-team,.stage .sb-score,.stage .sb-mid,.stage .sb-series,.stage .sb-poss-t,.stage .stage-line,.stage .stage-when,.stage .stage-where,.stage .sb-cd,.stage .sb-note,
+.game-head.has-photo .gh-team,.game-head.has-photo .gh-center,.game-head.has-photo .gh-extra{position:relative}
+.stage .stage-line,.stage .stage-when,.stage .stage-where,.stage .sb-series,.stage .sb-note{align-self:center;width:fit-content;max-width:100%;margin-inline:auto}
+.stage .sb-team::before,.stage .sb-score::before,.stage .sb-mid::before,.stage .sb-series::before,.stage .sb-poss-t::before,
+.stage .stage-line::before,.stage .stage-when::before,.stage .stage-where::before,.stage .sb-cd::before,.stage .sb-note::before,
+.game-head.has-photo .gh-team::before,.game-head.has-photo .gh-center::before,.game-head.has-photo .gh-extra::before{
+  content:"";position:absolute;inset:.15rem .1rem;z-index:-1;pointer-events:none;border-radius:3rem;
+  /* the team's abyss over a layer of black: a team whose abyss is a warm
+     brown (Texas) gets as dark a ground as one whose abyss is near black */
+  background:linear-gradient(rgba(0,0,0,.3),rgba(0,0,0,.3)),rgba(var(--t-abyss-rgb),.5);
+  box-shadow:0 0 3rem 1.25rem rgba(var(--t-abyss-rgb),.5),0 0 3rem 1.25rem rgba(0,0,0,.3)}
+.stage .sb-mid:empty::before{display:none}
+/* a team's shade starts under its mark */
+.stage .sb-team::before{top:calc(var(--s-space-4) + 5.25rem + .1rem)}
+.stage .sb.is-scoring .sb-team::before{top:calc(var(--s-space-4) + 3.6rem + .1rem)}
+.game-head.has-photo .gh-team::before{top:3.5rem}
+.stage .mark.bare .initials,.game-head.has-photo .mark.bare .initials{background:rgba(var(--t-abyss-rgb),.74);box-shadow:inset 0 0 0 1px rgba(255,255,255,.2)}
 
 .stage-inner{position:relative;z-index:1;display:flex;flex-direction:column;align-items:stretch;gap:var(--s-space-3);
   padding:var(--s-space-4) var(--gutter) var(--s-space-5);text-align:center}
