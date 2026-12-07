@@ -7705,6 +7705,13 @@
    "week": 14,
    "label": "Week 14",
    "updated": "2026-12-07T09:00Z"
+  },
+  {
+   "id": "w15",
+   "type": 2,
+   "week": 15,
+   "label": "Week 15",
+   "updated": "2026-12-07T09:00Z"
   }
  ],
  "teams": {
