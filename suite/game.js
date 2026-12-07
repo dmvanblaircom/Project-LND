@@ -175,6 +175,8 @@ Suite.game = (function () {
              // under the light that keeps the text readable (brief §6.2)
              (m.weatherFx === "rain" || m.weatherFx === "snow" ? '<div class="wx-fx wx-' + m.weatherFx + '" aria-hidden="true"></div>' : "") +
              '<div class="gh-inner">' +
+               // the last game played, while the next is not on the schedule
+               (m.noNext ? '<p class="gh-next">Next game not scheduled yet</p>' : "") +
                '<div class="gh-row" aria-hidden="true">' + teamBlock(m, true, st) + center + teamBlock(m, false, st) + "</div>" +
                (halfLine || sitLine ? '<div aria-hidden="true">' + (halfLine || sitLine) + "</div>" : "") +
                // The countdown under the matchup, the hero's full width: in

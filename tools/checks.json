@@ -68,6 +68,7 @@
   { "id": "homegamecheck.js", "kind": "browser", "secs": 20, "run": "node tools/homegamecheck.js" },
   { "id": "namecheck.js", "kind": "browser", "secs": 60, "run": "node tools/namecheck.js" },
   { "id": "bracketcheck.js", "kind": "browser", "secs": 40, "run": "node tools/bracketcheck.js" },
+  { "id": "seasonovercheck.js", "kind": "browser", "secs": 20, "run": "node tools/seasonovercheck.js" },
   { "id": "oppnewscheck.js", "kind": "browser", "secs": 25, "run": "node tools/oppnewscheck.js" },
   { "id": "mobilefitcheck.js", "kind": "browser", "secs": 2, "run": "node tools/mobilefitcheck.js" },
   { "id": "scrollkeepcheck.js", "kind": "browser", "secs": 2, "run": "node tools/scrollkeepcheck.js" },

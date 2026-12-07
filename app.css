@@ -810,6 +810,9 @@ html[data-style="suite"] .bar-context{border-color:#B8845A}
 .gh-when{font-size:1rem;font-weight:600}
 .gh-when .nb{white-space:nowrap}
 .gh-venue{font-size:.88rem;color:var(--s-on-dark-2)}
+/* over the last game played while the next is not scheduled: a quiet line
+   on its own ground, above the matchup */
+.gh-next{display:block;width:fit-content;max-width:100%;margin:0 auto .5rem !important;padding:.25rem .8rem;border-radius:var(--s-radius-pill);background:rgba(var(--t-abyss-rgb),.88);border:1px solid rgba(255,255,255,.22);font-family:var(--t-font-ui);font-weight:700;font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;color:var(--s-on-dark);text-align:center}
 .gh-series{font-size:.88rem;color:var(--t-accent-text)}
 .gh-countdown{display:flex;justify-content:center;margin-top:.8rem !important;max-width:100%}
 .gh-countdown > span{display:flex;width:16rem;max-width:100%;justify-content:center;border:1px solid rgba(255,255,255,.3);border-radius:var(--s-radius-ctl);background:rgba(var(--t-abyss-rgb),.55)}

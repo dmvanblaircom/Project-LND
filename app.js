@@ -2063,11 +2063,21 @@ function paintGame(){
   var host=$("screenGame");
   if(!host || host.hidden) return;
   if(!S.games){ host.innerHTML=SC.failed ? scheduleFailed() : '<p class="sec-quiet home-loading">Loading the game\u2026</p>'; return; }
-  var g=heroGame();
+  var g=heroGame(), noNext=false;
+  // Nothing to come yet (the season over, or a bowl or the Playoff not yet
+  // picked): the last game played, as it stood after the final, under a
+  // note that the next is not scheduled - never an empty tab (David,
+  // 2026-12-07: "Feels very incomplete"). The bowl's listing takes over.
+  if(!g){
+    var h=heroOf(new Date());
+    if(h.reason==="season-over" && h.last && h.last.status==="final"){ g=h.last; noNext=true; }
+  }
   if(g && GV.id!==g.id) GV=gameState(g.id);
   var lc=TeamOS.game.lifecycle(g), route=Suite.nav.current();
-  if(g) loadHomeWeather(g);                  // before the model reads it, as on Home
-  Suite.game.paint(host, gameModel(GV, g, lc, route.view, "#game"));
+  if(g && !noNext) loadHomeWeather(g);       // before the model reads it, as on Home
+  var gm=gameModel(GV, g, lc, route.view, "#game");
+  gm.noNext=noNext;
+  Suite.game.paint(host, gm);
   if(g) loadGameDetail(GV, g, lc, paintGame);
 }
 // A game's summary: every 25 seconds while it is under way, every five
