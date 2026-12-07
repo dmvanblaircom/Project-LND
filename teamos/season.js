@@ -94,6 +94,10 @@ TeamOS.season = (function () {
                         asked and nothing is published
                selected true once the league's postseason is set
                         (TeamOS.espn.postseasonSelected), null when not known
+               entered  true when this team is known to be in it - a bowl or
+                        playoff game the league lists it in, still to come, or
+                        a playoff seed - though its own schedule does not list
+                        that game yet (a bye seed, a bowl just announced)
                season   this season's year; read from the games when absent
                now }
      Pure: no provider is named, nothing is fetched or formatted. */
@@ -167,6 +171,9 @@ TeamOS.season = (function () {
       if (t - at(lastPost) < ROUND_GAP_MS && !postseasonOver(season, t)) return is("postseason");
       return over("calendar");
     }
+    // In the field or picked for a bowl, its own schedule not caught up:
+    // postseason, never "not selected" (David, 2026-12-07)
+    if (o.entered === true && !postseasonOver(season, t)) return is("postseason");
     if (o.selected === true) return over("not-selected");
     if (postseasonOver(season, t)) return over("calendar");
     return is("awaiting-postseason");
@@ -303,7 +310,77 @@ TeamOS.season = (function () {
     return out;
   }
 
+  /* ---------- between games (W16; David, 2026-12-07) ----------
+
+     What Game says over the last game played while nothing is listed to
+     come, and Home under its stage while the team waits on a postseason
+     game its schedule does not list yet. Pure; Suite words it.
+
+       Input:  { phase      phase() output
+                 next       TeamOS.bracket.next() - the team's next playoff
+                            matchup, or null
+                 board      this team's next bowl or playoff LeagueGame on
+                            the league's board, still to come, or null
+                 selection  TeamOS.season.calendar().selection, or null
+                 bowlWins   wins a team needs to be picked for a bowl
+                            (LEAGUE_PLAYOFF.bowlWins), or null
+                 teamId     this team's provider id, to tell its side of a
+                            board game from the opponent's }
+       Output: null in season, else one of
+         { kind: "awaiting", selection }       selections still to come
+         { kind: "complete", record }          nothing more: under the bowl
+                                               line, not picked, or the
+                                               calendar ran out
+         { kind: "playoff", round, bowl, date, timeSet, opp: Side|null,
+           from: Feed|null }                   in the field, next round
+         { kind: "bowl", bowl, date, timeSet, opp: name|null }
+         { kind: "postseason" }                in, and nothing more known
+         { kind: "out", round, bowl }          lost in the playoff
+         { kind: "bowl-result", bowl, won }    a bowl played
+         { kind: "champion" }                                          */
+  function wins(record) {
+    var m = /^(\d+)\s*[-\u2013]\s*\d+/.exec(String(record || ""));
+    return m ? Number(m[1]) : null;
+  }
+  function between(o) {
+    o = o || {};
+    var p = o.phase;
+    if (!p) return null;
+    if (p.state === "awaiting-postseason") {
+      var w = wins(p.record);
+      if (o.bowlWins != null && w != null && w < o.bowlWins) return { kind: "complete", record: p.record };
+      return { kind: "awaiting", selection: o.selection || null };
+    }
+    if (p.state === "postseason") {
+      var n = o.next;
+      if (n) {
+        var g = n.game;
+        return { kind: "playoff", round: n.round, bowl: g && g.stage ? g.stage.bowl : null,
+                 date: g ? g.date : null, timeSet: g ? g.timeSet : null, opp: n.opp, from: n.from };
+      }
+      var b = o.board;
+      if (b && b.stage) {
+        var me = o.teamId == null ? null : String(o.teamId);
+        var them = [b.home, b.away].filter(function (x) { return x && x.providerId !== me; })[0] || null;
+        if (them && (!them.providerId || /\bTBD\b|to be (determined|announced)/i.test(them.name || ""))) them = null;
+        if (b.stage.kind === "playoff")
+          return { kind: "playoff", round: b.stage.round, bowl: b.stage.bowl, date: b.date, timeSet: b.timeSet,
+                   opp: them && them.name ? { name: them.name, abbr: them.abbr || null } : null, from: null };
+        return { kind: "bowl", bowl: b.stage.bowl, date: b.date, timeSet: b.timeSet, opp: them && them.name ? them.name : null };
+      }
+      return { kind: "postseason" };
+    }
+    if (p.state !== "complete" && p.state !== "next-published") return null;
+    var lp = p.postseason && p.postseason.last, st = lp && lp.stage;
+    if (p.ended === "champion") return { kind: "champion" };
+    if (p.ended === "bowl") return { kind: "bowl-result", bowl: st ? st.bowl : null, won: true };
+    if (p.ended === "lost" && st && st.kind === "playoff") return { kind: "out", round: st.round, bowl: st.bowl };
+    if (p.ended === "lost" && st && st.kind === "bowl") return { kind: "bowl-result", bowl: st.bowl, won: false };
+    return { kind: "complete", record: p.record };
+  }
+
   return {
+    between: between,
     calendar: calendar,
     standingPolls: standingPolls,
 

@@ -948,9 +948,46 @@ function loadRankings(){
 // postseason board, read when the view is open. No seeds, no bracket and no
 // view: nothing is projected.
 var BRACKET={ games:null, at:0, p:null, failed:false };
+// A playoff game the source lists against "TBD" names its opponent from the
+// bracket, everywhere it shows - Home, Game, Schedule (David, 2026-12-07:
+// "TBD - winner of rose bowl (wake forest vs tbd)"): the team once that
+// game is decided, else "Winner of Wake Forest\u2013Miami". The short name is
+// both sides' abbreviations. true when a game changed.
+function undecidedNames(games){
+  var b=bracketModel(), changed=false;
+  if(!b || !games) return { games:games, changed:false };
+  var out=games.map(function(g){
+    var raw=g.oppTbd ? Object.assign({}, g, { oppName:g.oppTbd.name, oppAbbr:g.oppTbd.abbr, oppProviderId:g.oppTbd.id }) : g;
+    var o=TeamOS.bracket.opponentFor(b, raw);
+    if(!o) return g;
+    var keep=g.oppTbd || { name:raw.oppName, abbr:raw.oppAbbr, id:raw.oppProviderId };
+    var f=o.from, name, abbr, id=null;
+    if(o.opp){ name=o.opp.name; abbr=o.opp.abbr||o.opp.name; id=o.opp.providerId; }
+    else {
+      name=Suite.game.winnerOf(f); name=name.charAt(0).toUpperCase()+name.slice(1);
+      abbr=f && !f.bowl && f.aAbbr && f.bAbbr ? f.aAbbr+"/"+f.bAbbr : "TBD";
+    }
+    if(g.oppName===name && g.oppAbbr===abbr && String(g.oppProviderId)===String(id)) return g;
+    changed=true;
+    return Object.assign({}, raw, { oppName:name, oppAbbr:abbr, oppProviderId:id, oppTbd:keep });
+  });
+  return { games:out, changed:changed };
+}
+function renameUndecided(){
+  if(!S.games) return false;
+  var r=undecidedNames(S.games);
+  if(r.changed) S.games=r.games;
+  return r.changed;
+}
+// the bracket names a TBD opponent: read it whenever such a game is listed
+function wantBracketFor(games){
+  if(!(games||[]).some(function(g){ return g.oppTbd || TeamOS.bracket.undecided(g); })) return;
+  homeNeedsSeeds(new Date()); loadBracket();
+}
 function takeSeeds(d){
   var seeds=TeamOS.espn.cfpSeeds(d), had=!!T25.seeds;
   T25.seeds=seeds;
+  if(seeds && renameUndecided()){ paintHome(); paintGame(); paintScheduleScreen(); }
   if(!!seeds!==had) Suite.nav.setViews("top25", top25Views());
 }
 function top25Views(){
@@ -964,12 +1001,16 @@ function loadBracket(force){
   if(!force && BRACKET.games && Date.now()-BRACKET.at < again) return Promise.resolve();
   BRACKET.p=get(TeamOS.espn.postseasonBoardUrl(seasonYear()), hasEvents).then(function(d){
     BRACKET.games=TeamOS.espn.playoffGames(d, TEAM_CONFIG); BRACKET.at=Date.now(); BRACKET.failed=false;
-  }).catch(function(){ BRACKET.failed=true; }).then(function(){ BRACKET.p=null; paintTop25(); });
+  }).catch(function(){ BRACKET.failed=true; }).then(function(){
+    BRACKET.p=null; paintTop25();
+    if(renameUndecided()){ paintHome(); paintGame(); paintScheduleScreen(); }
+  });
   return BRACKET.p;
 }
 function bracketModel(){
   if(!T25.seeds || !window.LEAGUE_PLAYOFF) return null;
-  return TeamOS.bracket.build(T25.seeds, BRACKET.games||[], window.LEAGUE_PLAYOFF, TEAM_CONFIG.sources.espn.teamId);
+  var games=BRACKET.games || (OFFSEASON.board[seasonYear()]||[]).filter(function(g){ return g.stage && g.stage.kind==="playoff"; });
+  return TeamOS.bracket.build(T25.seeds, games, window.LEAGUE_PLAYOFF, TEAM_CONFIG.sources.espn.teamId);
 }
 // Home's Bracket action needs the seeds: in the playoff months only, the
 // rankings are read from Home too (at most hourly, as Around reads them).
@@ -1675,7 +1716,7 @@ function homeSources(heroLive){
    normalized current/next season, ESPN's postseason selection board, and the
    rankings feed already used by Top 25. */
 var OFFSEASON={ next:null, nextSeason:null, nextOutcome:"unknown", nextAskedAt:0,
-  selected:{}, selectedAt:{}, boardAskedAt:{}, boardPending:{}, nextPending:false };
+  selected:{}, selectedAt:{}, board:{}, boardAskedAt:{}, boardPending:{}, nextPending:false };
 function loadOffseasonNext(year){
   if(OFFSEASON.nextPending || (OFFSEASON.nextSeason===year && Date.now()-OFFSEASON.nextAskedAt<60*60e3)) return;
   if(OFFSEASON.nextSeason!==year) OFFSEASON.next=null;
@@ -1700,20 +1741,58 @@ function loadOffseasonSelection(year){
   get(TeamOS.espn.postseasonBoardUrl(year),hasEvents).then(function(d){
     OFFSEASON.selected[year]=TeamOS.espn.postseasonSelected(d);
     OFFSEASON.selectedAt[year]=Date.now();
+    // every bowl and playoff game: where this team is headed before its own
+    // schedule lists the game (David, 2026-12-07)
+    OFFSEASON.board[year]=TeamOS.espn.postseasonGames(d, TEAM_CONFIG);
   }).catch(function(){
     // Unknown is not the same as an unselected team. Retry on a later paint.
     OFFSEASON.selectedAt[year]=0;
   }).then(function(){
-    OFFSEASON.boardPending[year]=false; paintHome(); paintGame();
+    OFFSEASON.boardPending[year]=false; renameUndecided(); paintHome(); paintGame(); paintScheduleScreen();
   });
+}
+// This team's next bowl or playoff game on the league's board, still to
+// come, or null; true from entered() when that or a playoff seed says the
+// team is in the postseason its own schedule does not list yet.
+function boardGame(now){
+  var t=now.getTime();
+  return (OFFSEASON.board[seasonYear()]||[]).filter(function(g){
+    return g.mine && g.state!=="post" && Date.parse(g.date)>=t-4*HOUR;
+  }).sort(function(a,b){ return Date.parse(a.date)-Date.parse(b.date); })[0]||null;
+}
+function entered(now){
+  var me=String(TEAM_CONFIG.sources.espn.teamId);
+  if(boardGame(now)) return true;
+  if((T25.seeds||[]).some(function(x){ return x.providerId===me; })) return true;
+  return null;
+}
+function seasonPhase(now){
+  return TeamOS.season.phase({games:S.games,
+    next:OFFSEASON.nextSeason===seasonYear()+1?OFFSEASON.next:null,
+    selected:OFFSEASON.selected[seasonYear()], entered:entered(now), now:now});
+}
+// Where the season stands while nothing is listed to come: one line on
+// Game over the last game played, and on Home's stage while the team waits
+// on a postseason game (TeamOS.season.between; David, 2026-12-07).
+function betweenModel(now){
+  if(!S.games || !S.games.length) return null;
+  var phase=seasonPhase(now);
+  var cal=TeamOS.season.calendar(window.LEAGUE_CALENDAR, phase.season, now);
+  return TeamOS.season.between({ phase:phase, next:TeamOS.bracket.next(bracketModel()), board:boardGame(now),
+    selection:cal && cal.selection, bowlWins:window.LEAGUE_PLAYOFF ? window.LEAGUE_PLAYOFF.bowlWins : null,
+    teamId:TEAM_CONFIG.sources.espn.teamId });
 }
 function offseasonModel(now){
   if(!S.games || !S.games.length) return null;
-  var phase=TeamOS.season.phase({games:S.games,
-    next:OFFSEASON.nextSeason===seasonYear()+1?OFFSEASON.next:null,
-    selected:OFFSEASON.selected[seasonYear()],now:now});
+  var phase=seasonPhase(now);
   if(phase.askNext && phase.nextSeason!=null) loadOffseasonNext(phase.nextSeason);
-  if(phase.state==="awaiting-postseason") loadOffseasonSelection(phase.season);
+  // the league's board: whether selection has happened, and where this team
+  // is headed - read while the team waits on it, or reads as not picked
+  if(phase.state==="awaiting-postseason" || phase.ended==="not-selected" ||
+     (phase.state==="postseason" && !TeamOS.game.hero(S.games, now, TEAM.timeZone).game)){
+    loadOffseasonSelection(phase.season);
+    homeNeedsSeeds(now);
+  }
   var model=TeamOS.season.offseason({phase:phase,polls:T25.polls,
     league:window.LEAGUE_CALENDAR,next:OFFSEASON.nextOutcome,now:now});
   // The nav needs the rankings feed whenever the offseason can be on: from
@@ -1863,6 +1942,8 @@ function paintHome(){
     art:{ photo:ID.art, name:TEAM.name, abbr:TEAM.abbreviation, markUrl:TeamOS.espn.mark(espnId, true, true),
           atmosphere: g ? TeamOS.game.atmosphere(g, zone) : null, zone: zone },
     hero:{ game:g, reason:h.reason, weather:wx },
+    // nothing listed to come: where the season stands (David, 2026-12-07)
+    between: !g && h.reason==="season-over" ? betweenModel(now) : null,
     offseason: offseason,
     heroId: g ? g.id : null,
     recruits: complete ? PROSPECTS.recruits : null,
@@ -2004,7 +2085,7 @@ function heroOf(now){
   if(h.game || h.reason!=="season-over") return h;
   var next=OFFSEASON.nextSeason===seasonYear()+1 ? OFFSEASON.next : null;
   if(!next || !next.length) return h;
-  var p=TeamOS.season.phase({games:S.games, next:next, selected:OFFSEASON.selected[seasonYear()], now:now});
+  var p=TeamOS.season.phase({games:S.games, next:next, selected:OFFSEASON.selected[seasonYear()], entered:entered(now), now:now});
   if(p.state!=="next-published") return h;
   var n=TeamOS.game.hero(next, now, TEAM.timeZone);
   return n.game ? { game:n.game, reason:n.reason, nextSeason:true } : h;
@@ -2072,11 +2153,12 @@ function paintGame(){
     var h=heroOf(new Date());
     if(h.reason==="season-over" && h.last && h.last.status==="final"){ g=h.last; noNext=true; }
   }
+  var between=noNext ? betweenModel(new Date()) : null;
   if(g && GV.id!==g.id) GV=gameState(g.id);
   var lc=TeamOS.game.lifecycle(g), route=Suite.nav.current();
   if(g && !noNext) loadHomeWeather(g);       // before the model reads it, as on Home
   var gm=gameModel(GV, g, lc, route.view, "#game");
-  gm.noNext=noNext;
+  gm.noNext=noNext; gm.between=between;
   Suite.game.paint(host, gm);
   if(g) loadGameDetail(GV, g, lc, paintGame);
 }
@@ -2386,7 +2468,7 @@ function askOpenings(games){
 // repaint the surfaces that show them.
 function scoreboardArrived(){
   if(!S.games || !SB.games) return;
-  S.games=TeamOS.live.reconcileAll(S.games, SB.games);
+  S.games=undecidedNames(TeamOS.live.reconcileAll(S.games, SB.games)).games;
   if(S.next) S.next=S.games.filter(function(g){ return g.id===S.next.id; })[0] || S.next;
   // The scoreboard can be first to say a game is under way (the schedule
   // lags): the Game screen's views follow, so Drive Tracker, not Details.
@@ -2545,6 +2627,8 @@ function refreshSchedule(first){
     // rebuilt games, or it vanished at the next refresh (code review,
     // 2026-10-01) and oddsTried kept it from being asked for again.
     games.forEach(function(g){ if(!g.odds && S.odds[g.id]) g.odds=S.odds[g.id]; });
+    games=undecidedNames(games).games;
+    wantBracketFor(games);
     S.games=games;
     var live=games.filter(function(g){return g.state==="in";})[0];
     var up=games.filter(function(g){return g.state==="pre";})[0];
