@@ -743,7 +743,7 @@ ok(!/\bfetch\s*\(/.test(seasonSrc), "does not call fetch()");
 ok(!/\b(document|window|navigator|localStorage|caches)\b/.test(seasonSrc), "does not touch the DOM or browser storage");
 ok(!/espn|kalshi|open-meteo/i.test(uncomment(seasonSrc)), "names no provider");
 ok(!/notre|irish|ohio|buckeye/i.test(uncomment(seasonSrc)), "names no team");
-eq(Object.keys(TeamOS.season).sort(), ["calendar","gamesCounted","offseason","phase","pointsAllowedPerGame","pointsPerGame","standingPolls"],
+eq(Object.keys(TeamOS.season).sort(), ["between","calendar","gamesCounted","offseason","phase","pointsAllowedPerGame","pointsPerGame","standingPolls"],
    "exactly the documented functions");
 
 var season = [ { state:"post", us:"56", them:"13" },
@@ -825,7 +825,7 @@ eq([hf("Tiger Stadium (LA)", "Tiger Stadium (LA)"), hf("notre dame stadium", "No
 // ---- exports ----
 console.log("exports");
 eq(Object.keys(TeamOS.espn).sort(),
-   ["gameDetail","gameOdds","joinSeason","mark","matchupBetter","news","newsUrl","postseasonBoardUrl","postseasonSelected","postseasonUrl","rankings","rankingsHistory","rankingsUrl","roster","rosterUrl","schedule","scheduleUrl","scoreLines","scoreboard","scoreboardUrl","seasonStats","seasonStatsUrl","seasonTypeFor","summaryFinal","summaryUrl","teamPostseasonUrl","teamScheduleUrl","teamSchool","teamSeason","teamStatsUrl","teamStatus","teamUrl","homeField"].concat(["boxNames","leadersUrl","namedLeaders","seasonLeaders"]).concat(["cfpSeeds","playoffGames"]).sort(),
+   ["gameDetail","gameOdds","joinSeason","mark","matchupBetter","news","newsUrl","postseasonBoardUrl","postseasonSelected","postseasonUrl","rankings","rankingsHistory","rankingsUrl","roster","rosterUrl","schedule","scheduleUrl","scoreLines","scoreboard","scoreboardUrl","seasonStats","seasonStatsUrl","seasonTypeFor","summaryFinal","summaryUrl","teamPostseasonUrl","teamScheduleUrl","teamSchool","teamSeason","teamStatsUrl","teamStatus","teamUrl","homeField"].concat(["boxNames","leadersUrl","namedLeaders","seasonLeaders"]).concat(["cfpSeeds","playoffGames"]).concat(["postseasonGames"]).sort(),
    "exactly the documented functions");
 
 console.log("mark");
