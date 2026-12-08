@@ -1,7 +1,16 @@
 {
  "team": "virginia",
- "updated": "2026-12-08T17:08:07.559527+00:00",
+ "updated": "2026-12-08T17:38:04.223024+00:00",
  "items": [
+  {
+   "title": "CavsCorner 4-3-4 Breakdown: Big Apple Showdown",
+   "link": "https://on3.com/sites/cavs-corner/news/cavscorner-4-3-4-breakdown-big-apple-showdown/",
+   "source": "CavsCorner",
+   "summary": "In his latest feature for CavsCorner, Deuce Prince looks at what you need to keep an eye on and who might step up for the Hoos in the Big Apple.",
+   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/04/09193132/Deuce-Prince-blue.jpeg",
+   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
+   "published": "2026-12-08T17:30:00+00:00"
+  },
   {
    "title": "Five things to know about Northwestern football entering the Pinstripe Bowl",
    "link": "https://www.si.com/college/virginia/football/five-things-to-know-about-northwestern-football-entering-the-pinstripe-bowl-01m99jmrc88z?utm_source=RSS",
@@ -289,15 +298,6 @@
    "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2025/12/17102959/CC-Pod-scaled.jpeg",
    "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
    "published": "2026-11-25T13:16:03+00:00"
-  },
-  {
-   "title": "Take Two: Breaking down UVa's win over the Tar Heels",
-   "link": "https://on3.com/sites/cavs-corner/news/take-two-breaking-down-uvas-win-over-the-tar-heels/",
-   "source": "CavsCorner",
-   "summary": "We look back at UVa's 41-24 win over Carolina as we break down what stood out and how things looked in a decisive victory over the Tar Heels.",
-   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/11/22101101/2026-11-21T195838Z_1580204650_MT1USATODAY30415500_RTRMADP_3_NCAA-FOOTBALL-NORTH-CAROLINA-AT-VIRGINIA.jpg",
-   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
-   "published": "2026-11-23T11:30:00+00:00"
   }
  ]
 }
