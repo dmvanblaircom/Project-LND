@@ -1,7 +1,16 @@
 {
  "team": "colorado-state",
- "updated": "2026-12-07T17:37:52.261195+00:00",
+ "updated": "2026-12-08T20:07:59.011216+00:00",
  "items": [
+  {
+   "title": "Diomande Tabbed for Pac-12 Honors",
+   "link": "https://csurams.com/news/2026/12/8/football-diomande-tabbed-for-pac-12-honors",
+   "source": "Colorado State Athletics",
+   "summary": "<img alt=\"All Conference Football\" src=\"https://csurams.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/8/all_pac_12_16x9.jpeg\" /><br /><br />Vick, Ocon, Brown earn honorable mention recognition.",
+   "image": "https://csurams.com/images/2026/12/8/all_pac_12_16x9.jpeg?width=800",
+   "sourceLogo": "https://csurams.com/favicon.ico",
+   "published": "2026-12-08T20:00:00+00:00"
+  },
   {
    "title": "Rams Sign 18 During Early Signing Period",
    "link": "https://csurams.com/news/2026/12/7/football-rams-sign-18-during-early-signing-period",
@@ -172,15 +181,6 @@
    "image": "https://csurams.com/images/2026/11/24/tracy_WEB.jpg?width=800",
    "sourceLogo": "https://csurams.com/favicon.ico",
    "published": "2026-11-24T20:00:00+00:00"
-  },
-  {
-   "title": "Game Week: vs. Boise State",
-   "link": "https://csurams.com/news/2026/11/24/football-game-week-vs-boise-state",
-   "source": "Colorado State Athletics",
-   "summary": "<img alt=\"Game Week Boise State\" src=\"https://csurams.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/24/FB26_-_Game_Week_bsu.png\" /><br /><br />Rams finish season hosting No. 22 Broncos for Senior Day.",
-   "image": "https://csurams.com/images/2026/11/24/FB26_-_Game_Week_bsu.png?width=800",
-   "sourceLogo": "https://csurams.com/favicon.ico",
-   "published": "2026-11-24T19:00:00+00:00"
   }
  ]
 }
