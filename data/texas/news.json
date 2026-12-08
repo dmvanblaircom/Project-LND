@@ -1,7 +1,16 @@
 {
  "team": "texas",
- "updated": "2026-12-08T01:38:09.633293+00:00",
+ "updated": "2026-12-08T03:38:10.020565+00:00",
  "items": [
+  {
+   "title": "Texas EDGE Colin Simmons wins Bronko Nagurski Trophy as national defensive player of the year",
+   "link": "https://on3.com/teams/texas-longhorns/news/texas-de-colin-simmons-bronko-nagurski-award-finalist-national-defensive-player-year/",
+   "source": "On3",
+   "summary": "Texas has the best defensive player in America on its roster. Defensive end Colin Simmons won the Bronko Nagurski Trophy on Monday night.",
+   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/09/26154854/Colin-Simmons.png",
+   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
+   "published": "2026-12-08T03:09:53+00:00"
+  },
   {
    "title": "Arch Manning shows undeniable toughness against Georgia amid offensive struggles",
    "link": "https://thedailytexan.com/2026/12/07/arch-manning-shows-undeniable-toughness-against-georgia-amid-offensive-struggles/",
@@ -10,6 +19,15 @@
    "image": "https://thedailytexan.com/wp-content/uploads/2026/12/12-5-26_SECChampionshipv.Georgia_YsaMendoza_16.jpg",
    "sourceLogo": "https://thedailytexan.com/wp-content/uploads/2024/08/cropped-dt-icon-2024-08-23-32x32.png",
    "published": "2026-12-08T01:13:38+00:00"
+  },
+  {
+   "title": "No. 5 Football\u2019s Simmons wins 2026 Bronko Nagurski Trophy",
+   "link": "https://texaslonghorns.com/news/2026/12/7/no-5-footballs-simmons-wins-2026-bronko-nagurski-trophy",
+   "source": "Texas Athletics",
+   "summary": "<img alt=\"Colin Simmons Nagurski Trophy ceremony 2026\" src=\"https://texaslonghorns.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/7/SS101533.jpg\" /><br /><br />Colin Simmons is the program's third Nagurski Trophy winner and first since Brian Orakpo in 2008.",
+   "image": "https://texaslonghorns.com/images/2026/12/7/SS101533.jpg?width=800",
+   "sourceLogo": "https://texaslonghorns.com/favicon.ico",
+   "published": "2026-12-08T01:03:00+00:00"
   },
   {
    "title": "Steve Sarkisian Questions 2 Texas Players Leaving Before CFP",
@@ -345,15 +363,6 @@
    "published": "2026-12-06T18:00:00+00:00"
   },
   {
-   "title": "Texas Football Playoff Breakdown First Look: The Boise State Broncos",
-   "link": "https://on3.com/teams/texas-longhorns/news/texas-football-playoff-breakdown-first-look-the-boise-state-broncos/",
-   "source": "On3",
-   "summary": "Boise State won the first newly constituted Pac 12 championship after a 11-2 season and they've dominated G6 competition with an ultra potent offense. Unfortunately for the Broncos, their defense has been outright bad and the Group of Six has seen an overall decline in talent since the advent of the portal and NIL.",
-   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/11/11155933/2026-11-07T212300Z_410721104_MT1USATODAY30304058_RTRMADP_3_NCAA-FOOTBALL-BOISE-STATE-AT-COLORADO-STATE.jpg",
-   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
-   "published": "2026-12-06T17:59:26+00:00"
-  },
-  {
    "title": "Video: Football postgame press conference (SEC Championship)",
    "link": "https://texaslonghorns.com/news/2026/12/6/video-football-postgame-press-conference-sec-championship",
    "source": "Texas Athletics",
@@ -442,15 +451,6 @@
    "image": "https://texaslonghorns.com/images/2026/11/27/Screenshot_2026-11-27_at_11.28.45_PM.png?width=800",
    "sourceLogo": "https://texaslonghorns.com/favicon.ico",
    "published": "2026-11-28T05:28:00+00:00"
-  },
-  {
-   "title": "No. 5/6/3 Football clinches SEC Championship berth with 16-6 win at Texas A&M",
-   "link": "https://texaslonghorns.com/news/2026/11/27/football-no-5-6-3-clinches-sec-championship-berth-with-16-6-win-at-texas-am",
-   "source": "Texas Athletics",
-   "summary": "<img alt=\"Brad Spence at Texas A&M\" src=\"https://texaslonghorns.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/27/CRH00683_16x9.jpg\" /><br /><br />Longhorns secure fourth consecutive 10-win season with third-straight victory over the Aggies.",
-   "image": "https://texaslonghorns.com/images/2026/11/27/CRH00683_16x9.jpg?width=800",
-   "sourceLogo": "https://texaslonghorns.com/favicon.ico",
-   "published": "2026-11-28T05:23:00+00:00"
   }
  ]
 }
