@@ -1,7 +1,16 @@
 {
  "team": "mississippi-state",
- "updated": "2026-12-08T20:08:06.730618+00:00",
+ "updated": "2026-12-08T20:38:07.348674+00:00",
  "items": [
+  {
+   "title": "Three Bulldogs earn Coaches' All-SEC selections",
+   "link": "https://on3.com/teams/mississippi-state-bulldogs/news/three-bulldogs-earn-coaches-all-sec-selections/",
+   "source": "On3",
+   "summary": "Three Mississippi State Bulldog football players were named to the All-SEC teams voted on by the conference coaches this week.",
+   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/11/05142905/2026-10-06T083404Z_1705467816_MT1USATODAY30010342_RTRMADP_3_NCAA-FOOTBALL-ALABAMA-AT-MISSISSIPPI-STATE.jpg",
+   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
+   "published": "2026-12-08T20:17:27+00:00"
+  },
   {
    "title": "Jones, Evans Earn Coaches\u2019 Second Team All-SEC; Whitson Named to Third Team",
    "link": "https://hailstate.com/news/2026/12/8/football-jones-evans-earn-coaches-second-team-all-sec-whitson-named-to-third-team",
@@ -201,15 +210,6 @@
    "published": "2026-12-02T14:17:23+00:00"
   },
   {
-   "title": "Burning Questions for Mississippi State's 2027 Signing Day",
-   "link": "https://on3.com/teams/mississippi-state-bulldogs/news/burning-questions-for-mississippi-states-2027-signing-day/",
-   "source": "On3",
-   "summary": "Mississippi State's 2027 class will round into shape today, by far the smallest of HC Jeff Lebby's tenure with the Bulldogs in Starkville.",
-   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/11/16132335/2026-11-07T203904Z_391728773_MT1USATODAY30301193_RTRMADP_3_NCAA-FOOTBALL-VANDERBILT-AT-MISSISSIPPI-STATE.jpg",
-   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
-   "published": "2026-12-02T11:00:00+00:00"
-  },
-  {
    "title": "#STATEtoSundays: Week 12 Update",
    "link": "https://hailstate.com/news/2026/12/1/football-statetosundays-week-12-update",
    "source": "Mississippi State Athletics",
@@ -363,20 +363,20 @@
    "published": "2026-11-23T19:00:01+00:00"
   },
   {
-   "title": "Coleman: Have the Bulldogs lost their motivation?",
-   "link": "https://reflector-online.com/44053/sports/coleman-have-the-bulldogs-lost-their-motivation/",
-   "source": "The Reflector",
-   "summary": "Another weekend at Davis Wade Stadium ends in defeat for Mississippi State University. It\u2019s a sentence Bulldogs fans have grown all too familiar with. The Bulldogs fell 41-9 to Auburn, bringing their season total to six losses. Watching the game, one question came to mind: what happened to their motivation? The Mississippi State Bulldogs started...",
-   "image": "https://reflector-online.com/wp-content/uploads/2026/11/11142026_MSUvsAuburn-08.jpg",
-   "sourceLogo": null,
-   "published": "2026-11-18T10:55:47+00:00"
-  },
-  {
    "title": "Kamario Taylor to return to MSU on reported $7.5 million deal",
    "link": "https://reflector-online.com/44008/sports/kamario-taylor-to-return-to-msu-on-reported-7-5-million-deal/",
    "source": "The Reflector",
    "summary": "Mississippi State quarterback Kamario Taylor plans to return to Starkville for the 2027 season on a deal reportedly worth $7.5 million,\u00a0On3 reported on Nov. 11. Taylor\u2019s return puts to rest prior speculation that he could potentially leave Mississippi State. On Oct. 28, CBS Sports college football analyst Pete Prisco said on \u201cJust Football\u201d that Taylor...",
    "image": "https://reflector-online.com/wp-content/uploads/2026/11/9-26-2026_MSUvsMizzou-20.jpg",
+   "sourceLogo": null,
+   "published": "2026-11-18T10:55:47+00:00"
+  },
+  {
+   "title": "Coleman: Have the Bulldogs lost their motivation?",
+   "link": "https://reflector-online.com/44053/sports/coleman-have-the-bulldogs-lost-their-motivation/",
+   "source": "The Reflector",
+   "summary": "Another weekend at Davis Wade Stadium ends in defeat for Mississippi State University. It\u2019s a sentence Bulldogs fans have grown all too familiar with. The Bulldogs fell 41-9 to Auburn, bringing their season total to six losses. Watching the game, one question came to mind: what happened to their motivation? The Mississippi State Bulldogs started...",
+   "image": "https://reflector-online.com/wp-content/uploads/2026/11/11142026_MSUvsAuburn-08.jpg",
    "sourceLogo": null,
    "published": "2026-11-18T10:55:47+00:00"
   },
