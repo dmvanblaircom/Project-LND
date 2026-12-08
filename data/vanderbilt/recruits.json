@@ -238,7 +238,7 @@
    "state": "TN",
    "grade": 74,
    "rank": null,
-   "positionRank": 129,
+   "positionRank": 130,
    "stateRank": 55,
    "status": "Signed"
   },
@@ -282,5 +282,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-07T15:45Z"
+ "fetchedAt": "2026-12-08T12:19Z"
 }

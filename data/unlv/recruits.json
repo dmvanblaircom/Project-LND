@@ -173,7 +173,7 @@
    "state": "AZ",
    "grade": 74,
    "rank": null,
-   "positionRank": 142,
+   "positionRank": 143,
    "stateRank": 38,
    "status": "Signed"
   },
@@ -238,7 +238,7 @@
    "state": "NV",
    "grade": 73,
    "rank": null,
-   "positionRank": 103,
+   "positionRank": 104,
    "stateRank": 15,
    "status": "Signed"
   },
@@ -251,7 +251,7 @@
    "state": "NV",
    "grade": 73,
    "rank": null,
-   "positionRank": 256,
+   "positionRank": 258,
    "stateRank": 16,
    "status": "Signed"
   },
@@ -386,5 +386,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-05T02:14Z"
+ "fetchedAt": "2026-12-08T12:19Z"
 }

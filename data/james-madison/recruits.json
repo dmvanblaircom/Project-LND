@@ -121,7 +121,7 @@
    "state": "DE",
    "grade": 75,
    "rank": null,
-   "positionRank": 110,
+   "positionRank": 111,
    "stateRank": 4,
    "status": "Signed"
   },
@@ -173,7 +173,7 @@
    "state": "VA",
    "grade": 74,
    "rank": null,
-   "positionRank": 143,
+   "positionRank": 144,
    "stateRank": 40,
    "status": "Signed"
   },
@@ -225,7 +225,7 @@
    "state": "VA",
    "grade": 73,
    "rank": null,
-   "positionRank": 160,
+   "positionRank": 161,
    "stateRank": 44,
    "status": "Signed"
   },
@@ -278,7 +278,7 @@
    "grade": 72,
    "rank": null,
    "positionRank": 98,
-   "stateRank": 49,
+   "stateRank": 52,
    "status": "Signed"
   },
   {
@@ -291,9 +291,9 @@
    "grade": 71,
    "rank": null,
    "positionRank": 159,
-   "stateRank": 51,
+   "stateRank": 54,
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-07T15:42Z"
+ "fetchedAt": "2026-12-08T12:12Z"
 }

@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "120",
  "classYear": 2027,
- "listed": 12,
+ "listed": 11,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -32,7 +32,7 @@
    "rank": null,
    "positionRank": 27,
    "stateRank": 7,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "265615",
@@ -58,7 +58,7 @@
    "rank": null,
    "positionRank": 57,
    "stateRank": 15,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "261472",
@@ -98,19 +98,6 @@
    "positionRank": 139,
    "stateRank": 19,
    "status": "Signed"
-  },
-  {
-   "id": "272528",
-   "name": "Shelvy Clark",
-   "position": "ILB",
-   "highSchool": "Germantown High School",
-   "city": "Germantown",
-   "state": "TN",
-   "grade": 76,
-   "rank": null,
-   "positionRank": 49,
-   "stateRank": 39,
-   "status": "Verbal"
   },
   {
    "id": "271760",
@@ -165,5 +152,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-05T02:11Z"
+ "fetchedAt": "2026-12-08T12:13Z"
 }

@@ -186,7 +186,7 @@
    "state": "KS",
    "grade": 75,
    "rank": null,
-   "positionRank": 107,
+   "positionRank": 108,
    "stateRank": 8,
    "status": "Signed"
   },
@@ -217,5 +217,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-05T02:09Z"
+ "fetchedAt": "2026-12-08T12:09Z"
 }

@@ -56,7 +56,7 @@
    "state": "GA",
    "grade": 74,
    "rank": null,
-   "positionRank": 231,
+   "positionRank": 232,
    "stateRank": 181,
    "status": "Signed"
   },
@@ -152,5 +152,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-05T02:14Z"
+ "fetchedAt": "2026-12-08T12:18Z"
 }

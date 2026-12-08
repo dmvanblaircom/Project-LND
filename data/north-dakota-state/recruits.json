@@ -121,7 +121,7 @@
    "state": "IL",
    "grade": 73,
    "rank": null,
-   "positionRank": 97,
+   "positionRank": 98,
    "stateRank": 56,
    "status": "Signed"
   },
@@ -134,7 +134,7 @@
    "state": "TX",
    "grade": 72,
    "rank": null,
-   "positionRank": 268,
+   "positionRank": 270,
    "stateRank": 286,
    "status": "Signed"
   },
@@ -295,5 +295,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-05T02:12Z"
+ "fetchedAt": "2026-12-08T12:15Z"
 }

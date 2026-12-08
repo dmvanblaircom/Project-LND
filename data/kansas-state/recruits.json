@@ -355,7 +355,7 @@
    "state": "MO",
    "grade": 74,
    "rank": null,
-   "positionRank": 91,
+   "positionRank": 92,
    "stateRank": 18,
    "status": "Signed"
   },
@@ -386,5 +386,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-05T02:11Z"
+ "fetchedAt": "2026-12-08T12:12Z"
 }

@@ -30,7 +30,7 @@
    "state": "KY",
    "grade": 75,
    "rank": null,
-   "positionRank": 108,
+   "positionRank": 109,
    "stateRank": 18,
    "status": "Signed"
   },
@@ -69,7 +69,7 @@
    "state": "TN",
    "grade": 74,
    "rank": null,
-   "positionRank": 222,
+   "positionRank": 223,
    "stateRank": 61,
    "status": "Signed"
   },
@@ -147,8 +147,8 @@
    "state": "PA",
    "grade": 72,
    "rank": null,
-   "positionRank": 175,
-   "stateRank": 47,
+   "positionRank": 176,
+   "stateRank": 48,
    "status": "Signed"
   },
   {
@@ -334,5 +334,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-05T02:14Z"
+ "fetchedAt": "2026-12-08T12:18Z"
 }

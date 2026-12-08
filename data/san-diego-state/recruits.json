@@ -95,7 +95,7 @@
    "state": "AZ",
    "grade": 74,
    "rank": null,
-   "positionRank": 223,
+   "positionRank": 224,
    "stateRank": 37,
    "status": "Signed"
   },
@@ -186,7 +186,7 @@
    "state": "CO",
    "grade": 73,
    "rank": null,
-   "positionRank": 104,
+   "positionRank": 105,
    "stateRank": 12,
    "status": "Signed"
   },
@@ -212,7 +212,7 @@
    "state": "CA",
    "grade": 73,
    "rank": null,
-   "positionRank": 239,
+   "positionRank": 241,
    "stateRank": 153,
    "status": "Signed"
   },
@@ -225,7 +225,7 @@
    "state": "CA",
    "grade": 73,
    "rank": null,
-   "positionRank": 95,
+   "positionRank": 96,
    "stateRank": 152,
    "status": "Signed"
   },
@@ -290,7 +290,7 @@
    "state": "CA",
    "grade": 73,
    "rank": null,
-   "positionRank": 170,
+   "positionRank": 171,
    "stateRank": 173,
    "status": "Verbal"
   },
@@ -303,7 +303,7 @@
    "state": "CA",
    "grade": 73,
    "rank": null,
-   "positionRank": 246,
+   "positionRank": 248,
    "stateRank": 159,
    "status": "Signed"
   },
@@ -342,7 +342,7 @@
    "state": "CA",
    "grade": 72,
    "rank": null,
-   "positionRank": 173,
+   "positionRank": 174,
    "stateRank": 183,
    "status": "Signed"
   },
@@ -373,5 +373,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-03T08:42Z"
+ "fetchedAt": "2026-12-08T12:16Z"
 }

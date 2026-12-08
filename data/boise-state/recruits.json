@@ -186,7 +186,7 @@
    "state": "IL",
    "grade": 74,
    "rank": null,
-   "positionRank": 134,
+   "positionRank": 135,
    "stateRank": 45,
    "status": "Signed"
   },
@@ -251,7 +251,7 @@
    "state": "ID",
    "grade": 72,
    "rank": null,
-   "positionRank": 171,
+   "positionRank": 172,
    "stateRank": 4,
    "status": "Signed"
   },
@@ -269,5 +269,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-05T02:09Z"
+ "fetchedAt": "2026-12-08T12:10Z"
 }

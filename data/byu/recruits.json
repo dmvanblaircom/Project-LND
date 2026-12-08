@@ -147,7 +147,7 @@
    "state": "TN",
    "grade": 75,
    "rank": null,
-   "positionRank": 118,
+   "positionRank": 119,
    "stateRank": 50,
    "status": "Signed"
   },
@@ -186,7 +186,7 @@
    "state": "UT",
    "grade": 74,
    "rank": null,
-   "positionRank": 93,
+   "positionRank": 94,
    "stateRank": 31,
    "status": "Signed"
   },
@@ -199,7 +199,7 @@
    "state": "UT",
    "grade": 74,
    "rank": null,
-   "positionRank": 89,
+   "positionRank": 90,
    "stateRank": 29,
    "status": "Signed"
   },
@@ -251,7 +251,7 @@
    "state": "UT",
    "grade": 73,
    "rank": null,
-   "positionRank": 241,
+   "positionRank": 243,
    "stateRank": 34,
    "status": "Signed"
   },
@@ -269,5 +269,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-05T02:09Z"
+ "fetchedAt": "2026-12-08T12:10Z"
 }

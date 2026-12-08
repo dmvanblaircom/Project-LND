@@ -212,7 +212,7 @@
    "state": "IN",
    "grade": 75,
    "rank": null,
-   "positionRank": 123,
+   "positionRank": 124,
    "stateRank": 25,
    "status": "Signed"
   },
@@ -303,7 +303,7 @@
    "state": "OH",
    "grade": 73,
    "rank": null,
-   "positionRank": 169,
+   "positionRank": 170,
    "stateRank": 81,
    "status": "Signed"
   },
@@ -330,7 +330,7 @@
    "grade": 73,
    "rank": null,
    "positionRank": 163,
-   "stateRank": 45,
+   "stateRank": 48,
    "status": "Signed"
   },
   {
@@ -342,7 +342,7 @@
    "state": "MS",
    "grade": 73,
    "rank": null,
-   "positionRank": 242,
+   "positionRank": 244,
    "stateRank": 44,
    "status": "Signed"
   },
@@ -407,10 +407,10 @@
    "state": "NY",
    "grade": 72,
    "rank": null,
-   "positionRank": 174,
+   "positionRank": 175,
    "stateRank": 16,
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-05T02:14Z"
+ "fetchedAt": "2026-12-08T12:18Z"
 }

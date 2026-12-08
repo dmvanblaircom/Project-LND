@@ -121,7 +121,7 @@
    "state": "AZ",
    "grade": 73,
    "rank": null,
-   "positionRank": 243,
+   "positionRank": 245,
    "stateRank": 39,
    "status": "Verbal"
   },
@@ -147,7 +147,7 @@
    "state": "CA",
    "grade": 72,
    "rank": null,
-   "positionRank": 106,
+   "positionRank": 108,
    "stateRank": 192,
    "status": "Verbal"
   },
@@ -347,5 +347,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-05T02:13Z"
+ "fetchedAt": "2026-12-08T12:16Z"
 }

@@ -56,7 +56,7 @@
    "state": "PA",
    "grade": 73,
    "rank": null,
-   "positionRank": 254,
+   "positionRank": 256,
    "stateRank": 46,
    "status": "Signed"
   },
@@ -83,7 +83,7 @@
    "grade": 72,
    "rank": null,
    "positionRank": 37,
-   "stateRank": 50,
+   "stateRank": 51,
    "status": "Signed"
   },
   {
@@ -96,7 +96,7 @@
    "grade": 72,
    "rank": null,
    "positionRank": 197,
-   "stateRank": 49,
+   "stateRank": 50,
    "status": "Signed"
   },
   {
@@ -109,7 +109,7 @@
    "grade": 71,
    "rank": null,
    "positionRank": 219,
-   "stateRank": 52,
+   "stateRank": 53,
    "status": "Signed"
   },
   {
@@ -321,5 +321,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-05T02:11Z"
+ "fetchedAt": "2026-12-08T12:13Z"
 }

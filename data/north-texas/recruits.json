@@ -121,7 +121,7 @@
    "state": "CA",
    "grade": 74,
    "rank": null,
-   "positionRank": 92,
+   "positionRank": 93,
    "stateRank": 145,
    "status": "Signed"
   },
@@ -199,7 +199,7 @@
    "state": "TX",
    "grade": 73,
    "rank": null,
-   "positionRank": 167,
+   "positionRank": 168,
    "stateRank": 269,
    "status": "Signed"
   },
@@ -292,7 +292,7 @@
    "rank": null,
    "positionRank": 203,
    "stateRank": 259,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273202",
@@ -386,5 +386,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-05T02:12Z"
+ "fetchedAt": "2026-12-08T12:15Z"
 }

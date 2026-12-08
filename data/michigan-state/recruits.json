@@ -121,7 +121,7 @@
    "state": "MI",
    "grade": 74,
    "rank": null,
-   "positionRank": 136,
+   "positionRank": 137,
    "stateRank": 23,
    "status": "Signed"
   },
@@ -217,5 +217,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-05T02:11Z"
+ "fetchedAt": "2026-12-08T12:14Z"
 }

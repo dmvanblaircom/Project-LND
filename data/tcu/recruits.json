@@ -108,7 +108,7 @@
    "state": "TX",
    "grade": 75,
    "rank": null,
-   "positionRank": 116,
+   "positionRank": 117,
    "stateRank": 177,
    "status": "Signed"
   },
@@ -186,7 +186,7 @@
    "state": "TX",
    "grade": 73,
    "rank": null,
-   "positionRank": 163,
+   "positionRank": 164,
    "stateRank": 264,
    "status": "Signed"
   },
@@ -230,5 +230,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-05T02:13Z"
+ "fetchedAt": "2026-12-08T12:17Z"
 }

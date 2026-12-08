@@ -82,7 +82,7 @@
    "state": "CA",
    "grade": 74,
    "rank": null,
-   "positionRank": 221,
+   "positionRank": 222,
    "stateRank": 136,
    "status": "Signed"
   },
@@ -121,7 +121,7 @@
    "state": "WA",
    "grade": 74,
    "rank": null,
-   "positionRank": 216,
+   "positionRank": 217,
    "stateRank": 15,
    "status": "Signed"
   },
@@ -277,7 +277,7 @@
    "state": "HI",
    "grade": 72,
    "rank": null,
-   "positionRank": 180,
+   "positionRank": 181,
    "stateRank": 6,
    "status": "Signed"
   },
@@ -334,5 +334,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-05T02:14Z"
+ "fetchedAt": "2026-12-08T12:19Z"
 }

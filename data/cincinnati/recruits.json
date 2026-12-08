@@ -199,7 +199,7 @@
    "state": "NC",
    "grade": 74,
    "rank": null,
-   "positionRank": 211,
+   "positionRank": 212,
    "stateRank": 45,
    "status": "Verbal"
   },
@@ -225,7 +225,7 @@
    "state": "FL",
    "grade": 74,
    "rank": null,
-   "positionRank": 225,
+   "positionRank": 226,
    "stateRank": 170,
    "status": "Signed"
   },
@@ -238,7 +238,7 @@
    "state": "OH",
    "grade": 74,
    "rank": null,
-   "positionRank": 145,
+   "positionRank": 146,
    "stateRank": 66,
    "status": "Signed"
   },
@@ -264,7 +264,7 @@
    "state": "OH",
    "grade": 74,
    "rank": null,
-   "positionRank": 137,
+   "positionRank": 138,
    "stateRank": 59,
    "status": "Signed"
   },
@@ -277,7 +277,7 @@
    "state": "OH",
    "grade": 73,
    "rank": null,
-   "positionRank": 164,
+   "positionRank": 165,
    "stateRank": 79,
    "status": "Signed"
   },
@@ -316,7 +316,7 @@
    "state": "FL",
    "grade": 73,
    "rank": null,
-   "positionRank": 96,
+   "positionRank": 97,
    "stateRank": 202,
    "status": "Signed"
   },
@@ -334,5 +334,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-05T02:10Z"
+ "fetchedAt": "2026-12-08T12:10Z"
 }

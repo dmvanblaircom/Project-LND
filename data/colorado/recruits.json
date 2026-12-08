@@ -58,7 +58,7 @@
    "rank": null,
    "positionRank": 42,
    "stateRank": 9,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "265121",
@@ -251,7 +251,7 @@
    "state": "FL",
    "grade": 73,
    "rank": null,
-   "positionRank": 158,
+   "positionRank": 159,
    "stateRank": 203,
    "status": "Signed"
   },
@@ -269,5 +269,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-05T02:10Z"
+ "fetchedAt": "2026-12-08T12:10Z"
 }

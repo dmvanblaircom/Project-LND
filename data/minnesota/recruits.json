@@ -329,7 +329,7 @@
    "state": "IA",
    "grade": 75,
    "rank": null,
-   "positionRank": 109,
+   "positionRank": 110,
    "stateRank": 12,
    "status": "Signed"
   },
@@ -347,5 +347,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-05T02:11Z"
+ "fetchedAt": "2026-12-08T12:14Z"
 }

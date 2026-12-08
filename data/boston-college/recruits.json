@@ -147,7 +147,7 @@
    "state": "MA",
    "grade": 75,
    "rank": null,
-   "positionRank": 122,
+   "positionRank": 123,
    "stateRank": 8,
    "status": "Signed"
   },
@@ -225,7 +225,7 @@
    "state": "TX",
    "grade": 74,
    "rank": null,
-   "positionRank": 94,
+   "positionRank": 95,
    "stateRank": 226,
    "status": "Signed"
   },
@@ -292,7 +292,7 @@
    "rank": null,
    "positionRank": 28,
    "stateRank": 240,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "262480",
@@ -342,7 +342,7 @@
    "state": "MA",
    "grade": 73,
    "rank": null,
-   "positionRank": 102,
+   "positionRank": 103,
    "stateRank": 15,
    "status": "Signed"
   },
@@ -373,5 +373,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-05T22:39Z"
+ "fetchedAt": "2026-12-08T12:10Z"
 }

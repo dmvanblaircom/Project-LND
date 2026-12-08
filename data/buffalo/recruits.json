@@ -17,7 +17,7 @@
    "state": "TN",
    "grade": 74,
    "rank": null,
-   "positionRank": 146,
+   "positionRank": 147,
    "stateRank": 66,
    "status": "Signed"
   },
@@ -56,7 +56,7 @@
    "state": "NY",
    "grade": 73,
    "rank": null,
-   "positionRank": 251,
+   "positionRank": 253,
    "stateRank": 13,
    "status": "Signed"
   },
@@ -69,7 +69,7 @@
    "state": "MA",
    "grade": 73,
    "rank": null,
-   "positionRank": 154,
+   "positionRank": 155,
    "stateRank": 12,
    "status": "Signed"
   },
@@ -121,7 +121,7 @@
    "state": "WV",
    "grade": 71,
    "rank": null,
-   "positionRank": 183,
+   "positionRank": 184,
    "stateRank": 3,
    "status": "Signed"
   },
@@ -256,5 +256,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-05T22:39Z"
+ "fetchedAt": "2026-12-08T12:10Z"
 }

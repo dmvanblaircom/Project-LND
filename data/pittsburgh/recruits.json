@@ -303,7 +303,7 @@
    "state": "FL",
    "grade": 74,
    "rank": null,
-   "positionRank": 227,
+   "positionRank": 228,
    "stateRank": 173,
    "status": "Signed"
   },
@@ -329,7 +329,7 @@
    "state": "MI",
    "grade": 73,
    "rank": null,
-   "positionRank": 150,
+   "positionRank": 151,
    "stateRank": 25,
    "status": "Signed"
   },
@@ -347,5 +347,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-05T02:13Z"
+ "fetchedAt": "2026-12-08T12:16Z"
 }

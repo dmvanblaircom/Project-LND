@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2429",
  "classYear": 2027,
- "listed": 12,
+ "listed": 13,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -43,7 +43,7 @@
    "state": "NC",
    "grade": 74,
    "rank": null,
-   "positionRank": 218,
+   "positionRank": 219,
    "stateRank": 46,
    "status": "Signed"
   },
@@ -108,7 +108,7 @@
    "state": "GA",
    "grade": 72,
    "rank": null,
-   "positionRank": 266,
+   "positionRank": 268,
    "stateRank": 229,
    "status": "Signed"
   },
@@ -121,7 +121,7 @@
    "state": "FL",
    "grade": 72,
    "rank": null,
-   "positionRank": 261,
+   "positionRank": 263,
    "stateRank": 239,
    "status": "Signed"
   },
@@ -137,6 +137,19 @@
    "positionRank": 102,
    "stateRank": 241,
    "status": "Signed"
+  },
+  {
+   "id": "275206",
+   "name": "Colten McCauley",
+   "position": "WR",
+   "highSchool": "Catawba Ridge High School",
+   "city": "Fort Mill",
+   "state": "SC",
+   "grade": 43,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Verbal"
   },
   {
    "id": "273195",
@@ -165,5 +178,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-05T02:09Z"
+ "fetchedAt": "2026-12-08T12:10Z"
 }

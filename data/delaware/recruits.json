@@ -147,7 +147,7 @@
    "state": "DE",
    "grade": 72,
    "rank": null,
-   "positionRank": 176,
+   "positionRank": 177,
    "stateRank": 6,
    "status": "Signed"
   },
@@ -269,5 +269,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-05T02:10Z"
+ "fetchedAt": "2026-12-08T12:11Z"
 }

@@ -316,7 +316,7 @@
    "state": "LA",
    "grade": 74,
    "rank": null,
-   "positionRank": 126,
+   "positionRank": 127,
    "stateRank": 45,
    "status": "Signed"
   },
@@ -334,5 +334,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-07T15:42Z"
+ "fetchedAt": "2026-12-08T12:13Z"
 }

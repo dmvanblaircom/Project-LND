@@ -264,7 +264,7 @@
    "state": "EUR",
    "grade": 74,
    "rank": null,
-   "positionRank": 138,
+   "positionRank": 139,
    "stateRank": 5,
    "status": "Signed"
   },
@@ -282,5 +282,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-03T08:42Z"
+ "fetchedAt": "2026-12-08T12:18Z"
 }

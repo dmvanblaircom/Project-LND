@@ -134,7 +134,7 @@
    "state": "SC",
    "grade": 74,
    "rank": null,
-   "positionRank": 228,
+   "positionRank": 229,
    "stateRank": 36,
    "status": "Signed"
   },
@@ -329,7 +329,7 @@
    "state": "NC",
    "grade": 71,
    "rank": null,
-   "positionRank": 182,
+   "positionRank": 183,
    "stateRank": 67,
    "status": "Signed"
   },
@@ -347,5 +347,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-05T22:40Z"
+ "fetchedAt": "2026-12-08T12:11Z"
 }

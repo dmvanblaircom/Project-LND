@@ -43,7 +43,7 @@
    "state": "FL",
    "grade": 74,
    "rank": null,
-   "positionRank": 233,
+   "positionRank": 235,
    "stateRank": 186,
    "status": "Signed"
   },
@@ -82,7 +82,7 @@
    "state": "IL",
    "grade": 73,
    "rank": null,
-   "positionRank": 152,
+   "positionRank": 153,
    "stateRank": 54,
    "status": "Verbal"
   },
@@ -95,7 +95,7 @@
    "state": "FL",
    "grade": 72,
    "rank": null,
-   "positionRank": 262,
+   "positionRank": 264,
    "stateRank": 243,
    "status": "Signed"
   },
@@ -295,5 +295,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-05T02:10Z"
+ "fetchedAt": "2026-12-08T12:11Z"
 }

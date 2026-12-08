@@ -160,7 +160,7 @@
    "state": "PA",
    "grade": 73,
    "rank": null,
-   "positionRank": 166,
+   "positionRank": 167,
    "stateRank": 43,
    "status": "Signed"
   },
@@ -186,7 +186,7 @@
    "state": "FL",
    "grade": 73,
    "rank": null,
-   "positionRank": 237,
+   "positionRank": 239,
    "stateRank": 195,
    "status": "Signed"
   },
@@ -225,7 +225,7 @@
    "state": "FL",
    "grade": 73,
    "rank": null,
-   "positionRank": 153,
+   "positionRank": 154,
    "stateRank": 194,
    "status": "Signed"
   },
@@ -243,5 +243,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-05T02:14Z"
+ "fetchedAt": "2026-12-08T12:18Z"
 }

@@ -174,7 +174,7 @@
    "grade": 75,
    "rank": null,
    "positionRank": 19,
-   "stateRank": 34,
+   "stateRank": 35,
    "status": "Signed"
   },
   {
@@ -186,10 +186,10 @@
    "state": "VA",
    "grade": 74,
    "rank": null,
-   "positionRank": 210,
+   "positionRank": 211,
    "stateRank": 37,
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-05T02:14Z"
+ "fetchedAt": "2026-12-08T12:19Z"
 }
