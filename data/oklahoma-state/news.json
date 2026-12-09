@@ -1,7 +1,16 @@
 {
  "team": "oklahoma-state",
- "updated": "2026-12-09T14:38:00.474415+00:00",
+ "updated": "2026-12-09T15:08:02.699618+00:00",
  "items": [
+  {
+   "title": "Cowboys in the NFL: Week Thirteen",
+   "link": "https://okstate.com/news/2026/12/9/cowboy-football-cowboys-in-the-nfl-week-thirteen",
+   "source": "Oklahoma State Athletics",
+   "summary": "<img alt=\"Mason Rudolph 2\" src=\"https://okstate.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/9/Image_2.jpeg\" /><br /><br />STILLWATER -\u00a0Former Oklahoma State players had a busy Week 13, led by Mason Rudolph's 286 passing yards in the Pittsburgh Steelers' 13-10 win over the Houston Texans. Justice Hill and the Baltimore Ravens were on a bye.",
+   "image": "https://okstate.com/images/2026/12/9/Image_2.jpeg?width=800",
+   "sourceLogo": "https://okstate.com/favicon.ico",
+   "published": "2026-12-09T15:00:00+00:00"
+  },
   {
    "title": "OSU commit Israel Hammons scores 3 TDs in Choctaw title win",
    "link": "https://on3.com/sites/o-state-illustrated/news/osu-commit-israel-hammons-scores-3-tds-in-choctaw-title-win/",
@@ -316,15 +325,6 @@
    "image": "https://okstate.com/images/logos/site/site.png",
    "sourceLogo": "https://okstate.com/favicon.ico",
    "published": "2026-11-29T04:25:00+00:00"
-  },
-  {
-   "title": "Cowboys complete record-turnaround with double-overtime win over Kansas",
-   "link": "https://okstate.com/news/2026/11/28/cowboy-football-cowboys-complete-record-turnaround-with-double-overtime-win-over-kansas",
-   "source": "Oklahoma State Athletics",
-   "summary": "<img alt=\"Touchdown\" src=\"https://okstate.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/28/261128_fb_vs_kansas_secondhalf_15.jpg\" /><br /><br />STILLWATER \u2013 Drew Mestemaker threw for 393 yards and four touchdowns and ran for another as Oklahoma State capped the biggest single-season turnaround in program history with a 49-47 double-overtime victory over Kansas on Saturday night at Boone Pickens Stadium.",
-   "image": "https://okstate.com/images/2026/11/28/261128_fb_vs_kansas_secondhalf_15.jpg?width=800",
-   "sourceLogo": "https://okstate.com/favicon.ico",
-   "published": "2026-11-29T03:58:00+00:00"
   }
  ]
 }
