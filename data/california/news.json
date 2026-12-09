@@ -1,7 +1,16 @@
 {
  "team": "california",
- "updated": "2026-12-09T17:07:54.695255+00:00",
+ "updated": "2026-12-09T18:07:54.072017+00:00",
  "items": [
+  {
+   "title": "Ragle Named Cal\u2019s Special Teams Coordinator",
+   "link": "https://calbears.com/news/2026/12/9/football-ragle-named-cals-special-teams-coordinator",
+   "source": "Cal Athletics",
+   "summary": "<img alt=\"Charlie Ragle\" src=\"https://calbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/9/Charlie-RagleHire-Web.jpg\" /><br /><br />Accomplished Coach Returns To Berkeley",
+   "image": "https://calbears.com/images/2026/12/9/Charlie-RagleHire-Web.jpg?width=800",
+   "sourceLogo": "https://calbears.com/favicon.ico",
+   "published": "2026-12-09T18:00:00+00:00"
+  },
   {
    "title": "Why Cal's Crowd Numbers Soared This Fall Despite Woeful Results",
    "link": "https://www.si.com/college/cal/football/why-cal-s-crowd-numbers-soared-this-fall-despite-woeful-results-01m9ctqb868j?utm_source=RSS",
@@ -307,15 +316,6 @@
    "image": "https://calbears.com/images/2026/11/28/DSC02859.JPG?width=800",
    "sourceLogo": "https://calbears.com/favicon.ico",
    "published": "2026-11-29T04:05:00+00:00"
-  },
-  {
-   "title": "Blue & Gold Forever",
-   "link": "https://calbears.com/news/2026/11/27/football-blue-gold-forever",
-   "source": "Cal Athletics",
-   "summary": "<img alt=\"Inside Cal Football: Blue & Gold Forever\" src=\"https://calbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/27/Inside_Cal_FB_Feature_Webbluegold.jpg\" /><br /><br />Derek Wilkins, Bastian Swinney Will Take The Field At CMS For The Last Time",
-   "image": "https://calbears.com/images/2026/11/27/Inside_Cal_FB_Feature_Webbluegold.jpg?width=800",
-   "sourceLogo": "https://calbears.com/favicon.ico",
-   "published": "2026-11-27T23:00:00+00:00"
   }
  ]
 }
