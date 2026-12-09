@@ -8,7 +8,7 @@
  "seasonType": 2,
  "week": 15,
  "weekText": "Week 15",
- "sourceUpdated": "2026-12-08T09:00Z",
+ "sourceUpdated": "2026-12-09T09:00Z",
  "teams": [
   {
    "espnId": "61",
@@ -1895,7 +1895,7 @@
     "title": 0.0,
     "titleGame": 0.0,
     "conference": 0.0,
-    "winOut": 54.7
+    "winOut": 54.4
    },
    "projected": {
     "wins": 6.5,
@@ -2039,7 +2039,7 @@
     "title": 0.0,
     "titleGame": 0.0,
     "conference": 0.0,
-    "winOut": 45.3
+    "winOut": 45.6
    },
    "projected": {
     "wins": 5.5,
@@ -3323,5 +3323,5 @@
    }
   }
  ],
- "fetchedAt": "2026-12-08T10:07Z"
+ "fetchedAt": "2026-12-09T10:07Z"
 }
