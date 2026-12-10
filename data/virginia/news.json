@@ -1,7 +1,16 @@
 {
  "team": "virginia",
- "updated": "2026-12-10T04:08:12.369849+00:00",
+ "updated": "2026-12-10T12:08:14.363301+00:00",
  "items": [
+  {
+   "title": "CavsCorner Podcast: Episode 691",
+   "link": "https://on3.com/sites/cavs-corner/news/cavscorner-podcast-episode-691/",
+   "source": "CavsCorner",
+   "summary": "On the latest installment of the CavsCorner Podcast, we talk about UVa\u2019s loss to Kentucky last week and why the \u201cget right\u201d game against Bethune-Cookman didn\u2019t feel like anything of the sort. Should we really be this concerned about a 10-1 team?",
+   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2025/12/17102959/CC-Pod-scaled.jpeg",
+   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
+   "published": "2026-12-10T11:36:07+00:00"
+  },
   {
    "title": "Which Virginia players could see more snaps in the Pinstripe Bowl?",
    "link": "https://www.si.com/college/virginia/football/which-virginia-players-could-see-more-snaps-in-the-pinstripe-bowl-01m9e2sfd0we?utm_source=RSS",
@@ -280,15 +289,6 @@
    "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/04/09193132/Deuce-Prince-blue.jpeg",
    "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
    "published": "2026-11-26T17:30:00+00:00"
-  },
-  {
-   "title": "CavsCorner Podcast: Episode 689",
-   "link": "https://on3.com/sites/cavs-corner/news/cavscorner-podcast-episode-689/",
-   "source": "CavsCorner",
-   "summary": "On the latest installment of the\u00a0CavsCorner Podcast, we talk about the Carolina win and then focus on Saturday's rivalry clash in Blacksburg.",
-   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2025/12/17102959/CC-Pod-scaled.jpeg",
-   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
-   "published": "2026-11-25T13:16:03+00:00"
   }
  ]
 }
