@@ -1,7 +1,16 @@
 {
  "team": "arizona",
- "updated": "2026-12-10T23:07:55.782955+00:00",
+ "updated": "2026-12-10T23:37:55.338971+00:00",
  "items": [
+  {
+   "title": "Isaiah Mizell Earns Associated Press First Team All-Big 12 Honors",
+   "link": "https://arizonawildcats.com/news/2026/12/10/football-isaiah-mizell-earns-associated-press-first-team-all-big-12-honors",
+   "source": "Arizona Athletics",
+   "summary": "<img alt=\"Isaiah Mizell AP All-Big 12\" src=\"https://arizonawildcats.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/10/Artboard_1_copy.jpeg\" /><br /><br />TUCSON, Ariz. \u2014 Arizona Football wide receiver Isaiah Mizell has been selected to the Associated Press All-Big 12 First Team, the outlet announced on Thursday.",
+   "image": "https://arizonawildcats.com/images/2026/12/10/Artboard_1_copy.jpeg?width=800",
+   "sourceLogo": "https://arizonawildcats.com/favicon.ico",
+   "published": "2026-12-10T23:30:00+00:00"
+  },
   {
    "title": "Noah Fifita named finalist for Polynesian Player of the Year",
    "link": "https://www.azdesertswarm.com/football/86957/arizona-wildcats-football-noah-fifita-polynesian-player-finalist-wuerffel-trophy-tetairoa-mcmillan-2026",
@@ -282,15 +291,6 @@
    "published": "2026-11-22T23:00:07+00:00"
   },
   {
-   "title": "Fifita Rallies No. 19 Arizona Through Rain to 35-28 OT Win Over Kansas State",
-   "link": "https://arizonawildcats.com/news/2026/11/21/football-noah-fifita-rallies-no-19-arizona-through-the-rain-to-a-35-28-overtime-win-over-kansas-state",
-   "source": "Arizona Athletics",
-   "summary": "<img alt=\"Arizona Football win over Kansas State\" src=\"https://arizonawildcats.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/21/0D9A4948.jpg\" /><br /><br />MANHATTAN, Kan. (AP) \u2014 Noah Fifita hit Giovanni Richardson for a 25-yard touchdown pass in overtime, and No. 19 Arizona stopped Kansas State quarterback Dylan Duff on fourth down at the 3-yard line, preserving a 35-28 victory on a rain-soaked Saturday night.",
-   "image": "https://arizonawildcats.com/images/2026/11/21/0D9A4948.jpg?width=800",
-   "sourceLogo": "https://arizonawildcats.com/favicon.ico",
-   "published": "2026-11-22T04:58:00+00:00"
-  },
-  {
    "title": "Arizona survives Kansas State scare in overtime win as major concerns emerge",
    "link": "https://www.si.com/college/arizona/football/takeaways-from-arizona-gutsy-rain-soaked-road-win-over-kansas-state?utm_source=RSS",
    "source": "Arizona On SI",
@@ -394,7 +394,7 @@
    "link": "https://wildcat.arizona.edu/167165/sports/football/five-takeaways-from-no-22-arizona-footballs-narrow-win-over-tcu/",
    "source": "Arizona Daily Wildcat",
    "summary": "Custom Teaser: The No. 22 University of Arizona football team (7-2, 4-2 in Big 12) rallied for a 29-28 win over TCU (4-5, 2-4 in Big 12) on Friday, Nov. 6. Here are five takeaways from the comeback.",
-   "image": null,
+   "image": "https://wildcat.arizona.edu/wp-content/uploads/2026/11/TCU-FB-0354.jpg",
    "sourceLogo": null,
    "published": "2026-11-09T22:51:04+00:00"
   }
