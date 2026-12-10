@@ -1,7 +1,16 @@
 {
  "team": "iowa-state",
- "updated": "2026-12-10T16:08:00.588967+00:00",
+ "updated": "2026-12-10T17:08:03.783894+00:00",
  "items": [
+  {
+   "title": "Flora Wins Paul Hornung Award",
+   "link": "https://cyclones.com/news/2026/12/10/football-flora-wins-paul-hornung-award",
+   "source": "Iowa State Athletics",
+   "summary": "<img alt=\"Aiden Flora passing and running as it is announced he is the Hornung Award Winner for 2026\" src=\"https://cyclones.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/10/26-PaulHornung-Winner-16x9.jpg\" /><br /><br />AMES, Iowa \u2013 Iowa State running back Aiden Flora is the most versatile player in the country. Flora was announced as the recipient of the 2026 Paul Hornung Award, presented by Texas Roadhouse, by the Louisville Sports Commission on Thursday.",
+   "image": "https://cyclones.com/images/2026/12/10/26-PaulHornung-Winner-16x9.jpg?width=800",
+   "sourceLogo": "https://cyclones.com/favicon.ico",
+   "published": "2026-12-10T17:00:00+00:00"
+  },
   {
    "title": "Iowa State a Top 3 Suitor for Division II Football Star QB",
    "link": "https://www.si.com/college/iowa-state/recruiting/iowa-state-a-top-3-suitor-for-division-ii-football-star-qb?utm_source=RSS",
@@ -370,15 +379,6 @@
    "image": "https://cyclones.com/images/2026/11/24/IMG_2139.JPG.jpg?width=800",
    "sourceLogo": "https://cyclones.com/favicon.ico",
    "published": "2026-11-25T19:32:00+00:00"
-  },
-  {
-   "title": "PRIMER: Iowa State vs. Kansas State",
-   "link": "https://cyclones.com/news/2026/11/24/football-primer-iowa-state-vs-kansas-state",
-   "source": "Iowa State Athletics",
-   "summary": "<img alt=\"Iowa State vs. Kansas State Preview Cover Photo (2026) - Nov. 28 / 1 p.m. / ESPN+\" src=\"https://cyclones.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/24/Primer_Cover_Photo_K-State.jpg\" /><br /><br />AMES, Iowa - Iowa State hosts Kansas State for senior day looking to become bowl eligible in\u00a0its final home game of the season Saturday afternoon inside Jack Trice Stadium. Kickoff is set for 1 p.m. on ESPN+.",
-   "image": "https://cyclones.com/images/2026/11/24/Primer_Cover_Photo_K-State.jpg?width=800",
-   "sourceLogo": "https://cyclones.com/favicon.ico",
-   "published": "2026-11-24T21:55:00+00:00"
   }
  ]
 }
