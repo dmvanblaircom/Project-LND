@@ -1,7 +1,16 @@
 {
  "team": "california",
- "updated": "2026-12-10T19:07:52.010418+00:00",
+ "updated": "2026-12-10T23:07:53.017962+00:00",
  "items": [
+  {
+   "title": "Cal Announces Updates To 2027 Nonconference Slate",
+   "link": "https://calbears.com/news/2026/12/10/football-cal-announces-updates-to-2027-nonconference-slate",
+   "source": "Cal Athletics",
+   "summary": "<img alt=\"2027 Football Nonconference Schedule Updates\" src=\"https://calbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/10/2027-SCHEDULE-UPDATE-web.jpg\" /><br /><br />Bears To Play UCLA, Sac State, ODU To Kick Off 2027",
+   "image": "https://calbears.com/images/2026/12/10/2027-SCHEDULE-UPDATE-web.jpg?width=800",
+   "sourceLogo": "https://calbears.com/favicon.ico",
+   "published": "2026-12-10T23:00:00+00:00"
+  },
   {
    "title": "Cal Football TE Dorian Thomas Intends to Enter Transfer Portal",
    "link": "https://on3.com/sites/golden-bear-report/news/cal-football-te-dorian-thomas-intends-to-enter-transfer-portal/",
@@ -343,15 +352,6 @@
    "image": "https://calbears.com/images/2026/11/30/20260905FB_Cal_vs_UCLA_C.Hayne-400106__1_.jpg?width=800",
    "sourceLogo": "https://calbears.com/favicon.ico",
    "published": "2026-12-01T06:53:00+00:00"
-  },
-  {
-   "title": "Postgame Notes: California 41, Pitt 17",
-   "link": "https://calbears.com/news/2026/11/28/football-postgame-notes-california-41-pitt-17",
-   "source": "Cal Athletics",
-   "summary": "<img alt=\"Mark Hamper\" src=\"https://calbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/28/DSC02355.JPG\" /><br /><br />",
-   "image": "https://calbears.com/images/2026/11/28/DSC02355.JPG?width=800",
-   "sourceLogo": "https://calbears.com/favicon.ico",
-   "published": "2026-11-29T05:25:00+00:00"
   }
  ]
 }
