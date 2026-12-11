@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "98",
  "classYear": 2027,
- "listed": 25,
+ "listed": 26,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -19,7 +19,7 @@
    "rank": null,
    "positionRank": 77,
    "stateRank": 31,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "273632",
@@ -162,6 +162,19 @@
    "rank": null,
    "positionRank": 203,
    "stateRank": 77,
+   "status": "Signed"
+  },
+  {
+   "id": "272534",
+   "name": "Kennan Burtch",
+   "position": "DT",
+   "highSchool": "Franklin County High School",
+   "city": "Carnesville",
+   "state": "GA",
+   "grade": 44,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
    "status": "Signed"
   },
   {
@@ -334,5 +347,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-07T15:45Z"
+ "fetchedAt": "2026-12-11T01:41Z"
 }

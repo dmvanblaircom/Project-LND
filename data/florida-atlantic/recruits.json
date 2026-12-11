@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2226",
  "classYear": 2027,
- "listed": 18,
+ "listed": 17,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -45,19 +45,6 @@
    "rank": null,
    "positionRank": 36,
    "stateRank": 112,
-   "status": "Signed"
-  },
-  {
-   "id": "271488",
-   "name": "Dax Cole",
-   "position": "ILB",
-   "highSchool": "Maryville High School",
-   "city": "Maryville",
-   "state": "TN",
-   "grade": 75,
-   "rank": null,
-   "positionRank": 52,
-   "stateRank": 47,
    "status": "Signed"
   },
   {
@@ -243,5 +230,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-08T12:11Z"
+ "fetchedAt": "2026-12-11T01:39Z"
 }
