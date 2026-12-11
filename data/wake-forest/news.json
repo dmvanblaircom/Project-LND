@@ -1,7 +1,16 @@
 {
  "team": "wake-forest",
- "updated": "2026-12-11T00:08:12.860225+00:00",
+ "updated": "2026-12-11T02:38:08.827467+00:00",
  "items": [
+  {
+   "title": "Wake Forest Football Update",
+   "link": "https://godeacs.com/news/2026/12/10/wake-forest-football-update",
+   "source": "Wake Forest Athletics",
+   "summary": "<img alt=\"McCreary Tower\" src=\"https://godeacs.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/10/260820_NFL_FallCamp_00010.jpg\" /><br /><br />Jake Dickert has informed Wake Forest University that he has accepted the head football coach position at the University of Michigan.\u00a0 Coach Dickert and Vice President and Director of Athletics John Currie met with the team this afternoon to inform our student-athletes of his decision.",
+   "image": "https://godeacs.com/images/2026/12/10/260820_NFL_FallCamp_00010.jpg?width=800",
+   "sourceLogo": "https://godeacs.com/favicon.ico",
+   "published": "2026-12-11T02:18:00+00:00"
+  },
   {
    "title": "Jake Dickert\u2019s Looming Departure Leaves Wake Forest at a Crossroads",
    "link": "https://www.si.com/college/wake-forest/football/jake-dickerts-looming-departure-leaves-wake-forest-at-a-crossroads-01m9h34npsek?utm_source=RSS",
@@ -280,15 +289,6 @@
    "image": "https://godeacs.com/images/2026/12/3/261114_NFL_WakeFB_VsSMU_422.jpg?width=800",
    "sourceLogo": "https://godeacs.com/favicon.ico",
    "published": "2026-12-03T20:00:00+00:00"
-  },
-  {
-   "title": "Jake Dickert tabbed George Munger Coach of the Year Semifinalist",
-   "link": "https://godeacs.com/news/2026/12/3/football-jake-dickert-tabbed-george-munger-coach-of-the-year-semifinalist",
-   "source": "Wake Forest Athletics",
-   "summary": "<img alt=\"The Deacons\u2019 game against the Duke Blue Devils on Saturday, November 28, 2026 at Allegacy Financial Stadium in Winston-Salem, NC.\" src=\"https://godeacs.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/3/261128_NFL_WakeFB_vsDuke_02622.jpg\" /><br /><br />Wake Forest Football Head Coach Jake Dickert has been named one of the 12 semifinalists for The George Munger Coach of the Year award, the Maxwell Football Club announced Thursday.",
-   "image": "https://godeacs.com/images/2026/12/3/261128_NFL_WakeFB_vsDuke_02622.jpg?width=800",
-   "sourceLogo": "https://godeacs.com/favicon.ico",
-   "published": "2026-12-03T17:30:00+00:00"
   }
  ]
 }
