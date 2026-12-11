@@ -1,7 +1,16 @@
 {
  "team": "michigan-state",
- "updated": "2026-12-11T19:07:59.195650+00:00",
+ "updated": "2026-12-11T22:08:00.028763+00:00",
  "items": [
+  {
+   "title": "A Letter from Michigan State AD Dan Bartholomae",
+   "link": "https://msuspartans.com/news/2026/12/11/general-a-letter-from-michigan-state-ad-dan-bartholomae",
+   "source": "Michigan State Athletics",
+   "summary": "<img alt=\"Spartan Stadium East Side Modernization Rendering - Dec. 2026\" src=\"https://msuspartans.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/11/Spartan_Stadium_Rendering_-_Dec_2026.jpg\" /><br /><br />",
+   "image": "https://msuspartans.com/images/2026/12/11/Spartan_Stadium_Rendering_-_Dec_2026.jpg?width=800",
+   "sourceLogo": "https://msuspartans.com/favicon.ico",
+   "published": "2026-12-11T21:31:00+00:00"
+  },
   {
    "title": "Spartan Nation Makes Voices Known After Rugged Maryland Win",
    "link": "https://www.si.com/college/michiganstate/spartans-nation-makes-voices-known-after-rugged-maryland-win?utm_source=RSS",
@@ -280,15 +289,6 @@
    "image": "https://msuspartans.com/images/2026/11/20/MMP33969_trSqp.JPG?width=800",
    "sourceLogo": "https://msuspartans.com/favicon.ico",
    "published": "2026-11-21T06:28:00+00:00"
-  },
-  {
-   "title": "Post-Game Notes: Oregon",
-   "link": "https://msuspartans.com/news/2026/11/21/football-post-game-notes-oregon",
-   "source": "Michigan State Athletics",
-   "summary": "<img alt=\"Kenny Soares Jr. sacks Oregon QB\" src=\"https://msuspartans.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/24/MMP36132.JPG\" /><br /><br />GAME NOTES",
-   "image": "https://msuspartans.com/images/2026/11/24/MMP36132.JPG?width=800",
-   "sourceLogo": "https://msuspartans.com/favicon.ico",
-   "published": "2026-11-21T06:10:00+00:00"
   }
  ]
 }

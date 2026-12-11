@@ -5,9 +5,22 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2636",
  "classYear": 2027,
- "listed": 13,
+ "listed": 15,
  "committedElsewhere": 0,
  "recruits": [
+  {
+   "id": "262551",
+   "name": "Sa'Nir Brooks",
+   "position": "RB",
+   "highSchool": "St. Frances Academy",
+   "city": "Baltimore",
+   "state": "MD",
+   "grade": 79,
+   "rank": null,
+   "positionRank": 41,
+   "stateRank": 13,
+   "status": "Verbal"
+  },
   {
    "id": "271145",
    "name": "Sebastian Blue",
@@ -126,6 +139,19 @@
    "status": "Verbal"
   },
   {
+   "id": "274734",
+   "name": "Grayson Smith",
+   "position": "TE-H",
+   "highSchool": "Sunnyvale High School",
+   "city": "Sunnyvale",
+   "state": "TX",
+   "grade": 44,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Verbal"
+  },
+  {
    "id": "275201",
    "name": "Albert Parker",
    "position": "S",
@@ -178,5 +204,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-11T01:40Z"
+ "fetchedAt": "2026-12-11T22:11Z"
 }

@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2226",
  "classYear": 2027,
- "listed": 17,
+ "listed": 15,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -18,19 +18,6 @@
    "grade": 79,
    "rank": null,
    "positionRank": 58,
-   "stateRank": 13,
-   "status": "Signed"
-  },
-  {
-   "id": "262551",
-   "name": "Sa'Nir Brooks",
-   "position": "RB",
-   "highSchool": "St. Frances Academy",
-   "city": "Baltimore",
-   "state": "MD",
-   "grade": 79,
-   "rank": null,
-   "positionRank": 41,
    "stateRank": 13,
    "status": "Signed"
   },
@@ -204,19 +191,6 @@
    "status": "Signed"
   },
   {
-   "id": "274734",
-   "name": "Grayson Smith",
-   "position": "TE-H",
-   "highSchool": "Sunnyvale High School",
-   "city": "Sunnyvale",
-   "state": "TX",
-   "grade": 43,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Signed"
-  },
-  {
    "id": "272584",
    "name": "Jerzey Lighten",
    "position": "OG",
@@ -230,5 +204,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-11T01:39Z"
+ "fetchedAt": "2026-12-11T22:09Z"
 }
