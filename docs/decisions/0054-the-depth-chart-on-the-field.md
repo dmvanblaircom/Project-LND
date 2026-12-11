@@ -23,7 +23,8 @@
   - Receivers: in the order ND's chart lists them, left to right, labelled "WR" as the chart labels them. WR 1 (Faison) is outside left on the line, WR 2 (Graham) is in the slot, and WR 3 (Gilbert) is outside right.
     - David (2026-12-11), revising his first choice of beat reporting: "just stick to what ND publishes".
     - No X, Z or slot role is claimed for anyone.
-  - Defense: 4-2-5 nickel, two high, with the ball on the left hash.
+  - Defense: 4-2-5 nickel, two high, with the ball in the middle as on offense.
+    - It was first drawn on the left hash, which read lopsided. David (2026-12-11): "centre the ball like the offense".
 - **Navy waits for its own chart.** Navy runs an option-based hybrid Wing-T, not the flexbone. Its structure will be drawn once its official depth chart is an approved source and confirms the alignment (David's choice).
 - **Only Notre Dame has a depth chart source today.** A source for every team is queued as backlog F4a (David, 2026-12-11).
 
