@@ -1,7 +1,16 @@
 {
  "team": "ucla",
- "updated": "2026-12-10T23:38:08.652670+00:00",
+ "updated": "2026-12-11T13:08:15.003344+00:00",
  "items": [
+  {
+   "title": "Bob Chesney Talks Importance of Bowl Game for UCLA",
+   "link": "https://www.si.com/college/ucla/bruins-bob-chesney-talks-importance-bowl-game?utm_source=RSS",
+   "source": "UCLA On SI",
+   "summary": "The Bruins desperately need a positive to hang their hat on.",
+   "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_6118,h_3441,x_1536,y_205/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_bruins/01m9h68jt9c6jcdhkbtp.jpg",
+   "sourceLogo": "https://images2.minutemediacdn.com/image/upload/v1720431406/SI/ON_SI-Favicon_B_96x96_3.ico",
+   "published": "2026-12-11T13:00:01+00:00"
+  },
   {
    "title": "UCLA Prospects Recap: Week Sixteen",
    "link": "https://on3.com/sites/bruin-report-online/news/ucla-prospects-recap-week-sixteen/",
@@ -262,15 +271,6 @@
    "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4216,h_2371,x_256,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_bruins/01m96tabhxrrgg5gat63.jpg",
    "sourceLogo": "https://images2.minutemediacdn.com/image/upload/v1720431406/SI/ON_SI-Favicon_B_96x96_3.ico",
    "published": "2026-12-07T11:00:03+00:00"
-  },
-  {
-   "title": "UCLA to Play in Old El Paso Sun Bowl: Quick Preview",
-   "link": "https://www.si.com/college/ucla/bruins-play-old-el-paso-sun-bowl-quick-preview?utm_source=RSS",
-   "source": "UCLA On SI",
-   "summary": "Here's a preview of the bowl game the Bruins will feature in.",
-   "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_649,h_365,x_987,y_119/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_bruins/01m96j3es9pt62wf3epp.jpg",
-   "sourceLogo": "https://images2.minutemediacdn.com/image/upload/v1720431406/SI/ON_SI-Favicon_B_96x96_3.ico",
-   "published": "2026-12-06T21:00:48+00:00"
   }
  ]
 }
