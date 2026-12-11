@@ -1,7 +1,16 @@
 {
  "team": "louisiana-tech",
- "updated": "2026-12-11T22:37:58.957708+00:00",
+ "updated": "2026-12-11T23:08:09.342203+00:00",
  "items": [
+  {
+   "title": "Louisiana Tech Football Coaching Update",
+   "link": "https://latechsports.com/news/2026/12/11/louisiana-tech-football-coaching-update",
+   "source": "LA Tech Athletics",
+   "summary": "<img alt=\"DAC/Joe Aillet Stadium\" src=\"https://latechsports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/11/2026_08_20_Pressbox_7.jpg\" /><br /><br />Louisiana Tech head football coach Sonny Cumbie has informed Vice President and Director of Athletics Ryan Ivey that he has accepted the head coaching position at the University of New Mexico.",
+   "image": "https://latechsports.com/images/2026/12/11/2026_08_20_Pressbox_7.jpg?width=800",
+   "sourceLogo": "https://latechsports.com/favicon.ico",
+   "published": "2026-12-11T23:00:00+00:00"
+  },
   {
    "title": "Louisiana Tech Football Hot Board 1.0: The Early Candidates for Louisiana Tech's Head Coaching Job",
    "link": "https://on3.com/sites/bleed-tech-blue/news/louisiana-tech-football-hot-board-1-0-the-early-candidates-for-louisiana-techs-head-coaching-job/",
@@ -217,15 +226,6 @@
    "image": "https://latechsports.com/images/2026/11/23/story_image_monday_POTW.png?width=800",
    "sourceLogo": "https://latechsports.com/favicon.ico",
    "published": "2026-11-23T21:34:00+00:00"
-  },
-  {
-   "title": "Bulldogs Roll Past Arkansas State On Senior Day",
-   "link": "https://latechsports.com/news/2026/11/21/football-bulldogs-roll-past-arkansas-state-on-senior-day",
-   "source": "LA Tech Athletics",
-   "summary": "<img alt=\"Eli Finley vs. Arkansas State\" src=\"https://latechsports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/21/story_image_A_State_recap.png\" /><br /><br />RUSTON -- Louisiana Tech continued its dominant run through Sun Belt Conference play Saturday night, cruising to a 48-3 victory over Arkansas State at Origin Bank Field at Joe Aillet Stadium to secure its first nine-win season since 2019 and finish undefeated at home for the first time in seven years.",
-   "image": "https://latechsports.com/images/2026/11/21/story_image_A_State_recap.png?width=800",
-   "sourceLogo": "https://latechsports.com/favicon.ico",
-   "published": "2026-11-22T04:51:00+00:00"
   }
  ]
 }
