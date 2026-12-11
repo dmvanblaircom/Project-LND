@@ -10,7 +10,9 @@
 
    Depth Chart: the official chart's title and source, what moved since last
    week, an Offense | Defense | Special Teams control that stays in reach,
-   and one card per spot. A spot keeps every level and every OR (0019):
+   and one card per spot - or, where the team's chart fits the structure
+   its configuration names, Offense | Defense on the field, its cards as the
+   list, special teams listed under it (decision 0054). A spot keeps every level and every OR (0019):
    first, second and third team, and a first-team OR marked as a battle.
    Each person carries the roster's height, weight, hometown and headshot
    where TeamOS could join them; the headshot is the provider's, loaded from
@@ -24,6 +26,9 @@
        model.view      the current view id
        model.unit      the unit asked for by the route, or null
        model.depth     TeamOS.roster.depth() | null (none / still loading)
+       model.field     { offense, defense } - TeamOS.depthField.unit() for
+                       each, or null where the team has no structure or its
+                       chart does not fit it: that unit keeps its cards
        model.hasDepth  the team has a depth chart source
        model.history   TeamOS.roster.history() - newest first | null
        model.roster    roster groups (TeamOS.espn.roster) | null (loading)
@@ -136,7 +141,7 @@ Suite.roster = (function () {
            '<span class="sr-only"> (moved ' + moved + " since the last chart)</span>";
   }
 
-  function spotCard(s, notes) {
+  function spotCard(s, notes, spot) {
     var rows = [];
     s.levels.forEach(function (lv) {
       lv.players.forEach(function (p, i) {
@@ -152,7 +157,7 @@ Suite.roster = (function () {
       });
     });
     var kicker = s.name.indexOf(s.label) === 0 ? "" : '<span class="ro-spot-label">' + esc(s.label + (s.repeated ? " " + s.ordinal : "")) + "</span>";
-    return '<section class="card ro-card"><div class="ro-card-head"><h3 class="ro-spot">' + esc(s.name) + "</h3>" + kicker +
+    return '<section class="card ro-card"' + (spot ? ' data-spot="' + esc(spot) + '" tabindex="-1"' : "") + '><div class="ro-card-head"><h3 class="ro-spot">' + esc(s.name) + "</h3>" + kicker +
            (s.open ? '<span class="ro-battle">Battle</span>' : "") + "</div>" +
            '<div class="ro-cols" aria-hidden="true"><span>#</span><span>Player</span><span>Ht</span><span>Wt</span><span>Class</span></div>' +
            '<ul class="ro-list">' + rows.join("") + "</ul></section>";
@@ -174,6 +179,45 @@ Suite.roster = (function () {
            }).join("") + "</ol></details>";
   }
 
+  // The chart on the field (David, 2026-12-11): Offense | Defense, the
+  // unit in the structure it lines up in, and beside it (below it on a
+  // phone) the unit's cards as its list - a tap on a player finds his card,
+  // a tap on a card finds his player. Special teams follow as a list: there
+  // is no one formation to draw them in.
+  function fieldView(m, d, head) {
+    // both units the chart has, whether or not each fits its structure: one
+    // that does not keeps its cards (Codex, #315) - never disappears
+    var units = ["offense", "defense"].filter(function (k) { return d.units.some(function (u) { return u.key === k; }); }).map(function (k) {
+      return { key: k, label: d.units.filter(function (u) { return u.key === k; })[0].unit };
+    });
+    var key = m.unit && units.some(function (u) { return u.key === m.unit; }) ? m.unit : units[0].key;
+    var unit = d.units.filter(function (u) { return u.key === key; })[0], f = m.field[key];
+    var st = d.units.filter(function (u) { return u.key === "specialteams"; })[0];
+    var stList = st && st.slots.length ? '<section class="df-st"><h3 class="df-st-title">' + esc(st.unit) + "</h3>" +
+      '<div class="ro-unit" role="region" aria-label="' + esc(st.unit + " depth chart") + '">' +
+        st.slots.map(function (s) { return spotCard(s, m.notes); }).join("") + "</div></section>" : "";
+    if (!f) return head + unitSeg("depth", units, key) +
+      '<div class="ro-unit" role="region" aria-label="' + esc(unit.unit + " depth chart") + '">' +
+        unit.slots.map(function (s) { return spotCard(s, m.notes); }).join("") + "</div>" + stList + history(m.history);
+    var spotOf = {};
+    f.people.forEach(function (p) { if (p.slot) spotOf[p.slot.label + "#" + p.slot.ordinal] = p.spot.id; });
+    var box = m.box || 390, desk = box >= 900;
+    var width = desk ? Math.min(920, box - 372) : box;
+    var svg = Suite.depthField.svg({ formation: f.formation, people: f.people, mode: desk ? "desktop" : "phone", width: width,
+                                     title: unit.unit + " on the field: " + f.formation.label });
+    return head + unitSeg("depth", units, key) +
+      '<div class="df-wrap' + (desk ? " is-desk" : "") + '">' +
+        '<section class="df-card" aria-label="' + esc(unit.unit + ", " + f.formation.label) + '">' +
+          '<div class="df-head"><strong>' + esc(unit.unit) + "</strong><span>" + esc(f.formation.label) + "</span></div>" +
+          '<div class="df-scroll">' + svg + "</div>" +
+          '<p class="df-legend"><span><i class="df-key"></i>Starter, number on the marker</span><span><b class="df-key-or">OR</b>co-starters</span>' +
+            "<span>" + (desk ? "Second team under each name" : "Tap a player for his spot") + "</span></p></section>" +
+        '<div class="ro-unit df-list" role="region" aria-label="' + esc(unit.unit + " depth chart") + '">' +
+          unit.slots.map(function (s) { return spotCard(s, m.notes, spotOf[s.label + "#" + s.ordinal]); }).join("") + "</div>" +
+      "</div>" +
+      stList + history(m.history);
+  }
+
   function depthView(m) {
     if (!m.hasDepth) return quiet("There is no depth chart source for this team yet.");
     if (!m.depth) return quiet(m.failed && m.failed.depth ? "The depth chart didn’t load. It appears when the connection returns." : "Loading the depth chart…");
@@ -186,6 +230,7 @@ Suite.roster = (function () {
                '<p class="ro-meta">Official depth chart · ' + external(d.source.url, d.source.label) + "</p>" +
                (open ? '<p class="ro-meta">' + open + (open === 1 ? " starting job" : " starting jobs") + " still open</p>" : "") +
                "</section>";
+    if (m.field && (m.field.offense || m.field.defense) && Suite.depthField) return fieldView(m, d, head);
     return head + unitSeg("depth", units, key) +
            '<div class="ro-unit" role="region" aria-label="' + esc(unit.unit + " depth chart") + '">' +
              unit.slots.map(function (s) { return spotCard(s, m.notes); }).join("") + "</div>" +
@@ -317,8 +362,55 @@ Suite.roster = (function () {
             quiet(d ? "None of the team\u2019s players are on ESPN\u2019s " + (d.year != null ? d.year + " " : "") + "draft board." : "ESPN\u2019s draft board didn\u2019t load."));
   }
 
+  // A player on the field and his card in the list find each other.
+  function pick(host, spot, from) {
+    [].forEach.call(host.querySelectorAll(".df-p.sel, .ro-card.sel"), function (e) { e.classList.remove("sel"); });
+    if (!spot) return;
+    var g = host.querySelector('.df-p[data-spot="' + spot + '"]'), card = host.querySelector('.ro-card[data-spot="' + spot + '"]');
+    if (g) g.classList.add("sel");
+    if (card) {
+      card.classList.add("sel");
+      if (from === "field") {
+        var still = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+        card.scrollIntoView({ block: "nearest", behavior: still ? "auto" : "smooth" });
+      }
+    }
+  }
+  function bind(host) {
+    if (host.__dfBound || !host.addEventListener) return;
+    host.__dfBound = true;
+    host.addEventListener("click", function (e) {
+      var g = e.target.closest && e.target.closest(".df-p");
+      if (g) return pick(host, g.getAttribute("data-spot"), "field");
+      var card = e.target.closest && e.target.closest(".ro-card[data-spot]");
+      if (card && !e.target.closest("a, summary, button")) pick(host, card.getAttribute("data-spot"), "list");
+    });
+    host.addEventListener("keydown", function (e) {
+      var g = e.target.closest && e.target.closest(".df-p");
+      if (g && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); pick(host, g.getAttribute("data-spot"), "field"); }
+    });
+    // the field is drawn for its width: a new width draws it again
+    var t = null, w = 0;
+    if (typeof window !== "undefined" && window.addEventListener) window.addEventListener("resize", function () {
+      clearTimeout(t);
+      t = setTimeout(function () {
+        var b = boxOf(host);
+        if (host.__ro && Math.abs(b - w) > 24 && host.querySelector(".df")) { w = b; paint(host, host.__ro); }
+      }, 160);
+    });
+  }
+  function boxOf(host) {
+    var b = host.querySelector && host.querySelector('[data-ro="body"]');
+    return Math.round((b && b.clientWidth) || host.clientWidth || 390);
+  }
+
   function paint(host, m) {
     if (!host) return;
+    host.__ro = m;
+    // the field takes the desktop grid; set before the field is measured
+    if (host.classList) host.classList.toggle("ro-wide", (m.view || "depth") === "depth" && !!(m.field && (m.field.offense || m.field.defense)));
+    m = Object.assign({}, m, { box: boxOf(host) });
+    bind(host);
     if (!host.querySelector("[data-ro]")) {
       // The team's season is one tap away from its players (David,
       // 2026-10-01: Stats lives under More, linked from Roster).

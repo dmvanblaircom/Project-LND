@@ -207,5 +207,17 @@ var TEAM_CONFIG = {
     // The team's recruiting class, from ESPN (tools/producers/prospects.py;
     // David chose ESPN, 2026-10-03), refreshed once a day.
     recruits:    { file: "data/notre-dame/recruits.json", label: "ESPN recruiting" }
+  },
+
+  // The depth chart on the field (TeamOS.depthField; David, 2026-12-11):
+  // each unit's standard structure, as the official chart's own order
+  // describes it (WR, WR, LT..RT, TE, WR, QB, RB: 11 personnel, 2x2 with
+  // the tight end attached; DE, DT, DT, DE, WILL, MIKE, NICKEL, two CB,
+  // BOUND, FIELD: a 4-2-5 nickel). The chart says "WR" three times; who
+  // plays X, the slot and Z is from beat reporting, not the school - David
+  // chose it (2026-12-11; docs/design/depth-field/README.md, A1).
+  depthField: {
+    offense: { formation: "spread-11", map: { x: "WR#3", slot: "WR#2", z: "WR#1" } },
+    defense: { formation: "4-2-5" }
   }
 };

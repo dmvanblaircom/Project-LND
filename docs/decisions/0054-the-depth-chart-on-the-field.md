@@ -1,0 +1,51 @@
+# 0054: The depth chart on the field
+
+**Status:** Decided by David, 2026-12-11.
+- His brief: a premium, field-based depth chart that shows how a team actually lines up. "Football accuracy is a requirement, not a visual detail."
+- The full proposal, the football review and the mockups are in `docs/design/depth-field/README.md`.
+
+## Decision
+
+- **Roster → Depth Chart opens on the field.**
+  - Offense | Defense is the only toggle.
+  - There is no formation, personnel or package selector: each unit appears in the one structure its team lines up in.
+  - Starters are on the field; the second team is under each name on desktop.
+  - Every spot's full depth stays in its card. The cards are the field's synchronized list: beside the field on desktop, below it on a phone.
+  - A tap on a player finds his card, and a tap on a card finds his player.
+- **Special teams are a list under the field.** They have no single formation (David's choice).
+- **Structures are data.**
+  - Football lives in `leagues/college-football-formations.js`: positions in yards from the ball, checked for legal alignments by `tools/formationcheck.js`.
+  - Each team's configuration names its structure per unit (`TEAM_CONFIG.depthField`).
+  - The renderer (`suite/depthfield.js`) names no team.
+- **A unit is drawn only where its chart fits its structure** (`TeamOS.depthField.check`): every spot has its player, and every first-team spot has a place. Otherwise the unit keeps today's cards, and a wrong picture is never drawn.
+- **Notre Dame:**
+  - Offense: 11 personnel, 2x2 shotgun, with the TE attached. This follows the official chart's own order.
+  - Receivers: Gilbert at X, Graham in the slot, Faison at Z. This comes from beat reporting, not the school, because ND's chart says only "WR". David chose it.
+  - Defense: 4-2-5 nickel, two high, with the ball on the left hash.
+- **Navy waits for its own chart.** Navy runs an option-based hybrid Wing-T, not the flexbone. Its structure will be drawn once its official depth chart is an approved source and confirms the alignment (David's choice).
+- **Only Notre Dame has a depth chart source today.** A source for every team is queued as backlog F4a (David, 2026-12-11).
+
+## Drawing rules
+
+- Depth is to scale.
+- Across the field, players are spread only enough for their names, and never reordered.
+- The five linemen keep even splits.
+- A split of 4 yards or more draws at least twice a line split. Where a phone cannot hold that, the split is drawn short with a break and its true yardage. The football review found that a squeezed Z read as a wingback.
+- Names stagger on two levels before anything shrinks. The field scrolls sideways only as a last resort.
+- Every word sits on a dark plate and reads at WCAG AA over grass and lines.
+- Each player is a focusable button whose accessible name gives the spot, every starter and every backup.
+
+## Proof
+
+- `tools/formationcheck.js`: every structure is legal and recognizable (49 checks).
+- `tools/depthfieldcheck.js`, on ND's committed chart:
+  - both units fit their structures;
+  - the receivers sit where the configuration puts them;
+  - a chart without its TE, or with an added FB, falls back to the cards.
+- `tools/depthviewcheck.js`, the real app at 320, 375, 390 and 1280, for both units:
+  - eleven players and eleven cards;
+  - no marker or name on another;
+  - everything inside the field, and the page no wider than the screen;
+  - special teams listed;
+  - tap and keyboard sync;
+  - every word on the field at AA.

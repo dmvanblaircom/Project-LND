@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Depth Field prototype</title>
+<style>
+@font-face{font-family:'Instrument Sans';font-weight:400 700;src:url(../../../assets/fonts/instrument-sans/instrument-sans.woff2) format('woff2')}
+@font-face{font-family:'Instrument Display';font-weight:400 700;src:url(../../../assets/fonts/instrument-sans/instrument-display.woff2) format('woff2')}
+:root{--surface:#0C2340;--deep:#07192F;--abyss:#061525;--accent:#C99700;--accent-on-light:#876500;--ink:#0f1720;--ink-2:#4a5563;--page:#F4F2EC;--card:#fff;--line:#e3dfd4}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--page);font-family:'Instrument Sans',system-ui,sans-serif;color:var(--ink)}
+.bar{height:56px;display:flex;align-items:center;gap:12px;padding:0 16px;background:var(--deep);color:#fff;font-family:'Instrument Display',sans-serif;letter-spacing:.06em;text-transform:uppercase;font-weight:700}
+.bar b{font-size:22px;letter-spacing:.02em}
+.bar span{font-size:14px;opacity:.85;padding-left:12px;border-left:1px solid rgba(255,255,255,.3)}
+.tabs{display:flex;gap:24px;padding:0 16px;background:#fff;border-bottom:1px solid var(--line);font-weight:700;font-size:15px}
+.tabs a{padding:14px 0;color:var(--ink-2);text-decoration:none}
+.tabs a.on{color:var(--ink);box-shadow:inset 0 -3px 0 var(--accent-on-light)}
+.wrap{max-width:1240px;margin:0 auto;padding:16px}
+.head{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin:4px 0 12px}
+.head h2{margin:0;font-family:'Instrument Display',sans-serif;text-transform:uppercase;font-size:22px;letter-spacing:.02em}
+.head p{margin:2px 0 0;color:var(--ink-2);font-size:13px}
+.head p a{color:var(--accent-on-light);font-weight:600}
+.seg{display:inline-flex;padding:3px;border-radius:999px;background:#e9e5da}
+.seg b{padding:8px 16px;border-radius:999px;font-size:14px;color:var(--ink-2)}
+.seg b.on{background:var(--surface);color:#fff}
+.stage{display:grid;gap:16px}
+.desk .stage{grid-template-columns:880px 1fr;align-items:start}
+.fieldcard{border-radius:16px;overflow:hidden;background:var(--abyss);box-shadow:0 10px 30px rgba(6,21,37,.25)}
+.fieldhead{display:flex;justify-content:space-between;align-items:center;padding:10px 16px;color:#fff;background:linear-gradient(90deg,var(--deep),var(--surface))}
+.fieldhead strong{font-family:'Instrument Display',sans-serif;text-transform:uppercase;letter-spacing:.08em;font-size:13px}
+.fieldhead span{font-size:12px;opacity:.8}
+.df{display:block}
+.fieldscroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.df-no{font-family:'Instrument Display',sans-serif;font-weight:700;fill:#fff}
+.df-name{font-weight:700;fill:#fff;paint-order:stroke;stroke:rgba(4,20,10,.65);stroke-width:3px}
+.df-back{font-weight:500;fill:#d8e6da;paint-order:stroke;stroke:rgba(4,20,10,.6);stroke-width:3px}
+.df-tag{font-family:'Instrument Display',sans-serif;font-weight:700;letter-spacing:.08em;fill:#FFD966;paint-order:stroke;stroke:rgba(4,20,10,.6);stroke-width:3px}
+.df-cond{font-family:'Instrument Display',sans-serif;letter-spacing:.02em}
+.df-yd{font-family:'Instrument Display',sans-serif;font-weight:700;letter-spacing:.08em;fill:#fff;fill-opacity:.6}
+.df-or{font-family:'Instrument Display',sans-serif;font-weight:700;fill:#07192F}
+.df-p.sel circle:nth-child(2){stroke:#FFD966;stroke-width:3.5}
+.legend{display:flex;gap:14px;padding:8px 16px 10px;font-size:11.5px;color:#cfd8e3;background:var(--abyss)}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:50%;border:2px solid #fff;background:var(--surface);vertical-align:-1px;margin-right:4px}
+.legend em{font-style:normal;background:var(--accent);color:var(--deep);border-radius:999px;padding:0 6px;font-weight:700;font-size:10px;margin-right:4px}
+.list{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.list h3{margin:0;padding:12px 14px;font-family:'Instrument Display',sans-serif;text-transform:uppercase;font-size:14px;letter-spacing:.06em;border-bottom:1px solid var(--line)}
+.row{display:grid;grid-template-columns:52px minmax(0,1fr);gap:10px;padding:9px 14px;border-bottom:1px solid #efece4;font-size:13.5px}
+.row:last-child{border-bottom:0}
+.row.sel{background:#FFF7D6}
+.row .pos{font-family:'Instrument Display',sans-serif;font-weight:700;color:var(--accent-on-light);letter-spacing:.06em;padding-top:1px}
+.row .st{font-weight:700}
+.row .st small{font-weight:600;color:var(--ink-2)}
+.row .bk{color:var(--ink-2);font-size:12.5px;margin-top:2px}
+.row .no{font-variant-numeric:tabular-nums;color:var(--ink-2);font-weight:600;margin-right:4px}
+.ph{color:#8a8f98!important;font-style:italic}
+.note{margin:12px 0 0;padding:10px 12px;border-radius:10px;background:#fff7d6;color:#5b4700;font-size:12.5px}
+</style>
+</head>
+<body>
+<div class="bar"><b>Suite</b><span id="team"></span></div>
+<nav class="tabs"><a class="on">Depth Chart</a><a>Roster</a><a>Availability</a><a>Prospects</a></nav>
+<main class="wrap" id="app"></main>
+<script src="../../../leagues/college-football-formations.js"></script>
+<script src="field.js"></script>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search);
+  var fid = q.get("f") || "spread-11", mode = q.get("mode") || (innerWidth < 700 ? "phone" : "desktop");
+  var F = LEAGUE_FORMATIONS[fid], off = F.unit === "offense";
+  if (mode === "desktop") document.body.classList.add("desk");
+  // nd.map: which chart spot plays where, where the chart does not say -
+  // beat reporting (not official) has Gilbert at X, Faison at Z, Graham in
+  // the slot; README, assumption A1
+  var TEAMS = { nd: { name: "Notre Dame", surface: "#0C2340", accent: "#C99700", map: { x: "WR#3", slot: "WR#2", z: "WR#1" } },
+                navy: { name: "Flexbone team", surface: "#1f2a1f", accent: "#C5B783" },
+                demo: { name: "Wing-T team", surface: "#4B0F14", accent: "#D7A43B" } };
+  var team = TEAMS[q.get("team") || "nd"];
+  document.getElementById("team").textContent = team.name;
+  document.documentElement.style.setProperty("--surface", team.surface);
+  document.documentElement.style.setProperty("--accent", team.accent);
+
+  function placeholderSlots() {
+    var seen = {};
+    return F.spots.map(function (s) { var lab = s.fill[0].split("#")[0]; seen[lab] = (seen[lab] || 0) + 1;
+      return { label: lab, ordinal: seen[lab], levels: [] }; });
+  }
+  function draw(slots, source, placeholder) {
+    var app = document.getElementById("app");
+    var width = mode === "phone" ? innerWidth - 32 : 880;
+    var svg = DepthField.svg({ formation: F, slots: slots, map: team.map, mode: mode, width: width, team: team, placeholder: placeholder });
+    var cast = DepthField.cast(F, slots, team.map);
+    var order = placeholder ? cast : slots.map(function (s) { return cast.filter(function (c) { return c.slot === s; })[0]; }).filter(Boolean);
+    function nm(p) { return '<span class="no">#' + p.no + "</span>" + p.name; }
+    var rows = order.map(function (c) {
+      var st = c.starters.length ? c.starters.map(nm).join(' <small>or</small> ') : '<span class="ph">Starter</span>';
+      var bk = c.backups.length ? c.backups.map(function (g, i) { return (i + 2) + (i ? "rd" : "nd") + " " + g.map(nm).join(" or "); }).join(" · ")
+             : placeholder ? '<span class="ph">2nd · 3rd</span>' : "";
+      return '<div class="row' + (c.spot.id === q.get("sel") ? " sel" : "") + '"><span class="pos">' + (c.slot ? c.slot.label : c.spot.tag) + '</span><div><div class="st">' + st + "</div>" + (bk ? '<div class="bk">' + bk + "</div>" : "") + "</div></div>";
+    }).join("");
+    app.innerHTML =
+      '<div class="head"><div><h2>' + esc(source.title) + '</h2><p>' + source.meta + '</p></div>' +
+      '<div class="seg"><b class="' + (off ? "on" : "") + '">Offense</b><b class="' + (off ? "" : "on") + '">Defense</b></div></div>' +
+      '<div class="stage"><section class="fieldcard"><div class="fieldhead"><strong>' + team.name + " " + (off ? "offense" : "defense") + '</strong><span>' + F.label + "</span></div><div class=\"fieldscroll\">" + svg + "</div>" +
+      '<div class="legend"><span><i></i>Starter · number on the marker</span><span><em>OR</em>co-starters</span>' + (mode === "desktop" ? "<span>Backups under each name</span>" : "<span>Tap a player for the full depth</span>") + "</div></section>" +
+      '<section class="list"><h3>' + (off ? "Offense" : "Defense") + " depth</h3>" + rows + "</section></div>" +
+      (placeholder ? '<p class="note">Placeholder players: ' + team.name + " has no depth chart source. Formation only.</p>" : "");
+    var sel = q.get("sel");
+    if (sel) [].forEach.call(document.querySelectorAll('.df-p[data-spot="' + sel + '"]'), function (g) { g.classList.add("sel"); });
+    document.body.dataset.ready = "1";
+  }
+  function esc(s) { return String(s).replace(/[&<>]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;" }[c]; }); }
+
+  if (q.get("team") === "nd" || !q.get("team")) {
+    fetch("../../../data/notre-dame/depth.json").then(function (r) { return r.json(); }).then(function (d) {
+      var u = d.units.filter(function (x) { return x.unit === (off ? "Offense" : "Defense"); })[0];
+      draw(u.slots, { title: "Depth Chart", meta: "Official · " + esc(d.title.replace(/^DEPTH CHART - /, "")) + ' · <a>FightingIrish.com</a>' }, false);
+    });
+  } else draw(placeholderSlots(), { title: "Depth Chart", meta: "Formation reference · no source" }, true);
+})();
+</script>
+</body>
+</html>
