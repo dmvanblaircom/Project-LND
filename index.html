@@ -210,6 +210,7 @@
     inject("suite/home.js");
     inject("suite/game.js");
     inject("suite/top25.js");
+    inject("suite/depthfield.js");
     inject("suite/roster.js");
     inject("suite/more.js");
     inject("suite/stats.js");
@@ -269,9 +270,9 @@
   if (!choosing) loadTeam(id, previous);
 
   // The registry and TeamOS load either way - the chooser needs them too.
-  ["teams/index.js", "leagues/college-football-art.js", "leagues/college-football.js", "teamos/registry.js", "teamos/team.js", "teamos/snapshots.js",
+  ["teams/index.js", "leagues/college-football-art.js", "leagues/college-football.js", "leagues/college-football-formations.js", "teamos/registry.js", "teamos/team.js", "teamos/snapshots.js",
    "teamos/identity.js", "teamos/live.js", "teamos/season.js", "teamos/espn.js", "teamos/ratings.js",
-   "teamos/game.js", "teamos/art.js", "teamos/around.js", "teamos/outlook.js", "teamos/milestones.js", "teamos/champions.js", "teamos/notes.js", "teamos/wire.js", "teamos/moments.js", "teamos/prospects.js", "teamos/freshness.js", "teamos/weather.js", "teamos/roster.js", "teamos/sources.js", "teamos/fbs.js", "teamos/bracket.js",
+   "teamos/game.js", "teamos/art.js", "teamos/around.js", "teamos/outlook.js", "teamos/milestones.js", "teamos/champions.js", "teamos/notes.js", "teamos/wire.js", "teamos/moments.js", "teamos/prospects.js", "teamos/freshness.js", "teamos/weather.js", "teamos/roster.js", "teamos/sources.js", "teamos/fbs.js", "teamos/bracket.js", "teamos/depthfield.js",
    "suite/ui.js", "suite/favorites.js"]
     .forEach(function(src){ inject(src); });
 

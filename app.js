@@ -1160,10 +1160,18 @@ function rosterModel(route, views){
   var view=views.some(function(v){ return v.id===route.view; }) ? route.view : views[0].id;
   function failed(k){ return !roHas(k) && !!roState(k).failed; }
   var today=TeamOS.game.localDay(new Date(), TEAM.timeZone);   // a report's game day past: it marks nobody out
+  var depth=RO.chart ? TeamOS.roster.depth(RO.chart, RO.roster, RO.avail, RO.histRaw, today) : null;
+  // the chart on the field: each unit in the structure the team's
+  // configuration names, where the chart fits it (David, 2026-12-11)
+  function onField(k){
+    var u=depth && depth.units.filter(function(x){ return x.key===k; })[0];
+    return u ? TeamOS.depthField.unit(TEAM_CONFIG, window.LEAGUE_FORMATIONS, u) : null;
+  }
   return {
     views: views, view: view, unit: route.path[1] || null, usAbbr: TEAM.abbreviation || TEAM.name, usName: TEAM.name,
     hasDepth: !!rosterSnap("depth"),
-    depth: RO.chart ? TeamOS.roster.depth(RO.chart, RO.roster, RO.avail, RO.histRaw, today) : null,
+    depth: depth,
+    field: depth && TEAM_CONFIG.depthField ? { offense: onField("offense"), defense: onField("defense") } : null,
     history: RO.hist, roster: RO.roster ? TeamOS.roster.withStatus(RO.roster, RO.avail, RO.chart, today) : null, query: RO.q,
     notes: NOTES.model,
     avail: RO.avail ? TeamOS.roster.availability(RO.avail, RO.roster) : null,

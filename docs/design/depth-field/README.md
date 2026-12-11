@@ -1,6 +1,6 @@
 # Depth Chart on the field: proposal (2026-12-11)
 
-**Status:** Proposal for David. Nothing is implemented in the app. The files here are a prototype and its renders, drawn from the real Notre Dame depth chart.
+**Status:** Approved and built for Notre Dame (decision 0054). The prototype and its renders below were the proposal; the app's implementation is `teamos/depthfield.js` and `suite/depthfield.js`.
 
 David's brief (2026-12-11), in short:
 - A premium, field-based depth chart in Roster that shows how a team actually lines up. Football accuracy is a requirement.

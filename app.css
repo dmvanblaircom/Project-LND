@@ -1353,6 +1353,51 @@ details[open] > summary .ro-chev{transform:rotate(-135deg) translateY(-1px)}
 .unit-seg a[aria-current="page"]{background:var(--s-surface);color:var(--t-surface);box-shadow:0 1px 3px rgba(15,27,45,.12)}
 .unit-seg a:focus-visible{outline:3px solid var(--t-surface);outline-offset:-3px}
 .ro-card{margin-top:.8rem;padding:.8rem .9rem .3rem}
+
+/* ---- the depth chart on the field (suite/depthfield.js; David, 2026-12-11) ----
+   The field is a fixed surface - grass, white lines, a blue line of
+   scrimmage - and the team arrives through its markers; every word stands
+   on its own dark plate, so it reads at AA over grass and lines alike. */
+.df-wrap{display:grid;gap:.9rem;margin-top:.8rem}
+.df-wrap.is-desk{grid-template-columns:minmax(0,1fr) minmax(18rem,22rem);align-items:start}
+.df-wrap.is-desk .df-list{margin-top:-.8rem}
+.df-card{overflow:hidden;border-radius:var(--s-radius-card,14px);background:var(--t-abyss);box-shadow:0 10px 30px rgba(6,21,37,.22)}
+.df-head{display:flex;justify-content:space-between;align-items:baseline;gap:.75rem;padding:.6rem .9rem;background:linear-gradient(90deg,var(--t-deep),var(--t-surface));color:var(--s-on-dark)}
+.df-head strong{font-family:var(--t-font-display);font-size:.85rem;letter-spacing:.08em;text-transform:uppercase}
+.df-head span{font-size:.8rem;color:var(--s-on-dark-2)}
+.df-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.df{display:block;max-width:none}
+.df-shadow{fill:#000;opacity:.35}
+.df-mk{fill:var(--t-surface);stroke:#fff}
+.df-ring{fill:none;stroke:var(--t-accent);stroke-width:1.2;stroke-opacity:.85}
+.df-no{font-family:var(--s-font-score);font-weight:700;fill:#fff;font-variant-numeric:tabular-nums}
+.df-plate{fill:rgba(4,16,10,.74)}
+.df-name{font-family:var(--t-font-ui);font-weight:700;fill:#fff}
+.df-name.df-cond{font-family:var(--t-font-display);letter-spacing:.02em}
+.df-back{font-family:var(--t-font-ui);font-weight:500;fill:#dbe7dd}
+.df-tag{font-family:var(--t-font-display);font-weight:700;letter-spacing:.08em;fill:#ffe7a0}
+.df-chip{fill:var(--t-accent)}
+.df-or{font-family:var(--t-font-display);font-weight:700;fill:var(--t-accent-ink)}
+.df-out{fill:#c62828;stroke:#fff;stroke-width:1}
+.df-out-t{font-family:var(--t-font-display);font-weight:800;fill:#fff}
+.df-lead{stroke:#fff;stroke-opacity:.5;stroke-width:1}
+.df-yd{font-family:var(--t-font-display);font-weight:700;letter-spacing:.08em;fill:#fff}
+.df-p{cursor:pointer;outline:none}
+.df-p:focus-visible .df-mk{stroke:var(--t-focus);stroke-width:4}
+.df-p.sel .df-mk{stroke:#ffe7a0;stroke-width:4}
+.df-legend{display:flex;flex-wrap:wrap;gap:.3rem 1rem;margin:0;padding:.55rem .9rem .65rem;font-size:.75rem;color:var(--s-on-dark-2)}
+.df-key{display:inline-block;width:.65rem;height:.65rem;margin-right:.35rem;border:2px solid #fff;border-radius:50%;background:var(--t-surface);vertical-align:-.05rem}
+.df-key-or{display:inline-block;margin-right:.35rem;padding:0 .4rem;border-radius:999px;background:var(--t-accent);color:var(--t-accent-ink);font-family:var(--t-font-display);font-size:.65rem;letter-spacing:.04em}
+.ro-card.sel{box-shadow:0 0 0 3px var(--t-accent-on-light)}
+.ro-card[data-spot]{scroll-margin-top:calc(var(--s-bar-h) + env(safe-area-inset-top,0px) + 4.5rem);cursor:pointer}
+.df-st{margin-top:1.4rem}
+/* beside the field, a card is a phone's width: the compact rows */
+.df-wrap.is-desk .df-list .ro-cols{display:none}
+.df-wrap.is-desk .df-list .ro-row{grid-template-columns:2rem 1.6rem 2.6rem minmax(0,1fr);column-gap:.5rem}
+.df-wrap.is-desk .df-list .ro-ht,.df-wrap.is-desk .df-list .ro-wt,.df-wrap.is-desk .df-list .ro-cl{display:none}
+.df-wrap.is-desk .df-list .ro-bio{display:block}
+.df-st-title{margin:0;font-family:var(--t-font-display);font-size:1.05rem;letter-spacing:.04em;text-transform:uppercase;color:var(--s-ink)}
+
 .ro-card-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:.2rem .6rem;margin-bottom:.35rem}
 .ro-spot{margin:0;font-family:var(--t-font-display);font-weight:700;font-size:1.2rem;color:var(--t-surface)}
 .ro-spot-label{font-family:var(--t-font-display);font-weight:600;font-size:.9rem;letter-spacing:.04em;color:var(--s-muted)}
@@ -1579,6 +1624,9 @@ a.ab-name:focus-visible{outline:3px solid var(--t-surface);outline-offset:2px;bo
   /* Game: the header across the top, the views on the left, Game Info on the
      right (the boards of 2026-11-20) */
   .page-main:has(#screenGame:not([hidden])){max-width:var(--s-content-wide)}
+  /* Roster's depth chart on the field: the desktop grid, the field beside
+     its list (David, 2026-12-11) */
+  .page-main:has(#screenRoster.ro-wide:not([hidden])){max-width:var(--s-content-wide)}
   #screenGame:not([hidden]):has(> [data-game]){display:grid;grid-template-columns:minmax(0,1fr) 20.5rem;column-gap:var(--s-space-6);align-items:start}
   #screenGame > *{grid-column:1;min-width:0}
   #screenGame > [data-game="head"]{grid-column:1 / -1}
