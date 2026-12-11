@@ -213,11 +213,11 @@ var TEAM_CONFIG = {
   // each unit's standard structure, as the official chart's own order
   // describes it (WR, WR, LT..RT, TE, WR, QB, RB: 11 personnel, 2x2 with
   // the tight end attached; DE, DT, DT, DE, WILL, MIKE, NICKEL, two CB,
-  // BOUND, FIELD: a 4-2-5 nickel). The chart says "WR" three times; who
-  // plays X, the slot and Z is from beat reporting, not the school - David
-  // chose it (2026-12-11; docs/design/depth-field/README.md, A1).
+  // BOUND, FIELD: a 4-2-5 nickel). The chart says "WR" three times, so the
+  // receivers stand in the order it lists them - no role the school does
+  // not publish (David, 2026-12-11: "just stick to what ND publishes").
   depthField: {
-    offense: { formation: "spread-11", map: { x: "WR#3", slot: "WR#2", z: "WR#1" } },
+    offense: { formation: "spread-11" },
     defense: { formation: "4-2-5" }
   }
 };

@@ -122,7 +122,8 @@ An independent reviewer checked the coordinates and the renders.
 1. **Only Notre Dame can have this view today.** It is the only team with a depth chart source, and any other team needs a new official source, which needs your approval per team. The other mockups prove the model, not live data.
 2. **Receiver roles (A1).**
    - ND's chart says "WR" three times. Reading its list order would put Faison at X and Gilbert at Z.
-   - Beat reporting (not official) has Gilbert at X (boundary), Faison at Z (field) and Graham in the slot. The mockup uses that, through the team `map`.
+   - Beat reporting (not official) has Gilbert at X (boundary), Faison at Z (field) and Graham in the slot. The mockup used that, through the team `map`.
+   - **Decided (David, 2026-12-11): stick to what ND publishes.** The receivers stand in the chart's own order with no `map`, labelled "WR", and no X/Z/slot role is claimed.
    - **Decision:** confirm the mapping, or keep a generic "WR" with the placement marked as unsourced.
 3. **Other placements the chart doesn't state.** The mockups make a reasonable choice for each; a team map changes any of them.
    - A2: the TE on the right and the RB on the left.
