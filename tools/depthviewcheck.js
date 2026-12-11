@@ -96,6 +96,23 @@ function selected(page) {
       ok(!onField.length, label + ": every word on the field at WCAG AA" + (onField.length ? " - " + onField.slice(0, 3).map(function (f) { return f.sel + ' "' + f.text + '" ' + f.detail; }).join("; ") : ""));
       await o.ctx.close();
     }
+    // a unit whose chart no longer fits its structure keeps its cards and
+    // its place in the control (Codex, #315): offense named a flexbone here
+    var o2 = await stage.open(browser, base, { team: "notre-dame", style: "team", width: 390, screen: "home", still: true });
+    await o2.page.evaluate(function () { TEAM_CONFIG.depthField.offense = { formation: "flexbone" }; location.hash = "#roster/depth/offense"; });
+    await o2.page.waitForSelector("#screenRoster .ro-card", { timeout: 15000 }).catch(function () {});
+    await o2.page.waitForTimeout(300);
+    var fb = await o2.page.evaluate(function () {
+      var h = document.getElementById("screenRoster");
+      return { field: !!h.querySelector(".df"), cards: h.querySelectorAll(".ro-card").length,
+               seg: [].map.call(h.querySelectorAll(".unit-seg a"), function (a) { return a.textContent.trim(); }).join("|"), st: !!h.querySelector(".df-st") };
+    });
+    ok(!fb.field && fb.cards >= 11 && fb.seg === "Offense|Defense" && fb.st,
+       "an offense that no longer fits: its cards, still under Offense | Defense, special teams below (" + JSON.stringify(fb) + ")");
+    await o2.page.evaluate(function () { location.hash = "#roster/depth/defense"; });
+    await o2.page.waitForSelector("#screenRoster .df", { timeout: 15000 }).catch(function () {});
+    ok(await o2.page.evaluate(function () { return document.querySelectorAll("#screenRoster .df-p").length === 11; }), "and the defense, which fits, is still on the field");
+    await o2.ctx.close();
     console.log("\n" + count + " checks; " + failures + " failures: the depth chart on the field");
     if (failures) process.exitCode = 1;
   } finally { await browser.close(); server.close(); }

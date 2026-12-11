@@ -185,18 +185,26 @@ Suite.roster = (function () {
   // a tap on a card finds his player. Special teams follow as a list: there
   // is no one formation to draw them in.
   function fieldView(m, d, head) {
-    var units = ["offense", "defense"].filter(function (k) { return m.field[k]; }).map(function (k) {
+    // both units the chart has, whether or not each fits its structure: one
+    // that does not keeps its cards (Codex, #315) - never disappears
+    var units = ["offense", "defense"].filter(function (k) { return d.units.some(function (u) { return u.key === k; }); }).map(function (k) {
       return { key: k, label: d.units.filter(function (u) { return u.key === k; })[0].unit };
     });
     var key = m.unit && units.some(function (u) { return u.key === m.unit; }) ? m.unit : units[0].key;
     var unit = d.units.filter(function (u) { return u.key === key; })[0], f = m.field[key];
+    var st = d.units.filter(function (u) { return u.key === "specialteams"; })[0];
+    var stList = st && st.slots.length ? '<section class="df-st"><h3 class="df-st-title">' + esc(st.unit) + "</h3>" +
+      '<div class="ro-unit" role="region" aria-label="' + esc(st.unit + " depth chart") + '">' +
+        st.slots.map(function (s) { return spotCard(s, m.notes); }).join("") + "</div></section>" : "";
+    if (!f) return head + unitSeg("depth", units, key) +
+      '<div class="ro-unit" role="region" aria-label="' + esc(unit.unit + " depth chart") + '">' +
+        unit.slots.map(function (s) { return spotCard(s, m.notes); }).join("") + "</div>" + stList + history(m.history);
     var spotOf = {};
     f.people.forEach(function (p) { if (p.slot) spotOf[p.slot.label + "#" + p.slot.ordinal] = p.spot.id; });
     var box = m.box || 390, desk = box >= 900;
     var width = desk ? Math.min(920, box - 372) : box;
     var svg = Suite.depthField.svg({ formation: f.formation, people: f.people, mode: desk ? "desktop" : "phone", width: width,
                                      title: unit.unit + " on the field: " + f.formation.label });
-    var st = d.units.filter(function (u) { return u.key === "specialteams"; })[0];
     return head + unitSeg("depth", units, key) +
       '<div class="df-wrap' + (desk ? " is-desk" : "") + '">' +
         '<section class="df-card" aria-label="' + esc(unit.unit + ", " + f.formation.label) + '">' +
@@ -207,10 +215,7 @@ Suite.roster = (function () {
         '<div class="ro-unit df-list" role="region" aria-label="' + esc(unit.unit + " depth chart") + '">' +
           unit.slots.map(function (s) { return spotCard(s, m.notes, spotOf[s.label + "#" + s.ordinal]); }).join("") + "</div>" +
       "</div>" +
-      (st && st.slots.length ? '<section class="df-st"><h3 class="df-st-title">' + esc(st.unit) + "</h3>" +
-        '<div class="ro-unit" role="region" aria-label="' + esc(st.unit + " depth chart") + '">' +
-          st.slots.map(function (s) { return spotCard(s, m.notes); }).join("") + "</div></section>" : "") +
-      history(m.history);
+      stList + history(m.history);
   }
 
   function depthView(m) {
