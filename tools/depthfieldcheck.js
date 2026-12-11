@@ -30,8 +30,11 @@ ok(def && def.id === "4-2-5" && def.people.length === 11, "the defense is drawn 
 ok(off && off.people.every(function (p) { return p.starters.length; }) && def && def.people.every(function (p) { return p.starters.length; }), "every spot has its first team");
 if (off) {
   var nm = function (id) { return at(off, id).starters.map(function (x) { return x.name; }).join(" or "); };
-  ok(/Gilbert/.test(nm("x")) && /Graham/.test(nm("slot")) && /Faison/.test(nm("z")),
-     "the receivers where the configuration puts them: X " + nm("x") + ", slot " + nm("slot") + ", Z " + nm("z"));
+  // the receivers in the order ND's chart lists them, left to right: no
+  // role it does not publish (David, 2026-12-11)
+  ok(/Faison/.test(nm("x")) && /Graham/.test(nm("slot")) && /Gilbert/.test(nm("z")),
+     "the receivers in the chart's own order: " + nm("x") + ", " + nm("slot") + ", " + nm("z"));
+  ok(!CFG.depthField.offense.map, "and no placement the school does not publish");
   ok(/Flanagan/.test(nm("te")) && at(off, "te").starters.length === 2, "the tight end's co-starters both kept (" + nm("te") + ")");
   ok(at(off, "lt").backups.length >= 1, "backups kept by level");
 }

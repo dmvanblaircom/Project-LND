@@ -20,7 +20,9 @@
 - **A unit is drawn only where its chart fits its structure** (`TeamOS.depthField.check`): every spot has its player, and every first-team spot has a place. Otherwise the unit keeps today's cards, and a wrong picture is never drawn.
 - **Notre Dame:**
   - Offense: 11 personnel, 2x2 shotgun, with the TE attached. This follows the official chart's own order.
-  - Receivers: Gilbert at X, Graham in the slot, Faison at Z. This comes from beat reporting, not the school, because ND's chart says only "WR". David chose it.
+  - Receivers: in the order ND's chart lists them, left to right, labelled "WR" as the chart labels them. WR 1 (Faison) is outside left on the line, WR 2 (Graham) is in the slot, and WR 3 (Gilbert) is outside right.
+    - David (2026-12-11), revising his first choice of beat reporting: "just stick to what ND publishes".
+    - No X, Z or slot role is claimed for anyone.
   - Defense: 4-2-5 nickel, two high, with the ball on the left hash.
 - **Navy waits for its own chart.** Navy runs an option-based hybrid Wing-T, not the flexbone. Its structure will be drawn once its official depth chart is an approved source and confirms the alignment (David's choice).
 - **Only Notre Dame has a depth chart source today.** A source for every team is queued as backlog F4a (David, 2026-12-11).
