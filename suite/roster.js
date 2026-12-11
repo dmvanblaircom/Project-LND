@@ -372,7 +372,7 @@ Suite.roster = (function () {
     }
   }
   function bind(host) {
-    if (host.__dfBound) return;
+    if (host.__dfBound || !host.addEventListener) return;
     host.__dfBound = true;
     host.addEventListener("click", function (e) {
       var g = e.target.closest && e.target.closest(".df-p");
@@ -386,7 +386,7 @@ Suite.roster = (function () {
     });
     // the field is drawn for its width: a new width draws it again
     var t = null, w = 0;
-    window.addEventListener("resize", function () {
+    if (typeof window !== "undefined" && window.addEventListener) window.addEventListener("resize", function () {
       clearTimeout(t);
       t = setTimeout(function () {
         var b = boxOf(host);
@@ -395,7 +395,7 @@ Suite.roster = (function () {
     });
   }
   function boxOf(host) {
-    var b = host.querySelector('[data-ro="body"]');
+    var b = host.querySelector && host.querySelector('[data-ro="body"]');
     return Math.round((b && b.clientWidth) || host.clientWidth || 390);
   }
 
@@ -403,7 +403,7 @@ Suite.roster = (function () {
     if (!host) return;
     host.__ro = m;
     // the field takes the desktop grid; set before the field is measured
-    host.classList.toggle("ro-wide", (m.view || "depth") === "depth" && !!(m.field && (m.field.offense || m.field.defense)));
+    if (host.classList) host.classList.toggle("ro-wide", (m.view || "depth") === "depth" && !!(m.field && (m.field.offense || m.field.defense)));
     m = Object.assign({}, m, { box: boxOf(host) });
     bind(host);
     if (!host.querySelector("[data-ro]")) {

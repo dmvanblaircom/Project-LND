@@ -1383,6 +1383,7 @@ details[open] > summary .ro-chev{transform:rotate(-135deg) translateY(-1px)}
 .df-lead{stroke:#fff;stroke-opacity:.5;stroke-width:1}
 .df-yd{font-family:var(--t-font-display);font-weight:700;letter-spacing:.08em;fill:#fff}
 .df-p{cursor:pointer;outline:none}
+.df-p:focus-visible{outline:3px solid var(--t-focus);outline-offset:3px;border-radius:6px}
 .df-p:focus-visible .df-mk{stroke:var(--t-focus);stroke-width:4}
 .df-p.sel .df-mk{stroke:#ffe7a0;stroke-width:4}
 .df-legend{display:flex;flex-wrap:wrap;gap:.3rem 1rem;margin:0;padding:.55rem .9rem .65rem;font-size:.75rem;color:var(--s-on-dark-2)}

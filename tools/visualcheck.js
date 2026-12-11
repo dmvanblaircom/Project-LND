@@ -547,14 +547,19 @@ var WIDTHS = (process.env.VISUAL_WIDTHS || "375,1280").split(",").map(Number).fi
               return { shown: !host.hidden, legacy: !!document.getElementById("legacy"), tabs: tabs, views: views,
                        cards: host.querySelectorAll(".ro-card").length, rows: host.querySelectorAll(".ro-row").length,
                        seg: [].map.call(host.querySelectorAll(".unit-seg a"), function (a) { return a.textContent.trim(); }),
+                       field: !!host.querySelector(".df"), st: !!host.querySelector(".df-st .ro-card"),
                        cut: [].filter.call(host.querySelectorAll(".ro-name"), function (n) { return n.scrollWidth > n.clientWidth + 1; }).length };
             });
             if (!ro.shown || ro.legacy) fail(label, "behaviour", "#screenRoster", "Roster is not the canonical screen");
             if (ro.views.length > 1 && ro.tabs.length !== ro.views.length) fail(label, "behaviour", ".view-tabs", "the view strip does not match the team's views " + ro.views.join());
             if (ro.views.length < 2 && ro.tabs.length) fail(label, "behaviour", ".view-tabs", "a one-view Roster shows a view strip");
             if (!ro.rows) fail(label, "behaviour", ".ro-row", "Roster shows no people");
-            if (ro.views[0] === "depth" && ro.seg.join("|") !== "Offense|Defense|Special Teams")
-              fail(label, "behaviour", ".unit-seg", "the unit control reads " + ro.seg.join(" | ") + ", not Offense | Defense | Special Teams");
+            // on the field (decision 0054): Offense | Defense, special teams
+            // listed under the field; as cards: all three units
+            var want = ro.field ? "Offense|Defense" : "Offense|Defense|Special Teams";
+            if (ro.views[0] === "depth" && ro.seg.join("|") !== want)
+              fail(label, "behaviour", ".unit-seg", "the unit control reads " + ro.seg.join(" | ") + ", not " + want.split("|").join(" | "));
+            if (ro.views[0] === "depth" && ro.field && !ro.st) fail(label, "behaviour", ".df-st", "special teams are not listed under the field");
             if (ro.cut) fail(label, "layout", ".ro-name", ro.cut + " player name(s) cut off");
           }
           if (screen === "schedule") {
