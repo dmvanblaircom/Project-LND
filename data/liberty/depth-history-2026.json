@@ -8054,7 +8054,7 @@
          "players": [
           {
            "no": "56",
-           "name": "Chris tian Williams",
+           "name": "Christian Williams",
            "cl": "5th"
           }
          ]
@@ -8393,7 +8393,7 @@
          "players": [
           {
            "no": "1",
-           "name": "Derr ell Farrrar",
+           "name": "Derrell Farrrar",
            "cl": "5th"
           }
          ]
@@ -8579,7 +8579,7 @@
          "players": [
           {
            "no": "3",
-           "name": "Ash ton Whitner",
+           "name": "Ashton Whitner",
            "cl": "5th"
           }
          ]
@@ -8900,16 +8900,6 @@
      "text": "Bryce Randolph now also listed at PR, second team"
     },
     {
-     "kind": "enters",
-     "name": "Chris tian Williams",
-     "text": "Chris tian Williams enters the depth chart at RT, first team"
-    },
-    {
-     "kind": "enters",
-     "name": "Derr ell Farrrar",
-     "text": "Derr ell Farrrar enters the depth chart at MLB, first team"
-    },
-    {
      "kind": "added",
      "name": "Myke Gunn",
      "text": "Myke Gunn now also listed at CB 1, second team"
@@ -8923,11 +8913,6 @@
      "kind": "down",
      "name": "Jayden Davis",
      "text": "Jayden Davis drops to second team at S 2"
-    },
-    {
-     "kind": "enters",
-     "name": "Ash ton Whitner",
-     "text": "Ash ton Whitner enters the depth chart at S 3, second team"
     },
     {
      "kind": "added",
@@ -8953,21 +8938,6 @@
      "kind": "up",
      "name": "Nathan Dinwiddie",
      "text": "Nathan Dinwiddie moves up to third team at PK"
-    },
-    {
-     "kind": "leaves",
-     "name": "Christian Williams",
-     "text": "Christian Williams is off the depth chart"
-    },
-    {
-     "kind": "leaves",
-     "name": "Derrell Farrrar",
-     "text": "Derrell Farrrar is off the depth chart"
-    },
-    {
-     "kind": "leaves",
-     "name": "Ashton Whitner",
-     "text": "Ashton Whitner is off the depth chart"
     }
    ]
   },
@@ -10032,38 +10002,7 @@
      ]
     }
    ],
-   "changes": [
-    {
-     "kind": "enters",
-     "name": "Christian Williams",
-     "text": "Christian Williams enters the depth chart at RT, first team"
-    },
-    {
-     "kind": "enters",
-     "name": "Derrell Farrrar",
-     "text": "Derrell Farrrar enters the depth chart at MLB, first team"
-    },
-    {
-     "kind": "enters",
-     "name": "Ashton Whitner",
-     "text": "Ashton Whitner enters the depth chart at S 3, second team"
-    },
-    {
-     "kind": "leaves",
-     "name": "Chris tian Williams",
-     "text": "Chris tian Williams is off the depth chart"
-    },
-    {
-     "kind": "leaves",
-     "name": "Derr ell Farrrar",
-     "text": "Derr ell Farrrar is off the depth chart"
-    },
-    {
-     "kind": "leaves",
-     "name": "Ash ton Whitner",
-     "text": "Ash ton Whitner is off the depth chart"
-    }
-   ]
+   "changes": []
   },
   {
    "schema": 2,
@@ -10282,7 +10221,7 @@
          "players": [
           {
            "no": "56",
-           "name": "Chris tian Williams",
+           "name": "Christian Williams",
            "cl": "5th"
           }
          ]
@@ -10621,7 +10560,7 @@
          "players": [
           {
            "no": "1",
-           "name": "Derr ell Farrrar",
+           "name": "Derrell Farrrar",
            "cl": "5th"
           }
          ]
@@ -10797,7 +10736,7 @@
          "players": [
           {
            "no": "3",
-           "name": "Ash ton Whitner",
+           "name": "Ashton Whitner",
            "cl": "5th"
           }
          ]
@@ -11119,11 +11058,6 @@
      "text": "Refeno Vangates moves up to second team at WR 2"
     },
     {
-     "kind": "enters",
-     "name": "Chris tian Williams",
-     "text": "Chris tian Williams enters the depth chart at RT, first team"
-    },
-    {
      "kind": "up",
      "name": "Jaylin Belford",
      "text": "Jaylin Belford moves up to first team at A"
@@ -11139,11 +11073,6 @@
      "text": "Samuel Cohen drops to third team at DE"
     },
     {
-     "kind": "enters",
-     "name": "Derr ell Farrrar",
-     "text": "Derr ell Farrrar enters the depth chart at MLB, first team"
-    },
-    {
      "kind": "up",
      "name": "Deuce Spurlock",
      "text": "Deuce Spurlock moves up to first team at WLB"
@@ -11152,11 +11081,6 @@
      "kind": "up",
      "name": "Kyle Ferm",
      "text": "Kyle Ferm moves up to first team at WLB"
-    },
-    {
-     "kind": "enters",
-     "name": "Ash ton Whitner",
-     "text": "Ash ton Whitner enters the depth chart at S 3, second team"
     },
     {
      "kind": "down",
@@ -11172,21 +11096,6 @@
      "kind": "removed",
      "name": "Bryce Randolph",
      "text": "Bryce Randolph no longer listed at WR 2"
-    },
-    {
-     "kind": "leaves",
-     "name": "Christian Williams",
-     "text": "Christian Williams is off the depth chart"
-    },
-    {
-     "kind": "leaves",
-     "name": "Derrell Farrrar",
-     "text": "Derrell Farrrar is off the depth chart"
-    },
-    {
-     "kind": "leaves",
-     "name": "Ashton Whitner",
-     "text": "Ashton Whitner is off the depth chart"
     }
    ]
   },
@@ -11407,7 +11316,7 @@
          "players": [
           {
            "no": "56",
-           "name": "Chris tian Williams",
+           "name": "Christian Williams",
            "cl": "5th"
           }
          ]
@@ -11746,7 +11655,7 @@
          "players": [
           {
            "no": "1",
-           "name": "Derr ell Farrrar",
+           "name": "Derrell Farrrar",
            "cl": "5th"
           }
          ]
@@ -11922,7 +11831,7 @@
          "players": [
           {
            "no": "3",
-           "name": "Ash ton Whitner",
+           "name": "Ashton Whitner",
            "cl": "5th"
           }
          ]
@@ -12446,7 +12355,7 @@
          "players": [
           {
            "no": "56",
-           "name": "Chris tian Williams",
+           "name": "Christian Williams",
            "cl": "5th"
           }
          ]
@@ -12790,7 +12699,7 @@
          "players": [
           {
            "no": "1",
-           "name": "Derr ell Farrrar",
+           "name": "Derrell Farrrar",
            "cl": "5th"
           }
          ]
@@ -12966,7 +12875,7 @@
          "players": [
           {
            "no": "3",
-           "name": "Ash ton Whitner",
+           "name": "Ashton Whitner",
            "cl": "5th"
           }
          ]

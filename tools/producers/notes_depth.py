@@ -204,6 +204,33 @@ def ours(units, names):
     return len(ps & set(names)) / float(len(ps) or 1)
 
 
+SPLIT = re.compile(r"\b[A-Z][a-z]* [a-z]")
+
+
+def reconcile(charts):
+    """A name still split in one chart ("Chris tian Williams") takes the
+    spelling the same player has, whole, in another chart of the season - so
+    the history never counts one player as two (Codex, #323). Returns how
+    many it put back."""
+    good = {}
+    for c in charts:
+        for u in c["units"]:
+            for s in u["slots"]:
+                for lv in s["levels"]:
+                    for p in lv["players"]:
+                        if not SPLIT.search(p["name"]):
+                            good.setdefault(fold(p["name"]), p["name"])
+    fixed = 0
+    for c in charts:
+        for u in c["units"]:
+            for s in u["slots"]:
+                for lv in s["levels"]:
+                    for p in lv["players"]:
+                        if SPLIT.search(p["name"]) and good.get(fold(p["name"])):
+                            p["name"], fixed = good[fold(p["name"])], fixed + 1
+    return fixed
+
+
 def game_of(text, day, games, us):
     """The game a chart is for: its own heading (in the schedule's spelling
     where the schedule has that opponent), else the first game on the
@@ -307,6 +334,11 @@ def main(args):
     for c in charts:
         by_game[c["game"]] = c
     charts = [c for c in charts if by_game[c["game"]] is c]
+    n_fixed = reconcile(charts)
+    if n_fixed:
+        log("  %d split names given the spelling they have elsewhere in the season" % n_fixed)
+    for c in charts:
+        c["battles"] = twodeep.battles(c["units"])
     for i, c in enumerate(charts):
         c["changes"] = twodeep.diff(c["units"], charts[i - 1]["units"] if i else None)
 

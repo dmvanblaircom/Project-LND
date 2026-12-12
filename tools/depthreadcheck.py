@@ -86,5 +86,17 @@ ok(all(p["cl"] in ("Fr.", "So.", "Jr.", "Sr.", "Gr.", "5th", "6th", "R-Fr.", "R-
        for c in (al, ia, nv, tt, ga, au, sm) for u in c["units"] for s in u["slots"] for lv in s["levels"] for p in lv["players"]),
    "every class in one form (Fr. So. Jr. Sr. Gr. 5th 6th)")
 
+print("a name split in one week takes its spelling from another (Codex, #323)")
+import notes_depth  # noqa: E402
+def one(name):
+    return {"units": [{"unit": "Offense", "slots": [{"label": "RT", "ordinal": 1, "levels": [{"level": 1, "players": [{"no": "56", "name": name}]}]}]}]}
+weeks = [one("Christian Williams"), one("Chris tian Williams")]
+ok(notes_depth.reconcile(weeks) == 1 and weeks[1]["units"][0]["slots"][0]["levels"][0]["players"][0]["name"] == "Christian Williams",
+   "\"Chris tian Williams\" in a later week is the Christian Williams of an earlier one")
+import json as _json
+_lib = _json.load(open(os.path.join(HERE, "..", "data", "liberty", "depth-history.json")))
+_split = [p["name"] for c in _lib["snapshots"] for u in c["units"] for s_ in u["slots"] for lv in s_["levels"] for p in lv["players"] if notes_depth.SPLIT.search(p["name"])]
+ok(not _split, "Liberty's season as committed has no name split apart%s" % (" (" + ", ".join(_split[:3]) + ")" if _split else ""))
+
 print("\n" + ("%d check(s) FAILED" % failures if failures else "every surveyed layout reads into the depth chart's shape"))
 sys.exit(1 if failures else 0)
