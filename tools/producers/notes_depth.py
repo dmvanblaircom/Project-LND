@@ -187,6 +187,13 @@ def repair(units, names):
                         bare = fold(" ".join(w for w in p["name"].split() if not (len(w) > 2 and w.isupper())))
                         if bare in names:
                             p["name"], fixed = names[bare], fixed + 1
+                        else:
+                            # not on the roster (a walk-on, a freshman ESPN
+                            # lacks): a capital and a letter or two split off
+                            # the rest of its word ("Z eke", "Br enton") joined
+                            joined = re.sub(r"\b([A-Z][a-z]?) ([a-z]{2,})\b", r"\1\2", p["name"])
+                            if joined != p["name"]:
+                                p["name"], fixed = joined, fixed + 1
     return fixed
 
 
