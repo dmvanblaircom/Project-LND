@@ -2,7 +2,7 @@
  "schema": 2,
  "team": "ul-monroe",
  "season": 2026,
- "updated": "2026-12-12T13:40:17.267645+00:00",
+ "updated": "2026-12-12T15:42:19.280171+00:00",
  "snapshots": [
   {
    "schema": 2,
@@ -8243,13 +8243,13 @@
    "team": "ul-monroe",
    "capability": "depth",
    "tier": "official",
-   "sourceUrl": "https://ulmwarhawks.com/documents/2026/11/20/2026_ULM_FB_Notes_11.2.pdf",
-   "pdf": "https://ulmwarhawks.com/services/download_file.ashx?file_location=https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/ulm.sidearmsports.com/documents/2026/11/20/2026_ULM_FB_Notes_11.2.pdf",
+   "sourceUrl": "https://ulmwarhawks.com/documents/2026/11/20/2026_ULM_FB_Notes_11.pdf",
+   "pdf": "https://ulmwarhawks.com/services/download_file.ashx?file_location=https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/ulm.sidearmsports.com/documents/2026/11/20/2026_ULM_FB_Notes_11.pdf",
    "sourceLabel": "ulmwarhawks.com",
    "publishedAt": "2026-11-20",
    "title": "Depth chart - at App State",
    "game": "at App State",
-   "fetchedAt": "2026-12-12T13:40:17.267645+00:00",
+   "fetchedAt": "2026-12-12T15:42:19.280171+00:00",
    "units": [
     {
      "unit": "Offense",

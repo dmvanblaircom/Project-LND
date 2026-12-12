@@ -3,13 +3,13 @@
  "team": "liberty",
  "capability": "depth",
  "tier": "official",
- "sourceUrl": "https://libertyflames.com/documents/2026/11/30/2026_Football_Notes_-_Game_13_-_Jax_State__Depth_Chart_.pdf",
- "pdf": "https://libertyflames.com/documents/download/2026/11/30/2026_Football_Notes_-_Game_13_-_Jax_State__Depth_Chart_.pdf",
+ "sourceUrl": "https://libertyflames.com/documents/2026/11/30/2026_Football_Notes_-_Game_13_-_Jax_State.pdf",
+ "pdf": "https://libertyflames.com/documents/download/2026/11/30/2026_Football_Notes_-_Game_13_-_Jax_State.pdf",
  "sourceLabel": "libertyflames.com",
  "publishedAt": "2026-11-30",
  "title": "Depth chart - vs Jacksonville State",
  "game": "vs Jacksonville State",
- "fetchedAt": "2026-12-12T13:38:14.728345+00:00",
+ "fetchedAt": "2026-12-12T15:38:23.124009+00:00",
  "units": [
   {
    "unit": "Offense",

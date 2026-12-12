@@ -2,20 +2,20 @@
  "schema": 2,
  "team": "liberty",
  "season": 2026,
- "updated": "2026-12-12T13:38:14.728345+00:00",
+ "updated": "2026-12-12T15:38:23.124009+00:00",
  "snapshots": [
   {
    "schema": 2,
    "team": "liberty",
    "capability": "depth",
    "tier": "official",
-   "sourceUrl": "https://libertyflames.com/documents/2026/9/8/2026_Football_Notes_-_Game_2_-_Gardner-Webb__Depth_Chart_.pdf",
-   "pdf": "https://libertyflames.com/documents/download/2026/9/8/2026_Football_Notes_-_Game_2_-_Gardner-Webb__Depth_Chart_.pdf",
+   "sourceUrl": "https://libertyflames.com/documents/2026/9/8/2026_Football_Notes_-_Game_2_-_Gardner-Webb.pdf",
+   "pdf": "https://libertyflames.com/documents/download/2026/9/8/2026_Football_Notes_-_Game_2_-_Gardner-Webb.pdf",
    "sourceLabel": "libertyflames.com",
    "publishedAt": "2026-09-08",
    "title": "Depth chart - vs Gardner-Webb",
    "game": "vs Gardner-Webb",
-   "fetchedAt": "2026-12-12T13:38:14.728345+00:00",
+   "fetchedAt": "2026-12-12T15:38:23.124009+00:00",
    "units": [
     {
      "unit": "Offense",
@@ -1085,13 +1085,13 @@
    "team": "liberty",
    "capability": "depth",
    "tier": "official",
-   "sourceUrl": "https://libertyflames.com/documents/2026/9/15/2026_Football_Notes_-_Game_3_-_Ball_State__Depth_Chart_.pdf",
-   "pdf": "https://libertyflames.com/documents/download/2026/9/15/2026_Football_Notes_-_Game_3_-_Ball_State__Depth_Chart_.pdf",
+   "sourceUrl": "https://libertyflames.com/documents/2026/9/15/2026_Football_Notes_-_Game_3_-_Ball_State.pdf",
+   "pdf": "https://libertyflames.com/documents/download/2026/9/15/2026_Football_Notes_-_Game_3_-_Ball_State.pdf",
    "sourceLabel": "libertyflames.com",
    "publishedAt": "2026-09-15",
    "title": "Depth chart - vs Ball State",
    "game": "vs Ball State",
-   "fetchedAt": "2026-12-12T13:38:14.728345+00:00",
+   "fetchedAt": "2026-12-12T15:38:23.124009+00:00",
    "units": [
     {
      "unit": "Special Teams",
@@ -2241,13 +2241,13 @@
    "team": "liberty",
    "capability": "depth",
    "tier": "official",
-   "sourceUrl": "https://libertyflames.com/documents/2026/9/21/2026_Football_Notes_-_Game_4_-_Coastal_Carolina__Depth_Chart_.pdf",
-   "pdf": "https://libertyflames.com/documents/download/2026/9/21/2026_Football_Notes_-_Game_4_-_Coastal_Carolina__Depth_Chart_.pdf",
+   "sourceUrl": "https://libertyflames.com/documents/2026/9/21/2026_Football_Notes_-_Game_4_-_Coastal_Carolina.pdf",
+   "pdf": "https://libertyflames.com/documents/download/2026/9/21/2026_Football_Notes_-_Game_4_-_Coastal_Carolina.pdf",
    "sourceLabel": "libertyflames.com",
    "publishedAt": "2026-09-21",
    "title": "Depth chart - at Coastal Carolina",
    "game": "at Coastal Carolina",
-   "fetchedAt": "2026-12-12T13:38:14.728345+00:00",
+   "fetchedAt": "2026-12-12T15:38:23.124009+00:00",
    "units": [
     {
      "unit": "Special Teams",
@@ -3411,215 +3411,14 @@
    "team": "liberty",
    "capability": "depth",
    "tier": "official",
-   "sourceUrl": "https://libertyflames.com/documents/2026/9/29/2026_Football_Notes_-_Game_5_-_Delaware__Depth_Chart_.pdf",
-   "pdf": "https://libertyflames.com/documents/download/2026/9/29/2026_Football_Notes_-_Game_5_-_Delaware__Depth_Chart_.pdf",
+   "sourceUrl": "https://libertyflames.com/documents/2026/9/29/2026_Football_Notes_-_Game_5_-_Delaware.pdf",
+   "pdf": "https://libertyflames.com/documents/download/2026/9/29/2026_Football_Notes_-_Game_5_-_Delaware.pdf",
    "sourceLabel": "libertyflames.com",
    "publishedAt": "2026-09-29",
    "title": "Depth chart - at Delaware",
    "game": "at Delaware",
-   "fetchedAt": "2026-12-12T13:38:14.728345+00:00",
+   "fetchedAt": "2026-12-12T15:38:23.124009+00:00",
    "units": [
-    {
-     "unit": "Special Teams",
-     "slots": [
-      {
-       "label": "PK",
-       "ordinal": 1,
-       "levels": [
-        {
-         "level": 1,
-         "players": [
-          {
-           "no": "42",
-           "name": "Chase Reeves",
-           "cl": "6th"
-          }
-         ]
-        },
-        {
-         "level": 2,
-         "players": [
-          {
-           "no": "98",
-           "name": "Tyler Black",
-           "cl": "Jr."
-          }
-         ]
-        },
-        {
-         "level": 3,
-         "players": [
-          {
-           "no": "98",
-           "name": "Tyler Black",
-           "cl": "Jr."
-          }
-         ]
-        },
-        {
-         "level": 4,
-         "players": [
-          {
-           "no": "42",
-           "name": "Chase Reeves",
-           "cl": "6th"
-          }
-         ]
-        }
-       ]
-      },
-      {
-       "label": "P",
-       "ordinal": 1,
-       "levels": [
-        {
-         "level": 1,
-         "players": [
-          {
-           "no": "49",
-           "name": "Sam Crossan",
-           "cl": "Jr."
-          }
-         ]
-        },
-        {
-         "level": 2,
-         "players": [
-          {
-           "no": "42",
-           "name": "Chase Reeves",
-           "cl": "6th"
-          }
-         ]
-        }
-       ]
-      },
-      {
-       "label": "H",
-       "ordinal": 1,
-       "levels": [
-        {
-         "level": 1,
-         "players": [
-          {
-           "no": "49",
-           "name": "Sam Crossan",
-           "cl": "Jr."
-          }
-         ]
-        },
-        {
-         "level": 2,
-         "players": [
-          {
-           "no": "27",
-           "name": "Clayton Shepler",
-           "cl": "Sr."
-          }
-         ]
-        }
-       ]
-      },
-      {
-       "label": "LS",
-       "ordinal": 1,
-       "levels": [
-        {
-         "level": 1,
-         "players": [
-          {
-           "no": "41",
-           "name": "Greg Rivera",
-           "cl": "5th"
-          }
-         ]
-        },
-        {
-         "level": 2,
-         "players": [
-          {
-           "no": "45",
-           "name": "Cayden Comer",
-           "cl": "So."
-          }
-         ]
-        }
-       ]
-      },
-      {
-       "label": "KR",
-       "ordinal": 1,
-       "levels": [
-        {
-         "level": 1,
-         "players": [
-          {
-           "no": "10",
-           "name": "Jon Monteiro",
-           "cl": "Jr."
-          }
-         ]
-        },
-        {
-         "level": 2,
-         "players": [
-          {
-           "no": "7",
-           "name": "Izaiah Guy",
-           "cl": "5th"
-          }
-         ]
-        },
-        {
-         "level": 3,
-         "players": [
-          {
-           "no": "10",
-           "name": "Ronald Moore Jr.",
-           "cl": "Jr."
-          }
-         ]
-        },
-        {
-         "level": 4,
-         "players": [
-          {
-           "no": "0",
-           "name": "Jaylon Coleman",
-           "cl": "So."
-          }
-         ]
-        }
-       ]
-      },
-      {
-       "label": "PR",
-       "ordinal": 1,
-       "levels": [
-        {
-         "level": 1,
-         "players": [
-          {
-           "no": "2",
-           "name": "Makai Jackson",
-           "cl": "5th"
-          }
-         ]
-        },
-        {
-         "level": 2,
-         "players": [
-          {
-           "no": "1",
-           "name": "Darius Copeland",
-           "cl": "Sr."
-          }
-         ]
-        }
-       ]
-      }
-     ]
-    },
     {
      "unit": "Offense",
      "slots": [
@@ -4015,6 +3814,207 @@
            "no": "18",
            "name": "Jachin Davis",
            "cl": "Fr."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": "Special Teams",
+     "slots": [
+      {
+       "label": "PK",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "42",
+           "name": "Chase Reeves",
+           "cl": "6th"
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "98",
+           "name": "Tyler Black",
+           "cl": "Jr."
+          }
+         ]
+        },
+        {
+         "level": 3,
+         "players": [
+          {
+           "no": "98",
+           "name": "Tyler Black",
+           "cl": "Jr."
+          }
+         ]
+        },
+        {
+         "level": 4,
+         "players": [
+          {
+           "no": "42",
+           "name": "Chase Reeves",
+           "cl": "6th"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "P",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "49",
+           "name": "Sam Crossan",
+           "cl": "Jr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "42",
+           "name": "Chase Reeves",
+           "cl": "6th"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "H",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "49",
+           "name": "Sam Crossan",
+           "cl": "Jr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "27",
+           "name": "Clayton Shepler",
+           "cl": "Sr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "LS",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "41",
+           "name": "Greg Rivera",
+           "cl": "5th"
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "45",
+           "name": "Cayden Comer",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "KR",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "10",
+           "name": "Jon Monteiro",
+           "cl": "Jr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "7",
+           "name": "Izaiah Guy",
+           "cl": "5th"
+          }
+         ]
+        },
+        {
+         "level": 3,
+         "players": [
+          {
+           "no": "10",
+           "name": "Ronald Moore Jr.",
+           "cl": "Jr."
+          }
+         ]
+        },
+        {
+         "level": 4,
+         "players": [
+          {
+           "no": "0",
+           "name": "Jaylon Coleman",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "PR",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "2",
+           "name": "Makai Jackson",
+           "cl": "5th"
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "1",
+           "name": "Darius Copeland",
+           "cl": "Sr."
           }
          ]
         }
@@ -4479,16 +4479,6 @@
      "text": "Jon Monteiro drops to second team at WR 1"
     },
     {
-     "kind": "added",
-     "name": "Ronald Moore Jr.",
-     "text": "Ronald Moore Jr. now also listed at KR, third team"
-    },
-    {
-     "kind": "down",
-     "name": "Jaylon Coleman",
-     "text": "Jaylon Coleman drops to level 4 at KR"
-    },
-    {
      "kind": "down",
      "name": "Rashawn Cunningham",
      "text": "Rashawn Cunningham drops to third team at WR 1"
@@ -4502,6 +4492,16 @@
      "kind": "down",
      "name": "Nasir Newkirk",
      "text": "Nasir Newkirk drops to third team at WR 3"
+    },
+    {
+     "kind": "down",
+     "name": "Jaylon Coleman",
+     "text": "Jaylon Coleman drops to level 4 at KR"
+    },
+    {
+     "kind": "added",
+     "name": "Ronald Moore Jr.",
+     "text": "Ronald Moore Jr. now also listed at KR, third team"
     },
     {
      "kind": "up",
@@ -4535,13 +4535,13 @@
    "team": "liberty",
    "capability": "depth",
    "tier": "official",
-   "sourceUrl": "https://libertyflames.com/documents/2026/10/5/2026_Football_Notes_-_Game_6_-_Sam_Houston__Depth_Chart_.pdf",
-   "pdf": "https://libertyflames.com/documents/download/2026/10/5/2026_Football_Notes_-_Game_6_-_Sam_Houston__Depth_Chart_.pdf",
+   "sourceUrl": "https://libertyflames.com/documents/2026/10/5/2026_Football_Notes_-_Game_6_-_Sam_Houston.pdf",
+   "pdf": "https://libertyflames.com/documents/download/2026/10/5/2026_Football_Notes_-_Game_6_-_Sam_Houston.pdf",
    "sourceLabel": "libertyflames.com",
    "publishedAt": "2026-10-05",
    "title": "Depth chart - vs Sam Houston",
    "game": "vs Sam Houston",
-   "fetchedAt": "2026-12-12T13:38:14.728345+00:00",
+   "fetchedAt": "2026-12-12T15:38:23.124009+00:00",
    "units": [
     {
      "unit": "Offense",
@@ -4941,207 +4941,6 @@
      ]
     },
     {
-     "unit": "Special Teams",
-     "slots": [
-      {
-       "label": "PK",
-       "ordinal": 1,
-       "levels": [
-        {
-         "level": 1,
-         "players": [
-          {
-           "no": "42",
-           "name": "Chase Reeves",
-           "cl": "6th"
-          }
-         ]
-        },
-        {
-         "level": 2,
-         "players": [
-          {
-           "no": "98",
-           "name": "Tyler Black",
-           "cl": "Jr."
-          }
-         ]
-        },
-        {
-         "level": 3,
-         "players": [
-          {
-           "no": "98",
-           "name": "Tyler Black",
-           "cl": "Jr."
-          }
-         ]
-        },
-        {
-         "level": 4,
-         "players": [
-          {
-           "no": "42",
-           "name": "Chase Reeves",
-           "cl": "6th"
-          }
-         ]
-        }
-       ]
-      },
-      {
-       "label": "P",
-       "ordinal": 1,
-       "levels": [
-        {
-         "level": 1,
-         "players": [
-          {
-           "no": "49",
-           "name": "Sam Crossan",
-           "cl": "Jr."
-          }
-         ]
-        },
-        {
-         "level": 2,
-         "players": [
-          {
-           "no": "42",
-           "name": "Chase Reeves",
-           "cl": "6th"
-          }
-         ]
-        }
-       ]
-      },
-      {
-       "label": "H",
-       "ordinal": 1,
-       "levels": [
-        {
-         "level": 1,
-         "players": [
-          {
-           "no": "49",
-           "name": "Sam Crossan",
-           "cl": "Jr."
-          }
-         ]
-        },
-        {
-         "level": 2,
-         "players": [
-          {
-           "no": "27",
-           "name": "Clayton Shepler",
-           "cl": "Sr."
-          }
-         ]
-        }
-       ]
-      },
-      {
-       "label": "LS",
-       "ordinal": 1,
-       "levels": [
-        {
-         "level": 1,
-         "players": [
-          {
-           "no": "41",
-           "name": "Greg Rivera",
-           "cl": "5th"
-          }
-         ]
-        },
-        {
-         "level": 2,
-         "players": [
-          {
-           "no": "45",
-           "name": "Cayden Comer",
-           "cl": "So."
-          }
-         ]
-        }
-       ]
-      },
-      {
-       "label": "KR",
-       "ordinal": 1,
-       "levels": [
-        {
-         "level": 1,
-         "players": [
-          {
-           "no": "10",
-           "name": "Jon Monteiro",
-           "cl": "Jr."
-          }
-         ]
-        },
-        {
-         "level": 2,
-         "players": [
-          {
-           "no": "7",
-           "name": "Izaiah Guy",
-           "cl": "5th"
-          }
-         ]
-        },
-        {
-         "level": 3,
-         "players": [
-          {
-           "no": "10",
-           "name": "Ronald Moore Jr.",
-           "cl": "Jr."
-          }
-         ]
-        },
-        {
-         "level": 4,
-         "players": [
-          {
-           "no": "0",
-           "name": "Jaylon Coleman",
-           "cl": "So."
-          }
-         ]
-        }
-       ]
-      },
-      {
-       "label": "PR",
-       "ordinal": 1,
-       "levels": [
-        {
-         "level": 1,
-         "players": [
-          {
-           "no": "2",
-           "name": "Makai Jackson",
-           "cl": "5th"
-          }
-         ]
-        },
-        {
-         "level": 2,
-         "players": [
-          {
-           "no": "1",
-           "name": "Darius Copeland",
-           "cl": "Sr."
-          }
-         ]
-        }
-       ]
-      }
-     ]
-    },
-    {
      "unit": "Defense",
      "slots": [
       {
@@ -5522,6 +5321,207 @@
        ]
       }
      ]
+    },
+    {
+     "unit": "Special Teams",
+     "slots": [
+      {
+       "label": "PK",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "42",
+           "name": "Chase Reeves",
+           "cl": "6th"
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "98",
+           "name": "Tyler Black",
+           "cl": "Jr."
+          }
+         ]
+        },
+        {
+         "level": 3,
+         "players": [
+          {
+           "no": "98",
+           "name": "Tyler Black",
+           "cl": "Jr."
+          }
+         ]
+        },
+        {
+         "level": 4,
+         "players": [
+          {
+           "no": "42",
+           "name": "Chase Reeves",
+           "cl": "6th"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "P",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "49",
+           "name": "Sam Crossan",
+           "cl": "Jr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "42",
+           "name": "Chase Reeves",
+           "cl": "6th"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "H",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "49",
+           "name": "Sam Crossan",
+           "cl": "Jr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "27",
+           "name": "Clayton Shepler",
+           "cl": "Sr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "LS",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "41",
+           "name": "Greg Rivera",
+           "cl": "5th"
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "45",
+           "name": "Cayden Comer",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "KR",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "10",
+           "name": "Jon Monteiro",
+           "cl": "Jr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "7",
+           "name": "Izaiah Guy",
+           "cl": "5th"
+          }
+         ]
+        },
+        {
+         "level": 3,
+         "players": [
+          {
+           "no": "10",
+           "name": "Ronald Moore Jr.",
+           "cl": "Jr."
+          }
+         ]
+        },
+        {
+         "level": 4,
+         "players": [
+          {
+           "no": "0",
+           "name": "Jaylon Coleman",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "PR",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "2",
+           "name": "Makai Jackson",
+           "cl": "5th"
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "1",
+           "name": "Darius Copeland",
+           "cl": "Sr."
+          }
+         ]
+        }
+       ]
+      }
+     ]
     }
    ],
    "battles": [
@@ -5619,13 +5619,13 @@
    "team": "liberty",
    "capability": "depth",
    "tier": "official",
-   "sourceUrl": "https://libertyflames.com/documents/2026/10/19/2026_Football_Notes_-_Game_7_-_Kennesaw_State__Depth_Chart_.pdf",
-   "pdf": "https://libertyflames.com/documents/download/2026/10/19/2026_Football_Notes_-_Game_7_-_Kennesaw_State__Depth_Chart_.pdf",
+   "sourceUrl": "https://libertyflames.com/documents/2026/10/19/2026_Football_Notes_-_Game_7_-_Kennesaw_State.pdf",
+   "pdf": "https://libertyflames.com/documents/download/2026/10/19/2026_Football_Notes_-_Game_7_-_Kennesaw_State.pdf",
    "sourceLabel": "libertyflames.com",
    "publishedAt": "2026-10-19",
    "title": "Depth chart - at Kennesaw State",
    "game": "at Kennesaw State",
-   "fetchedAt": "2026-12-12T13:38:14.728345+00:00",
+   "fetchedAt": "2026-12-12T15:38:23.124009+00:00",
    "units": [
     {
      "unit": "Offense",
@@ -6693,13 +6693,13 @@
    "team": "liberty",
    "capability": "depth",
    "tier": "official",
-   "sourceUrl": "https://libertyflames.com/documents/2026/10/27/2026_Football_Notes_-_Game_8_-_FIU__Depth_Chart_.pdf",
-   "pdf": "https://libertyflames.com/documents/download/2026/10/27/2026_Football_Notes_-_Game_8_-_FIU__Depth_Chart_.pdf",
+   "sourceUrl": "https://libertyflames.com/documents/2026/10/27/2026_Football_Notes_-_Game_8_-_FIU.pdf",
+   "pdf": "https://libertyflames.com/documents/download/2026/10/27/2026_Football_Notes_-_Game_8_-_FIU.pdf",
    "sourceLabel": "libertyflames.com",
    "publishedAt": "2026-10-27",
    "title": "Depth chart - vs Florida International",
    "game": "vs Florida International",
-   "fetchedAt": "2026-12-12T13:38:14.728345+00:00",
+   "fetchedAt": "2026-12-12T15:38:23.124009+00:00",
    "units": [
     {
      "unit": "Offense",
@@ -7832,13 +7832,13 @@
    "team": "liberty",
    "capability": "depth",
    "tier": "official",
-   "sourceUrl": "https://libertyflames.com/documents/2026/11/3/2026_Football_Notes_-_Game_9_-_NM_State__Depth_Chart_.pdf",
-   "pdf": "https://libertyflames.com/documents/download/2026/11/3/2026_Football_Notes_-_Game_9_-_NM_State__Depth_Chart_.pdf",
+   "sourceUrl": "https://libertyflames.com/documents/2026/11/3/2026_Football_Notes_-_Game_9_-_NM_State.pdf",
+   "pdf": "https://libertyflames.com/documents/download/2026/11/3/2026_Football_Notes_-_Game_9_-_NM_State.pdf",
    "sourceLabel": "libertyflames.com",
    "publishedAt": "2026-11-03",
    "title": "Depth chart - at New Mexico State",
    "game": "at New Mexico State",
-   "fetchedAt": "2026-12-12T13:38:14.728345+00:00",
+   "fetchedAt": "2026-12-12T15:38:23.124009+00:00",
    "units": [
     {
      "unit": "Offense",
@@ -8946,13 +8946,13 @@
    "team": "liberty",
    "capability": "depth",
    "tier": "official",
-   "sourceUrl": "https://libertyflames.com/documents/2026/11/10/2026_Football_Notes_-_Game_10_-_Middle_Tennessee__Depth_Chart_.pdf",
-   "pdf": "https://libertyflames.com/documents/download/2026/11/10/2026_Football_Notes_-_Game_10_-_Middle_Tennessee__Depth_Chart_.pdf",
+   "sourceUrl": "https://libertyflames.com/documents/2026/11/10/2026_Football_Notes_-_Game_10_-_Middle_Tennessee__Full_Size_.pdf",
+   "pdf": "https://libertyflames.com/documents/download/2026/11/10/2026_Football_Notes_-_Game_10_-_Middle_Tennessee__Full_Size_.pdf",
    "sourceLabel": "libertyflames.com",
    "publishedAt": "2026-11-10",
    "title": "Depth chart - vs Middle Tennessee",
    "game": "vs Middle Tennessee",
-   "fetchedAt": "2026-12-12T13:38:14.728345+00:00",
+   "fetchedAt": "2026-12-12T15:38:23.124009+00:00",
    "units": [
     {
      "unit": "Offense",
@@ -12153,13 +12153,13 @@
    "team": "liberty",
    "capability": "depth",
    "tier": "official",
-   "sourceUrl": "https://libertyflames.com/documents/2026/11/30/2026_Football_Notes_-_Game_13_-_Jax_State__Depth_Chart_.pdf",
-   "pdf": "https://libertyflames.com/documents/download/2026/11/30/2026_Football_Notes_-_Game_13_-_Jax_State__Depth_Chart_.pdf",
+   "sourceUrl": "https://libertyflames.com/documents/2026/11/30/2026_Football_Notes_-_Game_13_-_Jax_State.pdf",
+   "pdf": "https://libertyflames.com/documents/download/2026/11/30/2026_Football_Notes_-_Game_13_-_Jax_State.pdf",
    "sourceLabel": "libertyflames.com",
    "publishedAt": "2026-11-30",
    "title": "Depth chart - vs Jacksonville State",
    "game": "vs Jacksonville State",
-   "fetchedAt": "2026-12-12T13:38:14.728345+00:00",
+   "fetchedAt": "2026-12-12T15:38:23.124009+00:00",
    "units": [
     {
      "unit": "Offense",
