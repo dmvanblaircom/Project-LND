@@ -270,6 +270,8 @@ def platform(team, cfg):
         apis.append(u)
     out["apis"] = apis[:12]
     out["notes_words"] = len(re.findall(r"game\s*notes", page, re.I))
+    out["snips"] = [re.sub(r"\s+", " ", page[max(0, m.start() - 220):m.end() + 120]) for m in list(re.finditer(r"game\s*notes", page, re.I))[-3:]]
+    out["pdf_snips"] = [re.sub(r"\s+", " ", page[max(0, m.start() - 160):m.end() + 20]) for m in list(re.finditer(r"\.pdf", page, re.I))[-3:]]
     out["pdfs"] = len(re.findall(r"\.pdf", page, re.I))
     return out
 
@@ -300,7 +302,13 @@ def main():
                 continue
             print("   built   %s %s; %s bytes; 'game notes' x%s; .pdf x%s" % (",".join(p["signs"]) or "?", p["generator"], p["bytes"], p["notes_words"], p["pdfs"]))
             for u in p["apis"]:
+                if "/promotions/" in u:
+                    continue
                 print("      api %s" % u[:150])
+            for x in p.get("snips") or []:
+                print("      notes~ %s" % x[:340])
+            for x in p.get("pdf_snips") or []:
+                print("      pdf~ %s" % x[:200])
         print("\n==== platforms")
         from collections import Counter
         c = Counter(",".join(p.get("signs") or ["?"]) for _, p in got)
