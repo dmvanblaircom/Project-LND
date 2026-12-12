@@ -30,6 +30,10 @@ on:
         description: "Survey depth chart sources (ESPN, the school's site, its newest notes) for the teams named, or every team"
         default: false
         type: boolean
+      platform:
+        description: "With depth: only report what each notes page is built with and the data addresses it names"
+        default: false
+        type: boolean
 
 permissions:
   contents: read
@@ -48,9 +52,10 @@ jobs:
           SAMPLE: ${{ inputs.sample }}
           READER: ${{ inputs.reader }}
           DEPTH: ${{ inputs.depth }}
+          PLATFORM: ${{ inputs.platform }}
         run: |
           if [ "$DEPTH" = true ]; then
-            python3 tools/depth_survey.py --teams "$TEAMS" --deep
+            python3 tools/depth_survey.py --teams "$TEAMS" $([ "$PLATFORM" = true ] && echo --platform || echo --deep)
           elif [ "$READER" = true ]; then
             for t in $(printf '%s' "$TEAMS" | tr ',' ' '); do
               case "$t" in *[!a-z0-9-]*) echo "not a team id: skipped"; continue;; esac

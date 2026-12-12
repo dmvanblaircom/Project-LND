@@ -240,11 +240,45 @@ def survey(team, season):
 
 DEEP = False
 
+SIGNS = [("sidearm", r"sidearm"), ("nextgen", r"sidearm\.nextgen|nextgen\.sites"), ("nuxt", r"__NUXT__|_nuxt/"),
+         ("next.js", r"__NEXT_DATA__|/_next/"), ("wordpress", r"wp-content|wp-json"), ("wmt", r"wmt\.digital|wmtdigital|wmt-"),
+         ("learfield", r"learfield"), ("prestosports", r"prestosports|presto"), ("streamline", r"streamlinetechnologies")]
+API = re.compile(r'["\'](/(?:api|services|wp-json)[^"\'\s<>]{2,120}|https?://[^"\'\s<>]*(?:/api/|/services/|wp-json|\.json)[^"\'\s<>]{0,120})["\']', re.I)
+
+
+def platform(team, cfg):
+    """What the schedule page is built with, and the data addresses its
+    scripts name: where a script-drawn page gets each game's documents."""
+    link = ((cfg.get("links") or {}).get("gameNotes") or {})
+    url = link.get("url")
+    out = {"page": url}
+    try:
+        data, final, _ = fetch(url, 4_000_000)
+    except Exception as e:  # noqa: BLE001
+        out["error"] = "%s" % (getattr(e, "code", None) or type(e).__name__)
+        return out
+    page = data.decode("utf-8", "replace")
+    out["bytes"] = len(page)
+    out["signs"] = [k for k, rx in SIGNS if re.search(rx, page, re.I)]
+    gen = re.search(r'<meta[^>]+name="generator"[^>]+content="([^"]+)"', page, re.I)
+    out["generator"] = gen.group(1)[:60] if gen else ""
+    apis = []
+    for m in API.finditer(page):
+        u = m.group(1).replace("\\/", "/")
+        if re.search(r"\.(?:js|css|png|jpg|svg|woff2?)(?:\?|$)", u, re.I) or u in apis:
+            continue
+        apis.append(u)
+    out["apis"] = apis[:12]
+    out["notes_words"] = len(re.findall(r"game\s*notes", page, re.I))
+    out["pdfs"] = len(re.findall(r"\.pdf", page, re.I))
+    return out
+
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--teams", default="")
     ap.add_argument("--workers", type=int, default=8)
+    ap.add_argument("--platform", action="store_true", help="only report what each notes page is built with and the data addresses it names")
     ap.add_argument("--deep", action="store_true", help="where no chart was found, read every dated document in the notes page's source")
     a = ap.parse_args()
     global DEEP
@@ -256,6 +290,23 @@ def main():
     ns.SEASON_FROM = "%d-07-01" % season
     ns.REG = ns.registry()
     teams = [t for t in a.teams.split(",") if t] or teamconfig.teams()
+    if a.platform:
+        with ThreadPoolExecutor(max_workers=a.workers) as pool:
+            got = list(pool.map(lambda t: (t, platform(t, teamconfig.load(t))), teams))
+        for t, p in got:
+            print("\n== %s  %s" % (t, p.get("page")))
+            if p.get("error"):
+                print("   error   %s" % p["error"])
+                continue
+            print("   built   %s %s; %s bytes; 'game notes' x%s; .pdf x%s" % (",".join(p["signs"]) or "?", p["generator"], p["bytes"], p["notes_words"], p["pdfs"]))
+            for u in p["apis"]:
+                print("      api %s" % u[:150])
+        print("\n==== platforms")
+        from collections import Counter
+        c = Counter(",".join(p.get("signs") or ["?"]) for _, p in got)
+        for k, n in c.most_common():
+            print("   %3d  %s" % (n, k))
+        return
 
     def one(t):
         try:
