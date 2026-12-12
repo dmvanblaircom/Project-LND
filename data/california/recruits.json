@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "25",
  "classYear": 2027,
- "listed": 21,
+ "listed": 22,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -280,7 +280,20 @@
    "positionRank": 17,
    "stateRank": 219,
    "status": "Signed"
+  },
+  {
+   "id": "271762",
+   "name": "Jaden Jefferson",
+   "position": "QB-DT",
+   "highSchool": "Centennial High School",
+   "city": "Corona",
+   "state": "CA",
+   "grade": 70,
+   "rank": null,
+   "positionRank": 41,
+   "stateRank": 201,
+   "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-08T12:10Z"
+ "fetchedAt": "2026-12-12T18:41Z"
 }
