@@ -320,8 +320,16 @@ def main():
     if write_if_changed(DEPTH, latest_chart, old_depth):
         wrote.append(DEPTH)
     if write_if_changed(DHIST,
-                        {"schema": 2, "team": args.team, "updated": now, "snapshots": charts}, old_dhist):
+                        {"schema": 2, "team": args.team, "season": int(args.season), "updated": now, "snapshots": charts}, old_dhist):
         wrote.append(DHIST)
+    # Every season kept in its own file as well: the history above is the
+    # current season's and starts over with the next one, so a fan can still
+    # look back at a past season's game (David, 2026-12-12).
+    ARCHIVE = re.sub(r"\.json$", "-%s.json" % args.season, DHIST)
+    if write_if_changed(ARCHIVE,
+                        {"schema": 2, "team": args.team, "season": int(args.season), "updated": now, "snapshots": charts},
+                        load(ARCHIVE, None)):
+        wrote.append(ARCHIVE)
     if current_report_failed:
         log("availability: this week's game notes could not be read - availability.json left as it was")
     if latest_report is not None and AV and not current_report_failed:
