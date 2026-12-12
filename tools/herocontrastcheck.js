@@ -86,6 +86,9 @@ function drawBatch(arg) {
     ["home-live-nds-desktop", "home", 860, { status: "live", hasStarted: true, date: NIGHT, venue: "Notre Dame Stadium", period: 4, clock: "2:15", us: 27, them: 24, situation: { possession: "us", short: "2nd & 7", spot: "OPP 33" } }],
     ["home-pre-os-day", "home", 390, { status: "scheduled", hasStarted: false, date: DAY, venue: "Ohio Stadium" }, "2026-10-01T12:00:00Z"],
     ["game-live-nds-night", "game", 390, { status: "live", hasStarted: true, date: NIGHT, venue: "Notre Dame Stadium", period: 3, clock: "9:35", us: 14, them: 10, situation: { possession: "us", short: "1st & 10", spot: "OPP 45" } }],
+    // a bowl or Playoff game names itself over the board (David, 2026-12-12)
+    ["home-pre-bowl-day", "home", 320, { status: "scheduled", hasStarted: false, date: DAY, neutral: true, home: false, stage: { kind: "playoff", round: "Quarterfinal", bowl: "Cotton Bowl", last: false, text: "College Football Playoff Quarterfinal at the Cotton Bowl" } }, "2026-10-01T12:00:00Z"],
+    ["home-final-bowl-night", "home", 390, { status: "final", hasStarted: true, date: NIGHT, period: 4, us: 27, them: 10, neutral: true, home: false, stage: { kind: "bowl", round: null, bowl: "ReliaQuest Bowl", last: true, text: "ReliaQuest Bowl" } }],
     ["home-pre-tba", "home", 390, { status: "scheduled", hasStarted: false, date: DAY, timeSet: false }, "2026-10-01T12:00:00Z"],
     ["home-live-night", "home", 390, { status: "live", hasStarted: true, date: NIGHT, period: 3, clock: "2:43", us: 17, them: 10, situation: { possession: "us", short: "1st & 10", spot: "OPP 20" } }],
     ["game-live-day", "game", 390, { status: "live", hasStarted: true, date: DAY, period: 2, clock: "9:35", us: 7, them: 13, situation: { possession: "them", short: "3rd & 4", spot: "OPP 41" } }],

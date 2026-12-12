@@ -87,5 +87,18 @@ ok(near(4 * 864e5) === "far" && near(864e5 + 2 * 36e5) === "eve" && near(5 * 36e
    "days away: a line; tomorrow; game day; the last two hours");
 ok(SB.nearness({ date: t0.toISOString(), timeSet: false }, t0) === null, "no kickoff time: no countdown");
 
+console.log("the bowl or Playoff round the game is (David, 2026-12-12)");
+var bowlG = game({ status: "scheduled", state: "pre", hasStarted: false, neutral: true, home: false, us: null, them: null,
+                   stage: { kind: "bowl", round: null, bowl: "ReliaQuest Bowl", last: true, text: "ReliaQuest Bowl" } });
+ok(SB.eventName(bowlG) === "ReliaQuest Bowl", "a bowl reads its name");
+ok(SB.eventName(game({ stage: { kind: "playoff", round: "Quarterfinal", bowl: "Orange Bowl" } })) === "CFP Quarterfinal \u00B7 Orange Bowl", "a Playoff bowl reads its round and bowl");
+ok(SB.eventName(game({ stage: { kind: "playoff", round: "First Round", bowl: null } })) === "CFP First Round", "a campus first-round game reads its round");
+ok(SB.eventName(game({ stage: { kind: "other", text: "Week 0 Game" } })) === "" && SB.eventName(game()) === "", "any other game reads nothing");
+var bowlStage = SB.stage({ team: team, game: bowlG, now: t0 });
+ok(/<p class="stage-event">ReliaQuest Bowl<\/p>/.test(bowlStage), "Home's stage names the bowl over the board");
+ok(/^ReliaQuest Bowl\. /.test(label(SB.board({ team: team, game: bowlG }))), "and a screen reader hears it first");
+ok(!/stage-event/.test(SB.stage({ team: team, game: game(), now: t0 })), "a regular-season game has no such line");
+ok(/<div class="sb-words"><p class="sb-name">/.test(bowlStage), "the name and record are one group, for their shade");
+
 if (failures) { console.log(failures + " check(s) FAILED"); process.exit(1); }
 console.log("the scoreboard reads only what it was given, and lights by the venue's clock");

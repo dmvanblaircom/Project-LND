@@ -2000,21 +2000,24 @@ html:not([data-choosing]),html:not([data-choosing]) body{overscroll-behavior-y:c
    photograph behind them (their initials carry their own ground). The
    auditor removes text shadows before it measures, so this shade, not a
    glow on the letters, is what carries AA. */
-.stage .sb-team,.stage .sb-score,.stage .sb-mid,.stage .sb-series,.stage .sb-poss-t,.stage .stage-line,.stage .stage-when,.stage .stage-where,.stage .sb-cd,.stage .sb-note,
-.game-head.has-photo .gh-team,.game-head.has-photo .gh-center,.game-head.has-photo .gh-extra{position:relative}
-.stage .stage-line,.stage .stage-when,.stage .stage-where,.stage .sb-series,.stage .sb-note{align-self:center;width:fit-content;max-width:100%;margin-inline:auto}
-.stage .sb-team::before,.stage .sb-score::before,.stage .sb-mid::before,.stage .sb-series::before,.stage .sb-poss-t::before,
+.stage .sb-words,.stage .sb-vs,.stage .stage-event,.stage .sb-score,.stage .sb-mid,.stage .sb-series,.stage .sb-poss-t,.stage .stage-line,.stage .stage-when,.stage .stage-where,.stage .sb-cd,.stage .sb-note,
+.game-head.has-photo .gh-team,.game-head.has-photo .gh-center,.game-head.has-photo .gh-extra,.game-head.has-photo .gh-event{position:relative}
+.stage .stage-line,.stage .stage-when,.stage .stage-where,.stage .stage-event,.stage .sb-series,.stage .sb-note{align-self:center;width:fit-content;max-width:100%;margin-inline:auto}
+.stage .sb-words::before,.stage .sb-vs::before,.stage .stage-event::before,.stage .sb-score::before,.stage .sb-mid::before,.stage .sb-series::before,.stage .sb-poss-t::before,
 .stage .stage-line::before,.stage .stage-when::before,.stage .stage-where::before,.stage .sb-cd::before,.stage .sb-note::before,
-.game-head.has-photo .gh-team::before,.game-head.has-photo .gh-center::before,.game-head.has-photo .gh-extra::before{
+.game-head.has-photo .gh-team::before,.game-head.has-photo .gh-center::before,.game-head.has-photo .gh-extra::before,.game-head.has-photo .gh-event::before{
   content:"";position:absolute;inset:.15rem .1rem;z-index:-1;pointer-events:none;border-radius:3rem;
   /* the team's abyss over a layer of black: a team whose abyss is a warm
      brown (Texas) gets as dark a ground as one whose abyss is near black */
   background:linear-gradient(rgba(0,0,0,.3),rgba(0,0,0,.3)),rgba(var(--t-abyss-rgb),.5);
   box-shadow:0 0 3rem 1.25rem rgba(var(--t-abyss-rgb),.5),0 0 3rem 1.25rem rgba(0,0,0,.3)}
 .stage .sb-mid:empty::before{display:none}
-/* a team's shade starts under its mark */
-.stage .sb-team::before{top:calc(var(--s-space-4) + 5.25rem + .1rem)}
-.stage .sb.is-scoring .sb-team::before{top:calc(var(--s-space-4) + 3.6rem + .1rem)}
+/* before kickoff the shade is on "VS" itself: on the middle column it took in
+   the space above it and stood as a tall pill (David, 2026-12-12) */
+/* a name's shade reaches a little past its words: around a short name
+   ("#12 OPP") the feather alone left its edges light */
+.stage .sb-words::before,.stage .sb-vs::before{inset:-.15rem -.5rem}
+.stage .sb-mid:has(> .sb-vs)::before,.stage .sb-mid:has(> .sb-final)::before,.stage .sb-mid.is-half::before{display:none}
 .game-head.has-photo .gh-team::before{top:3.5rem}
 .stage .mark.bare .initials,.game-head.has-photo .mark.bare .initials{background:rgba(var(--t-abyss-rgb),.74);box-shadow:inset 0 0 0 1px rgba(255,255,255,.2)}
 
@@ -2062,6 +2065,8 @@ html:not([data-choosing]),html:not([data-choosing]) body{overscroll-behavior-y:c
 .sb-us{grid-area:us}.sb-them{grid-area:them}.sb-score-us{grid-area:uss}.sb-score-them{grid-area:thems}.sb-mid{grid-area:mid;align-self:center}
 .sb-team{display:flex;flex-direction:column;align-items:center;gap:.2rem;min-width:0;text-align:center}
 .sb-team p{margin:0}
+/* the name and record: one group as wide as its words, its shade with it */
+.sb-words{display:flex;flex-direction:column;align-items:center;gap:.2rem;max-width:100%;min-width:0}
 .sb-mark{--mark:5.25rem;margin-top:var(--s-space-4);filter:drop-shadow(0 4px 8px rgba(0,0,0,.5))}
 .sb.is-scoring .sb-mark{--mark:3.6rem}
 .sb-name{max-width:100%;overflow:hidden;white-space:nowrap;line-height:1.5rem;font-family:var(--t-font-display);font-weight:700;font-size:var(--s-type-md);text-transform:uppercase;letter-spacing:.02em}
@@ -2100,6 +2105,10 @@ html:not([data-choosing]),html:not([data-choosing]) body{overscroll-behavior-y:c
 /* on the stage the pill already says Final or Halftime; the space between the scores stays */
 .stage .sb-final,.stage .sb-mid.is-half .sb-period{visibility:hidden}
 .sb-vs{display:block;margin-top:var(--s-space-7);font-family:var(--t-font-display);font-weight:800;font-size:var(--s-type-xl);text-transform:uppercase;color:var(--r-stage-ink-2)}
+/* the bowl or Playoff round the game is (David, 2026-12-12), Game's eyebrow
+   in Home's place for it: over the board */
+.stage-event,.game-head .gh-event{margin:0;font-family:var(--t-font-display);font-weight:700;font-size:.95rem;letter-spacing:.14em;text-transform:uppercase;color:var(--s-on-dark);text-wrap:balance}
+.game-head .gh-event{width:fit-content;max-width:100%;margin:0 auto .55rem;text-align:center}
 .sb-series{margin:0;font-family:var(--t-font-display);font-weight:700;font-size:var(--s-type-sm);letter-spacing:.14em;text-transform:uppercase;color:var(--r-stage-mark)}
 .sb-sit{display:inline-flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:.45rem;align-self:center;margin:var(--s-space-2) 0 0;
   padding:.45rem 1rem;border:1px solid var(--r-stage-line);border-radius:var(--s-radius-pill);background:rgba(var(--t-abyss-rgb),.88);

@@ -42,9 +42,12 @@ function draw(page) {
       var name = (venues[k].names || [venues[k].label])[0];
       [["pre", { status: "scheduled", state: "pre", hasStarted: false, date: DAY, timeSet: true }, "2026-10-27T09:00:00Z"],
        ["live", { status: "live", state: "in", hasStarted: true, date: DAY, period: 3, clock: "9:35", us: 14, them: 10,
-                  situation: { possession: "us", short: "1st & 10", spot: "OPP 45" } }, "2026-10-27T18:30:00Z"]].forEach(function (S) {
+                  situation: { possession: "us", short: "1st & 10", spot: "OPP 45" } }, "2026-10-27T18:30:00Z"],
+       // a Playoff bowl names itself over the matchup (David, 2026-12-12)
+       ["bowl", { status: "final", state: "post", hasStarted: true, date: DAY, period: 4, us: 31, them: 17, neutral: true,
+                  stage: { kind: "playoff", round: "Quarterfinal", bowl: "Cotton Bowl", last: false, text: "College Football Playoff Quarterfinal at the Cotton Bowl" } }, "2026-10-27T22:30:00Z"]].forEach(function (S) {
         var g = Object.assign({}, m.game, { venue: name, home: false, neutral: false, city: "", venueState: "", detail: "" }, S[1]);
-        if (S[0] === "live") g.odds = null;
+        if (S[0] !== "pre") g.odds = null;
         var lc = TeamOS.game.lifecycle(g);
         var cell = document.createElement("div");
         cell.setAttribute("data-case", k + "-" + S[0]);

@@ -273,6 +273,21 @@ ok(/Schedule and game notes/.test(notesHtml(WG, WD, { url: "https://und.example/
    "a schedule page says so: Schedule and game notes");
 ok(!/gcard-docs/.test(notesHtml(WG, WD, null)), "a team with no page declared shows no card");
 
+// ---- The bowl or Playoff round over the matchup (David, 2026-12-12) ----
+console.log("Game names a bowl, and still says who is at home on campus");
+function headHtml(game) {
+  var h = host(), lc = G.lifecycle(game);
+  sctx.Suite.game.paint(h, { team: { name: TEAM.name, abbr: TEAM.abbreviation, markUrl: "" }, oppMark: function () { return ""; },
+    game: game, detail: null, lifecycle: lc, view: lc.defaultView, preview: null, side: "us", open: {},
+    weather: null, now: new Date("2026-09-01T14:00:00Z") });
+  return h.parts.head ? h.parts.head.innerHTML : Object.keys(h.parts).map(function (k) { return h.parts[k].innerHTML; }).join("") + h.innerHTML;
+}
+var PRE = Object.assign({}, WG, { state: "pre", status: "scheduled", hasStarted: false, started: false, us: null, them: null });
+var bowlHead = headHtml(Object.assign({}, PRE, { neutral: true, home: false, stage: { kind: "bowl", round: null, bowl: "Pinstripe Bowl", last: true, text: "Pinstripe Bowl" } }));
+ok(/class="gh-event"[^>]*>Pinstripe Bowl</.test(bowlHead) && !/gh-where/.test(bowlHead), "a bowl at a neutral site: the bowl over the matchup, no 'Neutral site'");
+var campus = headHtml(Object.assign({}, PRE, { neutral: false, home: true, stage: { kind: "playoff", round: "First Round", bowl: null, last: false, text: "College Football Playoff First Round Game" } }));
+ok(/class="gh-event"[^>]*>CFP First Round</.test(campus) && /class="gh-where">Home vs</.test(campus), "a Playoff game on campus keeps 'Home vs' (Codex, #318)");
+
 // ---- Plays: scoring drives (David, 2026-10-01, with a fan's feedback) ----
 console.log("Plays: each score opens the drive that made it (real final, Notre Dame v Wisconsin)");
 function playsHtml(detail, open) {
