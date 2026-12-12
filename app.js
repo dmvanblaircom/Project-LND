@@ -1160,7 +1160,21 @@ function rosterModel(route, views){
   var view=views.some(function(v){ return v.id===route.view; }) ? route.view : views[0].id;
   function failed(k){ return !roHas(k) && !!roState(k).failed; }
   var today=TeamOS.game.localDay(new Date(), TEAM.timeZone);   // a report's game day past: it marks nobody out
-  var depth=RO.chart ? TeamOS.roster.depth(RO.chart, RO.roster, RO.avail, RO.histRaw, today) : null;
+  // A past game's chart (David, 2026-12-12: "go back to say the ND Miami
+  // game and see who the starters were"): #roster/depth/<unit>/game-<n>, the
+  // season's n-th chart, read against the one before it. No availability
+  // marks on it: the report was that week's.
+  var extra=route.path[2]||"", gm=/^game-(\d+)$/.exec(extra);
+  var snaps=(RO.histRaw && RO.histRaw.snapshots)||[];
+  var past=gm && snaps[+gm[1]-1] ? snaps[+gm[1]-1] : null;
+  if(past && RO.chart && past.sourceUrl===RO.chart.sourceUrl && +gm[1]===snaps.length) past=null;   // the current chart
+  // Once the season is over, last season's chart takes one row: players
+  // transfer, graduate and leave for the draft (David, 2026-12-12). Open in
+  // full at #roster/depth/<unit>/full.
+  var ph=null; try { ph=S.games && S.games.length ? seasonPhase(new Date()) : null; } catch(e){ ph=null; }
+  var over=!!ph && (ph.state==="complete" || ph.state==="next-published");
+  var depth=past ? TeamOS.roster.depth(past, RO.roster, null, RO.histRaw, today)
+            : RO.chart ? TeamOS.roster.depth(RO.chart, RO.roster, RO.avail, RO.histRaw, today) : null;
   // the chart on the field: each unit in the structure the team's
   // configuration names, where the chart fits it (David, 2026-12-11)
   function onField(k){
@@ -1171,6 +1185,12 @@ function rosterModel(route, views){
     views: views, view: view, unit: route.path[1] || null, usAbbr: TEAM.abbreviation || TEAM.name, usName: TEAM.name,
     hasDepth: !!rosterSnap("depth"),
     depth: depth,
+    past: past ? { n:+gm[1], total:snaps.length, game:past.game||"" } : null,
+    // last season's chart, folded to one row unless asked for in full
+    folded: !past && over && extra!=="full" ? { season: ph.season } : null,
+    full: !past && over && extra==="full",
+    // what the unit control keeps when it switches unit
+    suffix: past ? "/game-"+gm[1] : over && extra==="full" ? "/full" : "",
     field: depth && TEAM_CONFIG.depthField ? { offense: onField("offense"), defense: onField("defense") } : null,
     history: RO.hist, roster: RO.roster ? TeamOS.roster.withStatus(RO.roster, RO.avail, RO.chart, today) : null, query: RO.q,
     notes: NOTES.model,

@@ -1460,6 +1460,19 @@ details[open] > summary .ro-chev{transform:rotate(-135deg) translateY(-1px)}
 .ro-week{margin:0;font-size:.92rem;color:var(--s-ink-2)}
 .ro-week strong{color:var(--s-ink)}
 .ro-week-src{margin:.3rem 0 0;font-size:.85rem}
+/* a past game's whole chart, from its week (David, 2026-12-12) */
+.ro-week-see{display:inline-flex;align-items:center;min-height:2.75rem;margin-left:.5rem;font-weight:700;color:var(--t-accent-on-light);white-space:nowrap}
+.ro-week-see.is-on{color:var(--s-muted);font-weight:600}
+.ro-back{font-weight:700;color:var(--t-accent-on-light)}
+.ro-head.is-past{border-left:4px solid var(--t-accent-on-light)}
+/* the season over: last season's chart in one row (David, 2026-12-12) */
+.ro-folded{padding:.2rem .9rem .7rem}
+.ro-folded-row{display:flex;align-items:center;flex-wrap:wrap;gap:.2rem .6rem;min-height:3rem;color:inherit;text-decoration:none}
+.ro-folded-row:focus-visible{outline:3px solid var(--t-surface);outline-offset:2px;border-radius:6px}
+.ro-folded-title{font-family:var(--t-font-display);font-weight:700;font-size:1.15rem;color:var(--t-surface)}
+.ro-folded-game{font-size:.88rem;color:var(--s-muted)}
+.ro-folded-show{margin-left:auto;font-weight:700;color:var(--t-accent-on-light)}
+.ro-folded-note{margin:0;font-size:.85rem;color:var(--s-muted)}
 
 /* ---- More (reference 10; 0022 #12 #13, 0024 §17 §18, 0026, 0028) ---- */
 .more{padding:.9rem 0 1.5rem}
