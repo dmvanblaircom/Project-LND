@@ -2984,7 +2984,10 @@ document.addEventListener("click", function(e){
     say(r.say);
   });
 });
-Suite.nav.pull(function(){ return manualRefresh().then(function(r){ say(r.say); }); });
+// the outcome back to the pull too, so a refresh that only partly worked or
+// failed says so in the gap (it resolved to nothing before: every pull read
+// as a success)
+Suite.nav.pull(function(){ return manualRefresh().then(function(r){ say(r.say); return r; }); });
 
 /* ---------- Game alerts (W19) ---------- */
 // This team's alerts, pushed by the edge API (worker/src/push.js) to this

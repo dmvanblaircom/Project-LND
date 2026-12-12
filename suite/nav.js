@@ -349,18 +349,25 @@ Suite.nav = (function () {
     main.addEventListener("touchcancel", function () { start = null; }, { passive: true });
   }
 
-  /* Pull to refresh. A single finger that starts with the page scrolled to
-     its top and moves down at least PULL_ARM px (twice as far down as
-     sideways, so a swipe is never taken for one) asks for a refresh when it
-     lets go; less than that, or moving back up, and nothing happens. Not on
-     a form control or a button, or inside anything scrolled down itself, and never while
-     a refresh is already under way. The indicator follows the finger, then
-     turns while the refresh runs and goes when it has settled. It is
+  /* Pull to refresh, as Safari does it (David, 2026-12-12: "I want the
+     full page to pull down and the loading icon to sit above the hero and
+     then go away once refreshed"). A single finger that starts with the
+     page scrolled to its top and moves down at least PULL_ARM px (twice as
+     far down as sideways, so a swipe is never taken for one) asks for a
+     refresh when it lets go; less than that, or moving back up, and nothing
+     happens. Not on a form control or a button, or inside anything scrolled
+     down itself, and never while a refresh is already under way.
+     The whole page follows the finger, with a little resistance, and the
+     indicator sits in the gap it opens under the header - never over the
+     hero. Let go past the mark and the page holds the indicator's height
+     while the refresh runs, then closes up; a refresh that only partly
+     worked, or failed, says so in the gap for a moment first. It is
      aria-hidden: the refresh announces itself through the app's live
      region, and Settings' button is the way in for anyone not pulling.
      onRefresh returns a promise; the browser's own pull-to-reload is turned
      off in app.css so the page is not reloaded under it. */
-  var PULL_ARM = 64, PULL_MAX = 96, PULL_RATIO = 2, PULL_MIN_SPIN = 650, PULL_RESULT_MS = 900;
+  var PULL_ARM = 64, PULL_MAX = 160, PULL_RATIO = 2, PULL_MIN_SPIN = 650, PULL_RESULT_MS = 900;
+  var PULL_GIVE = 0.5, PULL_HOLD = 52;        // the page moves half the finger's way; held this high while refreshing
   function scrolledInside(el, stop) {
     for (; el && el !== stop && el.nodeType === 1; el = el.parentNode) {
       if (/^(INPUT|TEXTAREA|SELECT|BUTTON)$/.test(el.tagName) || el.isContentEditable) return true;
@@ -368,8 +375,9 @@ Suite.nav = (function () {
     }
     return false;
   }
+
   function pull(onRefresh) {
-    var main = $("main"), start = null, busy = false, dist = 0, ind = null, hideTimer = null;
+    var main = $("main"), start = null, busy = false, dist = 0, ind = null, hideTimer = null, settleTimer = null;
     if (!main || typeof onRefresh !== "function") return;
     function indicator() {
       if (ind) return ind;
@@ -381,26 +389,40 @@ Suite.nav = (function () {
       document.body.appendChild(ind);
       return ind;
     }
-    function clearResultTimer() {
+    function clearTimers() {
       if (hideTimer !== null) { clearTimeout(hideTimer); hideTimer = null; }
+      if (settleTimer !== null) { clearTimeout(settleTimer); settleTimer = null; }
+    }
+    // The page and the gap over it, opened to `px`; `glide` animates there.
+    function open(px, glide) {
+      var el = indicator(), bar = $("appBar");
+      el.style.top = (bar ? Math.max(0, bar.getBoundingClientRect().bottom) : 0) + "px";
+      el.classList.toggle("is-gliding", !!glide);
+      main.classList.toggle("is-gliding", !!glide);
+      el.style.height = px + "px";
+      main.style.transform = px ? "translateY(" + px + "px)" : "";
+      if (!px) {
+        // once closed, the page has no transform at all: a transformed page
+        // would hold anything fixed inside it
+        settleTimer = setTimeout(function () { settleTimer = null; main.style.transform = ""; main.classList.remove("is-gliding"); }, 260);
+      }
     }
     function show(d, armed) {
-      clearResultTimer();
+      clearTimers();
       var el = indicator();
-      el.classList.remove("is-complete", "is-partial", "is-failed");
+      el.classList.remove("is-complete", "is-partial", "is-failed", "is-refreshing");
       el.querySelector(".pull-label").textContent = "";
-      el.style.top = Math.max(0, main.getBoundingClientRect().top) + "px";
       el.style.setProperty("--pull", String(Math.min(1, d / PULL_ARM)));
-      el.style.transform = "translate(-50%," + Math.round(d * 0.6) + "px)";
       el.classList.toggle("is-armed", armed);
       el.classList.add("is-pulling");
+      open(Math.round(d * PULL_GIVE), false);
     }
     function hide() {
-      clearResultTimer();
+      clearTimers();
       if (!ind) return;
       ind.classList.remove("is-pulling", "is-armed", "is-refreshing", "is-complete", "is-partial", "is-failed");
-      ind.style.transform = "";
       ind.querySelector(".pull-label").textContent = "";
+      open(0, true);
     }
     function finish(result) {
       var el = indicator();
@@ -409,12 +431,12 @@ Suite.nav = (function () {
       var failed = /^Couldn.t refresh\./.test(say);
       el.classList.remove("is-refreshing", "is-pulling", "is-armed");
       el.classList.add("is-complete");
+      busy = false;
+      clearTimers();
+      if (!partial && !failed) { hide(); return; }        // refreshed: the gap simply closes, as Safari's does
       if (partial) el.classList.add("is-partial");
       if (failed) el.classList.add("is-failed");
-      el.querySelector(".pull-label").textContent = failed ? "Couldn't update" : partial ? "Partly updated" : "Updated";
-      el.style.transform = "translate(-50%," + Math.round(PULL_ARM * 0.6) + "px)";
-      busy = false;
-      clearResultTimer();
+      el.querySelector(".pull-label").textContent = failed ? "Couldn't update" : "Partly updated";
       hideTimer = setTimeout(hide, PULL_RESULT_MS);
     }
     main.addEventListener("touchstart", function (e) {
@@ -435,14 +457,13 @@ Suite.nav = (function () {
       var go = dist >= PULL_ARM;
       start = null; dist = 0;
       if (!go) { hide(); return; }
-      clearResultTimer();
+      clearTimers();
       busy = true;
       var el = indicator(), startedAt = Date.now();
       el.classList.remove("is-pulling", "is-armed", "is-complete", "is-partial", "is-failed");
       el.classList.add("is-refreshing");
-      el.querySelector(".pull-label").textContent = "Refreshing…";
-      el.style.top = Math.max(0, main.getBoundingClientRect().top) + "px";
-      el.style.transform = "translate(-50%," + Math.round(PULL_ARM * 0.6) + "px)";
+      el.querySelector(".pull-label").textContent = "";
+      open(PULL_HOLD, true);
       var p;
       try { p = onRefresh(); } catch (err) { p = Promise.reject(err); }
       Promise.resolve(p).then(function (result) {
