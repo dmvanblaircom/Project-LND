@@ -50,6 +50,7 @@ WANT = re.compile(r"notes|depth|two[\s-]*deep|2[\s-]*deep", re.I)
 SKIP = re.compile(r"post[\s-]*game|quotes|box\s*score|final\s*book|stats|results|recap|opponent|\bopp\b|release|media guide|record book", re.I)
 POS = re.compile(r"^(?:-or-\s+|or\s+)?(?:QB|RB|TB|FB|HB|WR|TE|LT|LG|C|RG|RT|OT|OG|DE|DT|NT|NG|DL|EDGE|OLB|ILB|MLB|LB|WLB|SLB|MIKE|WILL|SAM|STAR|NB|CB|FS|SS|S|PK|K|P|LS|SN|KR|PR|X|Y|Z|H|F|SLOT|BANDIT|WOLF|BUCK|JACK|SPUR|HUSKY|STINGER|DOG|END|ROV)\b", re.I)
 HEADING_GAME = re.compile(r"\bDEPTH CHART\b[^\n]*?\b(VS\.?|AT)\s+([A-Z][A-Za-z.&' -]{2,40})", re.I)
+ESPN_ROSTER = "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/%s/roster"
 ESPN_SCHEDULE = "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/%s/schedule?season=%s"
 
 
@@ -141,13 +142,47 @@ def schedule(team_id, season):
     return sorted(out)
 
 
-def game_of(text, day, games):
-    """The game a chart is for: its own heading, else the first game on the
+def fold(name):
+    """A name to compare: lower case, letters only, no Jr./II/III."""
+    n = re.sub(r"\b(?:jr|sr|ii|iii|iv)\b\.?", "", (name or "").lower())
+    return re.sub(r"[^a-z]", "", n)
+
+
+def roster(team_id):
+    """Every name on the team's ESPN roster, folded; empty when unread."""
+    try:
+        with urllib.request.urlopen(request(ESPN_ROSTER % team_id), timeout=30) as r:
+            d = json.loads(r.read().decode("utf-8", "replace"))
+    except Exception as e:  # noqa: BLE001
+        log("  roster not read:", str(e)[:80])
+        return set()
+    out = set()
+    for g in d.get("athletes") or []:
+        for a in g.get("items") or []:
+            out.add(fold(a.get("fullName") or a.get("displayName")))
+    return out
+
+
+def ours(units, names):
+    """The share of a chart's players on the team's roster: a school's site
+    carries its opponents' notes too, and their charts are someone else's."""
+    ps = {fold(p["name"]) for u in units for s in u["slots"] for lv in s["levels"] for p in lv["players"]}
+    return len(ps & names) / float(len(ps) or 1)
+
+
+def game_of(text, day, games, us):
+    """The game a chart is for: its own heading (in the schedule's spelling
+    where the schedule has that opponent), else the first game on the
     schedule after the document's date."""
     m = HEADING_GAME.search(text[:600])
     if m:
-        who = re.sub(r"\s+", " ", m.group(2)).strip(" .").title()
-        return ("at " if m.group(1).upper() == "AT" else "vs ") + who
+        who = re.sub(r"\s+", " ", m.group(2)).strip(" .")
+        if any(n and fold(n) == fold(who) for n in us):
+            return None                                   # a chart "at <us>" is the opponent's
+        g = next((x for x in games if fold(x[1].split(" ", 1)[1]) == fold(who)), None)
+        if g:
+            return g[1]
+        return ("at " if m.group(1).upper() == "AT" else "vs ") + who.title()
     if day:
         nxt = next((g for g in games if g[0] >= day), None)
         if nxt:
@@ -171,14 +206,16 @@ def main(args):
     # (teams/index.js), to tell its chart from an opponent's
     reg = open(teamconfig.path("teams/index.js"), encoding="utf-8").read()
     nick = re.search(r'id:\s*"%s".*?nick:\s*"([^"]*)"' % re.escape(args.team), reg, re.S)
-    names = [x for x in (team.get("name"), team.get("abbreviation"), nick.group(1) if nick else None) if x and len(x) > 2]
+    names_us = [x for x in (team.get("name"), team.get("abbreviation"), nick.group(1) if nick else None) if x and len(x) > 2]
 
     old_depth = load(DEPTH, None)
     old_hist = load(DHIST, {"snapshots": []})
     if old_hist.get("season") not in (None, int(args.season)):
         old_hist = {"snapshots": []}                 # a new season starts its own history
     known = {s.get("pdf") or s.get("sourceUrl"): s for s in old_hist.get("snapshots", []) if s.get("schema") == 2}
-    games = schedule(((cfg.get("sources") or {}).get("espn") or {}).get("teamId"), args.season)
+    espn_id = ((cfg.get("sources") or {}).get("espn") or {}).get("teamId")
+    games = schedule(espn_id, args.season)
+    names = roster(espn_id)
 
     docs = documents(page, args.season, today)
     log("notes depth: %d documents this season on %s" % (len(docs), page))
@@ -190,7 +227,7 @@ def main(args):
             continue
         tried += 1
         try:
-            got = chart_text(url, names)
+            got = chart_text(url, names_us)
         except Exception as e:  # noqa: BLE001
             log("  %s: not read (%s)" % (url.rsplit("/", 1)[-1][:60], str(e)[:80]))
             continue
@@ -198,12 +235,20 @@ def main(args):
             continue
         pdf, text = got
         parsed = twodeep.parse_chart(text)
+        share = ours(parsed["units"], names) if names else 1.0
+        if share < 0.5:
+            log("  %s: a chart, but only %d%% of it is on the team's roster - another team's" % (url.rsplit("/", 1)[-1][:60], share * 100))
+            continue
         units = {u["unit"]: u for u in parsed["units"]}
         n = twodeep.count_players(parsed["units"])
         if n < MIN_PLAYERS or len((units.get("Offense") or {}).get("slots", [])) < 11 or len((units.get("Defense") or {}).get("slots", [])) < 11:
             log("  %s: a chart page, but only %d players / too few spots read" % (url.rsplit("/", 1)[-1][:60], n))
             continue
-        game = game_of(text, day, games) or doc_label or "Week of " + (day or today)
+        game = game_of(text, day, games, names_us)
+        if game is None and HEADING_GAME.search(text[:600]):
+            log("  %s: the opponent's chart (its heading names us)" % url.rsplit("/", 1)[-1][:60])
+            continue
+        game = game or doc_label or "Week of " + (day or today)
         log("  %s: %s, %d players" % (day or "undated", game, n))
         charts.append({"schema": 2, "team": args.team, "capability": "depth", "tier": "official",
                        "sourceUrl": url, "pdf": pdf, "sourceLabel": label, "publishedAt": day or None,
