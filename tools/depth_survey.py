@@ -154,6 +154,42 @@ def notes_doc(team, cfg):
     return (best[0], best[2]) if best else None
 
 
+DOC_ANY = re.compile(r'(?:https?:\\?/\\?/[^"\'\s<>]+?|\\?/documents)\\?/(\d{4})\\?/(\d{1,2})\\?/(\d{1,2})\\?/[^"\'\s<>]+?\.pdf', re.I)
+
+
+def deep(team, cfg, tries=4):
+    """For a page whose links are drawn by script: every dated document in
+    its source, newest first, on the school's own site; the first of the
+    newest few with a depth chart page."""
+    link = ((cfg.get("links") or {}).get("gameNotes") or {})
+    url = link.get("url")
+    if not url:
+        return None
+    data, final, _ = fetch(url, 4_000_000)
+    page = data.decode("utf-8", "replace")
+    own = urlparse(final).netloc.split(".")[-2]
+    docs = {}
+    for m in DOC_ANY.finditer(page):
+        u = m.group(0).replace("\\/", "/")
+        u = urljoin(final, u)
+        day = "%s-%02d-%02d" % (m.group(1), int(m.group(2)), int(m.group(3)))
+        if own not in u or not (ns.SEASON_FROM <= day <= ns.TODAY):
+            continue
+        docs[u] = day
+    newest = sorted(docs.items(), key=lambda kv: kv[1], reverse=True)[:tries]
+    seen = []
+    for u, day in newest:
+        try:
+            c = chart_page(u)
+        except Exception as e:  # noqa: BLE001
+            seen.append("%s %s" % (day, type(e).__name__))
+            continue
+        seen.append("%s p%s" % (day, c[0]))
+        if c[0]:
+            return {"day": day, "url": u, "chart": c, "docs": len(docs), "seen": seen}
+    return {"docs": len(docs), "seen": seen}
+
+
 def survey(team, season):
     cfg = teamconfig.load(team)
     row = {"team": team}
@@ -194,14 +230,25 @@ def survey(team, season):
         except Exception as e:  # noqa: BLE001
             row["notes_error"] = "%s: %s" % (type(e).__name__, str(e)[:80])
     row["notes_seen"] = NOTES_SEEN.get(team)
+    if DEEP and not (row.get("notes_chart") or [None])[0]:
+        try:
+            row["deep"] = deep(team, cfg)
+        except Exception as e:  # noqa: BLE001
+            row["deep"] = {"error": "%s" % (getattr(e, "code", None) or type(e).__name__)}
     return row
+
+
+DEEP = False
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--teams", default="")
     ap.add_argument("--workers", type=int, default=8)
+    ap.add_argument("--deep", action="store_true", help="where no chart was found, read every dated document in the notes page's source")
     a = ap.parse_args()
+    global DEEP
+    DEEP = a.deep
     from datetime import datetime, timezone
     now = datetime.now(timezone.utc)
     season = now.year if now.month >= 7 else now.year - 1
@@ -242,6 +289,15 @@ def main():
             print("   notes    none picked (%s)" % r["notes_seen"])
         if r.get("notes_error"):
             print("   notes!   %s" % r["notes_error"])
+        dp = r.get("deep")
+        if dp:
+            if dp.get("url"):
+                c = dp["chart"]
+                print("   deep     %s %s: page %s of %s, %s position lines (%s documents in the source)" % (dp["day"], dp["url"], c[0], c[3], c[1], dp["docs"]))
+                for line in c[2]:
+                    print("      | %s" % line)
+            else:
+                print("   deep     no chart: %s" % (dp.get("error") or "%s documents in the source; read %s" % (dp.get("docs"), ", ".join(dp.get("seen") or []) or "none")))
 
     print("\n==== table: team | espn | site link | notes chart")
     for r in rows:
@@ -253,6 +309,11 @@ def main():
         site = r["site"][0][1] if r["site"] else "-"
         c = r.get("notes_chart")
         nc = ("p%s (%s lines) %s" % (c[0], c[1], r.get("notes_day") or "")) if c and c[0] else ("no chart" if c else ("notes error" if r.get("notes_error") else "no notes"))
+        dp = r.get("deep") or {}
+        if dp.get("url"):
+            nc = "deep p%s (%s lines) %s %s" % (dp["chart"][0], dp["chart"][1], dp["day"], dp["url"])
+        elif dp:
+            nc += "; deep: none (%s docs)" % dp.get("docs", "?")
         print("%s | %s | %s | %s" % (r["team"], es, site, nc))
     espn_ok = [r for r in rows if (r.get("espn") or {}).get("status") == 200 and r["espn"]["players"]]
     print("\n==== summary: %d teams; ESPN chart with players %d; site link %d; chart in notes %d; none of the three %d" % (

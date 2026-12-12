@@ -50,7 +50,7 @@ jobs:
           DEPTH: ${{ inputs.depth }}
         run: |
           if [ "$DEPTH" = true ]; then
-            python3 tools/depth_survey.py --teams "$TEAMS"
+            python3 tools/depth_survey.py --teams "$TEAMS" --deep
           elif [ "$READER" = true ]; then
             for t in $(printf '%s' "$TEAMS" | tr ',' ' '); do
               case "$t" in *[!a-z0-9-]*) echo "not a team id: skipped"; continue;; esac
