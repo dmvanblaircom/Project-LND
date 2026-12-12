@@ -2,7 +2,9 @@
 # for every school's notes; tools/notes_survey.py). Prints counts, link
 # labels and section headings only. With "reader", runs the notes producer
 # for the named teams as a dry run instead: the snapshot it would write and
-# the lines it found no player for. Either way it stores and commits nothing.
+# the lines it found no player for. With "depth", surveys where every team
+# publishes its depth chart instead (F4a; tools/depth_survey.py). Each way it
+# stores and commits nothing.
 name: Survey game notes
 
 on:
@@ -24,6 +26,10 @@ on:
         description: "Dry-run the notes producer for the teams named above (they must declare notesReads), not the survey"
         default: false
         type: boolean
+      depth:
+        description: "Survey depth chart sources (ESPN, the school's site, its newest notes) for the teams named, or every team"
+        default: false
+        type: boolean
 
 permissions:
   contents: read
@@ -31,7 +37,7 @@ permissions:
 jobs:
   survey:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
       - run: pip install --quiet beautifulsoup4 pypdf
@@ -41,8 +47,11 @@ jobs:
           KIND: ${{ inputs.kind }}
           SAMPLE: ${{ inputs.sample }}
           READER: ${{ inputs.reader }}
+          DEPTH: ${{ inputs.depth }}
         run: |
-          if [ "$READER" = true ]; then
+          if [ "$DEPTH" = true ]; then
+            python3 tools/depth_survey.py --teams "$TEAMS"
+          elif [ "$READER" = true ]; then
             for t in $(printf '%s' "$TEAMS" | tr ',' ' '); do
               case "$t" in *[!a-z0-9-]*) echo "not a team id: skipped"; continue;; esac
               echo "== $t"; python3 tools/producers/official_notes.py --team "$t" --dry-run || echo "FAILED $t"

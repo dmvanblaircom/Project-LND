@@ -1,0 +1,239 @@
+#!/usr/bin/env python3
+"""Where does each program publish its depth chart? (F4a, David 2026-12-11:
+"let's queue up finding a depth chart source for each team".)
+
+    python3 tools/depth_survey.py [--teams a,b,c] [--workers 8]
+
+Run from the production runner's network (school sites and ESPN are not
+reachable from Claude's sessions). For each team in teams/:
+
+  1. ESPN's core API depth chart for the team (sports.core.api.espn.com
+     .../teams/{id}/depthcharts): its status and how many positions and
+     players it lists. ESPN is the app's own source for everything else, so
+     one adapter would cover every team, if it carries college charts.
+  2. A depth chart page on the school's own site: the links labelled
+     "depth chart" (or "two-deep") on its football page, roster page and
+     game-notes page.
+  3. The newest game notes document (the same pick as tools/notes_survey.py):
+     whether one of its pages is a depth chart (a page that says DEPTH or
+     TWO-DEEP and has many lines that start with a position), which page,
+     how many such lines, and its first few lines.
+
+Prints a block per team and a one-line-per-team table at the end. Prints a
+few lines of a chart, never a whole document; stores and commits nothing.
+"""
+import argparse
+import html
+import io
+import json
+import os
+import re
+import sys
+import traceback
+import urllib.request
+from concurrent.futures import ThreadPoolExecutor
+from urllib.parse import urljoin, urlparse
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(HERE, "producers"))
+sys.path.insert(0, HERE)
+import teamconfig  # noqa: E402
+from official_depth import fetch, pdf_url, request  # noqa: E402
+import notes_survey as ns  # noqa: E402
+
+ANCHOR = re.compile(r'<a\b[^>]*\bhref="([^"]+)"[^>]*>(.*?)</a>', re.S | re.I)
+DEPTH_LINK = re.compile(r"depth[\s_-]*chart|depthchart|two[\s-]*deep", re.I)
+POS = re.compile(r"^(?:QB|RB|TB|FB|HB|WR|XWR|ZWR|SWR|TE|Y|LT|LG|C|RG|RT|OT|OG|OL|DE|DT|NT|NG|DL|EDGE|JACK|BUCK|STAR|SPUR|OLB|ILB|MLB|LB|WLB|SLB|MLB|MIKE|WILL|SAM|NICKEL|NB|NKL|CB|LCB|RCB|BC|FS|SS|S|ROV|PK|K|P|LS|SN|KR|PR|KO|H|HOLD|X|Z|SLOT)\b[\s.:/-]", re.I)
+ESPN_DEPTH = "https://sports.core.api.espn.com/v2/sports/football/leagues/college-football/seasons/%d/teams/%s/depthcharts"
+
+
+def get_json(url):
+    with urllib.request.urlopen(request(url), timeout=30) as r:
+        return json.loads(r.read(3_000_000).decode("utf-8", "replace"))
+
+
+def espn(team_id, season):
+    """ESPN's depth chart for the team: (status, positions, players, groups)."""
+    url = ESPN_DEPTH % (season, team_id)
+    try:
+        d = get_json(url)
+    except urllib.error.HTTPError as e:
+        return {"status": e.code}
+    except Exception as e:  # noqa: BLE001
+        return {"status": type(e).__name__}
+    items = d.get("items") or []
+    groups, positions, players = [], 0, 0
+    for it in items:
+        if "$ref" in it and len(it) == 1:
+            try:
+                it = get_json(it["$ref"])
+            except Exception:  # noqa: BLE001
+                continue
+        groups.append(str(it.get("name") or it.get("id") or "?"))
+        pos = it.get("positions") or {}
+        positions += len(pos)
+        for p in pos.values():
+            players += len(p.get("athletes") or [])
+    return {"status": 200, "count": d.get("count", len(items)), "groups": groups, "positions": positions, "players": players}
+
+
+def depth_links(url):
+    """Links labelled depth chart on one page: [(label, url)]."""
+    try:
+        data, final, _ = fetch(url, 3_000_000)
+    except Exception as e:  # noqa: BLE001
+        return None, "%s" % (getattr(e, "code", None) or type(e).__name__)
+    page = data.decode("utf-8", "replace")
+    out, seen = [], set()
+    for href, text in ANCHOR.findall(page):
+        label = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", text))).strip()
+        href = html.unescape(href)
+        if not DEPTH_LINK.search(label + " " + href):
+            continue
+        u = urljoin(final, href)
+        if u in seen:
+            continue
+        seen.add(u)
+        out.append((label[:50] or "(no label)", u))
+    return out, "ok"
+
+
+def chart_page(pdf):
+    """The page of a notes PDF that is its depth chart: (page no., position
+    lines, first lines, pages) or None."""
+    from pypdf import PdfReader
+    data, final, _ = fetch(pdf)
+    if data[:5] != b"%PDF-":
+        raise ValueError("not a PDF")
+    pages = PdfReader(io.BytesIO(data)).pages
+    best = None
+    for i, p in enumerate(pages):
+        text = p.extract_text() or ""
+        if not re.search(r"depth|two[\s-]*deep", text, re.I):
+            continue
+        lines = [x.strip() for x in text.splitlines() if x.strip()]
+        n = sum(1 for x in lines if POS.match(x + " "))
+        if n >= 12 and (not best or n > best[1]):
+            best = (i + 1, n, [x[:90] for x in lines[:6]], len(pages))
+    return best if best else (None, 0, [], len(pages))
+
+
+def notes_doc(team, cfg):
+    """The newest notes document, as tools/notes_survey.py picks it: (day, url)."""
+    link = ((cfg.get("links") or {}).get("gameNotes") or {})
+    url = link.get("url")
+    if not url:
+        return None
+    data, final, _ = fetch(url, 3_000_000)
+    page = data.decode("utf-8", "replace")
+    links = ns.note_links(page, final)
+    who = ns.REG.get(team, ())
+    season = [x for x in links if not x[0] or ns.SEASON_FROM <= x[0] <= ns.TODAY]
+    mine = [x for x in season if ns.own(x[1], who)]
+    best = ns.pick(mine) or ns.pick(season)
+    if not best and ns.raw_pdfs(page):
+        best = ("", "(page source)", ns.raw_pdfs(page)[-1])
+    return (best[0], best[2]) if best else None
+
+
+def survey(team, season):
+    cfg = teamconfig.load(team)
+    row = {"team": team}
+    tid = (((cfg.get("sources") or {}).get("espn") or {}).get("teamId"))
+    row["espn"] = espn(tid, season) if tid else {"status": "no id"}
+    links = cfg.get("links") or {}
+    pages = []
+    for k in ("roster", "gameNotes"):
+        u = (links.get(k) or {}).get("url")
+        if u:
+            pages.append(u)
+    if pages:
+        host = urlparse(pages[0])
+        pages.insert(0, "%s://%s/sports/football" % (host.scheme, host.netloc))
+    found, statuses = [], []
+    for u in pages:
+        got, st = depth_links(u)
+        statuses.append(st)
+        for x in got or []:
+            if x[1] not in [f[1] for f in found]:
+                found.append(x)
+    row["site"] = found[:6]
+    row["site_status"] = ",".join(statuses)
+    try:
+        doc = notes_doc(team, cfg)
+    except Exception as e:  # noqa: BLE001
+        doc, row["notes_error"] = None, "%s" % (getattr(e, "code", None) or type(e).__name__)
+    if doc:
+        row["notes_day"], row["notes_url"] = doc
+        try:
+            pdf = doc[1] if re.search(r"\.pdf(?:$|\?)", doc[1], re.I) else pdf_url(doc[1])
+            try:
+                row["notes_chart"] = chart_page(pdf)
+            except ValueError:
+                row["notes_chart"] = chart_page(pdf_url(doc[1]))
+        except Exception as e:  # noqa: BLE001
+            row["notes_error"] = "%s: %s" % (type(e).__name__, str(e)[:80])
+    return row
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--teams", default="")
+    ap.add_argument("--workers", type=int, default=8)
+    a = ap.parse_args()
+    from datetime import datetime, timezone
+    now = datetime.now(timezone.utc)
+    season = now.year if now.month >= 7 else now.year - 1
+    ns.TODAY = now.strftime("%Y-%m-%d")
+    ns.SEASON_FROM = "%d-07-01" % season
+    ns.REG = ns.registry()
+    teams = [t for t in a.teams.split(",") if t] or teamconfig.teams()
+
+    def one(t):
+        try:
+            return survey(t, season)
+        except Exception as e:  # noqa: BLE001 - one school's failure is a finding
+            traceback.print_exc(limit=1)
+            return {"team": t, "error": "%s: %s" % (type(e).__name__, str(e)[:120])}
+
+    with ThreadPoolExecutor(max_workers=a.workers) as pool:
+        rows = list(pool.map(one, teams))
+
+    for r in rows:
+        print("\n== %s" % r["team"])
+        if r.get("error"):
+            print("   error    %s" % r["error"])
+            continue
+        e = r["espn"]
+        print("   espn     %s" % (("200 count=%s positions=%s players=%s groups=%s" % (e["count"], e["positions"], e["players"], "/".join(e["groups"])))
+                                  if e.get("status") == 200 else e.get("status")))
+        print("   site     [%s] %s" % (r["site_status"], "; ".join("%s -> %s" % x for x in r["site"]) or "no depth chart link"))
+        if r.get("notes_url"):
+            c = r.get("notes_chart") or (None, 0, [], None)
+            print("   notes    %s %s" % (r.get("notes_day") or "(undated)", r["notes_url"]))
+            print("   chart    %s" % ("page %s of %s, %s position lines" % (c[0], c[3], c[1]) if c[0] else "none found in %s pages" % c[3]))
+            for line in c[2]:
+                print("      | %s" % line)
+        if r.get("notes_error"):
+            print("   notes!   %s" % r["notes_error"])
+
+    print("\n==== table: team | espn | site link | notes chart")
+    for r in rows:
+        if r.get("error"):
+            print("%s | error | | %s" % (r["team"], r["error"][:60]))
+            continue
+        e = r["espn"]
+        es = "%s pos/%s pl" % (e["positions"], e["players"]) if e.get("status") == 200 else str(e.get("status"))
+        site = r["site"][0][1] if r["site"] else "-"
+        c = r.get("notes_chart")
+        nc = ("p%s (%s lines) %s" % (c[0], c[1], r.get("notes_day") or "")) if c and c[0] else ("no chart" if c else ("notes error" if r.get("notes_error") else "no notes"))
+        print("%s | %s | %s | %s" % (r["team"], es, site, nc))
+    espn_ok = [r for r in rows if (r.get("espn") or {}).get("status") == 200 and r["espn"]["players"]]
+    print("\n==== summary: %d teams; ESPN chart with players %d; site link %d; chart in notes %d; none of the three %d" % (
+        len(rows), len(espn_ok), sum(1 for r in rows if r.get("site")),
+        sum(1 for r in rows if (r.get("notes_chart") or [None])[0]),
+        sum(1 for r in rows if not r.get("site") and not (r.get("notes_chart") or [None])[0] and r not in espn_ok)))
+
+
+if __name__ == "__main__":
+    main()
