@@ -238,7 +238,10 @@ def main(args):
         pdf, text = got
         parsed = twodeep.parse_chart(text)
         share = ours(parsed["units"], names) if names else 1.0
-        if share < 0.5:
+        # an opponent's chart shares no one with the roster (0%); a team's
+        # own runs well above a quarter even where ESPN's roster lags the
+        # program's (Navy's: 46-60%)
+        if share < 0.25:
             log("  %s: a chart, but only %d%% of it is on the team's roster - another team's" % (url.rsplit("/", 1)[-1][:60], share * 100))
             continue
         units = {u["unit"]: u for u in parsed["units"]}
