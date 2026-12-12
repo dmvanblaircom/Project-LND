@@ -27,6 +27,11 @@ var TEAM_CONFIG = {
     // page draws (tools/producers/conference_availability.py; David,
     // 2026-10-30). The team as the file names it, seen there on 2026-10-30.
     official: {
+      // The weekly depth chart: a page of the program's own game notes
+      // (F4a survey, 2026-12-12; approved by David the same day). Read by
+      // tools/producers/notes_depth.py through official_depth.py.
+      depthNotes: "https://ulmwarhawks.com/sports/football/schedule",
+      depthChartLabel: "ulmwarhawks.com",
       availabilityReportIndex: "https://sunbeltsports.org/news/2025/8/11/football-availability-report-new.aspx",
       availabilityReportLabel: "SunBeltSports.org",
       availabilityFeed: { provider: "reportjson", url: "https://sbcautostorage.blob.core.windows.net/availability-reports/sunbelt-football/prod/report.json", team: "ULM", aliases: ["UL Monroe", "Louisiana-Monroe"] }
@@ -92,7 +97,15 @@ var TEAM_CONFIG = {
 
   // What .github/workflows/odds.yml commits for UL Monroe, each because a
   // source exists for it.
+  // The depth chart on the field (TeamOS.depthField): the structure each
+  // unit lines up in, and where its chart's own spot names go (F4a, 2026-12-12).
+  depthField: {
+    offense: { formation: "spread-11" },
+    defense: { formation: "3-3-5" }
+  },
+
   snapshots: {
+    depth:        { file: "data/ul-monroe/depth.json", history: "data/ul-monroe/depth-history.json", label: "ulmwarhawks.com" },
     availability: { file: "data/ul-monroe/availability.json", history: "data/ul-monroe/availability-history.json", label: "SunBeltSports.org" },
     beatNews:     { file: "data/ul-monroe/news.json" },
     recruits:     { file: "data/ul-monroe/recruits.json", label: "ESPN recruiting" }

@@ -137,9 +137,20 @@ def chart_page(pdf):
         # page), whole: the text a reader is written against
         EXTRACTED[pdf] = ["".join(pg.extract_text() or "") for pg in pages[best[0] - 1:best[0] + 1]]
     elif EXTRACT and mentions:
-        # no page read as a chart, but some say "depth chart": those pages,
-        # to see the layout the reader missed
-        EXTRACTED[pdf] = ["".join(pages[i - 1].extract_text() or "") for i in mentions[:3]]
+        # no page read as a chart, but some say "depth chart": where one is a
+        # table of contents ("Depth Chart ........ 12"), the page it names and
+        # its neighbours (the printed number can be off the PDF's by one);
+        # else the pages that say it
+        want = []
+        for i in mentions[:3]:
+            t = pages[i - 1].extract_text() or ""
+            for m in re.finditer(r"depth\s*chart[\s.\u2026]*?(\d{1,3})\b", t, re.I):
+                n = int(m.group(1))
+                want += [k for k in (n - 1, n, n + 1, n + 2) if 1 <= k <= len(pages) and k not in want]
+        if want:
+            EXTRACTED[pdf] = ["[pdf page %d]\n" % k + (pages[k - 1].extract_text() or "") for k in want[:6]]
+        else:
+            EXTRACTED[pdf] = ["".join(pages[i - 1].extract_text() or "") for i in mentions[:3]]
     CHART_EXTRA[pdf] = {"mentions": mentions[:8], "most_pos": most}
     return best if best else (None, 0, [], len(pages))
 

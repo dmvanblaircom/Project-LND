@@ -111,7 +111,10 @@ def chart_text(doc, names):
         if not re.search(r"depth\s*chart|two[\s-]*deep", text, re.I):
             continue
         lines = [x.strip() for x in text.splitlines() if x.strip()]
-        if sum(1 for x in lines if POS.match(x)) >= 12:
+        # rows that start with a position, or - where the position is a
+        # heading over its rows (Colorado, Liberty, UL Monroe, Wyoming) - a
+        # page the reader finds a whole chart on
+        if sum(1 for x in lines if POS.match(x)) >= 12 or twodeep.count_players(twodeep.parse_chart(text)["units"]) >= MIN_PLAYERS:
             pages.append(text)
     if not pages:
         return None
@@ -151,25 +154,81 @@ def fold(name):
 
 
 def roster(team_id):
-    """Every name on the team's ESPN roster, folded; empty when unread."""
+    """Every name on the team's ESPN roster: {folded: as ESPN writes it};
+    empty when unread."""
     try:
         with urllib.request.urlopen(request(ESPN_ROSTER % team_id), timeout=30) as r:
             d = json.loads(r.read().decode("utf-8", "replace"))
     except Exception as e:  # noqa: BLE001
         log("  roster not read:", str(e)[:80])
-        return set()
-    out = set()
+        return {}
+    out = {}
     for g in d.get("athletes") or []:
         for a in g.get("items") or []:
-            out.add(fold(a.get("fullName") or a.get("displayName")))
+            n = a.get("fullName") or a.get("displayName")
+            if n:
+                out[fold(n)] = n
     return out
+
+
+def repair(units, names):
+    """Names a PDF's letter spacing broke apart ("J on Monteiro", "Ra shawn
+    Cunningham") or a stray word broke into ("Gideon ESPN Lampron"), as the
+    roster writes them, where the letters match one name on it exactly."""
+    fixed = 0
+    for u in units:
+        for s in u["slots"]:
+            for lv in s["levels"]:
+                for p in lv["players"]:
+                    f = fold(p["name"])
+                    if f in names and names[f] != p["name"] and " " in p["name"]:
+                        p["name"], fixed = names[f], fixed + 1
+                    elif f not in names:
+                        bare = fold(" ".join(w for w in p["name"].split() if not (len(w) > 2 and w.isupper())))
+                        if bare in names:
+                            p["name"], fixed = names[bare], fixed + 1
+                        else:
+                            # not on the roster (a walk-on, a freshman ESPN
+                            # lacks): a capital and a letter or two split off
+                            # the rest of its word ("Z eke", "Br enton") joined
+                            joined = re.sub(r"\b([A-Z][a-z]?) ([a-z]{2,})\b", r"\1\2", p["name"])
+                            if joined != p["name"]:
+                                p["name"], fixed = joined, fixed + 1
+    return fixed
 
 
 def ours(units, names):
     """The share of a chart's players on the team's roster: a school's site
     carries its opponents' notes too, and their charts are someone else's."""
     ps = {fold(p["name"]) for u in units for s in u["slots"] for lv in s["levels"] for p in lv["players"]}
-    return len(ps & names) / float(len(ps) or 1)
+    return len(ps & set(names)) / float(len(ps) or 1)
+
+
+SPLIT = re.compile(r"\b[A-Z][a-z]* [a-z]")
+
+
+def reconcile(charts):
+    """A name still split in one chart ("Chris tian Williams") takes the
+    spelling the same player has, whole, in another chart of the season - so
+    the history never counts one player as two (Codex, #323). Returns how
+    many it put back."""
+    good = {}
+    for c in charts:
+        for u in c["units"]:
+            for s in u["slots"]:
+                for lv in s["levels"]:
+                    for p in lv["players"]:
+                        if not SPLIT.search(p["name"]):
+                            good.setdefault(fold(p["name"]), p["name"])
+    fixed = 0
+    for c in charts:
+        for u in c["units"]:
+            for s in u["slots"]:
+                for lv in s["levels"]:
+                    for p in lv["players"]:
+                        if SPLIT.search(p["name"]) and good.get(fold(p["name"])):
+                            p["name"], fixed = good[fold(p["name"])], fixed + 1
+    return fixed
 
 
 def game_of(text, day, games, us):
@@ -237,6 +296,10 @@ def main(args):
             continue
         pdf, text = got
         parsed = twodeep.parse_chart(text)
+        if names:
+            n_fixed = repair(parsed["units"], names)
+            if n_fixed:
+                log("  %d names put back together from the roster" % n_fixed)
         share = ours(parsed["units"], names) if names else 1.0
         # an opponent's chart shares no one with the roster (0%); a team's
         # own runs well above a quarter even where ESPN's roster lags the
@@ -271,6 +334,11 @@ def main(args):
     for c in charts:
         by_game[c["game"]] = c
     charts = [c for c in charts if by_game[c["game"]] is c]
+    n_fixed = reconcile(charts)
+    if n_fixed:
+        log("  %d split names given the spelling they have elsewhere in the season" % n_fixed)
+    for c in charts:
+        c["battles"] = twodeep.battles(c["units"])
     for i, c in enumerate(charts):
         c["changes"] = twodeep.diff(c["units"], charts[i - 1]["units"] if i else None)
 

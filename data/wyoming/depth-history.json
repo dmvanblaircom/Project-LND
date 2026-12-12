@@ -1,0 +1,6523 @@
+{
+ "schema": 2,
+ "team": "wyoming",
+ "season": 2026,
+ "updated": "2026-12-12T12:15:17.709171+00:00",
+ "snapshots": [
+  {
+   "schema": 2,
+   "team": "wyoming",
+   "capability": "depth",
+   "tier": "official",
+   "sourceUrl": "https://gowyo.com/documents/2026/10/6/2026wyofbgamenoteatSanJoseState.pdf",
+   "pdf": "https://gowyo.com/documents/download/2026/10/6/2026wyofbgamenoteatSanJoseState.pdf",
+   "sourceLabel": "gowyo.com",
+   "publishedAt": "2026-10-06",
+   "title": "Depth chart - at San José State",
+   "game": "at San José State",
+   "fetchedAt": "2026-12-12T12:15:17.709171+00:00",
+   "units": [
+    {
+     "unit": "Defense",
+     "slots": [
+      {
+       "label": "CB",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "3",
+           "name": "Ian Bell",
+           "cl": null
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "9",
+           "name": "Dainsus Miller",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 3,
+         "players": [
+          {
+           "no": "8",
+           "name": "Logan Mackey",
+           "cl": "Jr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "S",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "23",
+           "name": "Jones Thomas",
+           "cl": "Jr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "22",
+           "name": "Jaden DaCosta",
+           "cl": "Jr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "S",
+       "ordinal": 2,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "5",
+           "name": "Brooklyn Cheek",
+           "cl": "So."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "4",
+           "name": "Jett Vincent",
+           "cl": "Jr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "CB",
+       "ordinal": 2,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "25",
+           "name": "Therman Williams",
+           "cl": "Fr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "15",
+           "name": "David Leonard",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "NB",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "1",
+           "name": "Desman Hearns",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "2",
+           "name": "Travis Franklin Jr.",
+           "cl": "Sr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "MIKE",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "42",
+           "name": "Ethan Stuhlsatz",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "46",
+           "name": "Dash Bauman",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "WILL",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "26",
+           "name": "Gary Rutherford",
+           "cl": "So."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "34",
+           "name": "Steven Perez",
+           "cl": null
+          },
+          {
+           "no": "33",
+           "name": "Parker Moore",
+           "cl": null
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "DE",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "11",
+           "name": "Esaia Bogar",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "51",
+           "name": "Thaddeus Gianaris",
+           "cl": "Sr."
+          },
+          {
+           "no": "55",
+           "name": "Kevin Sjogren",
+           "cl": "Sr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "NT",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "92",
+           "name": "Dante Drake",
+           "cl": null
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "97",
+           "name": "Alex Haswell",
+           "cl": null
+          },
+          {
+           "no": "50",
+           "name": "Tani Maafala-Barbasa",
+           "cl": "Fr."
+          },
+          {
+           "no": "53",
+           "name": "Tegen Seeds",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "DT",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "98",
+           "name": "Jayden Williams",
+           "cl": "Jr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "44",
+           "name": "Ja'Quan Redfern",
+           "cl": "Jr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "DE",
+       "ordinal": 2,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "21",
+           "name": "Jack Dunkley",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "90",
+           "name": "Cade Brook",
+           "cl": null
+          },
+          {
+           "no": "99",
+           "name": "Donnie Wingate",
+           "cl": "Sr."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": "Special Teams",
+     "slots": [
+      {
+       "label": "PK",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "47",
+           "name": "Erik Sandvik",
+           "cl": "Jr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "99",
+           "name": "Keelan Anderson",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "KO",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "47",
+           "name": "Erik Sandvik",
+           "cl": "Jr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "18",
+           "name": "Bart Edmiston",
+           "cl": "Sr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "P",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "18",
+           "name": "Bart Edmiston",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "43",
+           "name": "Gavyn Helm",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "H",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "43",
+           "name": "Gavyn Helm",
+           "cl": "So."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "18",
+           "name": "Bart Edmiston",
+           "cl": "Sr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "PR",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "19",
+           "name": "Charlie Coenen",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "3",
+           "name": "Deion DeBlanc",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "KR",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "3",
+           "name": "Deion DeBlanc",
+           "cl": "So."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "2",
+           "name": "Eric Richardson",
+           "cl": "Sr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "LS",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "49",
+           "name": "Nathan Curry",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "45",
+           "name": "Charlie Houston",
+           "cl": null
+          }
+         ]
+        },
+        {
+         "level": 3,
+         "players": [
+          {
+           "no": "47",
+           "name": "Jason Handy",
+           "cl": null
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": "Offense",
+     "slots": [
+      {
+       "label": "QB",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "6",
+           "name": "Tyler Hughes",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "7",
+           "name": "Mason Drube",
+           "cl": null
+          },
+          {
+           "no": "14",
+           "name": "Landon Sims",
+           "cl": "Jr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "RB",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "1",
+           "name": "Samuel Harris",
+           "cl": "So."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "8",
+           "name": "Markell Holman",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 3,
+         "players": [
+          {
+           "no": "21",
+           "name": "Nico Hamilton",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "WR",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "19",
+           "name": "Charlie Coenen",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "12",
+           "name": "Bricen Brantley",
+           "cl": "Jr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "WR",
+       "ordinal": 2,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "9",
+           "name": "Jackson Holman",
+           "cl": "Jr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "4",
+           "name": "Ke’Lyn Washom",
+           "cl": null
+          }
+         ]
+        },
+        {
+         "level": 3,
+         "players": [
+          {
+           "no": "5",
+           "name": "Justin Popovich",
+           "cl": "Sr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "WR",
+       "ordinal": 3,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "2",
+           "name": "Eric Richardson",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "11",
+           "name": "Jayden Williams",
+           "cl": "Fr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "Y",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "89",
+           "name": "Jake Wilson",
+           "cl": null
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "83",
+           "name": "Kyle Frendt",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "LT",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "70",
+           "name": "Rex Johnsen",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "73",
+           "name": "Caleb Hall",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "LG",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "55",
+           "name": "Kalvin Janssen",
+           "cl": null
+          },
+          {
+           "no": "77",
+           "name": "Josiah Petaia",
+           "cl": "Jr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "C",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "52",
+           "name": "Chandler Donaway",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "66",
+           "name": "Johnathan Bush",
+           "cl": null
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "RG",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "50",
+           "name": "Giovanni Panozzo",
+           "cl": "So."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "77",
+           "name": "Josiah Petaia",
+           "cl": "Jr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "RT",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "63",
+           "name": "Braylon Jenkins",
+           "cl": "So."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "60",
+           "name": "Grant Lott",
+           "cl": "Fr."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "battles": [
+    {
+     "unit": "Defense",
+     "label": "WILL",
+     "ordinal": 1,
+     "level": 2,
+     "names": [
+      "Steven Perez",
+      "Parker Moore"
+     ]
+    },
+    {
+     "unit": "Defense",
+     "label": "DE",
+     "ordinal": 1,
+     "level": 2,
+     "names": [
+      "Thaddeus Gianaris",
+      "Kevin Sjogren"
+     ]
+    },
+    {
+     "unit": "Defense",
+     "label": "NT",
+     "ordinal": 1,
+     "level": 2,
+     "names": [
+      "Alex Haswell",
+      "Tani Maafala-Barbasa",
+      "Tegen Seeds"
+     ]
+    },
+    {
+     "unit": "Defense",
+     "label": "DE",
+     "ordinal": 2,
+     "level": 2,
+     "names": [
+      "Cade Brook",
+      "Donnie Wingate"
+     ]
+    },
+    {
+     "unit": "Offense",
+     "label": "QB",
+     "ordinal": 1,
+     "level": 2,
+     "names": [
+      "Mason Drube",
+      "Landon Sims"
+     ]
+    },
+    {
+     "unit": "Offense",
+     "label": "LG",
+     "ordinal": 1,
+     "level": 1,
+     "names": [
+      "Kalvin Janssen",
+      "Josiah Petaia"
+     ]
+    }
+   ],
+   "changes": []
+  },
+  {
+   "schema": 2,
+   "team": "wyoming",
+   "capability": "depth",
+   "tier": "official",
+   "sourceUrl": "https://gowyo.com/documents/2026/10/12/2026wyofbgamenotevsnorthernillinois.pdf",
+   "pdf": "https://gowyo.com/documents/download/2026/10/12/2026wyofbgamenotevsnorthernillinois.pdf",
+   "sourceLabel": "gowyo.com",
+   "publishedAt": "2026-10-12",
+   "title": "Depth chart - vs Northern Illinois",
+   "game": "vs Northern Illinois",
+   "fetchedAt": "2026-12-12T12:15:17.709171+00:00",
+   "units": [
+    {
+     "unit": "Defense",
+     "slots": [
+      {
+       "label": "CB",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "3",
+           "name": "Ian Bell",
+           "cl": null
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "9",
+           "name": "Dainsus Miller",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 3,
+         "players": [
+          {
+           "no": "0",
+           "name": "Tyson Shamsid-Deen",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "S",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "23",
+           "name": "Jones Thomas",
+           "cl": "Jr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "22",
+           "name": "Jaden DaCosta",
+           "cl": "Jr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "S",
+       "ordinal": 2,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "5",
+           "name": "Brooklyn Cheek",
+           "cl": "So."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "4",
+           "name": "Jett Vincent",
+           "cl": "Jr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "CB",
+       "ordinal": 2,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "25",
+           "name": "Therman Williams",
+           "cl": "Fr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "15",
+           "name": "David Leonard",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "NB",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "1",
+           "name": "Desman Hearns",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "2",
+           "name": "Travis Franklin Jr.",
+           "cl": "Sr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "MIKE",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "42",
+           "name": "Ethan Stuhlsatz",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "46",
+           "name": "Dash Bauman",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "WILL",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "26",
+           "name": "Gary Rutherford",
+           "cl": "So."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "34",
+           "name": "Steven Perez",
+           "cl": null
+          },
+          {
+           "no": "33",
+           "name": "Parker Moore",
+           "cl": null
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "DE",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "11",
+           "name": "Esaia Bogar",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "51",
+           "name": "Thaddeus Gianaris",
+           "cl": "Sr."
+          },
+          {
+           "no": "55",
+           "name": "Kevin Sjogren",
+           "cl": "Sr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "NT",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "92",
+           "name": "Dante Drake",
+           "cl": null
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "97",
+           "name": "Alex Haswell",
+           "cl": null
+          },
+          {
+           "no": "50",
+           "name": "Tani Maafala-Barbasa",
+           "cl": "Fr."
+          },
+          {
+           "no": "53",
+           "name": "Tegen Seeds",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "DT",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "98",
+           "name": "Jayden Williams",
+           "cl": "Jr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "44",
+           "name": "Ja'Quan Redfern",
+           "cl": "Jr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "DE",
+       "ordinal": 2,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "21",
+           "name": "Jack Dunkley",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "90",
+           "name": "Cade Brook",
+           "cl": null
+          },
+          {
+           "no": "99",
+           "name": "Donnie Wingate",
+           "cl": "Sr."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": "Special Teams",
+     "slots": [
+      {
+       "label": "PK",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "47",
+           "name": "Erik Sandvik",
+           "cl": "Jr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "99",
+           "name": "Keelan Anderson",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "KO",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "47",
+           "name": "Erik Sandvik",
+           "cl": "Jr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "18",
+           "name": "Bart Edmiston",
+           "cl": "Sr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "P",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "18",
+           "name": "Bart Edmiston",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "43",
+           "name": "Gavyn Helm",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "H",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "43",
+           "name": "Gavyn Helm",
+           "cl": "So."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "18",
+           "name": "Bart Edmiston",
+           "cl": "Sr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "PR",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "19",
+           "name": "Charlie Coenen",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "3",
+           "name": "Deion DeBlanc",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "KR",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "3",
+           "name": "Deion DeBlanc",
+           "cl": "So."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "2",
+           "name": "Eric Richardson",
+           "cl": "Sr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "LS",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "49",
+           "name": "Nathan Curry",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "45",
+           "name": "Charlie Houston",
+           "cl": null
+          }
+         ]
+        },
+        {
+         "level": 3,
+         "players": [
+          {
+           "no": "47",
+           "name": "Jason Handy",
+           "cl": null
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": "Offense",
+     "slots": [
+      {
+       "label": "QB",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "6",
+           "name": "Tyler Hughes",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "7",
+           "name": "Mason Drube",
+           "cl": null
+          },
+          {
+           "no": "14",
+           "name": "Landon Sims",
+           "cl": "Jr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "RB",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "1",
+           "name": "Samuel Harris",
+           "cl": "So."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "8",
+           "name": "Markell Holman",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 3,
+         "players": [
+          {
+           "no": "21",
+           "name": "Nico Hamilton",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "WR",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "19",
+           "name": "Charlie Coenen",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "12",
+           "name": "Bricen Brantley",
+           "cl": "Jr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "WR",
+       "ordinal": 2,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "9",
+           "name": "Jackson Holman",
+           "cl": "Jr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "4",
+           "name": "Ke’Lyn Washom",
+           "cl": null
+          }
+         ]
+        },
+        {
+         "level": 3,
+         "players": [
+          {
+           "no": "5",
+           "name": "Justin Popovich",
+           "cl": "Sr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "WR",
+       "ordinal": 3,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "2",
+           "name": "Eric Richardson",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "11",
+           "name": "Jayden Williams",
+           "cl": "Fr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "Y",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "89",
+           "name": "Jake Wilson",
+           "cl": null
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "83",
+           "name": "Kyle Frendt",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "LT",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "70",
+           "name": "Rex Johnsen",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "73",
+           "name": "Caleb Hall",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "LG",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "55",
+           "name": "Kalvin Janssen",
+           "cl": null
+          },
+          {
+           "no": "77",
+           "name": "Josiah Petaia",
+           "cl": "Jr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "C",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "52",
+           "name": "Chandler Donaway",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "66",
+           "name": "Johnathan Bush",
+           "cl": null
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "RG",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "50",
+           "name": "Giovanni Panozzo",
+           "cl": "So."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "77",
+           "name": "Josiah Petaia",
+           "cl": "Jr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "RT",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "63",
+           "name": "Braylon Jenkins",
+           "cl": "So."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "60",
+           "name": "Grant Lott",
+           "cl": "Fr."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "battles": [
+    {
+     "unit": "Defense",
+     "label": "WILL",
+     "ordinal": 1,
+     "level": 2,
+     "names": [
+      "Steven Perez",
+      "Parker Moore"
+     ]
+    },
+    {
+     "unit": "Defense",
+     "label": "DE",
+     "ordinal": 1,
+     "level": 2,
+     "names": [
+      "Thaddeus Gianaris",
+      "Kevin Sjogren"
+     ]
+    },
+    {
+     "unit": "Defense",
+     "label": "NT",
+     "ordinal": 1,
+     "level": 2,
+     "names": [
+      "Alex Haswell",
+      "Tani Maafala-Barbasa",
+      "Tegen Seeds"
+     ]
+    },
+    {
+     "unit": "Defense",
+     "label": "DE",
+     "ordinal": 2,
+     "level": 2,
+     "names": [
+      "Cade Brook",
+      "Donnie Wingate"
+     ]
+    },
+    {
+     "unit": "Offense",
+     "label": "QB",
+     "ordinal": 1,
+     "level": 2,
+     "names": [
+      "Mason Drube",
+      "Landon Sims"
+     ]
+    },
+    {
+     "unit": "Offense",
+     "label": "LG",
+     "ordinal": 1,
+     "level": 1,
+     "names": [
+      "Kalvin Janssen",
+      "Josiah Petaia"
+     ]
+    }
+   ],
+   "changes": [
+    {
+     "kind": "enters",
+     "name": "Tyson Shamsid-Deen",
+     "text": "Tyson Shamsid-Deen enters the depth chart at CB 1, third team"
+    },
+    {
+     "kind": "leaves",
+     "name": "Logan Mackey",
+     "text": "Logan Mackey is off the depth chart"
+    }
+   ]
+  },
+  {
+   "schema": 2,
+   "team": "wyoming",
+   "capability": "depth",
+   "tier": "official",
+   "sourceUrl": "https://gowyo.com/documents/2026/10/19/2026wyofbgamenotevsAirForce.pdf",
+   "pdf": "https://gowyo.com/documents/download/2026/10/19/2026wyofbgamenotevsAirForce.pdf",
+   "sourceLabel": "gowyo.com",
+   "publishedAt": "2026-10-19",
+   "title": "Depth chart - vs Air Force",
+   "game": "vs Air Force",
+   "fetchedAt": "2026-12-12T12:15:17.709171+00:00",
+   "units": [
+    {
+     "unit": "Defense",
+     "slots": [
+      {
+       "label": "CB",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "9",
+           "name": "Dainsus Miller",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "0",
+           "name": "Tyson Shamsid-Deen",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "S",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "23",
+           "name": "Jones Thomas",
+           "cl": "Jr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "22",
+           "name": "Jaden DaCosta",
+           "cl": "Jr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "S",
+       "ordinal": 2,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "4",
+           "name": "Jett Vincent",
+           "cl": "Jr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "6",
+           "name": "Kaiden Kimble-Turner",
+           "cl": null
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "CB",
+       "ordinal": 2,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "25",
+           "name": "Therman Williams",
+           "cl": "Fr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "15",
+           "name": "David Leonard",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "NB",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "1",
+           "name": "Desman Hearns",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "2",
+           "name": "Travis Franklin Jr.",
+           "cl": "Sr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "MIKE",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "42",
+           "name": "Ethan Stuhlsatz",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "46",
+           "name": "Dash Bauman",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "WILL",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "26",
+           "name": "Gary Rutherford",
+           "cl": "So."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "34",
+           "name": "Steven Perez",
+           "cl": null
+          },
+          {
+           "no": "33",
+           "name": "Parker Moore",
+           "cl": null
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "DE",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "11",
+           "name": "Esaia Bogar",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "51",
+           "name": "Thaddeus Gianaris",
+           "cl": "Sr."
+          },
+          {
+           "no": "55",
+           "name": "Kevin Sjogren",
+           "cl": "Sr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "NT",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "92",
+           "name": "Dante Drake",
+           "cl": null
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "97",
+           "name": "Alex Haswell",
+           "cl": null
+          },
+          {
+           "no": "50",
+           "name": "Tani Maafala-Barbasa",
+           "cl": "Fr."
+          },
+          {
+           "no": "53",
+           "name": "Tegen Seeds",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "DT",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "98",
+           "name": "Jayden Williams",
+           "cl": "Jr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "44",
+           "name": "Ja'Quan Redfern",
+           "cl": "Jr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "DE",
+       "ordinal": 2,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "21",
+           "name": "Jack Dunkley",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "90",
+           "name": "Cade Brook",
+           "cl": null
+          },
+          {
+           "no": "99",
+           "name": "Donnie Wingate",
+           "cl": "Sr."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": "Special Teams",
+     "slots": [
+      {
+       "label": "PK",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "47",
+           "name": "Erik Sandvik",
+           "cl": "Jr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "99",
+           "name": "Keelan Anderson",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "KO",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "47",
+           "name": "Erik Sandvik",
+           "cl": "Jr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "18",
+           "name": "Bart Edmiston",
+           "cl": "Sr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "P",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "18",
+           "name": "Bart Edmiston",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "43",
+           "name": "Gavyn Helm",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "H",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "43",
+           "name": "Gavyn Helm",
+           "cl": "So."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "18",
+           "name": "Bart Edmiston",
+           "cl": "Sr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "PR",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "19",
+           "name": "Charlie Coenen",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "3",
+           "name": "Deion DeBlanc",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "KR",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "3",
+           "name": "Deion DeBlanc",
+           "cl": "So."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "2",
+           "name": "Eric Richardson",
+           "cl": "Sr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "LS",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "49",
+           "name": "Nathan Curry",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "45",
+           "name": "Charlie Houston",
+           "cl": null
+          }
+         ]
+        },
+        {
+         "level": 3,
+         "players": [
+          {
+           "no": "47",
+           "name": "Jason Handy",
+           "cl": null
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": "Offense",
+     "slots": [
+      {
+       "label": "QB",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "6",
+           "name": "Tyler Hughes",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "7",
+           "name": "Mason Drube",
+           "cl": null
+          },
+          {
+           "no": "14",
+           "name": "Landon Sims",
+           "cl": "Jr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "RB",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "1",
+           "name": "Samuel Harris",
+           "cl": "So."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "8",
+           "name": "Markell Holman",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 3,
+         "players": [
+          {
+           "no": "21",
+           "name": "Nico Hamilton",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "WR",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "19",
+           "name": "Charlie Coenen",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "12",
+           "name": "Bricen Brantley",
+           "cl": "Jr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "WR",
+       "ordinal": 2,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "9",
+           "name": "Jackson Holman",
+           "cl": "Jr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "4",
+           "name": "Ke’Lyn Washom",
+           "cl": null
+          }
+         ]
+        },
+        {
+         "level": 3,
+         "players": [
+          {
+           "no": "5",
+           "name": "Justin Popovich",
+           "cl": "Sr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "WR",
+       "ordinal": 3,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "2",
+           "name": "Eric Richardson",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "11",
+           "name": "Jayden Williams",
+           "cl": "Fr."
+          }
+         ]
+        },
+        {
+         "level": 3,
+         "players": [
+          {
+           "no": "3",
+           "name": "Deion DeBlanc",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "Y",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "89",
+           "name": "Jake Wilson",
+           "cl": null
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "83",
+           "name": "Kyle Frendt",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "LT",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "70",
+           "name": "Rex Johnsen",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "73",
+           "name": "Caleb Hall",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "LG",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "55",
+           "name": "Kalvin Janssen",
+           "cl": null
+          },
+          {
+           "no": "77",
+           "name": "Josiah Petaia",
+           "cl": "Jr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "C",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "52",
+           "name": "Chandler Donaway",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "66",
+           "name": "Johnathan Bush",
+           "cl": null
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "RG",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "50",
+           "name": "Giovanni Panozzo",
+           "cl": "So."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "77",
+           "name": "Josiah Petaia",
+           "cl": "Jr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "RT",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "63",
+           "name": "Braylon Jenkins",
+           "cl": "So."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "60",
+           "name": "Grant Lott",
+           "cl": "Fr."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "battles": [
+    {
+     "unit": "Defense",
+     "label": "WILL",
+     "ordinal": 1,
+     "level": 2,
+     "names": [
+      "Steven Perez",
+      "Parker Moore"
+     ]
+    },
+    {
+     "unit": "Defense",
+     "label": "DE",
+     "ordinal": 1,
+     "level": 2,
+     "names": [
+      "Thaddeus Gianaris",
+      "Kevin Sjogren"
+     ]
+    },
+    {
+     "unit": "Defense",
+     "label": "NT",
+     "ordinal": 1,
+     "level": 2,
+     "names": [
+      "Alex Haswell",
+      "Tani Maafala-Barbasa",
+      "Tegen Seeds"
+     ]
+    },
+    {
+     "unit": "Defense",
+     "label": "DE",
+     "ordinal": 2,
+     "level": 2,
+     "names": [
+      "Cade Brook",
+      "Donnie Wingate"
+     ]
+    },
+    {
+     "unit": "Offense",
+     "label": "QB",
+     "ordinal": 1,
+     "level": 2,
+     "names": [
+      "Mason Drube",
+      "Landon Sims"
+     ]
+    },
+    {
+     "unit": "Offense",
+     "label": "LG",
+     "ordinal": 1,
+     "level": 1,
+     "names": [
+      "Kalvin Janssen",
+      "Josiah Petaia"
+     ]
+    }
+   ],
+   "changes": [
+    {
+     "kind": "up",
+     "name": "Dainsus Miller",
+     "text": "Dainsus Miller moves up to first team at CB 1"
+    },
+    {
+     "kind": "up",
+     "name": "Tyson Shamsid-Deen",
+     "text": "Tyson Shamsid-Deen moves up to second team at CB 1"
+    },
+    {
+     "kind": "up",
+     "name": "Jett Vincent",
+     "text": "Jett Vincent moves up to first team at S 2"
+    },
+    {
+     "kind": "enters",
+     "name": "Kaiden Kimble-Turner",
+     "text": "Kaiden Kimble-Turner enters the depth chart at S 2, second team"
+    },
+    {
+     "kind": "added",
+     "name": "Deion DeBlanc",
+     "text": "Deion DeBlanc now also listed at WR 3, third team"
+    },
+    {
+     "kind": "leaves",
+     "name": "Ian Bell",
+     "text": "Ian Bell is off the depth chart"
+    },
+    {
+     "kind": "leaves",
+     "name": "Brooklyn Cheek",
+     "text": "Brooklyn Cheek is off the depth chart"
+    }
+   ]
+  },
+  {
+   "schema": 2,
+   "team": "wyoming",
+   "capability": "depth",
+   "tier": "official",
+   "sourceUrl": "https://gowyo.com/documents/2026/11/2/2026wyofbgamenoteatUNLV.pdf",
+   "pdf": "https://gowyo.com/documents/download/2026/11/2/2026wyofbgamenoteatUNLV.pdf",
+   "sourceLabel": "gowyo.com",
+   "publishedAt": "2026-11-02",
+   "title": "Depth chart - at UNLV",
+   "game": "at UNLV",
+   "fetchedAt": "2026-12-12T12:15:17.709171+00:00",
+   "units": [
+    {
+     "unit": "Defense",
+     "slots": [
+      {
+       "label": "CB",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "9",
+           "name": "Dainsus Miller",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "0",
+           "name": "Tyson Shamsid-Deen",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "S",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "23",
+           "name": "Jones Thomas",
+           "cl": "Jr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "22",
+           "name": "Jaden DaCosta",
+           "cl": "Jr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "S",
+       "ordinal": 2,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "4",
+           "name": "Jett Vincent",
+           "cl": "Jr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "6",
+           "name": "Kaiden Kimble-Turner",
+           "cl": null
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "CB",
+       "ordinal": 2,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "25",
+           "name": "Therman Williams",
+           "cl": "Fr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "15",
+           "name": "David Leonard",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "NB",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "1",
+           "name": "Desman Hearns",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "2",
+           "name": "Travis Franklin Jr.",
+           "cl": "Sr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "MIKE",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "42",
+           "name": "Ethan Stuhlsatz",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "46",
+           "name": "Dash Bauman",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "WILL",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "26",
+           "name": "Gary Rutherford",
+           "cl": "So."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "34",
+           "name": "Steven Perez",
+           "cl": null
+          },
+          {
+           "no": "33",
+           "name": "Parker Moore",
+           "cl": null
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "DE",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "11",
+           "name": "Esaia Bogar",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "51",
+           "name": "Thaddeus Gianaris",
+           "cl": "Sr."
+          },
+          {
+           "no": "55",
+           "name": "Kevin Sjogren",
+           "cl": "Sr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "NT",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "92",
+           "name": "Dante Drake",
+           "cl": null
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "97",
+           "name": "Alex Haswell",
+           "cl": null
+          },
+          {
+           "no": "50",
+           "name": "Tani Maafala-Barbasa",
+           "cl": "Fr."
+          },
+          {
+           "no": "53",
+           "name": "Tegen Seeds",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "DT",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "98",
+           "name": "Jayden Williams",
+           "cl": "Jr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "44",
+           "name": "Ja'Quan Redfern",
+           "cl": "Jr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "DE",
+       "ordinal": 2,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "21",
+           "name": "Jack Dunkley",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "90",
+           "name": "Cade Brook",
+           "cl": null
+          },
+          {
+           "no": "99",
+           "name": "Donnie Wingate",
+           "cl": "Sr."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": "Special Teams",
+     "slots": [
+      {
+       "label": "PK",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "47",
+           "name": "Erik Sandvik",
+           "cl": "Jr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "99",
+           "name": "Keelan Anderson",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "KO",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "47",
+           "name": "Erik Sandvik",
+           "cl": "Jr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "18",
+           "name": "Bart Edmiston",
+           "cl": "Sr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "P",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "18",
+           "name": "Bart Edmiston",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "43",
+           "name": "Gavyn Helm",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "H",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "43",
+           "name": "Gavyn Helm",
+           "cl": "So."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "18",
+           "name": "Bart Edmiston",
+           "cl": "Sr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "PR",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "19",
+           "name": "Charlie Coenen",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "3",
+           "name": "Deion DeBlanc",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "KR",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "3",
+           "name": "Deion DeBlanc",
+           "cl": "So."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "2",
+           "name": "Eric Richardson",
+           "cl": "Sr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "LS",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "49",
+           "name": "Nathan Curry",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "45",
+           "name": "Charlie Houston",
+           "cl": null
+          }
+         ]
+        },
+        {
+         "level": 3,
+         "players": [
+          {
+           "no": "47",
+           "name": "Jason Handy",
+           "cl": null
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": "Offense",
+     "slots": [
+      {
+       "label": "QB",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "6",
+           "name": "Tyler Hughes",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "7",
+           "name": "Mason Drube",
+           "cl": null
+          },
+          {
+           "no": "14",
+           "name": "Landon Sims",
+           "cl": "Jr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "RB",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "1",
+           "name": "Samuel Harris",
+           "cl": "So."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "8",
+           "name": "Markell Holman",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 3,
+         "players": [
+          {
+           "no": "21",
+           "name": "Nico Hamilton",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "WR",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "19",
+           "name": "Charlie Coenen",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "12",
+           "name": "Bricen Brantley",
+           "cl": "Jr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "WR",
+       "ordinal": 2,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "9",
+           "name": "Jackson Holman",
+           "cl": "Jr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "4",
+           "name": "Ke’Lyn Washom",
+           "cl": null
+          }
+         ]
+        },
+        {
+         "level": 3,
+         "players": [
+          {
+           "no": "5",
+           "name": "Justin Popovich",
+           "cl": "Sr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "WR",
+       "ordinal": 3,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "2",
+           "name": "Eric Richardson",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "11",
+           "name": "Jayden Williams",
+           "cl": "Fr."
+          }
+         ]
+        },
+        {
+         "level": 3,
+         "players": [
+          {
+           "no": "3",
+           "name": "Deion DeBlanc",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "Y",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "89",
+           "name": "Jake Wilson",
+           "cl": null
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "83",
+           "name": "Kyle Frendt",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "LT",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "70",
+           "name": "Rex Johnsen",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "73",
+           "name": "Caleb Hall",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "LG",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "55",
+           "name": "Kalvin Janssen",
+           "cl": null
+          },
+          {
+           "no": "77",
+           "name": "Josiah Petaia",
+           "cl": "Jr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "C",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "52",
+           "name": "Chandler Donaway",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "66",
+           "name": "Johnathan Bush",
+           "cl": null
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "RG",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "50",
+           "name": "Giovanni Panozzo",
+           "cl": "So."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "77",
+           "name": "Josiah Petaia",
+           "cl": "Jr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "RT",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "63",
+           "name": "Braylon Jenkins",
+           "cl": "So."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "60",
+           "name": "Grant Lott",
+           "cl": "Fr."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "battles": [
+    {
+     "unit": "Defense",
+     "label": "WILL",
+     "ordinal": 1,
+     "level": 2,
+     "names": [
+      "Steven Perez",
+      "Parker Moore"
+     ]
+    },
+    {
+     "unit": "Defense",
+     "label": "DE",
+     "ordinal": 1,
+     "level": 2,
+     "names": [
+      "Thaddeus Gianaris",
+      "Kevin Sjogren"
+     ]
+    },
+    {
+     "unit": "Defense",
+     "label": "NT",
+     "ordinal": 1,
+     "level": 2,
+     "names": [
+      "Alex Haswell",
+      "Tani Maafala-Barbasa",
+      "Tegen Seeds"
+     ]
+    },
+    {
+     "unit": "Defense",
+     "label": "DE",
+     "ordinal": 2,
+     "level": 2,
+     "names": [
+      "Cade Brook",
+      "Donnie Wingate"
+     ]
+    },
+    {
+     "unit": "Offense",
+     "label": "QB",
+     "ordinal": 1,
+     "level": 2,
+     "names": [
+      "Mason Drube",
+      "Landon Sims"
+     ]
+    },
+    {
+     "unit": "Offense",
+     "label": "LG",
+     "ordinal": 1,
+     "level": 1,
+     "names": [
+      "Kalvin Janssen",
+      "Josiah Petaia"
+     ]
+    }
+   ],
+   "changes": []
+  },
+  {
+   "schema": 2,
+   "team": "wyoming",
+   "capability": "depth",
+   "tier": "official",
+   "sourceUrl": "https://gowyo.com/documents/2026/11/10/2026wyofbgamenoteatUTEP.pdf",
+   "pdf": "https://gowyo.com/documents/download/2026/11/10/2026wyofbgamenoteatUTEP.pdf",
+   "sourceLabel": "gowyo.com",
+   "publishedAt": "2026-11-10",
+   "title": "Depth chart - at UTEP",
+   "game": "at UTEP",
+   "fetchedAt": "2026-12-12T12:15:17.709171+00:00",
+   "units": [
+    {
+     "unit": "Defense",
+     "slots": [
+      {
+       "label": "CB",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "9",
+           "name": "Dainsus Miller",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "0",
+           "name": "Tyson Shamsid-Deen",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "S",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "23",
+           "name": "Jones Thomas",
+           "cl": "Jr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "22",
+           "name": "Jaden DaCosta",
+           "cl": "Jr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "S",
+       "ordinal": 2,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "4",
+           "name": "Jett Vincent",
+           "cl": "Jr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "6",
+           "name": "Kaiden Kimble-Turner",
+           "cl": null
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "CB",
+       "ordinal": 2,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "25",
+           "name": "Therman Williams",
+           "cl": "Fr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "15",
+           "name": "David Leonard",
+           "cl": "So."
+          },
+          {
+           "no": "12",
+           "name": "Kendall Griffin",
+           "cl": "Fr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "NB",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "1",
+           "name": "Desman Hearns",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "2",
+           "name": "Travis Franklin Jr.",
+           "cl": "Sr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "MIKE",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "42",
+           "name": "Ethan Stuhlsatz",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "46",
+           "name": "Dash Bauman",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "WILL",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "26",
+           "name": "Gary Rutherford",
+           "cl": "So."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "34",
+           "name": "Steven Perez",
+           "cl": null
+          },
+          {
+           "no": "33",
+           "name": "Parker Moore",
+           "cl": null
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "DE",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "11",
+           "name": "Esaia Bogar",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "55",
+           "name": "Kevin Sjogren",
+           "cl": "Sr."
+          },
+          {
+           "no": "51",
+           "name": "Thaddeus Gianaris",
+           "cl": "Sr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "NT",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "92",
+           "name": "Dante Drake",
+           "cl": null
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "97",
+           "name": "Alex Haswell",
+           "cl": null
+          },
+          {
+           "no": "50",
+           "name": "Tani Maafala-Barbasa",
+           "cl": "Fr."
+          },
+          {
+           "no": "53",
+           "name": "Tegen Seeds",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "DT",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "98",
+           "name": "Jayden Williams",
+           "cl": "Jr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "44",
+           "name": "Ja'Quan Redfern",
+           "cl": "Jr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "DE",
+       "ordinal": 2,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "21",
+           "name": "Jack Dunkley",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "90",
+           "name": "Cade Brook",
+           "cl": null
+          },
+          {
+           "no": "99",
+           "name": "Donnie Wingate",
+           "cl": "Sr."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": "Special Teams",
+     "slots": [
+      {
+       "label": "PK",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "47",
+           "name": "Erik Sandvik",
+           "cl": "Jr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "99",
+           "name": "Keelan Anderson",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "KO",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "47",
+           "name": "Erik Sandvik",
+           "cl": "Jr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "18",
+           "name": "Bart Edmiston",
+           "cl": "Sr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "P",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "18",
+           "name": "Bart Edmiston",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "43",
+           "name": "Gavyn Helm",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "H",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "43",
+           "name": "Gavyn Helm",
+           "cl": "So."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "18",
+           "name": "Bart Edmiston",
+           "cl": "Sr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "PR",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "19",
+           "name": "Charlie Coenen",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "3",
+           "name": "Deion DeBlanc",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "KR",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "3",
+           "name": "Deion DeBlanc",
+           "cl": "So."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "2",
+           "name": "Eric Richardson",
+           "cl": "Sr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "LS",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "49",
+           "name": "Nathan Curry",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "45",
+           "name": "Charlie Houston",
+           "cl": null
+          }
+         ]
+        },
+        {
+         "level": 3,
+         "players": [
+          {
+           "no": "47",
+           "name": "Jason Handy",
+           "cl": null
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": "Offense",
+     "slots": [
+      {
+       "label": "QB",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "14",
+           "name": "Landon Sims",
+           "cl": "Jr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "7",
+           "name": "Mason Drube",
+           "cl": null
+          },
+          {
+           "no": "6",
+           "name": "Tyler Hughes",
+           "cl": "Sr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "RB",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "1",
+           "name": "Samuel Harris",
+           "cl": "So."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "8",
+           "name": "Markell Holman",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 3,
+         "players": [
+          {
+           "no": "21",
+           "name": "Nico Hamilton",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "WR",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "19",
+           "name": "Charlie Coenen",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "12",
+           "name": "Bricen Brantley",
+           "cl": "Jr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "WR",
+       "ordinal": 2,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "9",
+           "name": "Jackson Holman",
+           "cl": "Jr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "5",
+           "name": "Justin Popovich",
+           "cl": "Sr."
+          },
+          {
+           "no": "4",
+           "name": "Ke’Lyn Washom",
+           "cl": null
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "WR",
+       "ordinal": 3,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "2",
+           "name": "Eric Richardson",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "3",
+           "name": "Deion DeBlanc",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "Y",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "89",
+           "name": "Jake Wilson",
+           "cl": null
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "83",
+           "name": "Kyle Frendt",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "LT",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "70",
+           "name": "Rex Johnsen",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "73",
+           "name": "Caleb Hall",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "LG",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "55",
+           "name": "Kalvin Janssen",
+           "cl": null
+          },
+          {
+           "no": "77",
+           "name": "Josiah Petaia",
+           "cl": "Jr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "C",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "52",
+           "name": "Chandler Donaway",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "66",
+           "name": "Johnathan Bush",
+           "cl": null
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "RG",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "50",
+           "name": "Giovanni Panozzo",
+           "cl": "So."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "77",
+           "name": "Josiah Petaia",
+           "cl": "Jr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "RT",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "63",
+           "name": "Braylon Jenkins",
+           "cl": "So."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "60",
+           "name": "Grant Lott",
+           "cl": "Fr."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "battles": [
+    {
+     "unit": "Defense",
+     "label": "CB",
+     "ordinal": 2,
+     "level": 2,
+     "names": [
+      "David Leonard",
+      "Kendall Griffin"
+     ]
+    },
+    {
+     "unit": "Defense",
+     "label": "WILL",
+     "ordinal": 1,
+     "level": 2,
+     "names": [
+      "Steven Perez",
+      "Parker Moore"
+     ]
+    },
+    {
+     "unit": "Defense",
+     "label": "DE",
+     "ordinal": 1,
+     "level": 2,
+     "names": [
+      "Kevin Sjogren",
+      "Thaddeus Gianaris"
+     ]
+    },
+    {
+     "unit": "Defense",
+     "label": "NT",
+     "ordinal": 1,
+     "level": 2,
+     "names": [
+      "Alex Haswell",
+      "Tani Maafala-Barbasa",
+      "Tegen Seeds"
+     ]
+    },
+    {
+     "unit": "Defense",
+     "label": "DE",
+     "ordinal": 2,
+     "level": 2,
+     "names": [
+      "Cade Brook",
+      "Donnie Wingate"
+     ]
+    },
+    {
+     "unit": "Offense",
+     "label": "QB",
+     "ordinal": 1,
+     "level": 2,
+     "names": [
+      "Mason Drube",
+      "Tyler Hughes"
+     ]
+    },
+    {
+     "unit": "Offense",
+     "label": "WR",
+     "ordinal": 2,
+     "level": 2,
+     "names": [
+      "Justin Popovich",
+      "Ke’Lyn Washom"
+     ]
+    },
+    {
+     "unit": "Offense",
+     "label": "LG",
+     "ordinal": 1,
+     "level": 1,
+     "names": [
+      "Kalvin Janssen",
+      "Josiah Petaia"
+     ]
+    }
+   ],
+   "changes": [
+    {
+     "kind": "enters",
+     "name": "Kendall Griffin",
+     "text": "Kendall Griffin enters the depth chart at CB 2, second team"
+    },
+    {
+     "kind": "removed",
+     "name": "Jayden Williams",
+     "text": "Jayden Williams no longer listed at WR 3"
+    },
+    {
+     "kind": "up",
+     "name": "Deion DeBlanc",
+     "text": "Deion DeBlanc moves up to second team at WR 3"
+    },
+    {
+     "kind": "up",
+     "name": "Landon Sims",
+     "text": "Landon Sims moves up to first team at QB"
+    },
+    {
+     "kind": "down",
+     "name": "Tyler Hughes",
+     "text": "Tyler Hughes drops to second team at QB"
+    },
+    {
+     "kind": "up",
+     "name": "Justin Popovich",
+     "text": "Justin Popovich moves up to second team at WR 2"
+    }
+   ]
+  },
+  {
+   "schema": 2,
+   "team": "wyoming",
+   "capability": "depth",
+   "tier": "official",
+   "sourceUrl": "https://gowyo.com/documents/2026/11/16/2026wyofbgamenotevsNewMexico.pdf",
+   "pdf": "https://gowyo.com/documents/download/2026/11/16/2026wyofbgamenotevsNewMexico.pdf",
+   "sourceLabel": "gowyo.com",
+   "publishedAt": "2026-11-16",
+   "title": "Depth chart - vs New Mexico",
+   "game": "vs New Mexico",
+   "fetchedAt": "2026-12-12T12:15:17.709171+00:00",
+   "units": [
+    {
+     "unit": "Defense",
+     "slots": [
+      {
+       "label": "CB",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "9",
+           "name": "Dainsus Miller",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "0",
+           "name": "Tyson Shamsid-Deen",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "S",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "23",
+           "name": "Jones Thomas",
+           "cl": "Jr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "22",
+           "name": "Jaden DaCosta",
+           "cl": "Jr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "S",
+       "ordinal": 2,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "4",
+           "name": "Jett Vincent",
+           "cl": "Jr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "6",
+           "name": "Kaiden Kimble-Turner",
+           "cl": null
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "CB",
+       "ordinal": 2,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "25",
+           "name": "Therman Williams",
+           "cl": "Fr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "15",
+           "name": "David Leonard",
+           "cl": "So."
+          },
+          {
+           "no": "12",
+           "name": "Kendall Griffin",
+           "cl": "Fr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "NB",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "1",
+           "name": "Desman Hearns",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "2",
+           "name": "Travis Franklin Jr.",
+           "cl": "Sr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "MIKE",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "42",
+           "name": "Ethan Stuhlsatz",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "46",
+           "name": "Dash Bauman",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "WILL",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "26",
+           "name": "Gary Rutherford",
+           "cl": "So."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "34",
+           "name": "Steven Perez",
+           "cl": null
+          },
+          {
+           "no": "33",
+           "name": "Parker Moore",
+           "cl": null
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "DE",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "11",
+           "name": "Esaia Bogar",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "55",
+           "name": "Kevin Sjogren",
+           "cl": "Sr."
+          },
+          {
+           "no": "51",
+           "name": "Thaddeus Gianaris",
+           "cl": "Sr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "NT",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "92",
+           "name": "Dante Drake",
+           "cl": null
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "97",
+           "name": "Alex Haswell",
+           "cl": null
+          },
+          {
+           "no": "50",
+           "name": "Tani Maafala-Barbasa",
+           "cl": "Fr."
+          },
+          {
+           "no": "53",
+           "name": "Tegen Seeds",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "DT",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "98",
+           "name": "Jayden Williams",
+           "cl": "Jr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "44",
+           "name": "Ja'Quan Redfern",
+           "cl": "Jr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "DE",
+       "ordinal": 2,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "21",
+           "name": "Jack Dunkley",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "90",
+           "name": "Cade Brook",
+           "cl": null
+          },
+          {
+           "no": "99",
+           "name": "Donnie Wingate",
+           "cl": "Sr."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": "Special Teams",
+     "slots": [
+      {
+       "label": "PK",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "47",
+           "name": "Erik Sandvik",
+           "cl": "Jr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "99",
+           "name": "Keelan Anderson",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "KO",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "47",
+           "name": "Erik Sandvik",
+           "cl": "Jr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "18",
+           "name": "Bart Edmiston",
+           "cl": "Sr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "P",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "18",
+           "name": "Bart Edmiston",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "43",
+           "name": "Gavyn Helm",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "H",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "43",
+           "name": "Gavyn Helm",
+           "cl": "So."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "18",
+           "name": "Bart Edmiston",
+           "cl": "Sr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "PR",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "19",
+           "name": "Charlie Coenen",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "3",
+           "name": "Deion DeBlanc",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "KR",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "3",
+           "name": "Deion DeBlanc",
+           "cl": "So."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "2",
+           "name": "Eric Richardson",
+           "cl": "Sr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "LS",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "49",
+           "name": "Nathan Curry",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "45",
+           "name": "Charlie Houston",
+           "cl": null
+          }
+         ]
+        },
+        {
+         "level": 3,
+         "players": [
+          {
+           "no": "47",
+           "name": "Jason Handy",
+           "cl": null
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": "Offense",
+     "slots": [
+      {
+       "label": "QB",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "14",
+           "name": "Landon Sims",
+           "cl": "Jr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "7",
+           "name": "Mason Drube",
+           "cl": null
+          },
+          {
+           "no": "6",
+           "name": "Tyler Hughes",
+           "cl": "Sr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "RB",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "1",
+           "name": "Samuel Harris",
+           "cl": "So."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "8",
+           "name": "Markell Holman",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 3,
+         "players": [
+          {
+           "no": "21",
+           "name": "Nico Hamilton",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "WR",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "19",
+           "name": "Charlie Coenen",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "12",
+           "name": "Bricen Brantley",
+           "cl": "Jr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "WR",
+       "ordinal": 2,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "9",
+           "name": "Jackson Holman",
+           "cl": "Jr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "5",
+           "name": "Justin Popovich",
+           "cl": "Sr."
+          },
+          {
+           "no": "4",
+           "name": "Ke’Lyn Washom",
+           "cl": null
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "WR",
+       "ordinal": 3,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "2",
+           "name": "Eric Richardson",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "3",
+           "name": "Deion DeBlanc",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "Y",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "89",
+           "name": "Jake Wilson",
+           "cl": null
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "83",
+           "name": "Kyle Frendt",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "LT",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "70",
+           "name": "Rex Johnsen",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "73",
+           "name": "Caleb Hall",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "LG",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "55",
+           "name": "Kalvin Janssen",
+           "cl": null
+          },
+          {
+           "no": "77",
+           "name": "Josiah Petaia",
+           "cl": "Jr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "C",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "52",
+           "name": "Chandler Donaway",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "66",
+           "name": "Johnathan Bush",
+           "cl": null
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "RG",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "50",
+           "name": "Giovanni Panozzo",
+           "cl": "So."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "77",
+           "name": "Josiah Petaia",
+           "cl": "Jr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "RT",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "63",
+           "name": "Braylon Jenkins",
+           "cl": "So."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "60",
+           "name": "Grant Lott",
+           "cl": "Fr."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "battles": [
+    {
+     "unit": "Defense",
+     "label": "CB",
+     "ordinal": 2,
+     "level": 2,
+     "names": [
+      "David Leonard",
+      "Kendall Griffin"
+     ]
+    },
+    {
+     "unit": "Defense",
+     "label": "WILL",
+     "ordinal": 1,
+     "level": 2,
+     "names": [
+      "Steven Perez",
+      "Parker Moore"
+     ]
+    },
+    {
+     "unit": "Defense",
+     "label": "DE",
+     "ordinal": 1,
+     "level": 2,
+     "names": [
+      "Kevin Sjogren",
+      "Thaddeus Gianaris"
+     ]
+    },
+    {
+     "unit": "Defense",
+     "label": "NT",
+     "ordinal": 1,
+     "level": 2,
+     "names": [
+      "Alex Haswell",
+      "Tani Maafala-Barbasa",
+      "Tegen Seeds"
+     ]
+    },
+    {
+     "unit": "Defense",
+     "label": "DE",
+     "ordinal": 2,
+     "level": 2,
+     "names": [
+      "Cade Brook",
+      "Donnie Wingate"
+     ]
+    },
+    {
+     "unit": "Offense",
+     "label": "QB",
+     "ordinal": 1,
+     "level": 2,
+     "names": [
+      "Mason Drube",
+      "Tyler Hughes"
+     ]
+    },
+    {
+     "unit": "Offense",
+     "label": "WR",
+     "ordinal": 2,
+     "level": 2,
+     "names": [
+      "Justin Popovich",
+      "Ke’Lyn Washom"
+     ]
+    },
+    {
+     "unit": "Offense",
+     "label": "LG",
+     "ordinal": 1,
+     "level": 1,
+     "names": [
+      "Kalvin Janssen",
+      "Josiah Petaia"
+     ]
+    }
+   ],
+   "changes": []
+  },
+  {
+   "schema": 2,
+   "team": "wyoming",
+   "capability": "depth",
+   "tier": "official",
+   "sourceUrl": "https://gowyo.com/documents/2026/11/23/2026wyofbgamenotevsUCONN.pdf",
+   "pdf": "https://gowyo.com/documents/download/2026/11/23/2026wyofbgamenotevsUCONN.pdf",
+   "sourceLabel": "gowyo.com",
+   "publishedAt": "2026-11-23",
+   "title": "Depth chart - vs UConn",
+   "game": "vs UConn",
+   "fetchedAt": "2026-12-12T12:15:17.709171+00:00",
+   "units": [
+    {
+     "unit": "Defense",
+     "slots": [
+      {
+       "label": "CB",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "9",
+           "name": "Dainsus Miller",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "0",
+           "name": "Tyson Shamsid-Deen",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "S",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "23",
+           "name": "Jones Thomas",
+           "cl": "Jr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "22",
+           "name": "Jaden DaCosta",
+           "cl": "Jr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "S",
+       "ordinal": 2,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "4",
+           "name": "Jett Vincent",
+           "cl": "Jr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "6",
+           "name": "Kaiden Kimble-Turner",
+           "cl": null
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "CB",
+       "ordinal": 2,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "25",
+           "name": "Therman Williams",
+           "cl": "Fr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "15",
+           "name": "David Leonard",
+           "cl": "So."
+          },
+          {
+           "no": "12",
+           "name": "Kendall Griffin",
+           "cl": "Fr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "NB",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "1",
+           "name": "Desman Hearns",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "2",
+           "name": "Travis Franklin Jr.",
+           "cl": "Sr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "MIKE",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "42",
+           "name": "Ethan Stuhlsatz",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "46",
+           "name": "Dash Bauman",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "WILL",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "26",
+           "name": "Gary Rutherford",
+           "cl": "So."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "34",
+           "name": "Steven Perez",
+           "cl": null
+          },
+          {
+           "no": "33",
+           "name": "Parker Moore",
+           "cl": null
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "DE",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "11",
+           "name": "Esaia Bogar",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "55",
+           "name": "Kevin Sjogren",
+           "cl": "Sr."
+          },
+          {
+           "no": "51",
+           "name": "Thaddeus Gianaris",
+           "cl": "Sr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "NT",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "92",
+           "name": "Dante Drake",
+           "cl": null
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "97",
+           "name": "Alex Haswell",
+           "cl": null
+          },
+          {
+           "no": "50",
+           "name": "Tani Maafala-Barbasa",
+           "cl": "Fr."
+          },
+          {
+           "no": "53",
+           "name": "Tegen Seeds",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "DT",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "98",
+           "name": "Jayden Williams",
+           "cl": "Jr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "44",
+           "name": "Ja'Quan Redfern",
+           "cl": "Jr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "DE",
+       "ordinal": 2,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "21",
+           "name": "Jack Dunkley",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "90",
+           "name": "Cade Brook",
+           "cl": null
+          },
+          {
+           "no": "99",
+           "name": "Donnie Wingate",
+           "cl": "Sr."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": "Special Teams",
+     "slots": [
+      {
+       "label": "PK",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "47",
+           "name": "Erik Sandvik",
+           "cl": "Jr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "99",
+           "name": "Keelan Anderson",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "KO",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "47",
+           "name": "Erik Sandvik",
+           "cl": "Jr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "18",
+           "name": "Bart Edmiston",
+           "cl": "Sr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "P",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "18",
+           "name": "Bart Edmiston",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "43",
+           "name": "Gavyn Helm",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "H",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "43",
+           "name": "Gavyn Helm",
+           "cl": "So."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "18",
+           "name": "Bart Edmiston",
+           "cl": "Sr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "PR",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "19",
+           "name": "Charlie Coenen",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "3",
+           "name": "Deion DeBlanc",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "KR",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "3",
+           "name": "Deion DeBlanc",
+           "cl": "So."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "2",
+           "name": "Eric Richardson",
+           "cl": "Sr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "LS",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "49",
+           "name": "Nathan Curry",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "45",
+           "name": "Charlie Houston",
+           "cl": null
+          }
+         ]
+        },
+        {
+         "level": 3,
+         "players": [
+          {
+           "no": "47",
+           "name": "Jason Handy",
+           "cl": null
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": "Offense",
+     "slots": [
+      {
+       "label": "QB",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "14",
+           "name": "Landon Sims",
+           "cl": "Jr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "7",
+           "name": "Mason Drube",
+           "cl": null
+          },
+          {
+           "no": "6",
+           "name": "Tyler Hughes",
+           "cl": "Sr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "RB",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "1",
+           "name": "Samuel Harris",
+           "cl": "So."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "8",
+           "name": "Markell Holman",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 3,
+         "players": [
+          {
+           "no": "21",
+           "name": "Nico Hamilton",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "WR",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "19",
+           "name": "Charlie Coenen",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "12",
+           "name": "Bricen Brantley",
+           "cl": "Jr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "WR",
+       "ordinal": 2,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "9",
+           "name": "Jackson Holman",
+           "cl": "Jr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "5",
+           "name": "Justin Popovich",
+           "cl": "Sr."
+          },
+          {
+           "no": "4",
+           "name": "Ke’Lyn Washom",
+           "cl": null
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "WR",
+       "ordinal": 3,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "2",
+           "name": "Eric Richardson",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "3",
+           "name": "Deion DeBlanc",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "Y",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "89",
+           "name": "Jake Wilson",
+           "cl": null
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "83",
+           "name": "Kyle Frendt",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "LT",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "70",
+           "name": "Rex Johnsen",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "73",
+           "name": "Caleb Hall",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "LG",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "77",
+           "name": "Josiah Petaia",
+           "cl": "Jr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "66",
+           "name": "Johnathan Bush",
+           "cl": null
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "C",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "52",
+           "name": "Chandler Donaway",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "66",
+           "name": "Johnathan Bush",
+           "cl": null
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "RG",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "50",
+           "name": "Giovanni Panozzo",
+           "cl": "So."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "75",
+           "name": "Cooper Lawson",
+           "cl": null
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "RT",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "63",
+           "name": "Braylon Jenkins",
+           "cl": "So."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "60",
+           "name": "Grant Lott",
+           "cl": "Fr."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "battles": [
+    {
+     "unit": "Defense",
+     "label": "CB",
+     "ordinal": 2,
+     "level": 2,
+     "names": [
+      "David Leonard",
+      "Kendall Griffin"
+     ]
+    },
+    {
+     "unit": "Defense",
+     "label": "WILL",
+     "ordinal": 1,
+     "level": 2,
+     "names": [
+      "Steven Perez",
+      "Parker Moore"
+     ]
+    },
+    {
+     "unit": "Defense",
+     "label": "DE",
+     "ordinal": 1,
+     "level": 2,
+     "names": [
+      "Kevin Sjogren",
+      "Thaddeus Gianaris"
+     ]
+    },
+    {
+     "unit": "Defense",
+     "label": "NT",
+     "ordinal": 1,
+     "level": 2,
+     "names": [
+      "Alex Haswell",
+      "Tani Maafala-Barbasa",
+      "Tegen Seeds"
+     ]
+    },
+    {
+     "unit": "Defense",
+     "label": "DE",
+     "ordinal": 2,
+     "level": 2,
+     "names": [
+      "Cade Brook",
+      "Donnie Wingate"
+     ]
+    },
+    {
+     "unit": "Offense",
+     "label": "QB",
+     "ordinal": 1,
+     "level": 2,
+     "names": [
+      "Mason Drube",
+      "Tyler Hughes"
+     ]
+    },
+    {
+     "unit": "Offense",
+     "label": "WR",
+     "ordinal": 2,
+     "level": 2,
+     "names": [
+      "Justin Popovich",
+      "Ke’Lyn Washom"
+     ]
+    }
+   ],
+   "changes": [
+    {
+     "kind": "removed",
+     "name": "Josiah Petaia",
+     "text": "Josiah Petaia no longer listed at RG"
+    },
+    {
+     "kind": "added",
+     "name": "Johnathan Bush",
+     "text": "Johnathan Bush now also listed at LG, second team"
+    },
+    {
+     "kind": "enters",
+     "name": "Cooper Lawson",
+     "text": "Cooper Lawson enters the depth chart at RG, second team"
+    },
+    {
+     "kind": "leaves",
+     "name": "Kalvin Janssen",
+     "text": "Kalvin Janssen is off the depth chart"
+    }
+   ]
+  }
+ ]
+}

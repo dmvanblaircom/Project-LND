@@ -76,3 +76,17 @@ David approved the first seven sources the survey confirmed (`docs/engineering/d
   - **A 4-3** (Iowa State).
   - **A 3-4** (Navy).
 - **Off the field:** a team can leave a chart spot off the field (`map.offField`) where its chart lists more starters than the formation has spots. That's Alabama's second tight end, Iowa State's F and Auburn's third linebacker. Those players keep their cards.
+
+## Revision, 2026-12-12: Colorado, Liberty, UL Monroe and Wyoming
+
+David approved these four the same day, once the reader could read them.
+
+- **Layouts:** their charts put the spot as a heading over its rows. That's words ("QUARTERBACK HT WT YR", "Middle (MIKE) Linebacker") or a short name on its own line (Liberty's JACK, MLB, WLB, SLB). OR can also sit in the middle of a row, before the measurements.
+- **Broken names:** Liberty's PDF breaks names apart with letter spacing ("J on Monteiro"). The producer puts each one back in the ESPN roster's spelling where its letters match a name there exactly. Where they don't (a walk-on ESPN lacks), it joins a capital and a letter split off the rest of its word ("Z eke" becomes "Zeke").
+- **Seasons read:** Liberty 12 games, UL Monroe 12, Wyoming 7 and Colorado 1 (its site lists only the latest notes).
+- **On the field:**
+  - Colorado and Liberty: a 4-3.
+  - UL Monroe: a new 3-3-5. An end over each tackle and a nose; three linebackers at five yards; two safeties deep with the rover between them.
+  - Wyoming: the 4-2-5.
+- **Left off the field:** Colorado's fullback, Liberty's B back and third safety. Those players keep their cards.
+- **Fit:** all 64 units fit.

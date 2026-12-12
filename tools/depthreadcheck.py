@@ -75,9 +75,28 @@ ok(spot(wy, "Defense", "WILL") == [["Gary Rutherford"], ["Steven Perez", "Parker
 ok("Special Teams" in [u["unit"] for u in wy["units"]] and spot(wy, "Special Teams", "KO") == [["Erik Sandvik"], ["Bart Edmiston"]], "Wyoming: Specialists are special teams; kickoffs are their own spot")
 ok(spot(ul, "Offense", "QB") == [["Austin Carlisle"], ["Aidan Armenta"]], "UL Monroe: QUARTERBACK HT WT YR heads its rows")
 ok(spot(ul, "Offense", "RG")[1] == ["Quentis Griffin Jr."], "UL Monroe: a ligature the PDF spelled out (Grif/f_in) reads as the name")
+co, lb = read("colorado"), read("liberty")
+ok(spot(co, "Offense", "LG")[0] == ["Chauncey Gooden", "Yahya Attia"], "Colorado: -or- in the middle of a row, before the measurements")
+ok(spot(co, "Offense", "WR", 3)[0] == ["Quanell Farrakhan Jr."], "Colorado: years as an ordinal (2nd) - the Jr. before them is the name's")
+ok(spot(co, "Special Teams", "LS")[1] == ["Trey Young"], "Colorado: a note on the spot in brackets, (FG), is not part of the name")
+ok([s["label"] for s in [u for u in lb["units"] if u["unit"] == "Defense"][0]["slots"]][3:7] == ["JACK", "MLB", "WLB", "SLB"],
+   "Liberty: a spot's own short name on a line of its own heads its rows (JACK, MLB, WLB, SLB)")
+ok(spot(lb, "Offense", "WR", 2)[0] == ["Mak ai Jackson", "Ra shawn Cunningham"], "Liberty: OR before the class (the PDF's split names are put back by the producer, against the roster)")
 ok(all(p["cl"] in ("Fr.", "So.", "Jr.", "Sr.", "Gr.", "5th", "6th", "R-Fr.", "R-So.", "R-Jr.", "R-Sr.", None)
        for c in (al, ia, nv, tt, ga, au, sm) for u in c["units"] for s in u["slots"] for lv in s["levels"] for p in lv["players"]),
    "every class in one form (Fr. So. Jr. Sr. Gr. 5th 6th)")
+
+print("a name split in one week takes its spelling from another (Codex, #323)")
+import notes_depth  # noqa: E402
+def one(name):
+    return {"units": [{"unit": "Offense", "slots": [{"label": "RT", "ordinal": 1, "levels": [{"level": 1, "players": [{"no": "56", "name": name}]}]}]}]}
+weeks = [one("Christian Williams"), one("Chris tian Williams")]
+ok(notes_depth.reconcile(weeks) == 1 and weeks[1]["units"][0]["slots"][0]["levels"][0]["players"][0]["name"] == "Christian Williams",
+   "\"Chris tian Williams\" in a later week is the Christian Williams of an earlier one")
+import json as _json
+_lib = _json.load(open(os.path.join(HERE, "..", "data", "liberty", "depth-history.json")))
+_split = [p["name"] for c in _lib["snapshots"] for u in c["units"] for s_ in u["slots"] for lv in s_["levels"] for p in lv["players"] if notes_depth.SPLIT.search(p["name"])]
+ok(not _split, "Liberty's season as committed has no name split apart%s" % (" (" + ", ".join(_split[:3]) + ")" if _split else ""))
 
 print("\n" + ("%d check(s) FAILED" % failures if failures else "every surveyed layout reads into the depth chart's shape"))
 sys.exit(1 if failures else 0)

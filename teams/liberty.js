@@ -23,6 +23,13 @@ var TEAM_CONFIG = {
   },
 
   sources: {
+    official: {
+      // The weekly depth chart: a page of the program's own game notes
+      // (F4a survey, 2026-12-12; approved by David the same day). Read by
+      // tools/producers/notes_depth.py through official_depth.py.
+      depthNotes: "https://libertyflames.com/sports/2023/9/2/football-game-notes",
+      depthChartLabel: "libertyflames.com"
+    },
     espn: {
       teamId: "2335",
       broadcastFallback: []
@@ -87,7 +94,15 @@ var TEAM_CONFIG = {
 
   // What .github/workflows/odds.yml commits for Liberty, each because a
   // source exists for it.
+  // The depth chart on the field (TeamOS.depthField): the structure each
+  // unit lines up in, and where its chart's own spot names go (F4a, 2026-12-12).
+  depthField: {
+    offense: { formation: "spread-11", map: { rb: "A#1", offField: ["B#1"] } },
+    defense: { formation: "4-3", map: { "de-r": "JACK#1", will: "WLB#1", mike: "MLB#1", sam: "SLB#1", "s-b": "S#1", "s-f": "S#2", offField: ["S#3"] } }
+  },
+
   snapshots: {
+    depth:        { file: "data/liberty/depth.json", history: "data/liberty/depth-history.json", label: "libertyflames.com" },
     beatNews:     { file: "data/liberty/news.json" },
     recruits:     { file: "data/liberty/recruits.json", label: "ESPN recruiting" }
   }

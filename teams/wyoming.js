@@ -23,6 +23,13 @@ var TEAM_CONFIG = {
   },
 
   sources: {
+    official: {
+      // The weekly depth chart: a page of the program's own game notes
+      // (F4a survey, 2026-12-12; approved by David the same day). Read by
+      // tools/producers/notes_depth.py through official_depth.py.
+      depthNotes: "https://gowyo.com/sports/2023/8/28/2023-wyoming-football-game-notes",
+      depthChartLabel: "gowyo.com"
+    },
     espn: {
       teamId: "2751",
       broadcastFallback: []
@@ -92,7 +99,15 @@ var TEAM_CONFIG = {
 
   // What .github/workflows/odds.yml commits for Wyoming, each because a
   // source exists for it.
+  // The depth chart on the field (TeamOS.depthField): the structure each
+  // unit lines up in, and where its chart's own spot names go (F4a, 2026-12-12).
+  depthField: {
+    offense: { formation: "spread-11", map: { te: "Y#1" } },
+    defense: { formation: "4-2-5", map: { "dt-l": "NT#1", "dt-r": "DT#1", nb: "NB#1", "s-b": "S#1", "s-f": "S#2" } }
+  },
+
   snapshots: {
+    depth:        { file: "data/wyoming/depth.json", history: "data/wyoming/depth-history.json", label: "gowyo.com" },
     beatNews:     { file: "data/wyoming/news.json" },
     recruits:     { file: "data/wyoming/recruits.json", label: "ESPN recruiting" }
   }

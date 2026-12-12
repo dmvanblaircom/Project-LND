@@ -145,6 +145,28 @@ var LEAGUE_FORMATIONS = {
     ]
   },
 
+  // 3-3-5: an end over each tackle and a nose over the center, three
+  // linebackers stacked behind them at five yards, a corner over each wide
+  // receiver at seven, two safeties at twelve and the third, the rover,
+  // between them at eight. UL Monroe's chart: DE, DE, DT, LB, LB, LB, CB,
+  // CB, S, S, S.
+  "3-3-5": {
+    unit: "defense", label: "3-3-5", ball: "middle",
+    spots: [
+      { id: "de-l", tag: "DE", fill: ["DE#1"], x: -3.2, y: 1 },
+      { id: "nt",   tag: "NT", fill: ["DT#1", "NT#1", "NG#1"], x: 0, y: 1 },
+      { id: "de-r", tag: "DE", fill: ["DE#2"], x: 3.2, y: 1 },
+      { id: "lb-l", tag: "LB", fill: ["LB#1"], x: -4.2, y: 5 },
+      { id: "lb-m", tag: "LB", fill: ["LB#2"], x: 0,    y: 5 },
+      { id: "lb-r", tag: "LB", fill: ["LB#3"], x: 4.2,  y: 5 },
+      { id: "cb-b", tag: "CB", fill: ["CB#1"], x: -17,  y: 7 },
+      { id: "cb-f", tag: "CB", fill: ["CB#2"], x: 17,   y: 7 },
+      { id: "s-b",  tag: "S",  fill: ["S#1"],  x: -9.5, y: 12 },
+      { id: "rov",  tag: "S",  fill: ["S#3"],  x: 0,    y: 8.5 },
+      { id: "s-f",  tag: "S",  fill: ["S#2"],  x: 9.5,  y: 12 }
+    ]
+  },
+
   // 3-4, two high: a nose over the center and an end over each tackle, an
   // outside linebacker standing on each edge, two inside linebackers at
   // five, corners at seven, safeties at twelve. Navy's chart: DE, NG, DT,
