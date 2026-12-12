@@ -29,6 +29,11 @@ var TEAM_CONFIG = {
     },
     // The ACC's availability reports (tools/producers/conference_availability.py).
     official: {
+      // The weekly depth chart: a page of the program's own game notes
+      // (F4a survey, 2026-12-12; approved by David the same day). Read by
+      // tools/producers/notes_depth.py through official_depth.py.
+      depthNotes: "https://smumustangs.com/sports/football/schedule",
+      depthChartLabel: "smumustangs.com",
       availabilityReportIndex: "https://theacc.com/sports/2025/8/28/availability-reporting-football.aspx",
       availabilityReportLabel: "TheACC.com",
       availabilityFeed: { provider: "hdintelligence", conference: "ACC", sport: "Football", team: "SMU" }
@@ -87,6 +92,7 @@ var TEAM_CONFIG = {
   // What .github/workflows/odds.yml commits for SMU, each because a
   // source exists for it.
   snapshots: {
+    depth:        { file: "data/smu/depth.json", history: "data/smu/depth-history.json", label: "smumustangs.com" },
     availability: { file: "data/smu/availability.json", history: "data/smu/availability-history.json", label: "TheACC.com" },
     beatNews:     { file: "data/smu/news.json" },
     recruits:     { file: "data/smu/recruits.json", label: "ESPN recruiting" }

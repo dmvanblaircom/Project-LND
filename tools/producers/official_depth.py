@@ -188,6 +188,13 @@ def main():
     ap.add_argument("--season", required=True)
     args = ap.parse_args()
 
+    # A program whose chart is a page of its weekly game notes (F4a): read
+    # from the notes page it declares, by notes_depth.py.
+    off = (teamconfig.load(args.team).get("sources") or {}).get("official") or {}
+    if off.get("depthNotes") and not off.get("depthChartIndex"):
+        import notes_depth
+        return notes_depth.main(args)
+
     config = open(os.path.join(ROOT, "teams", args.team + ".js"), encoding="utf-8").read()
     index = declared(config, "depthChartIndex")
     label = declared(config, "depthChartLabel")

@@ -38,6 +38,10 @@ on:
         description: "With depth: print each chart page found, whole, to write a reader against"
         default: false
         type: boolean
+      produce:
+        description: "Run the depth producer for the teams named and upload their depth files (nothing committed)"
+        default: false
+        type: boolean
 
 permissions:
   contents: read
@@ -58,8 +62,15 @@ jobs:
           DEPTH: ${{ inputs.depth }}
           PLATFORM: ${{ inputs.platform }}
           EXTRACT: ${{ inputs.extract }}
+          PRODUCE: ${{ inputs.produce }}
         run: |
-          if [ "$DEPTH" = true ]; then
+          if [ "$PRODUCE" = true ]; then
+            season=$(date -u +%Y); [ "$(date -u +%-m)" -lt 7 ] && season=$((season - 1))
+            for t in $(printf '%s' "$TEAMS" | tr ',' ' '); do
+              case "$t" in *[!a-z0-9-]*) echo "not a team id: skipped"; continue;; esac
+              echo "== $t"; python3 tools/producers/official_depth.py --team "$t" --season "$season" || echo "FAILED $t"
+            done
+          elif [ "$DEPTH" = true ]; then
             python3 tools/depth_survey.py --teams "$TEAMS" $([ "$PLATFORM" = true ] && echo --platform || echo --deep) $([ "$EXTRACT" = true ] && echo --extract)
           elif [ "$READER" = true ]; then
             for t in $(printf '%s' "$TEAMS" | tr ',' ' '); do
@@ -69,3 +80,9 @@ jobs:
           else
             python3 tools/notes_survey.py --teams "$TEAMS" --kind "$KIND" $([ "$SAMPLE" = true ] && echo --sample)
           fi
+      - name: The depth files the producer wrote
+        if: ${{ inputs.produce }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: depth-files
+          path: data/*/depth*.json

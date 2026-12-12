@@ -31,6 +31,11 @@ var TEAM_CONFIG = {
 
     // The American's availability reports (tools/producers/conference_availability.py).
     official: {
+      // The weekly depth chart: a page of the program's own game notes
+      // (F4a survey, 2026-12-12; approved by David the same day). Read by
+      // tools/producers/notes_depth.py through official_depth.py.
+      depthNotes: "https://navysports.com/sports/football/schedule",
+      depthChartLabel: "navysports.com",
       availabilityReportIndex: "https://theamerican.org/sports/football",
       availabilityReportLabel: "TheAmerican.org",
       availabilityFeed: { provider: "hdintelligence", conference: "American", sport: "Football", team: "Navy" }
@@ -92,6 +97,7 @@ var TEAM_CONFIG = {
   // What .github/workflows/odds.yml commits for Navy, each because a
   // source exists for it.
   snapshots: {
+    depth:        { file: "data/navy/depth.json", history: "data/navy/depth-history.json", label: "navysports.com" },
     availability: { file: "data/navy/availability.json", history: "data/navy/availability-history.json", label: "TheAmerican.org" },
     beatNews:     { file: "data/navy/news.json" },
     recruits:     { file: "data/navy/recruits.json", label: "ESPN recruiting" }
