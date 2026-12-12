@@ -34,6 +34,10 @@ on:
         description: "With depth: only report what each notes page is built with and the data addresses it names"
         default: false
         type: boolean
+      extract:
+        description: "With depth: print each chart page found, whole, to write a reader against"
+        default: false
+        type: boolean
 
 permissions:
   contents: read
@@ -53,9 +57,10 @@ jobs:
           READER: ${{ inputs.reader }}
           DEPTH: ${{ inputs.depth }}
           PLATFORM: ${{ inputs.platform }}
+          EXTRACT: ${{ inputs.extract }}
         run: |
           if [ "$DEPTH" = true ]; then
-            python3 tools/depth_survey.py --teams "$TEAMS" $([ "$PLATFORM" = true ] && echo --platform || echo --deep)
+            python3 tools/depth_survey.py --teams "$TEAMS" $([ "$PLATFORM" = true ] && echo --platform || echo --deep) $([ "$EXTRACT" = true ] && echo --extract)
           elif [ "$READER" = true ]; then
             for t in $(printf '%s' "$TEAMS" | tr ',' ' '); do
               case "$t" in *[!a-z0-9-]*) echo "not a team id: skipped"; continue;; esac
