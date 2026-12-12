@@ -1,7 +1,8 @@
 {
  "schema": 2,
  "team": "notre-dame",
- "updated": "2026-11-23T19:08:18.286115+00:00",
+ "season": 2026,
+ "updated": "2026-12-12T12:38:26.312891+00:00",
  "snapshots": [
   {
    "schema": 2,
@@ -11765,7 +11766,7 @@
    "sourceLabel": "FightingIrish.com",
    "title": "DEPTH CHART - GAME 12 AT SYRACUSE",
    "game": "at Syracuse",
-   "fetchedAt": "2026-11-23T19:08:18.286115+00:00",
+   "fetchedAt": "2026-12-12T12:38:26.312891+00:00",
    "units": [
     {
      "unit": "Defense",
