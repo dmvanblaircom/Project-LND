@@ -2,1042 +2,8 @@
  "schema": 2,
  "team": "auburn",
  "season": 2026,
- "updated": "2026-12-12T11:27:24.300624+00:00",
+ "updated": "2026-12-12T13:09:05.758448+00:00",
  "snapshots": [
-  {
-   "schema": 2,
-   "team": "auburn",
-   "capability": "depth",
-   "tier": "official",
-   "sourceUrl": "https://auburntigers.com/documents/e5efe3ad-2d3e-49a2-87be-295da5cafc80.pdf",
-   "pdf": "https://storage.googleapis.com/auburn-prod/2026/09/07/VHWmCTrVRcswMrCdpt5XyL1aeauzn2uKOhW83mBr.pdf",
-   "sourceLabel": "auburntigers.com",
-   "publishedAt": null,
-   "title": "Depth chart - vs Baylor",
-   "game": "vs Baylor",
-   "fetchedAt": "2026-12-12T11:27:24.300624+00:00",
-   "units": [
-    {
-     "unit": "Offense",
-     "slots": [
-      {
-       "label": "WR",
-       "ordinal": 1,
-       "levels": [
-        {
-         "level": 1,
-         "players": [
-          {
-           "no": "5",
-           "name": "Chas Nimrod",
-           "cl": "Sr."
-          },
-          {
-           "no": "8",
-           "name": "Christian Neptune",
-           "cl": "So."
-          }
-         ]
-        }
-       ]
-      },
-      {
-       "label": "WR",
-       "ordinal": 2,
-       "levels": [
-        {
-         "level": 1,
-         "players": [
-          {
-           "no": "11",
-           "name": "Keshaun Singleton",
-           "cl": "Jr."
-          }
-         ]
-        },
-        {
-         "level": 2,
-         "players": [
-          {
-           "no": "15",
-           "name": "Brian Williams Jr.",
-           "cl": "Fr."
-          }
-         ]
-        },
-        {
-         "level": 3,
-         "players": [
-          {
-           "no": "13",
-           "name": "Kory Pettigrew",
-           "cl": "So."
-          }
-         ]
-        }
-       ]
-      },
-      {
-       "label": "WR",
-       "ordinal": 3,
-       "levels": [
-        {
-         "level": 1,
-         "players": [
-          {
-           "no": "4",
-           "name": "Jeremiah Koger",
-           "cl": "So."
-          }
-         ]
-        },
-        {
-         "level": 2,
-         "players": [
-          {
-           "no": "9",
-           "name": "DeShawn Spencer",
-           "cl": "Fr."
-          }
-         ]
-        },
-        {
-         "level": 3,
-         "players": [
-          {
-           "no": "18",
-           "name": "Sam Turner",
-           "cl": "So."
-          }
-         ]
-        }
-       ]
-      },
-      {
-       "label": "LT",
-       "ordinal": 1,
-       "levels": [
-        {
-         "level": 1,
-         "players": [
-          {
-           "no": "79",
-           "name": "Jo Simmons",
-           "cl": "Sr."
-          }
-         ]
-        },
-        {
-         "level": 2,
-         "players": [
-          {
-           "no": "70",
-           "name": "Parker Pritchett",
-           "cl": "Fr."
-          }
-         ]
-        }
-       ]
-      },
-      {
-       "label": "LG",
-       "ordinal": 1,
-       "levels": [
-        {
-         "level": 1,
-         "players": [
-          {
-           "no": "69",
-           "name": "Jacob Strand",
-           "cl": "Sr."
-          },
-          {
-           "no": "52",
-           "name": "Deryc Plazz",
-           "cl": "So."
-          },
-          {
-           "no": "76",
-           "name": "Jack Leyrer",
-           "cl": "Sr."
-          }
-         ]
-        }
-       ]
-      },
-      {
-       "label": "C",
-       "ordinal": 1,
-       "levels": [
-        {
-         "level": 1,
-         "players": [
-          {
-           "no": "72",
-           "name": "Cole Best",
-           "cl": "Sr."
-          }
-         ]
-        },
-        {
-         "level": 2,
-         "players": [
-          {
-           "no": "55",
-           "name": "Kenneth McManus IV",
-           "cl": "So."
-          }
-         ]
-        }
-       ]
-      },
-      {
-       "label": "RG",
-       "ordinal": 1,
-       "levels": [
-        {
-         "level": 1,
-         "players": [
-          {
-           "no": "56",
-           "name": "Cole Skinner",
-           "cl": "Sr."
-          },
-          {
-           "no": "51",
-           "name": "Kail Ellis",
-           "cl": "So."
-          },
-          {
-           "no": "97",
-           "name": "Jacobe’ Ward",
-           "cl": "So."
-          }
-         ]
-        }
-       ]
-      },
-      {
-       "label": "RT",
-       "ordinal": 1,
-       "levels": [
-        {
-         "level": 1,
-         "players": [
-          {
-           "no": "65",
-           "name": "Stanton Ramil",
-           "cl": "Jr."
-          }
-         ]
-        },
-        {
-         "level": 2,
-         "players": [
-          {
-           "no": "77",
-           "name": "Wilson Zierer",
-           "cl": "Fr."
-          }
-         ]
-        },
-        {
-         "level": 3,
-         "players": [
-          {
-           "no": "50",
-           "name": "TJ Hedrick",
-           "cl": "So."
-          }
-         ]
-        }
-       ]
-      },
-      {
-       "label": "TE",
-       "ordinal": 1,
-       "levels": [
-        {
-         "level": 1,
-         "players": [
-          {
-           "no": "19",
-           "name": "Jake Johnson",
-           "cl": "Sr."
-          },
-          {
-           "no": "82",
-           "name": "Arlis Boardingham",
-           "cl": "Sr."
-          },
-          {
-           "no": "1",
-           "name": "Jonathan Echols",
-           "cl": "So."
-          },
-          {
-           "no": "83",
-           "name": "Xavier Newsom",
-           "cl": "So."
-          }
-         ]
-        }
-       ]
-      },
-      {
-       "label": "QB",
-       "ordinal": 1,
-       "levels": [
-        {
-         "level": 1,
-         "players": [
-          {
-           "no": "17",
-           "name": "Byrum Brown",
-           "cl": "Sr."
-          }
-         ]
-        },
-        {
-         "level": 2,
-         "players": [
-          {
-           "no": "10",
-           "name": "Tristan Ti’a",
-           "cl": "So."
-          }
-         ]
-        }
-       ]
-      },
-      {
-       "label": "RB",
-       "ordinal": 1,
-       "levels": [
-        {
-         "level": 1,
-         "players": [
-          {
-           "no": "23",
-           "name": "Jeremiah Cobb",
-           "cl": "Sr."
-          }
-         ]
-        },
-        {
-         "level": 2,
-         "players": [
-          {
-           "no": "29",
-           "name": "Omar Mabson II",
-           "cl": "So."
-          },
-          {
-           "no": "30",
-           "name": "Bryson Washington",
-           "cl": "Jr."
-          },
-          {
-           "no": "24",
-           "name": "Nykhai Davenport",
-           "cl": "So."
-          }
-         ]
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "unit": "Special Teams",
-     "slots": [
-      {
-       "label": "K",
-       "ordinal": 1,
-       "levels": [
-        {
-         "level": 1,
-         "players": [
-          {
-           "no": "38",
-           "name": "Alex McPherson",
-           "cl": "Sr."
-          }
-         ]
-        },
-        {
-         "level": 2,
-         "players": [
-          {
-           "no": "41",
-           "name": "Connor Gibbs",
-           "cl": "Sr."
-          }
-         ]
-        }
-       ]
-      },
-      {
-       "label": "P",
-       "ordinal": 1,
-       "levels": [
-        {
-         "level": 1,
-         "players": [
-          {
-           "no": "14",
-           "name": "Hudson Kaak",
-           "cl": "Sr."
-          }
-         ]
-        },
-        {
-         "level": 2,
-         "players": [
-          {
-           "no": "37",
-           "name": "John McGuire",
-           "cl": "So."
-          },
-          {
-           "no": "39",
-           "name": "Max Bourke",
-           "cl": "Fr."
-          }
-         ]
-        }
-       ]
-      },
-      {
-       "label": "KR",
-       "ordinal": 1,
-       "levels": [
-        {
-         "level": 1,
-         "players": [
-          {
-           "no": "4",
-           "name": "Rayshawn Pleasant",
-           "cl": "Sr."
-          }
-         ]
-        },
-        {
-         "level": 2,
-         "players": [
-          {
-           "no": "6",
-           "name": "Bryce Cain",
-           "cl": "So."
-          },
-          {
-           "no": "29",
-           "name": "Omar Mabson II",
-           "cl": "So."
-          },
-          {
-           "no": "23",
-           "name": "Fred Gaskin III",
-           "cl": "Jr."
-          }
-         ]
-        }
-       ]
-      },
-      {
-       "label": "PR",
-       "ordinal": 1,
-       "levels": [
-        {
-         "level": 1,
-         "players": [
-          {
-           "no": "4",
-           "name": "Rayshawn Pleasant",
-           "cl": "Sr."
-          }
-         ]
-        },
-        {
-         "level": 2,
-         "players": [
-          {
-           "no": "8",
-           "name": "Christian Neptune",
-           "cl": "So."
-          },
-          {
-           "no": "6",
-           "name": "Bryce Cain",
-           "cl": "So."
-          }
-         ]
-        }
-       ]
-      },
-      {
-       "label": "LS",
-       "ordinal": 1,
-       "levels": [
-        {
-         "level": 1,
-         "players": [
-          {
-           "no": "49",
-           "name": "Hudson Powell",
-           "cl": "Sr."
-          }
-         ]
-        },
-        {
-         "level": 2,
-         "players": [
-          {
-           "no": "47",
-           "name": "Travis Wakefield",
-           "cl": "Sr."
-          }
-         ]
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "unit": "Defense",
-     "slots": [
-      {
-       "label": "DT",
-       "ordinal": 1,
-       "levels": [
-        {
-         "level": 1,
-         "players": [
-          {
-           "no": "94",
-           "name": "Cody Sigler",
-           "cl": "Sr."
-          },
-          {
-           "no": "10",
-           "name": "Walter Mathis Jr.",
-           "cl": "So."
-          },
-          {
-           "no": "11",
-           "name": "Darrion Smith",
-           "cl": "So."
-          }
-         ]
-        }
-       ]
-      },
-      {
-       "label": "DT",
-       "ordinal": 2,
-       "levels": [
-        {
-         "level": 1,
-         "players": [
-          {
-           "no": "35",
-           "name": "Dallas Walker IV",
-           "cl": "Sr."
-          }
-         ]
-        },
-        {
-         "level": 2,
-         "players": [
-          {
-           "no": "96",
-           "name": "Malik Autry",
-           "cl": "So."
-          },
-          {
-           "no": "95",
-           "name": "Jourdin Crawford",
-           "cl": "So."
-          }
-         ]
-        }
-       ]
-      },
-      {
-       "label": "DE",
-       "ordinal": 1,
-       "levels": [
-        {
-         "level": 1,
-         "players": [
-          {
-           "no": "13",
-           "name": "Chris Murray",
-           "cl": "Sr."
-          },
-          {
-           "no": "11",
-           "name": "Darrion Smith",
-           "cl": "So."
-          }
-         ]
-        },
-        {
-         "level": 2,
-         "players": [
-          {
-           "no": "90",
-           "name": "Nate Johnson",
-           "cl": "Sr."
-          }
-         ]
-        }
-       ]
-      },
-      {
-       "label": "BUCK",
-       "ordinal": 1,
-       "levels": [
-        {
-         "level": 1,
-         "players": [
-          {
-           "no": "15",
-           "name": "Da’Shawn Womack",
-           "cl": "Sr."
-          },
-          {
-           "no": "41",
-           "name": "Jared Smith",
-           "cl": "So."
-          }
-         ]
-        },
-        {
-         "level": 2,
-         "players": [
-          {
-           "no": "31",
-           "name": "Joe Phillips",
-           "cl": "So."
-          }
-         ]
-        }
-       ]
-      },
-      {
-       "label": "LB",
-       "ordinal": 1,
-       "levels": [
-        {
-         "level": 1,
-         "players": [
-          {
-           "no": "9",
-           "name": "Elijah Melendez",
-           "cl": "So."
-          },
-          {
-           "no": "16",
-           "name": "Bryce Deas",
-           "cl": "So."
-          }
-         ]
-        }
-       ]
-      },
-      {
-       "label": "LB",
-       "ordinal": 2,
-       "levels": [
-        {
-         "level": 1,
-         "players": [
-          {
-           "no": "17",
-           "name": "Xavier Atkins",
-           "cl": "Jr."
-          },
-          {
-           "no": "6",
-           "name": "De’Marcus Riddick",
-           "cl": "Jr."
-          }
-         ]
-        }
-       ]
-      },
-      {
-       "label": "LB",
-       "ordinal": 3,
-       "levels": [
-        {
-         "level": 1,
-         "players": [
-          {
-           "no": "16",
-           "name": "Bryce Deas",
-           "cl": "So."
-          }
-         ]
-        },
-        {
-         "level": 2,
-         "players": [
-          {
-           "no": "51",
-           "name": "Michael Matthews-Canty",
-           "cl": "Jr."
-          }
-         ]
-        }
-       ]
-      },
-      {
-       "label": "STAR",
-       "ordinal": 1,
-       "levels": [
-        {
-         "level": 1,
-         "players": [
-          {
-           "no": "0",
-           "name": "Sylvester Smith-Reed",
-           "cl": "Sr."
-          },
-          {
-           "no": "1",
-           "name": "Champ Anthony",
-           "cl": "Sr."
-          },
-          {
-           "no": "3",
-           "name": "Anquon Fegans",
-           "cl": "So."
-          }
-         ]
-        }
-       ]
-      },
-      {
-       "label": "S",
-       "ordinal": 1,
-       "levels": [
-        {
-         "level": 1,
-         "players": [
-          {
-           "no": "1",
-           "name": "Champ Anthony",
-           "cl": "Sr."
-          },
-          {
-           "no": "3",
-           "name": "Anquon Fegans",
-           "cl": "So."
-          }
-         ]
-        }
-       ]
-      },
-      {
-       "label": "S",
-       "ordinal": 2,
-       "levels": [
-        {
-         "level": 1,
-         "players": [
-          {
-           "no": "5",
-           "name": "Eric Winters",
-           "cl": "So."
-          },
-          {
-           "no": "8",
-           "name": "Kaleb Harris",
-           "cl": "Jr."
-          }
-         ]
-        },
-        {
-         "level": 2,
-         "players": [
-          {
-           "no": "23",
-           "name": "Fred Gaskin III",
-           "cl": "Jr."
-          }
-         ]
-        }
-       ]
-      },
-      {
-       "label": "CB",
-       "ordinal": 1,
-       "levels": [
-        {
-         "level": 1,
-         "players": [
-          {
-           "no": "22",
-           "name": "Andre Jordan Jr.",
-           "cl": "Sr."
-          },
-          {
-           "no": "1",
-           "name": "Champ Anthony",
-           "cl": "Sr."
-          }
-         ]
-        },
-        {
-         "level": 2,
-         "players": [
-          {
-           "no": "12",
-           "name": "Blake Woodby",
-           "cl": "So."
-          }
-         ]
-        }
-       ]
-      },
-      {
-       "label": "CB",
-       "ordinal": 2,
-       "levels": [
-        {
-         "level": 1,
-         "players": [
-          {
-           "no": "4",
-           "name": "Rayshawn Pleasant",
-           "cl": "Sr."
-          },
-          {
-           "no": "21",
-           "name": "Gavin Jenkins",
-           "cl": "So."
-          }
-         ]
-        },
-        {
-         "level": 2,
-         "players": [
-          {
-           "no": "20",
-           "name": "Shamar Arnoux",
-           "cl": "So."
-          }
-         ]
-        }
-       ]
-      }
-     ]
-    }
-   ],
-   "battles": [
-    {
-     "unit": "Offense",
-     "label": "WR",
-     "ordinal": 1,
-     "level": 1,
-     "names": [
-      "Chas Nimrod",
-      "Christian Neptune"
-     ]
-    },
-    {
-     "unit": "Offense",
-     "label": "LG",
-     "ordinal": 1,
-     "level": 1,
-     "names": [
-      "Jacob Strand",
-      "Deryc Plazz",
-      "Jack Leyrer"
-     ]
-    },
-    {
-     "unit": "Offense",
-     "label": "RG",
-     "ordinal": 1,
-     "level": 1,
-     "names": [
-      "Cole Skinner",
-      "Kail Ellis",
-      "Jacobe’ Ward"
-     ]
-    },
-    {
-     "unit": "Offense",
-     "label": "TE",
-     "ordinal": 1,
-     "level": 1,
-     "names": [
-      "Jake Johnson",
-      "Arlis Boardingham",
-      "Jonathan Echols",
-      "Xavier Newsom"
-     ]
-    },
-    {
-     "unit": "Offense",
-     "label": "RB",
-     "ordinal": 1,
-     "level": 2,
-     "names": [
-      "Omar Mabson II",
-      "Bryson Washington",
-      "Nykhai Davenport"
-     ]
-    },
-    {
-     "unit": "Special Teams",
-     "label": "P",
-     "ordinal": 1,
-     "level": 2,
-     "names": [
-      "John McGuire",
-      "Max Bourke"
-     ]
-    },
-    {
-     "unit": "Special Teams",
-     "label": "KR",
-     "ordinal": 1,
-     "level": 2,
-     "names": [
-      "Bryce Cain",
-      "Omar Mabson II",
-      "Fred Gaskin III"
-     ]
-    },
-    {
-     "unit": "Special Teams",
-     "label": "PR",
-     "ordinal": 1,
-     "level": 2,
-     "names": [
-      "Christian Neptune",
-      "Bryce Cain"
-     ]
-    },
-    {
-     "unit": "Defense",
-     "label": "DT",
-     "ordinal": 1,
-     "level": 1,
-     "names": [
-      "Cody Sigler",
-      "Walter Mathis Jr.",
-      "Darrion Smith"
-     ]
-    },
-    {
-     "unit": "Defense",
-     "label": "DT",
-     "ordinal": 2,
-     "level": 2,
-     "names": [
-      "Malik Autry",
-      "Jourdin Crawford"
-     ]
-    },
-    {
-     "unit": "Defense",
-     "label": "DE",
-     "ordinal": 1,
-     "level": 1,
-     "names": [
-      "Chris Murray",
-      "Darrion Smith"
-     ]
-    },
-    {
-     "unit": "Defense",
-     "label": "BUCK",
-     "ordinal": 1,
-     "level": 1,
-     "names": [
-      "Da’Shawn Womack",
-      "Jared Smith"
-     ]
-    },
-    {
-     "unit": "Defense",
-     "label": "LB",
-     "ordinal": 1,
-     "level": 1,
-     "names": [
-      "Elijah Melendez",
-      "Bryce Deas"
-     ]
-    },
-    {
-     "unit": "Defense",
-     "label": "LB",
-     "ordinal": 2,
-     "level": 1,
-     "names": [
-      "Xavier Atkins",
-      "De’Marcus Riddick"
-     ]
-    },
-    {
-     "unit": "Defense",
-     "label": "STAR",
-     "ordinal": 1,
-     "level": 1,
-     "names": [
-      "Sylvester Smith-Reed",
-      "Champ Anthony",
-      "Anquon Fegans"
-     ]
-    },
-    {
-     "unit": "Defense",
-     "label": "S",
-     "ordinal": 1,
-     "level": 1,
-     "names": [
-      "Champ Anthony",
-      "Anquon Fegans"
-     ]
-    },
-    {
-     "unit": "Defense",
-     "label": "S",
-     "ordinal": 2,
-     "level": 1,
-     "names": [
-      "Eric Winters",
-      "Kaleb Harris"
-     ]
-    },
-    {
-     "unit": "Defense",
-     "label": "CB",
-     "ordinal": 1,
-     "level": 1,
-     "names": [
-      "Andre Jordan Jr.",
-      "Champ Anthony"
-     ]
-    },
-    {
-     "unit": "Defense",
-     "label": "CB",
-     "ordinal": 2,
-     "level": 1,
-     "names": [
-      "Rayshawn Pleasant",
-      "Gavin Jenkins"
-     ]
-    }
-   ],
-   "changes": []
-  },
   {
    "schema": 2,
    "team": "auburn",
@@ -2038,63 +1004,7 @@
      ]
     }
    ],
-   "changes": [
-    {
-     "kind": "down",
-     "name": "Christian Neptune",
-     "text": "Christian Neptune drops to second team at WR 1"
-    },
-    {
-     "kind": "up",
-     "name": "Christian Neptune",
-     "text": "Christian Neptune moves up to first team at PR"
-    },
-    {
-     "kind": "down",
-     "name": "Jacobe’ Ward",
-     "text": "Jacobe’ Ward drops to second team at RG"
-    },
-    {
-     "kind": "down",
-     "name": "Rayshawn Pleasant",
-     "text": "Rayshawn Pleasant drops to second team at PR"
-    },
-    {
-     "kind": "up",
-     "name": "Bryce Cain",
-     "text": "Bryce Cain moves up to first team at PR"
-    },
-    {
-     "kind": "down",
-     "name": "Champ Anthony",
-     "text": "Champ Anthony drops to second team at CB 1"
-    },
-    {
-     "kind": "down",
-     "name": "Blake Woodby",
-     "text": "Blake Woodby drops to third team at CB 1"
-    },
-    {
-     "kind": "down",
-     "name": "Gavin Jenkins",
-     "text": "Gavin Jenkins drops to second team at CB 2"
-    },
-    {
-     "kind": "down",
-     "name": "Shamar Arnoux",
-     "text": "Shamar Arnoux drops to third team at CB 2"
-    },
-    {
-     "kind": "leaves",
-     "name": "Kail Ellis",
-     "text": "Kail Ellis is off the depth chart"
-    },
-    {
-     "kind": "leaves",
-     "name": "Xavier Newsom",
-     "text": "Xavier Newsom is off the depth chart"
-    }
-   ]
+   "changes": []
   },
   {
    "schema": 2,
@@ -11709,6 +10619,1241 @@
     }
    ],
    "changes": []
+  },
+  {
+   "schema": 2,
+   "team": "auburn",
+   "capability": "depth",
+   "tier": "official",
+   "sourceUrl": "https://auburntigers.com/documents/08923ffa-a944-45cb-a334-6ea22cd29a83.pdf",
+   "pdf": "https://storage.googleapis.com/auburn-prod/2026/08/31/GMXuc8uj2S74pgyG5IJcFBVt3w5bKKFvpwbG3Ilr.pdf",
+   "sourceLabel": "auburntigers.com",
+   "publishedAt": null,
+   "title": "Depth chart - vs Baylor",
+   "game": "vs Baylor",
+   "fetchedAt": "2026-12-12T13:09:05.758448+00:00",
+   "units": [
+    {
+     "unit": "Offense",
+     "slots": [
+      {
+       "label": "WR",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "5",
+           "name": "Chas Nimrod",
+           "cl": "Sr."
+          },
+          {
+           "no": "8",
+           "name": "Christian Neptune",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "WR",
+       "ordinal": 2,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "11",
+           "name": "Keshaun Singleton",
+           "cl": "Jr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "15",
+           "name": "Brian Williams Jr.",
+           "cl": "Fr."
+          }
+         ]
+        },
+        {
+         "level": 3,
+         "players": [
+          {
+           "no": "13",
+           "name": "Kory Pettigrew",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "WR",
+       "ordinal": 3,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "4",
+           "name": "Jeremiah Koger",
+           "cl": "So."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "9",
+           "name": "DeShawn Spencer",
+           "cl": "Fr."
+          }
+         ]
+        },
+        {
+         "level": 3,
+         "players": [
+          {
+           "no": "18",
+           "name": "Sam Turner",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "LT",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "79",
+           "name": "Jo Simmons",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "70",
+           "name": "Parker Pritchett",
+           "cl": "Fr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "LG",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "69",
+           "name": "Jacob Strand",
+           "cl": "Sr."
+          },
+          {
+           "no": "52",
+           "name": "Deryc Plazz",
+           "cl": "So."
+          },
+          {
+           "no": "76",
+           "name": "Jack Leyrer",
+           "cl": "Sr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "C",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "72",
+           "name": "Cole Best",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "55",
+           "name": "Kenneth McManus IV",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "RG",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "56",
+           "name": "Cole Skinner",
+           "cl": "Sr."
+          },
+          {
+           "no": "51",
+           "name": "Kail Ellis",
+           "cl": "So."
+          },
+          {
+           "no": "74",
+           "name": "Jacobe’ Ward",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "RT",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "65",
+           "name": "Stanton Ramil",
+           "cl": "Jr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "77",
+           "name": "Wilson Zierer",
+           "cl": "Fr."
+          }
+         ]
+        },
+        {
+         "level": 3,
+         "players": [
+          {
+           "no": "50",
+           "name": "TJ Hedrick",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "TE",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "19",
+           "name": "Jake Johnson",
+           "cl": "Sr."
+          },
+          {
+           "no": "82",
+           "name": "Arlis Boardingham",
+           "cl": "Sr."
+          },
+          {
+           "no": "1",
+           "name": "Jonathan Echols",
+           "cl": "So."
+          },
+          {
+           "no": "83",
+           "name": "Xavier Newsom",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "QB",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "17",
+           "name": "Byrum Brown",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "10",
+           "name": "Tristan Ti’a",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "RB",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "23",
+           "name": "Jeremiah Cobb",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "29",
+           "name": "Omar Mabson II",
+           "cl": "So."
+          },
+          {
+           "no": "30",
+           "name": "Bryson Washington",
+           "cl": "Jr."
+          },
+          {
+           "no": "24",
+           "name": "Nykhai Davenport",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": "Special Teams",
+     "slots": [
+      {
+       "label": "K",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "38",
+           "name": "Alex McPherson",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "41",
+           "name": "Connor Gibbs",
+           "cl": "Sr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "P",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "14",
+           "name": "Hudson Kaak",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "37",
+           "name": "John McGuire",
+           "cl": "So."
+          },
+          {
+           "no": "39",
+           "name": "Max Bourke",
+           "cl": "Fr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "KR",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "4",
+           "name": "Rayshawn Pleasant",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "6",
+           "name": "Bryce Cain",
+           "cl": "So."
+          },
+          {
+           "no": "29",
+           "name": "Omar Mabson II",
+           "cl": "So."
+          },
+          {
+           "no": "23",
+           "name": "Fred Gaskin III",
+           "cl": "Jr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "PR",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "4",
+           "name": "Rayshawn Pleasant",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "8",
+           "name": "Christian Neptune",
+           "cl": "So."
+          },
+          {
+           "no": "6",
+           "name": "Bryce Cain",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "LS",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "49",
+           "name": "Hudson Powell",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "47",
+           "name": "Travis Wakefield",
+           "cl": "Sr."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": "Defense",
+     "slots": [
+      {
+       "label": "DT",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "94",
+           "name": "Cody Sigler",
+           "cl": "Sr."
+          },
+          {
+           "no": "10",
+           "name": "Walter Mathis Jr.",
+           "cl": "So."
+          },
+          {
+           "no": "11",
+           "name": "Darrion Smith",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "DT",
+       "ordinal": 2,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "35",
+           "name": "Dallas Walker IV",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "96",
+           "name": "Malik Autry",
+           "cl": "So."
+          },
+          {
+           "no": "95",
+           "name": "Jourdin Crawford",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "DE",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "13",
+           "name": "Chris Murray",
+           "cl": "Sr."
+          },
+          {
+           "no": "11",
+           "name": "Darrion Smith",
+           "cl": "So."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "90",
+           "name": "Nate Johnson",
+           "cl": "Sr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "BUCK",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "15",
+           "name": "Da’Shawn Womack",
+           "cl": "Sr."
+          },
+          {
+           "no": "41",
+           "name": "Jared Smith",
+           "cl": "So."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "31",
+           "name": "Joe Phillips",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "LB",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "9",
+           "name": "Elijah Melendez",
+           "cl": "So."
+          },
+          {
+           "no": "16",
+           "name": "Bryce Deas",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "LB",
+       "ordinal": 2,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "17",
+           "name": "Xavier Atkins",
+           "cl": "Jr."
+          },
+          {
+           "no": "6",
+           "name": "De’Marcus Riddick",
+           "cl": "Jr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "LB",
+       "ordinal": 3,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "16",
+           "name": "Bryce Deas",
+           "cl": "So."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "51",
+           "name": "Michael Matthews-Canty",
+           "cl": "Jr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "STAR",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "0",
+           "name": "Sylvester Smith-Reed",
+           "cl": "Sr."
+          },
+          {
+           "no": "1",
+           "name": "Champ Anthony",
+           "cl": "Sr."
+          },
+          {
+           "no": "3",
+           "name": "Anquon Fegans",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "S",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "1",
+           "name": "Champ Anthony",
+           "cl": "Sr."
+          },
+          {
+           "no": "3",
+           "name": "Anquon Fegans",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "S",
+       "ordinal": 2,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "5",
+           "name": "Eric Winters",
+           "cl": "So."
+          },
+          {
+           "no": "8",
+           "name": "Kaleb Harris",
+           "cl": "Jr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "23",
+           "name": "Fred Gaskin III",
+           "cl": "Jr."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "CB",
+       "ordinal": 1,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "22",
+           "name": "Andre Jordan Jr.",
+           "cl": "Sr."
+          },
+          {
+           "no": "1",
+           "name": "Champ Anthony",
+           "cl": "Sr."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "12",
+           "name": "Blake Woodby",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "CB",
+       "ordinal": 2,
+       "levels": [
+        {
+         "level": 1,
+         "players": [
+          {
+           "no": "4",
+           "name": "Rayshawn Pleasant",
+           "cl": "Sr."
+          },
+          {
+           "no": "21",
+           "name": "Gavin Jenkins",
+           "cl": "So."
+          }
+         ]
+        },
+        {
+         "level": 2,
+         "players": [
+          {
+           "no": "14",
+           "name": "Shamar Arnoux",
+           "cl": "So."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "battles": [
+    {
+     "unit": "Offense",
+     "label": "WR",
+     "ordinal": 1,
+     "level": 1,
+     "names": [
+      "Chas Nimrod",
+      "Christian Neptune"
+     ]
+    },
+    {
+     "unit": "Offense",
+     "label": "LG",
+     "ordinal": 1,
+     "level": 1,
+     "names": [
+      "Jacob Strand",
+      "Deryc Plazz",
+      "Jack Leyrer"
+     ]
+    },
+    {
+     "unit": "Offense",
+     "label": "RG",
+     "ordinal": 1,
+     "level": 1,
+     "names": [
+      "Cole Skinner",
+      "Kail Ellis",
+      "Jacobe’ Ward"
+     ]
+    },
+    {
+     "unit": "Offense",
+     "label": "TE",
+     "ordinal": 1,
+     "level": 1,
+     "names": [
+      "Jake Johnson",
+      "Arlis Boardingham",
+      "Jonathan Echols",
+      "Xavier Newsom"
+     ]
+    },
+    {
+     "unit": "Offense",
+     "label": "RB",
+     "ordinal": 1,
+     "level": 2,
+     "names": [
+      "Omar Mabson II",
+      "Bryson Washington",
+      "Nykhai Davenport"
+     ]
+    },
+    {
+     "unit": "Special Teams",
+     "label": "P",
+     "ordinal": 1,
+     "level": 2,
+     "names": [
+      "John McGuire",
+      "Max Bourke"
+     ]
+    },
+    {
+     "unit": "Special Teams",
+     "label": "KR",
+     "ordinal": 1,
+     "level": 2,
+     "names": [
+      "Bryce Cain",
+      "Omar Mabson II",
+      "Fred Gaskin III"
+     ]
+    },
+    {
+     "unit": "Special Teams",
+     "label": "PR",
+     "ordinal": 1,
+     "level": 2,
+     "names": [
+      "Christian Neptune",
+      "Bryce Cain"
+     ]
+    },
+    {
+     "unit": "Defense",
+     "label": "DT",
+     "ordinal": 1,
+     "level": 1,
+     "names": [
+      "Cody Sigler",
+      "Walter Mathis Jr.",
+      "Darrion Smith"
+     ]
+    },
+    {
+     "unit": "Defense",
+     "label": "DT",
+     "ordinal": 2,
+     "level": 2,
+     "names": [
+      "Malik Autry",
+      "Jourdin Crawford"
+     ]
+    },
+    {
+     "unit": "Defense",
+     "label": "DE",
+     "ordinal": 1,
+     "level": 1,
+     "names": [
+      "Chris Murray",
+      "Darrion Smith"
+     ]
+    },
+    {
+     "unit": "Defense",
+     "label": "BUCK",
+     "ordinal": 1,
+     "level": 1,
+     "names": [
+      "Da’Shawn Womack",
+      "Jared Smith"
+     ]
+    },
+    {
+     "unit": "Defense",
+     "label": "LB",
+     "ordinal": 1,
+     "level": 1,
+     "names": [
+      "Elijah Melendez",
+      "Bryce Deas"
+     ]
+    },
+    {
+     "unit": "Defense",
+     "label": "LB",
+     "ordinal": 2,
+     "level": 1,
+     "names": [
+      "Xavier Atkins",
+      "De’Marcus Riddick"
+     ]
+    },
+    {
+     "unit": "Defense",
+     "label": "STAR",
+     "ordinal": 1,
+     "level": 1,
+     "names": [
+      "Sylvester Smith-Reed",
+      "Champ Anthony",
+      "Anquon Fegans"
+     ]
+    },
+    {
+     "unit": "Defense",
+     "label": "S",
+     "ordinal": 1,
+     "level": 1,
+     "names": [
+      "Champ Anthony",
+      "Anquon Fegans"
+     ]
+    },
+    {
+     "unit": "Defense",
+     "label": "S",
+     "ordinal": 2,
+     "level": 1,
+     "names": [
+      "Eric Winters",
+      "Kaleb Harris"
+     ]
+    },
+    {
+     "unit": "Defense",
+     "label": "CB",
+     "ordinal": 1,
+     "level": 1,
+     "names": [
+      "Andre Jordan Jr.",
+      "Champ Anthony"
+     ]
+    },
+    {
+     "unit": "Defense",
+     "label": "CB",
+     "ordinal": 2,
+     "level": 1,
+     "names": [
+      "Rayshawn Pleasant",
+      "Gavin Jenkins"
+     ]
+    }
+   ],
+   "changes": [
+    {
+     "kind": "added",
+     "name": "Christian Neptune",
+     "text": "Christian Neptune now also listed at WR 1, first team"
+    },
+    {
+     "kind": "down",
+     "name": "Christian Neptune",
+     "text": "Christian Neptune drops to second team at PR"
+    },
+    {
+     "kind": "removed",
+     "name": "Christian Neptune",
+     "text": "Christian Neptune no longer listed at WR 3"
+    },
+    {
+     "kind": "added",
+     "name": "Jeremiah Koger",
+     "text": "Jeremiah Koger now also listed at WR 3, first team"
+    },
+    {
+     "kind": "removed",
+     "name": "Jeremiah Koger",
+     "text": "Jeremiah Koger no longer listed at WR 1"
+    },
+    {
+     "kind": "enters",
+     "name": "DeShawn Spencer",
+     "text": "DeShawn Spencer enters the depth chart at WR 3, second team"
+    },
+    {
+     "kind": "enters",
+     "name": "Sam Turner",
+     "text": "Sam Turner enters the depth chart at WR 3, third team"
+    },
+    {
+     "kind": "up",
+     "name": "Jo Simmons",
+     "text": "Jo Simmons moves up to first team at LT"
+    },
+    {
+     "kind": "up",
+     "name": "Parker Pritchett",
+     "text": "Parker Pritchett moves up to second team at LT"
+    },
+    {
+     "kind": "added",
+     "name": "Jacob Strand",
+     "text": "Jacob Strand now also listed at LG, first team"
+    },
+    {
+     "kind": "removed",
+     "name": "Jacob Strand",
+     "text": "Jacob Strand no longer listed at RT"
+    },
+    {
+     "kind": "enters",
+     "name": "Deryc Plazz",
+     "text": "Deryc Plazz enters the depth chart at LG, first team"
+    },
+    {
+     "kind": "up",
+     "name": "Jack Leyrer",
+     "text": "Jack Leyrer moves up to first team at LG"
+    },
+    {
+     "kind": "removed",
+     "name": "Kenneth McManus IV",
+     "text": "Kenneth McManus IV no longer listed at LG"
+    },
+    {
+     "kind": "added",
+     "name": "Kail Ellis",
+     "text": "Kail Ellis now also listed at RG, first team"
+    },
+    {
+     "kind": "removed",
+     "name": "Kail Ellis",
+     "text": "Kail Ellis no longer listed at C"
+    },
+    {
+     "kind": "added",
+     "name": "Stanton Ramil",
+     "text": "Stanton Ramil now also listed at RT, first team"
+    },
+    {
+     "kind": "removed",
+     "name": "Stanton Ramil",
+     "text": "Stanton Ramil no longer listed at LT"
+    },
+    {
+     "kind": "down",
+     "name": "Wilson Zierer",
+     "text": "Wilson Zierer drops to second team at RT"
+    },
+    {
+     "kind": "enters",
+     "name": "TJ Hedrick",
+     "text": "TJ Hedrick enters the depth chart at RT, third team"
+    },
+    {
+     "kind": "up",
+     "name": "Xavier Newsom",
+     "text": "Xavier Newsom moves up to first team at TE"
+    },
+    {
+     "kind": "enters",
+     "name": "John McGuire",
+     "text": "John McGuire enters the depth chart at P, second team"
+    },
+    {
+     "kind": "up",
+     "name": "Rayshawn Pleasant",
+     "text": "Rayshawn Pleasant moves up to first team at PR"
+    },
+    {
+     "kind": "down",
+     "name": "Bryce Cain",
+     "text": "Bryce Cain drops to second team at PR"
+    },
+    {
+     "kind": "removed",
+     "name": "Bryce Cain",
+     "text": "Bryce Cain no longer listed at WR 3"
+    },
+    {
+     "kind": "up",
+     "name": "Walter Mathis Jr.",
+     "text": "Walter Mathis Jr. moves up to first team at DT 1"
+    },
+    {
+     "kind": "added",
+     "name": "Darrion Smith",
+     "text": "Darrion Smith now also listed at DT 1, first team"
+    },
+    {
+     "kind": "up",
+     "name": "Joe Phillips",
+     "text": "Joe Phillips moves up to second team at BUCK"
+    },
+    {
+     "kind": "enters",
+     "name": "Bryce Deas",
+     "text": "Bryce Deas enters the depth chart at LB 1, first team"
+    },
+    {
+     "kind": "enters",
+     "name": "Xavier Atkins",
+     "text": "Xavier Atkins enters the depth chart at LB 2, first team"
+    },
+    {
+     "kind": "down",
+     "name": "Michael Matthews-Canty",
+     "text": "Michael Matthews-Canty drops to second team at LB 3"
+    },
+    {
+     "kind": "added",
+     "name": "Champ Anthony",
+     "text": "Champ Anthony now also listed at STAR, first team"
+    },
+    {
+     "kind": "added",
+     "name": "Anquon Fegans",
+     "text": "Anquon Fegans now also listed at STAR, first team"
+    },
+    {
+     "kind": "added",
+     "name": "Anquon Fegans",
+     "text": "Anquon Fegans now also listed at S 1, first team"
+    },
+    {
+     "kind": "removed",
+     "name": "Anquon Fegans",
+     "text": "Anquon Fegans no longer listed at S 2"
+    },
+    {
+     "kind": "added",
+     "name": "Kaleb Harris",
+     "text": "Kaleb Harris now also listed at S 2, first team"
+    },
+    {
+     "kind": "removed",
+     "name": "Kaleb Harris",
+     "text": "Kaleb Harris no longer listed at S 1"
+    },
+    {
+     "kind": "removed",
+     "name": "Blake Woodby",
+     "text": "Blake Woodby no longer listed at STAR"
+    },
+    {
+     "kind": "enters",
+     "name": "Gavin Jenkins",
+     "text": "Gavin Jenkins enters the depth chart at CB 2, first team"
+    },
+    {
+     "kind": "leaves",
+     "name": "Deshawn Spencer",
+     "text": "Deshawn Spencer is off the depth chart"
+    }
+   ]
   }
  ]
 }
