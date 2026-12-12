@@ -151,18 +151,40 @@ def fold(name):
 
 
 def roster(team_id):
-    """Every name on the team's ESPN roster, folded; empty when unread."""
+    """Every name on the team's ESPN roster: {folded: as ESPN writes it};
+    empty when unread."""
     try:
         with urllib.request.urlopen(request(ESPN_ROSTER % team_id), timeout=30) as r:
             d = json.loads(r.read().decode("utf-8", "replace"))
     except Exception as e:  # noqa: BLE001
         log("  roster not read:", str(e)[:80])
-        return set()
-    out = set()
+        return {}
+    out = {}
     for g in d.get("athletes") or []:
         for a in g.get("items") or []:
-            out.add(fold(a.get("fullName") or a.get("displayName")))
+            n = a.get("fullName") or a.get("displayName")
+            if n:
+                out[fold(n)] = n
     return out
+
+
+def repair(units, names):
+    """Names a PDF's letter spacing broke apart ("J on Monteiro", "Ra shawn
+    Cunningham") or a stray word broke into ("Gideon ESPN Lampron"), as the
+    roster writes them, where the letters match one name on it exactly."""
+    fixed = 0
+    for u in units:
+        for s in u["slots"]:
+            for lv in s["levels"]:
+                for p in lv["players"]:
+                    f = fold(p["name"])
+                    if f in names and names[f] != p["name"] and " " in p["name"]:
+                        p["name"], fixed = names[f], fixed + 1
+                    elif f not in names:
+                        bare = fold(" ".join(w for w in p["name"].split() if not (len(w) > 2 and w.isupper())))
+                        if bare in names:
+                            p["name"], fixed = names[bare], fixed + 1
+    return fixed
 
 
 def ours(units, names):
@@ -237,6 +259,10 @@ def main(args):
             continue
         pdf, text = got
         parsed = twodeep.parse_chart(text)
+        if names:
+            n_fixed = repair(parsed["units"], names)
+            if n_fixed:
+                log("  %d names put back together from the roster" % n_fixed)
         share = ours(parsed["units"], names) if names else 1.0
         # an opponent's chart shares no one with the roster (0%); a team's
         # own runs well above a quarter even where ESPN's roster lags the

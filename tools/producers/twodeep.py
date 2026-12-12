@@ -121,10 +121,20 @@ HEADING_WORDS = {
 }
 
 
+# a spot's own short name on a line of its own is a heading too (Liberty:
+# "JACK", "MLB", "WLB", "SLB")
+HEADING_LABELS = {"QB", "RB", "TB", "FB", "HB", "WR", "TE", "LT", "LG", "RG", "RT", "DE", "DT", "NT", "NG", "DL",
+                  "EDGE", "JACK", "BUCK", "STAR", "SPUR", "OLB", "ILB", "MLB", "WLB", "SLB", "LB", "MIKE", "WILL",
+                  "SAM", "NB", "NICKEL", "CB", "FS", "SS", "ROV", "ROVER", "BANDIT", "WOLF", "HUSKY", "STINGER", "DOG",
+                  "PK", "KR", "PR", "LS"}
+
+
 def _heading(line):
     """A spot named in words on a line of its own, as a label; else None."""
     if re.search(r"\d", line) or len(line.split()) > 7:
         return None
+    if line.strip().upper() in HEADING_LABELS and line.strip().isupper():
+        return line.strip()
     t = re.sub(r"\s+(?:HT|HT\.|WT|WT\.|YR|YR\.|CL|CL\.|EXP|HOMETOWN|NO\.?|POS\.?)(?=\s|$)", "", line, flags=re.I).strip()
     own = re.search(r"\(([A-Z]{1,5})\)", t)
     words = re.sub(r"\([^)]*\)", "", t).strip().lower()
@@ -187,9 +197,13 @@ def _chart_player(no, rest):
     name = re.sub(r"^\*+", "", name).strip()
     cl = _class(tail.split("(")[-1] if "(" in tail else " ".join(tail.split()[:4]))
     words = name.split()
-    if not cl and len(words) > 1 and CLASS.fullmatch(words[-1].rstrip(",")):
+    # years in the program as an ordinal ("6-1, 180, 2nd"): the row's class
+    # is there, so a "Jr." before the height is the name's
+    counted = re.search(r"\b\d(?:st|nd|rd|th)\b", tail)
+    if not cl and not counted and len(words) > 1 and CLASS.fullmatch(words[-1].rstrip(",")):
         cl, name = _class(words[-1]), " ".join(words[:-1])   # "Sr. 6-0 190": the class before the height
     name = re.sub(r"/([a-z])_", r"\1", name)            # a ligature the PDF spelled out: "Grif/f_in" is Griffin
+    name = re.sub(r"\s*\([A-Z/]{1,4}\)$", "", name)      # a note on the spot, not the name: "Trey Young (FG)"
     name = re.sub(r"\s+", " ", name).strip(" ,")
     if not name or not re.search(r"[A-Za-z]", name):
         return None
@@ -225,7 +239,14 @@ def parse_chart(text):
         m = CHART_ROW.match(line)
         if not m:
             continue
-        player = _chart_player(m.group("no"), m.group("rest"))
+        # "OR" in the middle of a row, before the measurements (Colorado:
+        # "Chauncey Gooden -or- 6-3, 360"; Liberty: "Makai Jackson OR 5th
+        # 6-0") joins it to the row below, as one at its end does
+        rest, mid_or = m.group("rest"), False
+        mo = re.search(r"\s(?:-or-|OR)(?=\s)", rest)
+        if mo and HEIGHT.search(" " + rest[mo.end():] + " "):
+            rest, mid_or = rest[:mo.start()] + rest[mo.end():], True
+        player = _chart_player(m.group("no"), rest)
         if not player:
             continue
         label = m.group("label")
@@ -249,7 +270,7 @@ def parse_chart(text):
             slot["levels"][-1]["players"].append(player)
         else:
             slot["levels"].append(_level([player], len(slot["levels"]) + 1))
-        joined = bool(m.group("post"))
+        joined = bool(m.group("post")) or mid_or
     units = [u for u in units if u["slots"]]
     return {"units": units}
 
