@@ -30,6 +30,11 @@ var TEAM_CONFIG = {
 
     // The Big 12's availability reports (tools/producers/conference_availability.py).
     official: {
+      // The weekly depth chart: a page of the program's own game notes
+      // (F4a survey, 2026-12-12; approved by David the same day). Read by
+      // tools/producers/notes_depth.py through official_depth.py.
+      depthNotes: "https://cubuffs.com/sports/football/schedule",
+      depthChartLabel: "cubuffs.com",
       availabilityReportIndex: "https://big12sports.com/sports/football",
       availabilityReportLabel: "Big12Sports.com",
       availabilityFeed: { provider: "hdintelligence", conference: "B12", sport: "Football", team: "Colorado" }
@@ -90,7 +95,15 @@ var TEAM_CONFIG = {
 
   // What .github/workflows/odds.yml commits for Colorado, each because a
   // source exists for it.
+  // The depth chart on the field (TeamOS.depthField): the structure each
+  // unit lines up in, and where its chart's own spot names go (F4a, 2026-12-12).
+  depthField: {
+    offense: { formation: "spread-11", map: { offField: ["FB#1"] } },
+    defense: { formation: "4-3", map: { will: "ILB#1", mike: "ILB#2", sam: "ILB#3", "s-b": "S#1", "s-f": "S#2" } }
+  },
+
   snapshots: {
+    depth:        { file: "data/colorado/depth.json", history: "data/colorado/depth-history.json", label: "cubuffs.com" },
     availability: { file: "data/colorado/availability.json", history: "data/colorado/availability-history.json", label: "Big12Sports.com" },
     beatNews:     { file: "data/colorado/news.json" },
     recruits:     { file: "data/colorado/recruits.json", label: "ESPN recruiting" }

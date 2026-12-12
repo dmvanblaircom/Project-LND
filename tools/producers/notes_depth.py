@@ -111,7 +111,10 @@ def chart_text(doc, names):
         if not re.search(r"depth\s*chart|two[\s-]*deep", text, re.I):
             continue
         lines = [x.strip() for x in text.splitlines() if x.strip()]
-        if sum(1 for x in lines if POS.match(x)) >= 12:
+        # rows that start with a position, or - where the position is a
+        # heading over its rows (Colorado, Liberty, UL Monroe, Wyoming) - a
+        # page the reader finds a whole chart on
+        if sum(1 for x in lines if POS.match(x)) >= 12 or twodeep.count_players(twodeep.parse_chart(text)["units"]) >= MIN_PLAYERS:
             pages.append(text)
     if not pages:
         return None
