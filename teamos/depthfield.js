@@ -50,8 +50,12 @@ TeamOS.depthField = (function () {
     var people = cast(f, slots, map), used = {};
     people.forEach(function (p) { if (p.slot) used[key(p.slot)] = true; });
     var missing = people.filter(function (p) { return !p.slot || !p.starters.length; }).map(function (p) { return p.spot.id; });
+    // a chart spot the team's configuration leaves off the field (a second
+    // tight end when the field shows 11 personnel) is not a misfit: it
+    // keeps its card in the list beside the field
+    var off = (map && map.offField) || [];
     var unplaced = (slots || []).filter(function (s) {
-      return !used[key(s)] && s.levels && s.levels[0] && s.levels[0].players.length;
+      return !used[key(s)] && off.indexOf(key(s)) < 0 && s.levels && s.levels[0] && s.levels[0].players.length;
     }).map(key);
     var twice = people.filter(function (p, i) { return p.slot && people.some(function (q, j) { return j < i && q.slot === p.slot; }); }).map(function (p) { return p.spot.id; });
     return { ok: !missing.length && !unplaced.length && !twice.length, missing: missing, unplaced: unplaced, twice: twice };

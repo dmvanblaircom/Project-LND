@@ -91,6 +91,13 @@ var TEAM_CONFIG = {
 
   // What .github/workflows/odds.yml commits for SMU, each because a
   // source exists for it.
+  // The depth chart on the field (TeamOS.depthField): the structure each
+  // unit lines up in, and where its chart's own spot names go (F4a, 2026-12-12).
+  depthField: {
+    offense: { formation: "spread-11" },
+    defense: { formation: "4-2-5", map: { "de-r": "EDGE#1", will: "WLB#1", mike: "MLB#1", nb: "N/S#1", "s-f": "RS#1" } }
+  },
+
   snapshots: {
     depth:        { file: "data/smu/depth.json", history: "data/smu/depth-history.json", label: "smumustangs.com" },
     availability: { file: "data/smu/availability.json", history: "data/smu/availability-history.json", label: "TheACC.com" },

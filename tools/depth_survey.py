@@ -136,6 +136,10 @@ def chart_page(pdf):
         # the chart page and the one after it (a chart can run onto a second
         # page), whole: the text a reader is written against
         EXTRACTED[pdf] = ["".join(pg.extract_text() or "") for pg in pages[best[0] - 1:best[0] + 1]]
+    elif EXTRACT and mentions:
+        # no page read as a chart, but some say "depth chart": those pages,
+        # to see the layout the reader missed
+        EXTRACTED[pdf] = ["".join(pages[i - 1].extract_text() or "") for i in mentions[:3]]
     CHART_EXTRA[pdf] = {"mentions": mentions[:8], "most_pos": most}
     return best if best else (None, 0, [], len(pages))
 

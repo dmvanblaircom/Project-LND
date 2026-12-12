@@ -96,6 +96,13 @@ var TEAM_CONFIG = {
 
   // What .github/workflows/odds.yml commits for Navy, each because a
   // source exists for it.
+  // The depth chart on the field (TeamOS.depthField): the structure each
+  // unit lines up in, and where its chart's own spot names go (F4a, 2026-12-12).
+  depthField: {
+    offense: { formation: "navy-wing" },
+    defense: { formation: "3-4" }
+  },
+
   snapshots: {
     depth:        { file: "data/navy/depth.json", history: "data/navy/depth-history.json", label: "navysports.com" },
     availability: { file: "data/navy/availability.json", history: "data/navy/availability-history.json", label: "TheAmerican.org" },

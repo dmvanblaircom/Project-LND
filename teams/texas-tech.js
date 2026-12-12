@@ -95,6 +95,13 @@ var TEAM_CONFIG = {
 
   // What .github/workflows/odds.yml commits for Texas Tech, each because a
   // source exists for it.
+  // The depth chart on the field (TeamOS.depthField): the structure each
+  // unit lines up in, and where its chart's own spot names go (F4a, 2026-12-12).
+  depthField: {
+    offense: { formation: "spread-11", map: { x: "X#1", slot: "SLOT#1", z: "Z#1" } },
+    defense: { formation: "4-2-5", map: { "de-l": "END#1", "dt-l": "NG#1", "dt-r": "DT#1", "de-r": "DOG#1", nb: "STAR#1" } }
+  },
+
   snapshots: {
     depth:        { file: "data/texas-tech/depth.json", history: "data/texas-tech/depth-history.json", label: "texastech.com" },
     availability: { file: "data/texas-tech/availability.json", history: "data/texas-tech/availability-history.json", label: "Big12Sports.com" },

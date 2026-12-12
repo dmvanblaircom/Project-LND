@@ -99,7 +99,72 @@ var LEAGUE_FORMATIONS = {
     ]
   },
 
+  // Navy's hybrid Wing-T since 2024 (Drew Cronic), from its own chart
+  // (navysports.com, 2026: X-WR, LT, LG, C, RG, RT, TE, Snipe Z, QB, Snipe
+  // A, RB): the X split left on the line, the tight end attached right, a
+  // "Snipe" wing a yard outside and a yard behind each end of the line
+  // (Snipe A left, Snipe Z right), the quarterback in the pistol and the
+  // back behind him. PROPOSAL: drawn from the chart's spots, not from film.
+  "navy-wing": {
+    unit: "offense", label: "Wing-T hybrid", ball: "middle",
+    spots: [
+      { id: "x",    tag: "X",  fill: ["X-WR#1", "WR#1"], x: -13,  y: -0.5, line: true, elig: true },
+      { id: "a",    tag: "A",  fill: ["SNIPE A#1"],      x: -4.6, y: -1.5, elig: true },
+      { id: "lt",   tag: "LT", fill: ["LT#1"], x: -3.2, y: -0.5, line: true },
+      { id: "lg",   tag: "LG", fill: ["LG#1"], x: -1.6, y: -0.5, line: true },
+      { id: "c",    tag: "C",  fill: ["C#1"],  x: 0,    y: -0.5, line: true },
+      { id: "rg",   tag: "RG", fill: ["RG#1"], x: 1.6,  y: -0.5, line: true },
+      { id: "rt",   tag: "RT", fill: ["RT#1"], x: 3.2,  y: -0.5, line: true },
+      { id: "te",   tag: "TE", fill: ["TE#1"], x: 4.8,  y: -0.5, line: true, elig: true },
+      { id: "z",    tag: "Z",  fill: ["SNIPE Z#1"],      x: 6.2,  y: -1.5, elig: true },
+      { id: "qb",   tag: "QB", fill: ["QB#1"], x: 0,    y: -4,   passer: true },
+      { id: "rb",   tag: "RB", fill: ["RB#1"], x: 0,    y: -7,   elig: true }
+    ]
+  },
+
   // ---- defense ----
+
+  // 4-3, two high: four down linemen, three linebackers at five yards (the
+  // Sam to the tight end's side), a corner over each wide receiver at
+  // seven, two safeties at twelve. Iowa State's chart: DE, DT, DT, DE, WLB,
+  // MLB, SLB, FS, SS, CB, CB.
+  "4-3": {
+    unit: "defense", label: "4-3", ball: "middle",
+    spots: [
+      { id: "de-l", tag: "DE",  fill: ["DE#1"],  x: -4.2, y: 1 },
+      { id: "dt-l", tag: "DT",  fill: ["DT#1"],  x: -0.7, y: 1 },
+      { id: "dt-r", tag: "DT",  fill: ["DT#2"],  x: 2.1,  y: 1 },
+      { id: "de-r", tag: "DE",  fill: ["DE#2"],  x: 4.6,  y: 1 },
+      { id: "will", tag: "WLB", fill: ["WLB#1", "WILL#1"], x: -4.5, y: 5 },
+      { id: "mike", tag: "MLB", fill: ["MLB#1", "MIKE#1"], x: 0,    y: 5 },
+      { id: "sam",  tag: "SLB", fill: ["SLB#1", "SAM#1"],  x: 4.5,  y: 5 },
+      { id: "cb-b", tag: "CB",  fill: ["CB#1"],  x: -17,  y: 7 },
+      { id: "cb-f", tag: "CB",  fill: ["CB#2"],  x: 17,   y: 7 },
+      { id: "s-b",  tag: "S",   fill: ["FS#1"],  x: -8.5, y: 12 },
+      { id: "s-f",  tag: "S",   fill: ["SS#1"],  x: 8.5,  y: 12 }
+    ]
+  },
+
+  // 3-4, two high: a nose over the center and an end over each tackle, an
+  // outside linebacker standing on each edge, two inside linebackers at
+  // five, corners at seven, safeties at twelve. Navy's chart: DE, NG, DT,
+  // OLB, OLB, LB, LB, CB, S, S, CB.
+  "3-4": {
+    unit: "defense", label: "3-4", ball: "middle",
+    spots: [
+      { id: "olb-l", tag: "OLB", fill: ["OLB#1"], x: -6.2, y: 1.5 },
+      { id: "de-l",  tag: "DE",  fill: ["DE#1"],  x: -3.2, y: 1 },
+      { id: "ng",    tag: "NG",  fill: ["NG#1", "NT#1"], x: 0, y: 1 },
+      { id: "de-r",  tag: "DE",  fill: ["DT#1", "DE#2"], x: 3.2, y: 1 },
+      { id: "olb-r", tag: "OLB", fill: ["OLB#2"], x: 6.2,  y: 1.5 },
+      { id: "ilb-l", tag: "LB",  fill: ["LB#1", "ILB#1"], x: -2.2, y: 5 },
+      { id: "ilb-r", tag: "LB",  fill: ["LB#2", "ILB#2"], x: 2.2,  y: 5 },
+      { id: "cb-b",  tag: "CB",  fill: ["CB#1"],  x: -17,  y: 7 },
+      { id: "cb-f",  tag: "CB",  fill: ["CB#2"],  x: 17,   y: 7 },
+      { id: "s-b",   tag: "S",   fill: ["S#1", "FS#1"], x: -8.5, y: 12 },
+      { id: "s-f",   tag: "S",   fill: ["S#2", "SS#1"], x: 8.5,  y: 12 }
+    ]
+  },
 
   // 4-2-5 nickel, two high, the ball in the middle as the offense's is
   // (David, 2026-12-11: on the hash it read lopsided): four down linemen,
