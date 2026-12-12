@@ -53,6 +53,16 @@
   - tap and keyboard sync;
   - every word on the field at AA.
 
+## Revision, 2026-12-12: every game's chart, and last season's in one row
+
+David: "are we saving depth charts so a fan could go back to say the ND Miami game and see who the starters were?" Then, on the chart after the season: "guys will transfer in/out, graduate, go to the nfl, medically retire, etc in the offseason so the depth chart will get stale fast. I think seeing last seasons depth chart is helpful but should take considerably less real estate."
+
+- **Past games:** every row of Week by week links to that game's whole chart, at `#roster/depth/<unit>/game-<n>` (the season's n-th chart). It's drawn the same way as the latest chart, on the field and in cards, and compared with the game before it. A header line says "Game n of N" and links back to the latest chart. No availability marks appear on it, because the report was that week's.
+- **Each season kept:** the producer also writes `data/<team>/depth-history-<season>.json`. The current history starts over each season, but past seasons stay. The data refresh works out the season from the date instead of a fixed 2026.
+- **After the season:** once the team's season is complete, the chart folds to one row: "2026 final depth chart · at Syracuse · Show". Under it is one line: "Transfers, graduation and the draft will change this chart before next season." Show opens it at `#roster/depth/<unit>/full`, with a link to fold it away. Week by week stays under the row.
+- **Check:** `tools/depthpastcheck.js`.
+- **Not yet:** a past season can't be opened in the app. Its file is kept, but there's no season picker yet; that's a product call for David (Codex, #320).
+
 ## Revision, 2026-12-12: seven more programs on the field
 
 David approved the first seven sources the survey confirmed (`docs/engineering/depth-sources-survey.md`): Alabama, Auburn, Georgia, Iowa State, Navy, SMU and Texas Tech. Each source is the program's own weekly game notes.

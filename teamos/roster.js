@@ -284,10 +284,12 @@ TeamOS.roster = (function () {
   function history(depthHistory, availHistory) {
     var snaps = (depthHistory && depthHistory.snapshots) || [];
     var reports = (availHistory && availHistory.reports) || [];
-    return snaps.slice().reverse().map(function (s) {
+    return snaps.slice().reverse().map(function (s, i) {
       var r = reports.filter(function (x) { return x.game === s.game; })[0];
       var ps = r && r.players || [];
-      return { game: s.game || "", title: s.title || "", url: s.sourceUrl || null,
+      // n: the chart's place in the season, 1 for the first - the address of
+      // that game's chart (#roster/depth/<unit>/game-n)
+      return { n: snaps.length - i, game: s.game || "", title: s.title || "", url: s.sourceUrl || null,
                changes: (s.changes || []).map(function (c) { return { kind: c.kind, text: c.text }; }),
                availability: !r ? null : { reported: !!r.reported,
                  out: ps.filter(function (p) { return OUT.test(p.status); }).length,
