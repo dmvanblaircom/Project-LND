@@ -1750,34 +1750,34 @@ a.ab-name:focus-visible{outline:3px solid var(--t-surface);outline-offset:2px;bo
 @keyframes view-in-prev{from{transform:translateX(-.75rem);opacity:.85}to{transform:none;opacity:1}}
 @media (prefers-reduced-motion:reduce){.view-in-next,.view-in-prev{animation:none}}
 
-/* Pull to refresh (suite/nav.js pull(); David, 2026-10-01). The page's own
-   pull-to-reload is turned off so a pull refreshes the data instead of
-   reloading the app; the chooser keeps the browser's. The indicator slides
-   out from under the header as the finger pulls, completes its arc when a
-   release would refresh, and turns while the refresh runs. The quiet ring
-   and shadow follow David's approved October 3 motion study. */
+/* Pull to refresh (suite/nav.js pull()), as Safari does it (David,
+   2026-12-12: "I want the full page to pull down and the loading icon to
+   sit above the hero"). The page's own pull-to-reload is turned off so a
+   pull refreshes the data instead of reloading the app; the chooser keeps
+   the browser's. The whole page moves down with the finger; the indicator
+   is the gap that opens under the header - exactly its height, in the
+   page's own colour - with the ring turning in its middle, so it never sits
+   over the hero. */
 html:not([data-choosing]),html:not([data-choosing]) body{overscroll-behavior-y:contain}
-.pull{position:fixed;left:50%;z-index:50;width:2.25rem;height:2.25rem;margin-top:-2.25rem;border-radius:999px;
-  padding:0 .65rem;gap:.55rem;background:var(--s-surface);border:1px solid var(--s-line);box-shadow:0 2px 8px rgba(15,27,45,.12);
-  display:flex;align-items:center;justify-content:center;white-space:nowrap;opacity:0;pointer-events:none;
-  transform:translate(-50%,0);transition:opacity .15s ease-out,transform .2s ease-out,width .18s ease-out}
-.pull.is-pulling{transition:none;opacity:var(--pull,0)}
-.pull.is-armed,.pull.is-refreshing,.pull.is-complete{opacity:1}
-.pull-mark{flex:0 0 1rem;width:1rem;height:1rem;border-radius:50%;border:2px solid var(--s-line-strong);border-top-color:var(--t-accent-on-light);
-  transform:rotate(calc(var(--pull,0) * 270deg))}
+.page-main.is-gliding{transition:transform .25s ease-out}
+.pull{position:fixed;left:0;right:0;z-index:50;height:0;overflow:hidden;background:var(--s-page);
+  display:flex;align-items:center;justify-content:center;gap:.55rem;white-space:nowrap;pointer-events:none}
+.pull.is-gliding{transition:height .25s ease-out}
+.pull-mark{flex:0 0 1.35rem;width:1.35rem;height:1.35rem;border-radius:50%;border:2.5px solid var(--s-line-strong);border-top-color:var(--t-accent-on-light);
+  opacity:var(--pull,0);transform:rotate(calc(var(--pull,0) * 270deg))}
 .pull.is-armed .pull-mark{border-right-color:var(--t-accent-on-light)}
-.pull-label{display:none;font-size:.8rem;font-weight:600;color:var(--s-ink);line-height:1}
-.pull.is-refreshing,.pull.is-complete{width:auto;min-width:2.25rem}
-.pull.is-refreshing .pull-label,.pull.is-complete .pull-label{display:inline}
+.pull.is-armed .pull-mark,.pull.is-refreshing .pull-mark,.pull.is-complete .pull-mark{opacity:1}
+.pull-label{display:none;font-size:.85rem;font-weight:600;color:var(--s-ink);line-height:1}
+.pull.is-complete .pull-label{display:inline}
 .pull.is-refreshing .pull-mark{animation:pull-turn .8s linear infinite}
 .pull.is-complete .pull-mark{border-color:var(--s-win);position:relative;animation:none;transform:none}
-.pull.is-complete .pull-mark:after{content:"";position:absolute;left:2px;top:2px;width:6px;height:3px;border-left:2px solid var(--s-win);border-bottom:2px solid var(--s-win);transform:rotate(-45deg)}
+.pull.is-complete .pull-mark:after{content:"";position:absolute;left:3px;top:4px;width:7px;height:3px;border-left:2px solid var(--s-win);border-bottom:2px solid var(--s-win);transform:rotate(-45deg)}
 .pull.is-partial .pull-mark{border-color:var(--t-accent-on-light)}
 .pull.is-partial .pull-mark:after{border-color:var(--t-accent-on-light)}
 .pull.is-failed .pull-mark{border-color:var(--s-loss)}
-.pull.is-failed .pull-mark:after{content:"!";left:0;top:-1px;width:100%;height:100%;border:0;transform:none;color:var(--s-loss);font-size:.75rem;text-align:center;line-height:.9rem}
+.pull.is-failed .pull-mark:after{content:"!";left:0;top:-1px;width:100%;height:100%;border:0;transform:none;color:var(--s-loss);font-size:.8rem;text-align:center;line-height:1.1rem}
 @keyframes pull-turn{to{transform:rotate(360deg)}}
-@media (prefers-reduced-motion:reduce){.pull,.pull.is-pulling{transition:none}.pull.is-refreshing .pull-mark{animation:none}}
+@media (prefers-reduced-motion:reduce){.page-main.is-gliding,.pull.is-gliding{transition:none}.pull.is-refreshing .pull-mark{animation:none}}
 
 /* ---- Stats: the team's season (W27) ------------------------------------
    Team values share their header grid; player names stay visible while
