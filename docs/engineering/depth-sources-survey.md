@@ -35,7 +35,7 @@ Air Force, Akron, Alabama, Auburn, Baylor, Central Michigan, Florida Atlantic, F
 
 | Team | What | Cadence |
 |---|---|---|
-| Arizona | "Depth Chart Game N vs X" PDF per game (newest 2026-11-25, confirmed) | weekly |
+| Arizona | "Depth Chart Game N vs X" PDF per game (seen through game 3). Its page also hosts opponents' charts: the newest "depth chart" there, 2026-11-25, is Arizona State's | weekly |
 | Baylor | "Depth Chart" PDF (also in its notes) | weekly |
 | Coastal Carolina | "2-Deep" / "Depth Chart" PDF per game (newest 2026-11-24, confirmed) | weekly |
 | Iowa State | "Depth Chart - GmN" PDF (also in its notes) | weekly |
