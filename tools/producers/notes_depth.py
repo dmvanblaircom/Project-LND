@@ -194,7 +194,7 @@ def ours(units, names):
     """The share of a chart's players on the team's roster: a school's site
     carries its opponents' notes too, and their charts are someone else's."""
     ps = {fold(p["name"]) for u in units for s in u["slots"] for lv in s["levels"] for p in lv["players"]}
-    return len(ps & names) / float(len(ps) or 1)
+    return len(ps & set(names)) / float(len(ps) or 1)
 
 
 def game_of(text, day, games, us):
