@@ -1771,9 +1771,11 @@ a.ab-name:focus-visible{outline:3px solid var(--t-surface);outline-offset:2px;bo
    is the gap that opens under the header - exactly its height, in the
    page's own colour - with the ring turning in its middle, so it never sits
    over the hero. */
-html:not([data-choosing]),html:not([data-choosing]) body{overscroll-behavior-y:contain}
-.page-main.is-gliding{transition:transform .25s ease-out}
-.pull{position:fixed;left:0;right:0;z-index:50;height:0;overflow:hidden;background:var(--s-page);
+/* none, not contain: contain still lets iOS bounce the page itself, and its
+   bounce ran with the app's pull - a second gap, and the ring out of place
+   (David's iPhone, 2026-12-12) */
+html:not([data-choosing]),html:not([data-choosing]) body{overscroll-behavior-y:none}
+.pull{position:relative;height:0;overflow:hidden;background:var(--s-page);
   display:flex;align-items:center;justify-content:center;gap:.55rem;white-space:nowrap;pointer-events:none}
 .pull.is-gliding{transition:height .25s ease-out}
 .pull-mark{flex:0 0 1.35rem;width:1.35rem;height:1.35rem;border-radius:50%;border:2.5px solid var(--s-line-strong);border-top-color:var(--t-accent-on-light);
@@ -1790,7 +1792,7 @@ html:not([data-choosing]),html:not([data-choosing]) body{overscroll-behavior-y:c
 .pull.is-failed .pull-mark{border-color:var(--s-loss)}
 .pull.is-failed .pull-mark:after{content:"!";left:0;top:-1px;width:100%;height:100%;border:0;transform:none;color:var(--s-loss);font-size:.8rem;text-align:center;line-height:1.1rem}
 @keyframes pull-turn{to{transform:rotate(360deg)}}
-@media (prefers-reduced-motion:reduce){.page-main.is-gliding,.pull.is-gliding{transition:none}.pull.is-refreshing .pull-mark{animation:none}}
+@media (prefers-reduced-motion:reduce){.pull.is-gliding{transition:none}.pull.is-refreshing .pull-mark{animation:none}}
 
 /* ---- Stats: the team's season (W27) ------------------------------------
    Team values share their header grid; player names stay visible while

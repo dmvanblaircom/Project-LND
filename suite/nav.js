@@ -386,7 +386,12 @@ Suite.nav = (function () {
       ind.id = "pullRefresh";
       ind.setAttribute("aria-hidden", "true");
       ind.innerHTML = '<span class="pull-mark"></span><span class="pull-label"></span>';
-      document.body.appendChild(ind);
+      // in the page itself, between the header and the screen: its height is
+      // the gap, so it always sits right under the header and over the hero,
+      // whatever the phone does with the page around it (David, 2026-12-12:
+      // on an iPhone a fixed strip measured from the header landed in the
+      // middle of the hero)
+      main.parentNode.insertBefore(ind, main);
       return ind;
     }
     function clearTimers() {
@@ -394,18 +399,12 @@ Suite.nav = (function () {
       if (settleTimer !== null) { clearTimeout(settleTimer); settleTimer = null; }
     }
     // The page and the gap over it, opened to `px`; `glide` animates there.
+    // The gap over the page, opened to `px`; `glide` animates there. The
+    // page below moves with it, in the flow: nothing is measured or fixed.
     function open(px, glide) {
-      var el = indicator(), bar = $("appBar");
-      el.style.top = (bar ? Math.max(0, bar.getBoundingClientRect().bottom) : 0) + "px";
+      var el = indicator();
       el.classList.toggle("is-gliding", !!glide);
-      main.classList.toggle("is-gliding", !!glide);
       el.style.height = px + "px";
-      main.style.transform = px ? "translateY(" + px + "px)" : "";
-      if (!px) {
-        // once closed, the page has no transform at all: a transformed page
-        // would hold anything fixed inside it
-        settleTimer = setTimeout(function () { settleTimer = null; main.style.transform = ""; main.classList.remove("is-gliding"); }, 260);
-      }
     }
     function show(d, armed) {
       clearTimers();
