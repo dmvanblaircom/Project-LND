@@ -1,7 +1,16 @@
 {
  "team": "temple",
- "updated": "2026-12-10T21:08:03.391261+00:00",
+ "updated": "2026-12-12T15:08:10.248282+00:00",
  "items": [
+  {
+   "title": "The Scoop: S12, E19 - Inside Temple's Washington Township connection",
+   "link": "https://on3.com/sites/owl-scoop/news/the-scoop-s12-e19-inside-temples-washington-township-connection/",
+   "source": "OwlScoop",
+   "summary": "Temple\u2019s starting center\u00a0John Stone, incoming freshman defensive back\u00a0Isaac Parra, and Washington Township head coach Mike Schatzman joined us on The Scoop this week.",
+   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/12085910/download-7.png",
+   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
+   "published": "2026-12-12T15:01:12+00:00"
+  },
   {
    "title": "Temple Football Promotes John Fisher to Special Teams Coordinator",
    "link": "https://owlsports.com/news/2026/12/10/temple-football-promotes-john-fisher-to-special-teams-coordinator",
@@ -217,15 +226,6 @@
    "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2025/11/25195934/Untitled-design-114.png",
    "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
    "published": "2026-11-23T19:01:32+00:00"
-  },
-  {
-   "title": "Temple's season hits new low in 31-27 loss to Rice",
-   "link": "https://on3.com/sites/owl-scoop/news/temples-season-hits-new-low-in-a-stunning-31-27-loss-to-rice/",
-   "source": "OwlScoop",
-   "summary": "The Owls blow a 10-point lead in the span of a little less than two minutes Thursday night.",
-   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/11/20014618/Untitled-Design-3-10.png",
-   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
-   "published": "2026-11-20T07:50:05+00:00"
   }
  ]
 }

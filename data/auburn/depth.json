@@ -3,13 +3,13 @@
  "team": "auburn",
  "capability": "depth",
  "tier": "official",
- "sourceUrl": "https://auburntigers.com/documents/08923ffa-a944-45cb-a334-6ea22cd29a83.pdf",
- "pdf": "https://storage.googleapis.com/auburn-prod/2026/08/31/GMXuc8uj2S74pgyG5IJcFBVt3w5bKKFvpwbG3Ilr.pdf",
+ "sourceUrl": "https://auburntigers.com/documents/e5efe3ad-2d3e-49a2-87be-295da5cafc80.pdf",
+ "pdf": "https://storage.googleapis.com/auburn-prod/2026/09/07/VHWmCTrVRcswMrCdpt5XyL1aeauzn2uKOhW83mBr.pdf",
  "sourceLabel": "auburntigers.com",
  "publishedAt": null,
  "title": "Depth chart - vs Baylor",
  "game": "vs Baylor",
- "fetchedAt": "2026-12-12T13:09:05.758448+00:00",
+ "fetchedAt": "2026-12-12T15:09:29.135639+00:00",
  "units": [
   {
    "unit": "Offense",
@@ -203,7 +203,7 @@
          "cl": "So."
         },
         {
-         "no": "74",
+         "no": "97",
          "name": "Jacobe’ Ward",
          "cl": "So."
         }
@@ -297,7 +297,7 @@
        "players": [
         {
          "no": "10",
-         "name": "Tristan Ti’a",
+         "name": "Tristan Ti'a",
          "cl": "So."
         }
        ]
@@ -654,7 +654,7 @@
         },
         {
          "no": "6",
-         "name": "De’Marcus Riddick",
+         "name": "De'Marcus Riddick",
          "cl": "Jr."
         }
        ]
@@ -706,7 +706,7 @@
         },
         {
          "no": "3",
-         "name": "Anquon Fegans",
+         "name": "AnQuon Fegans",
          "cl": "So."
         }
        ]
@@ -727,7 +727,7 @@
         },
         {
          "no": "3",
-         "name": "Anquon Fegans",
+         "name": "AnQuon Fegans",
          "cl": "So."
         }
        ]
@@ -819,7 +819,7 @@
        "level": 2,
        "players": [
         {
-         "no": "14",
+         "no": "20",
          "name": "Shamar Arnoux",
          "cl": "So."
         }
@@ -975,7 +975,7 @@
    "level": 1,
    "names": [
     "Xavier Atkins",
-    "De’Marcus Riddick"
+    "De'Marcus Riddick"
    ]
   },
   {
@@ -986,7 +986,7 @@
    "names": [
     "Sylvester Smith-Reed",
     "Champ Anthony",
-    "Anquon Fegans"
+    "AnQuon Fegans"
    ]
   },
   {
@@ -996,7 +996,7 @@
    "level": 1,
    "names": [
     "Champ Anthony",
-    "Anquon Fegans"
+    "AnQuon Fegans"
    ]
   },
   {
@@ -1138,6 +1138,11 @@
   },
   {
    "kind": "enters",
+   "name": "Tristan Ti'a",
+   "text": "Tristan Ti'a enters the depth chart at QB, second team"
+  },
+  {
+   "kind": "enters",
    "name": "John McGuire",
    "text": "John McGuire enters the depth chart at P, second team"
   },
@@ -1182,6 +1187,11 @@
    "text": "Xavier Atkins enters the depth chart at LB 2, first team"
   },
   {
+   "kind": "enters",
+   "name": "De'Marcus Riddick",
+   "text": "De'Marcus Riddick enters the depth chart at LB 2, first team"
+  },
+  {
    "kind": "down",
    "name": "Michael Matthews-Canty",
    "text": "Michael Matthews-Canty drops to second team at LB 3"
@@ -1192,19 +1202,9 @@
    "text": "Champ Anthony now also listed at STAR, first team"
   },
   {
-   "kind": "added",
-   "name": "Anquon Fegans",
-   "text": "Anquon Fegans now also listed at STAR, first team"
-  },
-  {
-   "kind": "added",
-   "name": "Anquon Fegans",
-   "text": "Anquon Fegans now also listed at S 1, first team"
-  },
-  {
-   "kind": "removed",
-   "name": "Anquon Fegans",
-   "text": "Anquon Fegans no longer listed at S 2"
+   "kind": "enters",
+   "name": "AnQuon Fegans",
+   "text": "AnQuon Fegans enters the depth chart at STAR, first team"
   },
   {
    "kind": "added",

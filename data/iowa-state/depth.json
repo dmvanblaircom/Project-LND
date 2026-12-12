@@ -3,13 +3,13 @@
  "team": "iowa-state",
  "capability": "depth",
  "tier": "official",
- "sourceUrl": "https://cyclones.com/documents/2026/11/24/Depth_Chart_-_Gm12_KSU_11-28-26.pdf",
- "pdf": "https://cyclones.com/documents/download/2026/11/24/Depth_Chart_-_Gm12_KSU_11-28-26.pdf",
+ "sourceUrl": "https://cyclones.com/documents/2026/11/24/Gm12_KSU_11-28-26.pdf",
+ "pdf": "https://cyclones.com/documents/download/2026/11/24/Gm12_KSU_11-28-26.pdf",
  "sourceLabel": "cyclones.com",
  "publishedAt": "2026-11-24",
  "title": "Depth chart - vs Kansas State",
  "game": "vs Kansas State",
- "fetchedAt": "2026-12-12T13:09:14.399645+00:00",
+ "fetchedAt": "2026-12-12T15:09:40.642264+00:00",
  "units": [
   {
    "unit": "Offense",
