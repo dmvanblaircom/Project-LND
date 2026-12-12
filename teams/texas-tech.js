@@ -29,6 +29,11 @@ var TEAM_CONFIG = {
     },
     // The Big 12's availability reports (tools/producers/conference_availability.py).
     official: {
+      // The weekly depth chart: a page of the program's own game notes
+      // (F4a survey, 2026-12-12; approved by David the same day). Read by
+      // tools/producers/notes_depth.py through official_depth.py.
+      depthNotes: "https://texastech.com/sports/2026/7/10/sports-m-footbl-spec-rel-2026-gamenotes-html",
+      depthChartLabel: "texastech.com",
       availabilityReportIndex: "https://big12sports.com/sports/football",
       availabilityReportLabel: "Big12Sports.com",
       availabilityFeed: { provider: "hdintelligence", conference: "B12", sport: "Football", team: "Texas Tech" }
@@ -90,7 +95,15 @@ var TEAM_CONFIG = {
 
   // What .github/workflows/odds.yml commits for Texas Tech, each because a
   // source exists for it.
+  // The depth chart on the field (TeamOS.depthField): the structure each
+  // unit lines up in, and where its chart's own spot names go (F4a, 2026-12-12).
+  depthField: {
+    offense: { formation: "spread-11", map: { x: "X#1", slot: "SLOT#1", z: "Z#1" } },
+    defense: { formation: "4-2-5", map: { "de-l": "END#1", "dt-l": "NG#1", "dt-r": "DT#1", "de-r": "DOG#1", nb: "STAR#1" } }
+  },
+
   snapshots: {
+    depth:        { file: "data/texas-tech/depth.json", history: "data/texas-tech/depth-history.json", label: "texastech.com" },
     availability: { file: "data/texas-tech/availability.json", history: "data/texas-tech/availability-history.json", label: "Big12Sports.com" },
     beatNews:     { file: "data/texas-tech/news.json" },
     recruits:     { file: "data/texas-tech/recruits.json", label: "ESPN recruiting" }

@@ -30,6 +30,11 @@ var TEAM_CONFIG = {
 
     // The Big 12's availability reports (tools/producers/conference_availability.py).
     official: {
+      // The weekly depth chart: a page of the program's own game notes
+      // (F4a survey, 2026-12-12; approved by David the same day). Read by
+      // tools/producers/notes_depth.py through official_depth.py.
+      depthNotes: "https://cyclones.com/sports/football/schedule",
+      depthChartLabel: "cyclones.com",
       availabilityReportIndex: "https://big12sports.com/sports/football",
       availabilityReportLabel: "Big12Sports.com",
       availabilityFeed: { provider: "hdintelligence", conference: "B12", sport: "Football", team: "Iowa St.", aliases: ["Iowa State"] }
@@ -89,7 +94,15 @@ var TEAM_CONFIG = {
 
   // What .github/workflows/odds.yml commits for Iowa State, each because a
   // source exists for it.
+  // The depth chart on the field (TeamOS.depthField): the structure each
+  // unit lines up in, and where its chart's own spot names go (F4a, 2026-12-12).
+  depthField: {
+    offense: { formation: "spread-11", map: { x: "WRX#1", slot: "WRF#1", te: "Y#1", z: "WRZ#1", offField: ["F#1"] } },
+    defense: { formation: "4-3" }
+  },
+
   snapshots: {
+    depth:        { file: "data/iowa-state/depth.json", history: "data/iowa-state/depth-history.json", label: "cyclones.com" },
     availability: { file: "data/iowa-state/availability.json", history: "data/iowa-state/availability-history.json", label: "Big12Sports.com" },
     beatNews:     { file: "data/iowa-state/news.json" },
     recruits:     { file: "data/iowa-state/recruits.json", label: "ESPN recruiting" }

@@ -29,6 +29,11 @@ var TEAM_CONFIG = {
     },
     // The SEC's availability reports (tools/producers/conference_availability.py).
     official: {
+      // The weekly depth chart: a page of the program's own game notes
+      // (F4a survey, 2026-12-12; approved by David the same day). Read by
+      // tools/producers/notes_depth.py through official_depth.py.
+      depthNotes: "https://rolltide.com/news/2026/8/7/football-2026-game-notes",
+      depthChartLabel: "rolltide.com",
       availabilityReportIndex: "https://www.secsports.com/fbreports",
       availabilityReportLabel: "SECsports.com",
       availabilityFeed: { provider: "hdintelligence", conference: "SEC", sport: "Football", team: "Alabama" }
@@ -89,7 +94,15 @@ var TEAM_CONFIG = {
 
   // What .github/workflows/odds.yml commits for Alabama, each because a
   // source exists for it.
+  // The depth chart on the field (TeamOS.depthField): the structure each
+  // unit lines up in, and where its chart's own spot names go (F4a, 2026-12-12).
+  depthField: {
+    offense: { formation: "spread-11", map: { x: "WR (X)#1", slot: "WR (H)#1", te: "TE (Y)#1", z: "WR (Z)#1", offField: ["TE (H)#1"] } },
+    defense: { formation: "4-2-5", map: { "de-l": "BANDIT#1", "dt-l": "NT#1", "dt-r": "DT#1", "de-r": "WOLF#1", will: "STINGER#1", mike: "MIKE#1", nb: "HUSKY#1" } }
+  },
+
   snapshots: {
+    depth:        { file: "data/alabama/depth.json", history: "data/alabama/depth-history.json", label: "rolltide.com" },
     availability: { file: "data/alabama/availability.json", history: "data/alabama/availability-history.json", label: "SECsports.com" },
     beatNews:     { file: "data/alabama/news.json" },
     recruits:     { file: "data/alabama/recruits.json", label: "ESPN recruiting" }

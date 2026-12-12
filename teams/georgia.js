@@ -29,6 +29,11 @@ var TEAM_CONFIG = {
     },
     // The SEC's availability reports (tools/producers/conference_availability.py).
     official: {
+      // The weekly depth chart: a page of the program's own game notes
+      // (F4a survey, 2026-12-12; approved by David the same day). Read by
+      // tools/producers/notes_depth.py through official_depth.py.
+      depthNotes: "https://georgiadogs.com/sports/2022/8/29/football-game-notes",
+      depthChartLabel: "georgiadogs.com",
       availabilityReportIndex: "https://www.secsports.com/fbreports",
       availabilityReportLabel: "SECsports.com",
       availabilityFeed: { provider: "hdintelligence", conference: "SEC", sport: "Football", team: "Georgia" }
@@ -90,7 +95,15 @@ var TEAM_CONFIG = {
 
   // What .github/workflows/odds.yml commits for Georgia, each because a
   // source exists for it.
+  // The depth chart on the field (TeamOS.depthField): the structure each
+  // unit lines up in, and where its chart's own spot names go (F4a, 2026-12-12).
+  depthField: {
+    offense: { formation: "spread-11", map: { rb: "TB#1" } },
+    defense: { formation: "4-2-5", map: { "de-l": "OLB#1", "dt-l": "DL#1", "dt-r": "DL#2", "de-r": "DL#3", will: "ILB#1", mike: "ILB#2", "cb-b": "LCB#1", "cb-f": "RCB#1" } }
+  },
+
   snapshots: {
+    depth:        { file: "data/georgia/depth.json", history: "data/georgia/depth-history.json", label: "georgiadogs.com" },
     availability: { file: "data/georgia/availability.json", history: "data/georgia/availability-history.json", label: "SECsports.com" },
     beatNews:     { file: "data/georgia/news.json" },
     recruits:     { file: "data/georgia/recruits.json", label: "ESPN recruiting" }

@@ -61,3 +61,18 @@ David: "are we saving depth charts so a fan could go back to say the ND Miami ga
 - **Each season kept:** the producer also writes `data/<team>/depth-history-<season>.json`. The current history starts over each season, but past seasons stay. The data refresh works out the season from the date instead of a fixed 2026.
 - **After the season:** once the team's season is complete, the chart folds to one row: "2026 final depth chart · at Syracuse · Show". Under it is one line: "Transfers, graduation and the draft will change this chart before next season." Show opens it at `#roster/depth/<unit>/full`, with a link to fold it away. Week by week stays under the row.
 - **Check:** `tools/depthpastcheck.js`.
+- **Not yet:** a past season can't be opened in the app. Its file is kept, but there's no season picker yet; that's a product call for David (Codex, #320).
+
+## Revision, 2026-12-12: seven more programs on the field
+
+David approved the first seven sources the survey confirmed (`docs/engineering/depth-sources-survey.md`): Alabama, Auburn, Georgia, Iowa State, Navy, SMU and Texas Tech. Each source is the program's own weekly game notes.
+
+- **Reading:** `tools/producers/notes_depth.py`, called through `official_depth.py`, reads the declared notes page. It takes the page that is the team's chart and reads it with `twodeep.parse_chart`, which handles four layouts. It names the game from the page's heading or the schedule, the postseason included.
+- **Opponents' charts:** a school's site carries its opponents' notes too. A chart is kept only when at least a quarter of its players are on the team's ESPN roster. Opponents' charts share none.
+- **History:** the first run read the season back, so the week by week list starts complete: Alabama 12, Auburn 11, Georgia 11, Navy 12 and Texas Tech 13. Iowa State and SMU list only their latest notes, so they start with one chart and grow from there.
+- **On the field:** each team's configuration places its own spot names (BANDIT, WOLF, STINGER, HUSKY; DOG, STAR; WRX, WRF, WRZ). All 61 charts fit.
+- **New formations:**
+  - **Navy's hybrid Wing-T** (`navy-wing`), drawn from its own chart: the X on the line left, a Snipe wing outside each end, the QB in the pistol, the back behind. This settles the question parked on 2026-12-11; the flexbone stays for Army and Air Force.
+  - **A 4-3** (Iowa State).
+  - **A 3-4** (Navy).
+- **Off the field:** a team can leave a chart spot off the field (`map.offField`) where its chart lists more starters than the formation has spots. That's Alabama's second tight end, Iowa State's F and Auburn's third linebacker. Those players keep their cards.

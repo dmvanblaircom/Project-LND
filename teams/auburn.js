@@ -29,6 +29,11 @@ var TEAM_CONFIG = {
     },
     // The SEC's availability reports (tools/producers/conference_availability.py).
     official: {
+      // The weekly depth chart: a page of the program's own game notes
+      // (F4a survey, 2026-12-12; approved by David the same day). Read by
+      // tools/producers/notes_depth.py through official_depth.py.
+      depthNotes: "https://auburntigers.com/sports/football/schedule",
+      depthChartLabel: "auburntigers.com",
       availabilityReportIndex: "https://www.secsports.com/fbreports",
       availabilityReportLabel: "SECsports.com",
       availabilityFeed: { provider: "hdintelligence", conference: "SEC", sport: "Football", team: "Auburn" }
@@ -88,7 +93,15 @@ var TEAM_CONFIG = {
 
   // What .github/workflows/odds.yml commits for Auburn, each because a
   // source exists for it.
+  // The depth chart on the field (TeamOS.depthField): the structure each
+  // unit lines up in, and where its chart's own spot names go (F4a, 2026-12-12).
+  depthField: {
+    offense: { formation: "spread-11" },
+    defense: { formation: "4-2-5", map: { "de-l": "DE#1", "dt-l": "DT#1", "dt-r": "DT#2", "de-r": "BUCK#1", will: "LB#1", mike: "LB#2", nb: "STAR#1", "s-b": "S#1", "s-f": "S#2", offField: ["LB#3"] } }
+  },
+
   snapshots: {
+    depth:        { file: "data/auburn/depth.json", history: "data/auburn/depth-history.json", label: "auburntigers.com" },
     availability: { file: "data/auburn/availability.json", history: "data/auburn/availability-history.json", label: "SECsports.com" },
     beatNews:     { file: "data/auburn/news.json" },
     recruits:     { file: "data/auburn/recruits.json", label: "ESPN recruiting" }

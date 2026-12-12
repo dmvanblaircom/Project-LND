@@ -29,6 +29,11 @@ var TEAM_CONFIG = {
     },
     // The ACC's availability reports (tools/producers/conference_availability.py).
     official: {
+      // The weekly depth chart: a page of the program's own game notes
+      // (F4a survey, 2026-12-12; approved by David the same day). Read by
+      // tools/producers/notes_depth.py through official_depth.py.
+      depthNotes: "https://smumustangs.com/sports/football/schedule",
+      depthChartLabel: "smumustangs.com",
       availabilityReportIndex: "https://theacc.com/sports/2025/8/28/availability-reporting-football.aspx",
       availabilityReportLabel: "TheACC.com",
       availabilityFeed: { provider: "hdintelligence", conference: "ACC", sport: "Football", team: "SMU" }
@@ -86,7 +91,15 @@ var TEAM_CONFIG = {
 
   // What .github/workflows/odds.yml commits for SMU, each because a
   // source exists for it.
+  // The depth chart on the field (TeamOS.depthField): the structure each
+  // unit lines up in, and where its chart's own spot names go (F4a, 2026-12-12).
+  depthField: {
+    offense: { formation: "spread-11" },
+    defense: { formation: "4-2-5", map: { "de-r": "EDGE#1", will: "WLB#1", mike: "MLB#1", nb: "N/S#1", "s-f": "RS#1" } }
+  },
+
   snapshots: {
+    depth:        { file: "data/smu/depth.json", history: "data/smu/depth-history.json", label: "smumustangs.com" },
     availability: { file: "data/smu/availability.json", history: "data/smu/availability-history.json", label: "TheACC.com" },
     beatNews:     { file: "data/smu/news.json" },
     recruits:     { file: "data/smu/recruits.json", label: "ESPN recruiting" }

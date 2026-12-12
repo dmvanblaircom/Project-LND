@@ -1,0 +1,888 @@
+{
+ "schema": 2,
+ "team": "iowa-state",
+ "capability": "depth",
+ "tier": "official",
+ "sourceUrl": "https://cyclones.com/documents/2026/11/24/Gm12_KSU_11-28-26.pdf",
+ "pdf": "https://cyclones.com/documents/download/2026/11/24/Gm12_KSU_11-28-26.pdf",
+ "sourceLabel": "cyclones.com",
+ "publishedAt": "2026-11-24",
+ "title": "Depth chart - vs Kansas State",
+ "game": "vs Kansas State",
+ "fetchedAt": "2026-12-12T11:28:27.786417+00:00",
+ "units": [
+  {
+   "unit": "Offense",
+   "slots": [
+    {
+     "label": "QB",
+     "ordinal": 1,
+     "levels": [
+      {
+       "level": 1,
+       "players": [
+        {
+         "no": "1",
+         "name": "Jaylen Raynor",
+         "cl": "Sr."
+        }
+       ]
+      },
+      {
+       "level": 2,
+       "players": [
+        {
+         "no": "5",
+         "name": "Connor Moberly",
+         "cl": "So."
+        }
+       ]
+      },
+      {
+       "level": 3,
+       "players": [
+        {
+         "no": "6",
+         "name": "Zane Flores",
+         "cl": "So."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": "RB",
+     "ordinal": 1,
+     "levels": [
+      {
+       "level": 1,
+       "players": [
+        {
+         "no": "21",
+         "name": "Aiden Flora",
+         "cl": "So."
+        }
+       ]
+      },
+      {
+       "level": 2,
+       "players": [
+        {
+         "no": "0",
+         "name": "Cameron Pettaway",
+         "cl": "So."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Y",
+     "ordinal": 1,
+     "levels": [
+      {
+       "level": 1,
+       "players": [
+        {
+         "no": "19",
+         "name": "Tyler Fortenberry",
+         "cl": "Sr."
+        },
+        {
+         "no": "37",
+         "name": "Vince Benetti",
+         "cl": "Jr."
+        }
+       ]
+      },
+      {
+       "level": 2,
+       "players": [
+        {
+         "no": "88",
+         "name": "Christian Greenlaw",
+         "cl": "Jr."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": "F",
+     "ordinal": 1,
+     "levels": [
+      {
+       "level": 1,
+       "players": [
+        {
+         "no": "39",
+         "name": "AJ Petersen",
+         "cl": "Jr."
+        }
+       ]
+      },
+      {
+       "level": 2,
+       "players": [
+        {
+         "no": "41",
+         "name": "Rylan Barnes",
+         "cl": "Jr."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": "WRX",
+     "ordinal": 1,
+     "levels": [
+      {
+       "level": 1,
+       "players": [
+        {
+         "no": "13",
+         "name": "Jamal Polite Jr.",
+         "cl": "Fr."
+        }
+       ]
+      },
+      {
+       "level": 2,
+       "players": [
+        {
+         "no": "23",
+         "name": "Carson Robbins",
+         "cl": "So."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": "WRF",
+     "ordinal": 1,
+     "levels": [
+      {
+       "level": 1,
+       "players": [
+        {
+         "no": "9",
+         "name": "Omari Hayes",
+         "cl": "Sr."
+        }
+       ]
+      },
+      {
+       "level": 2,
+       "players": [
+        {
+         "no": "89",
+         "name": "Ty Claiborne",
+         "cl": "Sr."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": "WRZ",
+     "ordinal": 1,
+     "levels": [
+      {
+       "level": 1,
+       "players": [
+        {
+         "no": "80",
+         "name": "Malcolm Watkins",
+         "cl": "Fr."
+        }
+       ]
+      },
+      {
+       "level": 2,
+       "players": [
+        {
+         "no": "83",
+         "name": "Sam Zelenovich",
+         "cl": "Fr."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": "LT",
+     "ordinal": 1,
+     "levels": [
+      {
+       "level": 1,
+       "players": [
+        {
+         "no": "79",
+         "name": "Jake Taylor",
+         "cl": "Jr."
+        }
+       ]
+      },
+      {
+       "level": 2,
+       "players": [
+        {
+         "no": "71",
+         "name": "Gabriel Greenlee",
+         "cl": "Sr."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": "LG",
+     "ordinal": 1,
+     "levels": [
+      {
+       "level": 1,
+       "players": [
+        {
+         "no": "68",
+         "name": "Makai Sat",
+         "cl": "Jr."
+        }
+       ]
+      },
+      {
+       "level": 2,
+       "players": [
+        {
+         "no": "78",
+         "name": "DeAndre Carter",
+         "cl": "So."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": "C",
+     "ordinal": 1,
+     "levels": [
+      {
+       "level": 1,
+       "players": [
+        {
+         "no": "63",
+         "name": "Braden Smith",
+         "cl": "So."
+        }
+       ]
+      },
+      {
+       "level": 2,
+       "players": [
+        {
+         "no": "52",
+         "name": "Kingston Fotualii",
+         "cl": "Fr."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": "RG",
+     "ordinal": 1,
+     "levels": [
+      {
+       "level": 1,
+       "players": [
+        {
+         "no": "72",
+         "name": "Austin Barrett",
+         "cl": "Jr."
+        }
+       ]
+      },
+      {
+       "level": 2,
+       "players": [
+        {
+         "no": "55",
+         "name": "Trevor Bindel",
+         "cl": "Fr."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": "RT",
+     "ordinal": 1,
+     "levels": [
+      {
+       "level": 1,
+       "players": [
+        {
+         "no": "51",
+         "name": "Maasai King",
+         "cl": "Sr."
+        }
+       ]
+      },
+      {
+       "level": 2,
+       "players": [
+        {
+         "no": "56",
+         "name": "Colin Amick",
+         "cl": "So."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": "Defense",
+   "slots": [
+    {
+     "label": "DE",
+     "ordinal": 1,
+     "levels": [
+      {
+       "level": 1,
+       "players": [
+        {
+         "no": "88",
+         "name": "Isaac Terrell",
+         "cl": "Sr."
+        }
+       ]
+      },
+      {
+       "level": 2,
+       "players": [
+        {
+         "no": "91",
+         "name": "Blake Hawkins",
+         "cl": "So."
+        }
+       ]
+      },
+      {
+       "level": 3,
+       "players": [
+        {
+         "no": "92",
+         "name": "Caden Crawford",
+         "cl": "Sr."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": "DT",
+     "ordinal": 1,
+     "levels": [
+      {
+       "level": 1,
+       "players": [
+        {
+         "no": "99",
+         "name": "Bryson Lamb",
+         "cl": "Sr."
+        }
+       ]
+      },
+      {
+       "level": 2,
+       "players": [
+        {
+         "no": "55",
+         "name": "Jace Gilbert",
+         "cl": "So."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": "DT",
+     "ordinal": 2,
+     "levels": [
+      {
+       "level": 1,
+       "players": [
+        {
+         "no": "97",
+         "name": "Max Baloun",
+         "cl": "Sr."
+        },
+        {
+         "no": "0",
+         "name": "Zaimir Hawk",
+         "cl": "Jr."
+        }
+       ]
+      },
+      {
+       "level": 2,
+       "players": [
+        {
+         "no": "89",
+         "name": "Donovan Fitzmaurice",
+         "cl": "So."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": "DE",
+     "ordinal": 2,
+     "levels": [
+      {
+       "level": 1,
+       "players": [
+        {
+         "no": "98",
+         "name": "Malaki Ta’ase",
+         "cl": "Jr."
+        }
+       ]
+      },
+      {
+       "level": 2,
+       "players": [
+        {
+         "no": "93",
+         "name": "Jack Janikowski",
+         "cl": "Jr."
+        }
+       ]
+      },
+      {
+       "level": 3,
+       "players": [
+        {
+         "no": "44",
+         "name": "Trey Verdon",
+         "cl": "Fr."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": "WLB",
+     "ordinal": 1,
+     "levels": [
+      {
+       "level": 1,
+       "players": [
+        {
+         "no": "10",
+         "name": "Carson Willich",
+         "cl": "Sr."
+        }
+       ]
+      },
+      {
+       "level": 2,
+       "players": [
+        {
+         "no": "31",
+         "name": "Montreze Smith Jr.",
+         "cl": "So."
+        }
+       ]
+      },
+      {
+       "level": 3,
+       "players": [
+        {
+         "no": "34",
+         "name": "Beau Goodwin",
+         "cl": "Jr."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": "MLB",
+     "ordinal": 1,
+     "levels": [
+      {
+       "level": 1,
+       "players": [
+        {
+         "no": "7",
+         "name": "Sullivan Schlimgen",
+         "cl": "So."
+        }
+       ]
+      },
+      {
+       "level": 2,
+       "players": [
+        {
+         "no": "40",
+         "name": "Landon Kalsbeck",
+         "cl": "Fr."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": "SLB",
+     "ordinal": 1,
+     "levels": [
+      {
+       "level": 1,
+       "players": [
+        {
+         "no": "11",
+         "name": "Willie Breland III",
+         "cl": "Jr."
+        }
+       ]
+      },
+      {
+       "level": 2,
+       "players": [
+        {
+         "no": "16",
+         "name": "Malcolm Jones",
+         "cl": "Sr."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": "FS",
+     "ordinal": 1,
+     "levels": [
+      {
+       "level": 1,
+       "players": [
+        {
+         "no": "21",
+         "name": "Duhron Goodman",
+         "cl": "Sr."
+        }
+       ]
+      },
+      {
+       "level": 2,
+       "players": [
+        {
+         "no": "24",
+         "name": "Brody Miller",
+         "cl": "Jr."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": "SS",
+     "ordinal": 1,
+     "levels": [
+      {
+       "level": 1,
+       "players": [
+        {
+         "no": "6",
+         "name": "Drew Surges",
+         "cl": "Jr."
+        }
+       ]
+      },
+      {
+       "level": 2,
+       "players": [
+        {
+         "no": "19",
+         "name": "Eddie Lemos",
+         "cl": "Sr."
+        }
+       ]
+      },
+      {
+       "level": 3,
+       "players": [
+        {
+         "no": "4",
+         "name": "Micah Harper",
+         "cl": "Sr."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": "CB",
+     "ordinal": 1,
+     "levels": [
+      {
+       "level": 1,
+       "players": [
+        {
+         "no": "18",
+         "name": "David Coffey",
+         "cl": "So."
+        },
+        {
+         "no": "5",
+         "name": "Beni Ngoyi",
+         "cl": "Jr."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": "CB",
+     "ordinal": 2,
+     "levels": [
+      {
+       "level": 1,
+       "players": [
+        {
+         "no": "3",
+         "name": "Seth Johnson",
+         "cl": "So."
+        },
+        {
+         "no": "1",
+         "name": "Keyon Washington",
+         "cl": "So."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": "Special Teams",
+   "slots": [
+    {
+     "label": "P",
+     "ordinal": 1,
+     "levels": [
+      {
+       "level": 1,
+       "players": [
+        {
+         "no": "99",
+         "name": "Jonah DuPont",
+         "cl": "So."
+        },
+        {
+         "no": "95",
+         "name": "Ethan Gurney",
+         "cl": "Fr."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": "LS",
+     "ordinal": 1,
+     "levels": [
+      {
+       "level": 1,
+       "players": [
+        {
+         "no": "56",
+         "name": "Caleb Schmidt",
+         "cl": "Jr."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": "SS",
+     "ordinal": 1,
+     "levels": [
+      {
+       "level": 1,
+       "players": [
+        {
+         "no": "57",
+         "name": "Gavin Schieler",
+         "cl": "Fr."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": "H",
+     "ordinal": 1,
+     "levels": [
+      {
+       "level": 1,
+       "players": [
+        {
+         "no": "99",
+         "name": "Jonah DuPont",
+         "cl": "So."
+        }
+       ]
+      },
+      {
+       "level": 2,
+       "players": [
+        {
+         "no": "95",
+         "name": "Ethan Gurney",
+         "cl": "Fr."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": "PK",
+     "ordinal": 1,
+     "levels": [
+      {
+       "level": 1,
+       "players": [
+        {
+         "no": "97",
+         "name": "Kyle Konrardy",
+         "cl": "Jr."
+        }
+       ]
+      },
+      {
+       "level": 2,
+       "players": [
+        {
+         "no": "98",
+         "name": "Adlai Lounsbury",
+         "cl": "Fr."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": "PR",
+     "ordinal": 1,
+     "levels": [
+      {
+       "level": 1,
+       "players": [
+        {
+         "no": "21",
+         "name": "Aiden Flora",
+         "cl": "So."
+        }
+       ]
+      },
+      {
+       "level": 2,
+       "players": [
+        {
+         "no": "9",
+         "name": "Omari Hayes",
+         "cl": "Sr."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": "KR",
+     "ordinal": 1,
+     "levels": [
+      {
+       "level": 1,
+       "players": [
+        {
+         "no": "0",
+         "name": "Cameron Pettaway",
+         "cl": "So."
+        }
+       ]
+      },
+      {
+       "level": 2,
+       "players": [
+        {
+         "no": "21",
+         "name": "Aiden Flora",
+         "cl": "So."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "battles": [
+  {
+   "unit": "Offense",
+   "label": "Y",
+   "ordinal": 1,
+   "level": 1,
+   "names": [
+    "Tyler Fortenberry",
+    "Vince Benetti"
+   ]
+  },
+  {
+   "unit": "Defense",
+   "label": "DT",
+   "ordinal": 2,
+   "level": 1,
+   "names": [
+    "Max Baloun",
+    "Zaimir Hawk"
+   ]
+  },
+  {
+   "unit": "Defense",
+   "label": "CB",
+   "ordinal": 1,
+   "level": 1,
+   "names": [
+    "David Coffey",
+    "Beni Ngoyi"
+   ]
+  },
+  {
+   "unit": "Defense",
+   "label": "CB",
+   "ordinal": 2,
+   "level": 1,
+   "names": [
+    "Seth Johnson",
+    "Keyon Washington"
+   ]
+  },
+  {
+   "unit": "Special Teams",
+   "label": "P",
+   "ordinal": 1,
+   "level": 1,
+   "names": [
+    "Jonah DuPont",
+    "Ethan Gurney"
+   ]
+  }
+ ],
+ "changes": []
+}

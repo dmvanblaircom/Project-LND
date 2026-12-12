@@ -41,7 +41,8 @@ import teamconfig  # noqa: E402
 from official_depth import fetch, pdf_url, request  # noqa: E402
 import notes_survey as ns  # noqa: E402
 
-CHART_EXTRA, NOTES_SEEN = {}, {}
+CHART_EXTRA, NOTES_SEEN, EXTRACTED = {}, {}, {}
+EXTRACT = False
 ANCHOR = re.compile(r'<a\b[^>]*\bhref="([^"]+)"[^>]*>(.*?)</a>', re.S | re.I)
 DEPTH_LINK = re.compile(r"depth[\s_-]*chart|depthchart|two[\s-]*deep", re.I)
 POS = re.compile(r"^(?:QB|RB|TB|FB|HB|WR|XWR|ZWR|SWR|TE|Y|LT|LG|C|RG|RT|OT|OG|OL|DE|DT|NT|NG|DL|EDGE|JACK|BUCK|STAR|SPUR|OLB|ILB|MLB|LB|WLB|SLB|MLB|MIKE|WILL|SAM|NICKEL|NB|NKL|CB|LCB|RCB|BC|FS|SS|S|ROV|PK|K|P|LS|SN|KR|PR|KO|H|HOLD|X|Z|SLOT)\b[\s.:/-]", re.I)
@@ -131,6 +132,14 @@ def chart_page(pdf):
         mentions.append(i + 1)
         if n >= 12 and (not best or n > best[1]):
             best = (i + 1, n, [x[:90] for x in lines[:6]], len(pages))
+    if best and EXTRACT:
+        # the chart page and the one after it (a chart can run onto a second
+        # page), whole: the text a reader is written against
+        EXTRACTED[pdf] = ["".join(pg.extract_text() or "") for pg in pages[best[0] - 1:best[0] + 1]]
+    elif EXTRACT and mentions:
+        # no page read as a chart, but some say "depth chart": those pages,
+        # to see the layout the reader missed
+        EXTRACTED[pdf] = ["".join(pages[i - 1].extract_text() or "") for i in mentions[:3]]
     CHART_EXTRA[pdf] = {"mentions": mentions[:8], "most_pos": most}
     return best if best else (None, 0, [], len(pages))
 
@@ -254,7 +263,7 @@ def deep(team, cfg, tries=5):
             continue
         seen.append("%s %s p%s" % (day or "-", label[:20], c[0]))
         if c[0]:
-            return {"day": day, "url": u, "chart": c, "docs": len(docs), "seen": seen, "menus": menus[:2]}
+            return {"day": day, "url": u, "chart": c, "docs": len(docs), "seen": seen, "menus": menus[:2], "extract": EXTRACTED.get(u)}
     return {"docs": len(docs), "seen": seen, "menus": menus[:2]}
 
 
@@ -295,6 +304,7 @@ def survey(team, season):
                 pdf = pdf_url(doc[1])
                 row["notes_chart"] = chart_page(pdf)
             row["notes_extra"] = CHART_EXTRA.get(pdf)
+            row["extract"] = EXTRACTED.get(pdf)
         except Exception as e:  # noqa: BLE001
             row["notes_error"] = "%s: %s" % (type(e).__name__, str(e)[:80])
     row["notes_seen"] = NOTES_SEEN.get(team)
@@ -348,11 +358,12 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--teams", default="")
     ap.add_argument("--workers", type=int, default=8)
+    ap.add_argument("--extract", action="store_true", help="print each chart page found, whole, between markers (to write a reader against)")
     ap.add_argument("--platform", action="store_true", help="only report what each notes page is built with and the data addresses it names")
     ap.add_argument("--deep", action="store_true", help="where no chart was found, read every dated document in the notes page's source")
     a = ap.parse_args()
-    global DEEP
-    DEEP = a.deep
+    global DEEP, EXTRACT
+    DEEP, EXTRACT = a.deep, a.extract
     from datetime import datetime, timezone
     now = datetime.now(timezone.utc)
     season = now.year if now.month >= 7 else now.year - 1
@@ -428,6 +439,13 @@ def main():
             if dp.get("menus"):
                 print("   menus    %s" % " ".join(dp["menus"]))
 
+    if EXTRACT:
+        for r in rows:
+            got = r.get("extract") or (r.get("deep") or {}).get("extract")
+            for k, t in enumerate(got or []):
+                print("\n<<<< %s page+%d" % (r["team"], k))
+                print(t)
+                print(">>>>")
     print("\n==== table: team | espn | site link | notes chart")
     for r in rows:
         if r.get("error"):

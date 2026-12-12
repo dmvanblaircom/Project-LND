@@ -91,6 +91,169 @@ def parse_two_deep(text):
     return {"title": title, "units": units}
 
 
+# ---- Other programs' charts (F4a): one reader for the layouts their game
+# notes use. Surveyed 2026-12-12 (docs/engineering/depth-sources-survey.md);
+# each layout has a real page under tools/fixtures/depth/ and a check in
+# tools/depthreadcheck.py. Three families, all "position, number, name" then
+# the player's measurements in one of these orders:
+#   6-5 300 5th [hometown]          height weight class
+#   (6-2, 200, Sr.)                 the same in brackets
+#   Sr. 6-0 190 [hometown]          class height weight
+# "OR" (or "-or-") before a row joins it to the row above; after a row, to
+# the row below. A program's own position names (BANDIT, WOLF, WRX, X-WR,
+# TE (Y)) are kept as written.
+
+ANY_UNIT = re.compile(r"^(?:[A-Za-z][A-Za-z .'&-]{0,30}\s)?(offense|defense|special teams|specialists)$", re.I)
+
+# A fourth layout (UL Monroe, Wyoming): the spot as a heading in words -
+# "QUARTERBACK HT WT YR", "Cornerbacks", "Middle (MIKE) Linebacker" - and the
+# players under it in rows with no label. The team's own short name in
+# brackets wins; otherwise the words, singular, as the chart's usual label.
+HEADING_WORDS = {
+    "quarterback": "QB", "running back": "RB", "tailback": "RB", "fullback": "FB", "tight end": "TE", "h-back": "H",
+    "wide receiver": "WR", "receiver": "WR", "slot receiver": "SLOT", "left tackle": "LT", "left guard": "LG",
+    "center": "C", "right guard": "RG", "right tackle": "RT", "offensive tackle": "OT", "offensive guard": "OG",
+    "defensive end": "DE", "defensive tackle": "DT", "nose tackle": "NT", "nose guard": "NG", "defensive line": "DL",
+    "edge": "EDGE", "linebacker": "LB", "outside linebacker": "OLB", "inside linebacker": "ILB", "middle linebacker": "MLB",
+    "nickel": "NB", "nickel back": "NB", "cornerback": "CB", "safety": "S", "free safety": "FS", "strong safety": "SS",
+    "place-kicker": "PK", "placekicker": "PK", "kicker": "PK", "punter": "P", "long snapper": "LS", "snapper": "LS",
+    "holder": "H", "kick returner": "KR", "kickoff returner": "KR", "punt returner": "PR", "kickoff specialist": "KO",
+}
+
+
+def _heading(line):
+    """A spot named in words on a line of its own, as a label; else None."""
+    if re.search(r"\d", line) or len(line.split()) > 7:
+        return None
+    t = re.sub(r"\s+(?:HT|HT\.|WT|WT\.|YR|YR\.|CL|CL\.|EXP|HOMETOWN|NO\.?|POS\.?)(?=\s|$)", "", line, flags=re.I).strip()
+    own = re.search(r"\(([A-Z]{1,5})\)", t)
+    words = re.sub(r"\([^)]*\)", "", t).strip().lower()
+    words = re.sub(r"[^a-z -]", "", words)
+    words = re.sub(r"s$", "", re.sub(r"s(?= )", "", words)) if words else words
+    if own:
+        return own.group(1) if words and any(k in words for k in ("linebacker", "back", "end", "tackle", "safety", "corner", "receiver")) else None
+    if "kickoff" in t.lower() and "kicker" in words:
+        return "KO"
+    return HEADING_WORDS.get(words.strip())
+CHART_ROW = re.compile(
+    r"^(?P<pre>(?:-or-|or)\s+)?"
+    r"(?:(?P<label>(?!or\b)[A-Z][A-Za-z0-9/-]{0,9}(?:\s[A-Z0-9]{1,3})?(?:\s\([A-Z0-9/]{1,4}\))?)\s+)?"
+    r"(?P<no>\d{1,2})\s+(?P<rest>\S.*?)"
+    r"(?P<post>\s+(?:-or-|or))?$", re.I)
+HEIGHT = re.compile(r"\s\(?(?P<ht>[4-7]-\d{1,2})[,.\s]")
+CLASS = re.compile(r"\b(?:\d-)?(R-)?(Fr|So|Jr|Sr|Gr|5th|6th|5TH YR|5th Yr)\b\.?", re.I)
+# The kicking game's spots: a chart that gives special teams no heading of its
+# own (Iowa State, Navy) still lists them after the defense.
+KICKING = re.compile(r"^(?:K|PK|P|KO|K/KO|PK/KO|LS|SN|H|HOLD|HLD|PR|KR|KOR|KRS|PRS)$")
+HEADER = re.compile(r"^(?:pos\.?|no\.?)\s", re.I)
+
+
+CLASS_FORM = {"fr": "Fr.", "so": "So.", "jr": "Jr.", "sr": "Sr.", "gr": "Gr.", "5th": "5th", "6th": "6th", "5th yr": "5th"}
+
+
+def _class(token):
+    """A class as the chart printed it ("SO.", "3-Jr.", "5TH YR", "R-Fr.",
+    "6Y") in one form: "So.", "Jr.", "5th", "R-Fr.", "6th"."""
+    y = re.search(r"\b([5-7])Y\b", token or "")
+    if y:
+        return y.group(1) + "th"
+    m = CLASS.search(token or "")
+    if not m:
+        return None
+    return (m.group(1) or "").upper() + CLASS_FORM.get(m.group(2).lower(), m.group(2))
+
+
+def _name_case(name):
+    """A name a chart prints in capitals (Auburn's starters) in a name's own
+    case; a name already in mixed case stays exactly as printed."""
+    if name != name.upper():
+        return name
+    def word(w):
+        w = w.capitalize()
+        w = re.sub(r"^(Mc)([a-z])", lambda m: m.group(1) + m.group(2).upper(), w)
+        w = re.sub(r"([-'’])([a-z])", lambda m: m.group(1) + m.group(2).upper(), w)
+        return w.upper() if re.fullmatch(r"(?:I{1,3}|IV|V)", w.upper()) or re.fullmatch(r"[A-Z]{2}", w.upper()) and w.upper() in ("CJ", "DJ", "AJ", "JJ", "TJ", "PJ", "RJ", "KJ", "JT", "JD") else w
+    return " ".join(word(w) for w in name.split())
+
+
+def _chart_player(no, rest):
+    """A row's player: its number, its name as printed, and its class.
+    None when the row has no height: a statistics or roster line, not a
+    chart row."""
+    h = HEIGHT.search(" " + rest + " ")
+    if not h:
+        return None
+    name, tail = rest[:max(0, h.start() - 1)], rest[h.start():]
+    name = re.sub(r"^\*+", "", name).strip()
+    cl = _class(tail.split("(")[-1] if "(" in tail else " ".join(tail.split()[:4]))
+    words = name.split()
+    if not cl and len(words) > 1 and CLASS.fullmatch(words[-1].rstrip(",")):
+        cl, name = _class(words[-1]), " ".join(words[:-1])   # "Sr. 6-0 190": the class before the height
+    name = re.sub(r"/([a-z])_", r"\1", name)            # a ligature the PDF spelled out: "Grif/f_in" is Griffin
+    name = re.sub(r"\s+", " ", name).strip(" ,")
+    if not name or not re.search(r"[A-Za-z]", name):
+        return None
+    return {"no": no, "name": _name_case(name), "cl": cl}
+
+
+def parse_chart(text):
+    """A program's depth chart page -> {"units"}, in the same shape as
+    parse_two_deep: units -> slots (a label, its ordinal) -> levels ->
+    players. Lines that are not chart rows (titles, legends, statistics,
+    pronunciations) are passed over."""
+    units, unit, slot, joined, pending = [], None, None, False, None
+    for line in lines_of(text):
+        um = ANY_UNIT.match(line)
+        if um and len(line.split()) <= 4:
+            name = "Special Teams" if um.group(1).lower() == "specialists" else um.group(1).title()
+            unit = next((u for u in units if u["unit"] == name), None)
+            if unit is None:
+                unit = {"unit": name, "slots": []}
+                units.append(unit)
+            slot, joined = None, False
+            continue
+        if unit is None or HEADER.match(line):
+            continue
+        hd = _heading(line)
+        if hd:
+            pending, joined = hd, False
+            if KICKING.match(hd) and unit["unit"] == "Defense":
+                unit = next((u for u in units if u["unit"] == "Special Teams"), None) or {"unit": "Special Teams", "slots": []}
+                if unit not in units:
+                    units.append(unit)
+            continue
+        m = CHART_ROW.match(line)
+        if not m:
+            continue
+        player = _chart_player(m.group("no"), m.group("rest"))
+        if not player:
+            continue
+        label = m.group("label")
+        if not label and pending:
+            label, joined = pending, False          # the first row under a heading starts its spot
+        pending = None
+        with_above = bool(m.group("pre")) or joined
+        if label:
+            label = re.sub(r"\s+", " ", label).upper()
+            if KICKING.match(label) and unit["unit"] != "Special Teams" and unit["unit"] == "Defense":
+                unit = next((u for u in units if u["unit"] == "Special Teams"), None)
+                if unit is None:
+                    unit = {"unit": "Special Teams", "slots": []}
+                    units.append(unit)
+            ordinal = 1 + sum(1 for x in unit["slots"] if x["label"] == label)
+            slot = {"label": label, "ordinal": ordinal, "levels": [_level([player], 1)]}
+            unit["slots"].append(slot)
+        elif slot is None:
+            pass
+        elif with_above:
+            slot["levels"][-1]["players"].append(player)
+        else:
+            slot["levels"].append(_level([player], len(slot["levels"]) + 1))
+        joined = bool(m.group("post"))
+    units = [u for u in units if u["slots"]]
+    return {"units": units}
+
+
 def from_flat(groups):
     """The previous schema's flat rows -> units, losslessly.
 
