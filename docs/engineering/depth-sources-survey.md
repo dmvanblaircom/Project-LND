@@ -8,7 +8,9 @@ For every team in `teams/`, the survey checked three places:
 
 1. **ESPN's core API** depth chart for the team, at three addresses.
 2. **The school's own site:** links labelled "depth chart" or "two-deep" on its football page, roster page and game notes page.
-3. **The newest game notes PDF:** whether one of its pages is a depth chart. A page counts when it says "depth chart" or "two-deep" and at least 12 of its lines start with a position. For teams where nothing turned up, a deeper pass read every dated document in the notes page's source.
+3. **The newest game notes PDF:** whether one of its pages is a depth chart. A page counts when it says "depth chart" or "two-deep" and at least 12 of its lines start with a position.
+4. **A deeper pass for teams where nothing turned up.** It read the links the page's scripts write into its data, followed the site's own "Game Notes" page from its menu, opened the PDF behind wrapper pages, skipped postgame documents, and checked the newest five pregame candidates. A team whose newest documents had no chart is recorded as unresolved, not as having none.
+5. **A platform probe of the 67 schedule pages it couldn't read.** About 51 run on SIDEARM's newer platform and 16 on WMT's.
 
 ## Findings
 
@@ -33,9 +35,9 @@ Air Force, Akron, Alabama, Auburn, Baylor, Central Michigan, Florida Atlantic, F
 
 | Team | What | Cadence |
 |---|---|---|
-| Arizona | "Depth Chart Game N vs X" PDF per game | weekly |
+| Arizona | "Depth Chart Game N vs X" PDF per game (newest 2026-11-25, confirmed) | weekly |
 | Baylor | "Depth Chart" PDF (also in its notes) | weekly |
-| Coastal Carolina | "2-Deep" PDF per game | weekly |
+| Coastal Carolina | "2-Deep" / "Depth Chart" PDF per game (newest 2026-11-24, confirmed) | weekly |
 | Iowa State | "Depth Chart - GmN" PDF (also in its notes) | weekly |
 | Liberty | game notes "(Depth Chart)" PDF per game | weekly |
 | Navy | "2026 Navy FB Depth Chart" PDF (April), plus its notes | spring, then weekly |
@@ -44,7 +46,7 @@ Air Force, Akron, Alabama, Auburn, Baylor, Central Michigan, Florida Atlantic, F
 | USC | "official depth chart" page on the roster | a page, possibly kept current: to verify |
 
 - **Georgia Tech** has a "game notes and depth charts" page. Its schedule page answered 404 to the survey, so this is to verify.
-- **Vanderbilt** has a "game notes and depth charts" archive page, also to verify.
+- **Vanderbilt** has a "game notes and depth charts" archive page. The deeper pass found a chart in archived 2019 notes; current notes are to verify.
 - **Virginia Tech** links "Depth Chart" to its media portal, which may need a login.
 - **Minnesota** links depth chart PDFs from 2019 only, so it's stale.
 
@@ -67,12 +69,14 @@ App State, Arizona (but see B), Boise State, Cincinnati, Coastal Carolina (but s
 Arizona State, Arkansas, Arkansas State, Army, Ball State, Boston College, Bowling Green, Buffalo, BYU, California, Charlotte, Clemson, Colorado State, Duke, East Carolina, Eastern Michigan, Florida, Florida State, Georgia Southern, Georgia Tech, Hawaii, Illinois, Indiana, Kansas, Kansas State, Kennesaw State, Kent State, Louisville, LSU, Maryland, Miami (OH), Middle Tennessee, NC State, New Mexico, New Mexico State, North Carolina, North Dakota State, Northern Illinois, Northwestern, Notre Dame (has its source), Ohio State (Ourlads), Oklahoma, Oklahoma State, Old Dominion, Ole Miss, Oregon State, Rutgers, Sacramento State, San José State, Stanford, Syracuse, TCU, Tennessee, Texas A&M, Texas State, Tulsa, UCLA, UConn, UNLV, USC (but see B), Utah, Utah State, Vanderbilt (but see B), Virginia, Wake Forest, Washington, Western Michigan.
 
 - **Why:** their schedule pages load each game's documents from a separate data feed after the page opens. Neither the page's links nor its source carry them.
-- **Buffalo and Mississippi State** are here because the survey's hits were their opponents' notes.
+- **Buffalo and Mississippi State** are here because the survey's first hits were their opponents' notes. The deeper pass found a chart in Mississippi State's 2015 notes; current notes are unresolved.
+- **The deeper pass settled none of the rest.** With the season over, their schedule pages list postgame notes and box scores, not the pregame notes a chart would be in. Florida, Florida State and Middle Tennessee had early-season pregame notes with no chart in them.
+- **To settle them:** look again when weekly notes are current (August), or check each school by hand.
 
 ## What it means
 
 - **Coverage:** about 40 teams have a confirmed official chart today, groups A and B combined. Group C could add up to 9 more.
 - **Building:** a reader for the "chart page in the notes PDF" family, generalised from Notre Dame's (`tools/producers/twodeep.py`), would cover most of them, one layout family at a time behind a check, as F4 does for the notes.
-- **Unknowns:** finding out about the 67 teams in group E means reading each platform's schedule feed, SIDEARM's and WMT's, not more page scraping.
+- **Unknowns:** the 67 teams in group E are unresolved, not "none". The automated survey has done what it can from pages that only list postgame documents. A rerun in August, when weekly notes are current, is the cheapest way to settle them: `tools/depth_survey.py` with `--deep`.
 - **Timing:** charts stop after the bowls until August, though a few programs post a spring chart (Navy, April). Readers can be built and checked now on this season's PDFs.
 - **Each source is David's call** before anything is read into the app.
