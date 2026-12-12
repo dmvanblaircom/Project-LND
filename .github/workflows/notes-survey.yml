@@ -69,6 +69,10 @@ jobs:
             for t in $(printf '%s' "$TEAMS" | tr ',' ' '); do
               case "$t" in *[!a-z0-9-]*) echo "not a team id: skipped"; continue;; esac
               echo "== $t"; python3 tools/producers/official_depth.py --team "$t" --season "$season" || echo "FAILED $t"
+              # the season's history, whole, to review and commit by hand (this
+              # workflow writes nothing); depth.json is its last chart
+              f="data/$t/depth-history.json"
+              if [ -f "$f" ]; then echo "<<<<FILE $f"; cat "$f"; echo ">>>>FILE"; fi
             done
           elif [ "$DEPTH" = true ]; then
             python3 tools/depth_survey.py --teams "$TEAMS" $([ "$PLATFORM" = true ] && echo --platform || echo --deep) $([ "$EXTRACT" = true ] && echo --extract)
