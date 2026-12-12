@@ -157,37 +157,88 @@ def notes_doc(team, cfg):
 DOC_ANY = re.compile(r'(?:https?:\\?/\\?/[^"\'\s<>]+?|\\?/documents)\\?/(\d{4})\\?/(\d{1,2})\\?/(\d{1,2})\\?/[^"\'\s<>]+?\.pdf', re.I)
 
 
-def deep(team, cfg, tries=4):
-    """For a page whose links are drawn by script: every dated document in
-    its source, newest first, on the school's own site; the first of the
-    newest few with a depth chart page."""
+def unescape_js(page):
+    """A script-drawn page carries its links in data with escaped slashes
+    and brackets: read them as plain HTML."""
+    for a, b in (("\\u002F", "/"), ("\\u003C", "<"), ("\\u003E", ">"), ("\\u0026", "&"), ('\\"', '"'), ("\\/", "/")):
+        page = page.replace(a, b)
+    return page
+
+
+NOTES_MENU = re.compile(r'"(?:Game Notes|Football Game Notes|Notes)"\s*,\s*"(https?://[^"]+|/[^"]+)"|<a\b[^>]*href="([^"]+)"[^>]*>(?:(?!</a>).){0,200}?Game Notes', re.I | re.S)
+SKIP = re.compile(r"post[\s-]*game|quotes|box\s*score|final\s*book|stats|results|recap|opponent|opp\b", re.I)
+WANT = re.compile(r"notes|depth|two[\s-]*deep|2[\s-]*deep", re.I)
+
+
+def doc_candidates(page, final, own):
+    """Pregame notes and depth chart documents on a page: [(day, label, url)]."""
+    out, seen = [], set()
+    for am in ANCHOR.finditer(page):
+        href, inner = am.group(1), am.group(2)
+        aria = re.search(r'aria-label="([^"]+)"', am.group(0).split(">", 1)[0])
+        label = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", inner))).strip()
+        text = label + " " + (aria.group(1) if aria else "") + " " + href
+        if not WANT.search(text) or SKIP.search(text):
+            continue
+        if not (re.search(r"\.pdf(?:$|\?)", href, re.I) or "/documents/" in href):
+            continue
+        u = urljoin(final, html.unescape(href))
+        if own not in u or u in seen:
+            continue
+        seen.add(u)
+        m = DOC_ANY.search(u)
+        day = "%s-%02d-%02d" % (m.group(1), int(m.group(2)), int(m.group(3))) if m else ""
+        if day and not (ns.SEASON_FROM <= day <= ns.TODAY):
+            continue
+        out.append((day, label[:50], u))
+    return out
+
+
+def deep(team, cfg, tries=5):
+    """For a page whose links are drawn by script: its data read as HTML,
+    and the site's own Game Notes page beside it; the pregame notes and
+    depth chart documents there, newest first; the first of the newest few
+    with a depth chart page."""
     link = ((cfg.get("links") or {}).get("gameNotes") or {})
     url = link.get("url")
     if not url:
         return None
     data, final, _ = fetch(url, 4_000_000)
-    page = data.decode("utf-8", "replace")
+    page = unescape_js(data.decode("utf-8", "replace"))
     own = urlparse(final).netloc.split(".")[-2]
-    docs = {}
-    for m in DOC_ANY.finditer(page):
-        u = m.group(0).replace("\\/", "/")
-        u = urljoin(final, u)
-        day = "%s-%02d-%02d" % (m.group(1), int(m.group(2)), int(m.group(3)))
-        if own not in u or not (ns.SEASON_FROM <= day <= ns.TODAY):
+    pages, menus = [(final, page)], []
+    for m in NOTES_MENU.finditer(page):
+        u = urljoin(final, html.unescape(m.group(1) or m.group(2)))
+        if m.group(2) and re.search(r"post[\s-]*game", m.group(0), re.I):
             continue
-        docs[u] = day
-    newest = sorted(docs.items(), key=lambda kv: kv[1], reverse=True)[:tries]
+        if own in u and u != final and u not in menus and not SKIP.search(u) and not re.search(r"\.pdf(?:$|\?)", u, re.I):
+            menus.append(u)
+    for u in menus[:2]:
+        try:
+            d2, f2, _ = fetch(u, 4_000_000)
+            pages.append((f2, unescape_js(d2.decode("utf-8", "replace"))))
+        except Exception:  # noqa: BLE001
+            continue
+    docs = []
+    for f, pg in pages:
+        for x in doc_candidates(pg, f, own):
+            if x[2] not in [d[2] for d in docs]:
+                docs.append(x)
+    depth_first = [d for d in docs if re.search(r"depth|deep", d[1] + d[2], re.I)]
+    dated = sorted([d for d in docs if d[0] and d not in depth_first], reverse=True)
+    undated = [d for d in reversed(docs) if not d[0] and d not in depth_first]
+    order = sorted(depth_first, reverse=True)[:2] + dated + undated
     seen = []
-    for u, day in newest:
+    for day, label, u in order[:tries]:
         try:
             c = chart_page(u)
         except Exception as e:  # noqa: BLE001
-            seen.append("%s %s" % (day, type(e).__name__))
+            seen.append("%s %s %s" % (day or "-", label[:20], type(e).__name__))
             continue
-        seen.append("%s p%s" % (day, c[0]))
+        seen.append("%s %s p%s" % (day or "-", label[:20], c[0]))
         if c[0]:
-            return {"day": day, "url": u, "chart": c, "docs": len(docs), "seen": seen}
-    return {"docs": len(docs), "seen": seen}
+            return {"day": day, "url": u, "chart": c, "docs": len(docs), "seen": seen, "menus": menus[:2]}
+    return {"docs": len(docs), "seen": seen, "menus": menus[:2]}
 
 
 def survey(team, season):
@@ -356,7 +407,9 @@ def main():
                 for line in c[2]:
                     print("      | %s" % line)
             else:
-                print("   deep     no chart: %s" % (dp.get("error") or "%s documents in the source; read %s" % (dp.get("docs"), ", ".join(dp.get("seen") or []) or "none")))
+                print("   deep     no chart: %s" % (dp.get("error") or "%s documents; read %s" % (dp.get("docs"), ", ".join(dp.get("seen") or []) or "none")))
+            if dp.get("menus"):
+                print("   menus    %s" % " ".join(dp["menus"]))
 
     print("\n==== table: team | espn | site link | notes chart")
     for r in rows:
