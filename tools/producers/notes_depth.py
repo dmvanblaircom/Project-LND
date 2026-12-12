@@ -122,15 +122,17 @@ def chart_text(doc, names):
 
 
 def schedule(team_id, season):
-    """The team's games: [(day, "vs Auburn" / "at Auburn")], from ESPN."""
-    try:
-        with urllib.request.urlopen(request(ESPN_SCHEDULE % (team_id, season)), timeout=30) as r:
-            d = json.loads(r.read().decode("utf-8", "replace"))
-    except Exception as e:  # noqa: BLE001
-        log("  schedule not read:", str(e)[:80])
-        return []
+    """The team's games, its bowl or Playoff games too: [(day, "vs Auburn"
+    / "at Auburn")], from ESPN."""
+    events = []
+    for kind in ("2", "3"):            # the regular season, then the postseason
+        try:
+            with urllib.request.urlopen(request(ESPN_SCHEDULE % (team_id, season) + "&seasontype=" + kind), timeout=30) as r:
+                events += json.loads(r.read().decode("utf-8", "replace")).get("events") or []
+        except Exception as e:  # noqa: BLE001
+            log("  schedule (season type %s) not read: %s" % (kind, str(e)[:80]))
     out = []
-    for ev in d.get("events") or []:
+    for ev in events:
         comp = (ev.get("competitions") or [{}])[0]
         us = next((c for c in comp.get("competitors") or [] if str(c.get("id")) == str(team_id)), None)
         them = next((c for c in comp.get("competitors") or [] if str(c.get("id")) != str(team_id)), None)
