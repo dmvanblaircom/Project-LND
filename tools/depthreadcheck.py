@@ -69,6 +69,12 @@ ok(spot(nv, "Offense", "RG") == [["Hoke Smith II", "Jake Polito"], ["Will Hampto
 ok(spot(tt, "Offense", "RB")[0] == ["J’Koby Williams", "Cameron Dickey"], "Texas Tech: '-or-'; the year-in-program class (3-Jr.)")
 ok(spot(ga, "Offense", "WR")[2] == ["Will Taylor", "CJ Wiley", "Ryan Mosley"], "Georgia: a chain of ORs is one level")
 ok(spot(au, "Offense", "WR", 3) == [["Christian Neptune", "Deshawn Spencer", "Bryce Cain"]], "Auburn: starters printed in capitals read in a name's own case")
+wy, ul = read("wyoming"), read("ul-monroe")
+ok(spot(wy, "Defense", "MIKE") == [["Ethan Stuhlsatz"], ["Dash Bauman"]], "Wyoming: the spot as a heading, the team's own name in brackets (Middle (MIKE) Linebacker)")
+ok(spot(wy, "Defense", "WILL") == [["Gary Rutherford"], ["Steven Perez", "Parker Moore"]], "Wyoming: Or after a row under a heading")
+ok("Special Teams" in [u["unit"] for u in wy["units"]] and spot(wy, "Special Teams", "KO") == [["Erik Sandvik"], ["Bart Edmiston"]], "Wyoming: Specialists are special teams; kickoffs are their own spot")
+ok(spot(ul, "Offense", "QB") == [["Austin Carlisle"], ["Aidan Armenta"]], "UL Monroe: QUARTERBACK HT WT YR heads its rows")
+ok(spot(ul, "Offense", "RG")[1] == ["Quentis Griffin Jr."], "UL Monroe: a ligature the PDF spelled out (Grif/f_in) reads as the name")
 ok(all(p["cl"] in ("Fr.", "So.", "Jr.", "Sr.", "Gr.", "5th", "6th", "R-Fr.", "R-So.", "R-Jr.", "R-Sr.", None)
        for c in (al, ia, nv, tt, ga, au, sm) for u in c["units"] for s in u["slots"] for lv in s["levels"] for p in lv["players"]),
    "every class in one form (Fr. So. Jr. Sr. Gr. 5th 6th)")

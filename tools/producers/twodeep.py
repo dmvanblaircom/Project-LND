@@ -103,7 +103,38 @@ def parse_two_deep(text):
 # the row below. A program's own position names (BANDIT, WOLF, WRX, X-WR,
 # TE (Y)) are kept as written.
 
-ANY_UNIT = re.compile(r"^(?:[A-Za-z][A-Za-z .'&-]{0,30}\s)?(offense|defense|special teams)$", re.I)
+ANY_UNIT = re.compile(r"^(?:[A-Za-z][A-Za-z .'&-]{0,30}\s)?(offense|defense|special teams|specialists)$", re.I)
+
+# A fourth layout (UL Monroe, Wyoming): the spot as a heading in words -
+# "QUARTERBACK HT WT YR", "Cornerbacks", "Middle (MIKE) Linebacker" - and the
+# players under it in rows with no label. The team's own short name in
+# brackets wins; otherwise the words, singular, as the chart's usual label.
+HEADING_WORDS = {
+    "quarterback": "QB", "running back": "RB", "tailback": "RB", "fullback": "FB", "tight end": "TE", "h-back": "H",
+    "wide receiver": "WR", "receiver": "WR", "slot receiver": "SLOT", "left tackle": "LT", "left guard": "LG",
+    "center": "C", "right guard": "RG", "right tackle": "RT", "offensive tackle": "OT", "offensive guard": "OG",
+    "defensive end": "DE", "defensive tackle": "DT", "nose tackle": "NT", "nose guard": "NG", "defensive line": "DL",
+    "edge": "EDGE", "linebacker": "LB", "outside linebacker": "OLB", "inside linebacker": "ILB", "middle linebacker": "MLB",
+    "nickel": "NB", "nickel back": "NB", "cornerback": "CB", "safety": "S", "free safety": "FS", "strong safety": "SS",
+    "place-kicker": "PK", "placekicker": "PK", "kicker": "PK", "punter": "P", "long snapper": "LS", "snapper": "LS",
+    "holder": "H", "kick returner": "KR", "kickoff returner": "KR", "punt returner": "PR", "kickoff specialist": "KO",
+}
+
+
+def _heading(line):
+    """A spot named in words on a line of its own, as a label; else None."""
+    if re.search(r"\d", line) or len(line.split()) > 7:
+        return None
+    t = re.sub(r"\s+(?:HT|HT\.|WT|WT\.|YR|YR\.|CL|CL\.|EXP|HOMETOWN|NO\.?|POS\.?)(?=\s|$)", "", line, flags=re.I).strip()
+    own = re.search(r"\(([A-Z]{1,5})\)", t)
+    words = re.sub(r"\([^)]*\)", "", t).strip().lower()
+    words = re.sub(r"[^a-z -]", "", words)
+    words = re.sub(r"s$", "", re.sub(r"s(?= )", "", words)) if words else words
+    if own:
+        return own.group(1) if words and any(k in words for k in ("linebacker", "back", "end", "tackle", "safety", "corner", "receiver")) else None
+    if "kickoff" in t.lower() and "kicker" in words:
+        return "KO"
+    return HEADING_WORDS.get(words.strip())
 CHART_ROW = re.compile(
     r"^(?P<pre>(?:-or-|or)\s+)?"
     r"(?:(?P<label>(?!or\b)[A-Z][A-Za-z0-9/-]{0,9}(?:\s[A-Z0-9]{1,3})?(?:\s\([A-Z0-9/]{1,4}\))?)\s+)?"
@@ -158,6 +189,7 @@ def _chart_player(no, rest):
     words = name.split()
     if not cl and len(words) > 1 and CLASS.fullmatch(words[-1].rstrip(",")):
         cl, name = _class(words[-1]), " ".join(words[:-1])   # "Sr. 6-0 190": the class before the height
+    name = re.sub(r"/([a-z])_", r"\1", name)            # a ligature the PDF spelled out: "Grif/f_in" is Griffin
     name = re.sub(r"\s+", " ", name).strip(" ,")
     if not name or not re.search(r"[A-Za-z]", name):
         return None
@@ -169,11 +201,11 @@ def parse_chart(text):
     parse_two_deep: units -> slots (a label, its ordinal) -> levels ->
     players. Lines that are not chart rows (titles, legends, statistics,
     pronunciations) are passed over."""
-    units, unit, slot, joined = [], None, None, False
+    units, unit, slot, joined, pending = [], None, None, False, None
     for line in lines_of(text):
         um = ANY_UNIT.match(line)
         if um and len(line.split()) <= 4:
-            name = um.group(1).title()
+            name = "Special Teams" if um.group(1).lower() == "specialists" else um.group(1).title()
             unit = next((u for u in units if u["unit"] == name), None)
             if unit is None:
                 unit = {"unit": name, "slots": []}
@@ -182,6 +214,14 @@ def parse_chart(text):
             continue
         if unit is None or HEADER.match(line):
             continue
+        hd = _heading(line)
+        if hd:
+            pending, joined = hd, False
+            if KICKING.match(hd) and unit["unit"] == "Defense":
+                unit = next((u for u in units if u["unit"] == "Special Teams"), None) or {"unit": "Special Teams", "slots": []}
+                if unit not in units:
+                    units.append(unit)
+            continue
         m = CHART_ROW.match(line)
         if not m:
             continue
@@ -189,6 +229,9 @@ def parse_chart(text):
         if not player:
             continue
         label = m.group("label")
+        if not label and pending:
+            label, joined = pending, False          # the first row under a heading starts its spot
+        pending = None
         with_above = bool(m.group("pre")) or joined
         if label:
             label = re.sub(r"\s+", " ", label).upper()
