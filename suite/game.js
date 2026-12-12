@@ -125,12 +125,15 @@ Suite.game = (function () {
 
   function header(m) {
     var g = m.game, st = state(g), ko = ui.kickoff(g.date, g.timeSet);
+    // the bowl or Playoff round names the game; "Neutral site" said nothing
+    // (David, 2026-12-12)
+    var ev = Suite.scoreboard && Suite.scoreboard.eventName ? Suite.scoreboard.eventName(g) : "";
     var where = g.neutral ? "Neutral site" : g.home ? "Home vs" : "Away at";
     var center = "", halfLine = "", sitLine = "";
     if (st === "upcoming" || st === "delayed" || st === "postponed" || st === "canceled") {
       var when = st === "postponed" ? Suite.home.newDate(g) : st === "canceled" ? ko.day : ko.full;
       center = '<div class="gh-center">' +
-        (st === "upcoming" ? '<p class="gh-where">' + esc(where) + "</p>"
+        (st === "upcoming" ? (ev ? "" : '<p class="gh-where">' + esc(where) + "</p>")
                            : (Suite.scoreboard && Suite.scoreboard.badge ? Suite.scoreboard.badge(g, m.now) : "")) +  // Home's badge: Delayed, Postponed, Canceled (Codex, #280)
         // Never an ellipsis: fit() shrinks it, then takes the abbreviation.
         // A one- or two-letter word stays with its neighbour - never "E" over
@@ -169,7 +172,7 @@ Suite.game = (function () {
     // Once there is a score the names go short on a phone, as on Home's
     // stage (David, 2026-12-06: "#11 IU" on Home, "#11 Indiana" here)
     var scoring = st === "live" || st === "paused" || (st === "final" && TeamOS.game.scored(g));
-    return '<section class="game-head on-dark gh-' + st + (scoring ? " is-scoring" : "") + (bd ? bd.cls : "") + '" aria-label="' + esc(summary(m, st)) + '">' +
+    return '<section class="game-head on-dark gh-' + st + (scoring ? " is-scoring" : "") + (bd ? bd.cls : "") + '" aria-label="' + esc((ev ? ev + ". " : "") + summary(m, st)) + '">' +
              (bd ? bd.html : ui.art({ photo: m.photo, name: m.team.name, abbr: m.team.abbr, markUrl: m.team.markUrl })) +
              // what is falling at the venue now, over the photograph and
              // under the light that keeps the text readable (brief §6.2)
@@ -177,6 +180,9 @@ Suite.game = (function () {
              '<div class="gh-inner">' +
                // the last game played, while the next is not on the schedule
                (m.noNext ? '<p class="gh-next">' + esc(betweenLine(m.between) || "Next game to be announced") + "</p>" : "") +
+               // the bowl or Playoff round, over the matchup at the header's
+               // full width: in the middle column "ReliaQuest Bowl" broke in two
+               (ev ? '<p class="gh-event" aria-hidden="true">' + esc(ev) + "</p>" : "") +
                '<div class="gh-row" aria-hidden="true">' + teamBlock(m, true, st) + center + teamBlock(m, false, st) + "</div>" +
                (halfLine || sitLine ? '<div aria-hidden="true">' + (halfLine || sitLine) + "</div>" : "") +
                // The countdown under the matchup, the hero's full width: in
@@ -186,7 +192,7 @@ Suite.game = (function () {
                // the conditions follow the game they describe, centred under
                // it (David, 2026-10-01: in the corner it read unbalanced)
                tertiary(g, st, m.weather) +
-               '<p class="sr-only">' + esc(summary(m, st)) + "</p>" +
+               '<p class="sr-only">' + esc((ev ? ev + ". " : "") + summary(m, st)) + "</p>" +
              "</div></section>";
   }
 

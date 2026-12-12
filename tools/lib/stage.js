@@ -138,7 +138,7 @@ async function paint(page, name, opts) {
   opts = opts || {};
   var spec = STATES[name];
   if (!spec) throw new Error("no state " + name);
-  var a = { spec: spec, name: name, fixtureNow: FIXTURE_NOW, opp: opts.opp || null, venue: opts.venue || null };
+  var a = { spec: spec, name: name, fixtureNow: FIXTURE_NOW, opp: opts.opp || null, venue: opts.venue || null, extra: opts.extra || null };
   await hold(page);
   if (opts.screen === "game") await page.evaluate(function (a) {
     var m = window.__gameModel, base = new Date(a.fixtureNow).getTime();
@@ -147,6 +147,7 @@ async function paint(page, name, opts) {
     if (a.venue) Object.assign(g, { venue: a.venue[0], home: a.venue[1] === "home", neutral: a.venue[1] === "neutral",
                                     city: a.venue[2] || g.city, venueState: a.venue[3] || g.venueState });
     Object.keys(a.spec).forEach(function (k) { if (k !== "now" && k !== "date" && k !== "at") g[k] = a.spec[k]; });
+    if (a.extra) Object.assign(g, a.extra);   // opts.extra: other Game fields (a bowl's stage, a record)
     if (a.spec.date != null) g.date = new Date(base + a.spec.date).toISOString();
     if (a.spec.at) g.date = a.spec.at;
     if (a.spec.status !== "scheduled") g.odds = null;
@@ -167,6 +168,7 @@ async function paint(page, name, opts) {
     if (a.venue) Object.assign(g, { venue: a.venue[0], home: a.venue[1] === "home", neutral: a.venue[1] === "neutral",
                                     city: a.venue[2] || g.city, venueState: a.venue[3] || g.venueState });
     Object.keys(a.spec).forEach(function (k) { if (k !== "now" && k !== "date" && k !== "at") g[k] = a.spec[k]; });
+    if (a.extra) Object.assign(g, a.extra);   // opts.extra: other Game fields (a bowl's stage, a record)
     if (a.spec.date != null) g.date = new Date(base + a.spec.date).toISOString();
     if (a.spec.at) g.date = a.spec.at;
     if (a.spec.status !== "scheduled") g.odds = null;

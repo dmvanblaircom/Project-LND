@@ -78,9 +78,11 @@ Suite.scoreboard = (function () {
     var mark = us ? ui.mark(t.markUrl, t.name, t.abbr, "bare sb-mark")
                   : ui.mark(m.oppMark ? m.oppMark(g.oppProviderId) : null, g.oppName, g.oppAbbr, "bare sb-mark");
     return '<div class="sb-team sb-' + (us ? "us" : "them") + tone(g, us) + '">' + mark +
-             '<p class="sb-name">' + (rank ? '<span class="sb-rank">#' + esc(rank) + "</span> " : "") +
+             // the name and record as one group, so their shade (0052) hugs
+             // the words, not the column (David, 2026-12-12)
+             '<div class="sb-words"><p class="sb-name">' + (rank ? '<span class="sb-rank">#' + esc(rank) + "</span> " : "") +
                '<span class="sb-full">' + esc(name) + '</span><span class="sb-abbr">' + esc(abbr) + "</span></p>" +
-             '<p class="sb-rec">' + (record ? esc(record) : " ") + "</p>" +
+             '<p class="sb-rec">' + (record ? esc(record) : " ") + "</p></div>" +
            "</div>";
   }
 
@@ -202,6 +204,17 @@ Suite.scoreboard = (function () {
            (ko && ko.day ? ", " + ko.day + (g.timeSet === false || !ko.time ? "" : ", " + ko.time) : "") + (g.net ? ", on " + g.net : "") + ".";
   }
 
+  // The bowl or Playoff round the game is, as the source names it: "Rose
+  // Bowl", "CFP Quarterfinal · Orange Bowl" (David, 2026-12-12: "I wish it
+  // told me what Bowl they are in"). Nothing for any other game.
+  function eventName(g) {
+    var s = g && g.stage;
+    if (!s) return "";
+    if (s.kind === "playoff" && s.round) return "CFP " + s.round + (s.bowl ? " \u00B7 " + s.bowl : "");
+    if (s.kind === "bowl" && s.bowl) return s.bowl;
+    return "";
+  }
+
   // The series or trophy, as the source names it (never invented; spec §5.2).
   function series(m, st) {
     var g = m.game;
@@ -216,7 +229,7 @@ Suite.scoreboard = (function () {
     var phase = ended(g, st) ? " sb-end" : live(st) && TeamOS.game.halftime(g) ? " sb-half" : live(st) && +g.period >= 5 ? " sb-ot" : "";
     var scoring = shows(st, g);
     return '<section class="sb sb-' + v + " sb-st-" + st + phase + (scoring ? " is-scoring" : "") +
-             '" aria-label="' + esc(summary(m, st)) + '" data-game="' + esc(g.id) + '">' +
+             '" aria-label="' + esc((eventName(g) ? eventName(g) + ". " : "") + summary(m, st)) + '" data-game="' + esc(g.id) + '">' +
              '<div class="sb-board">' + side(m, true, st, v) + score(m, true, st) + middle(m, st) + score(m, false, st) + side(m, false, st, v) + "</div>" +
              situation(m, st) + series(m, st) + countdown(m, st) +
              (ended(g, st) ? '<p class="sb-note">The game has ended. The final score is being confirmed.</p>' : "") +
@@ -288,6 +301,7 @@ Suite.scoreboard = (function () {
              img + '<div class="stage-art" aria-hidden="true"></div>' +
              '<div class="stage-inner">' +
                (g ? badge(g, m.now) : "") +
+               (g && eventName(g) ? '<p class="stage-event">' + esc(eventName(g)) + "</p>" : "") +
                (g ? board(m, opts) : (opts.body || "")) +
                (g && m.line ? '<p class="stage-line">' + esc(m.line) + "</p>" : "") +
                (g && v === "home" ? facts(m, st) : "") + cta + "</div></div>";
@@ -304,5 +318,5 @@ Suite.scoreboard = (function () {
     return p ? '<p class="stage-pill pill-' + p.k + '"><span>' + esc(p.t) + "</span></p>" : "";
   }
 
-  return { board: board, stage: stage, backdrop: backdrop, badge: badge, state: state, fit: fit, nearness: nearness };
+  return { board: board, stage: stage, backdrop: backdrop, badge: badge, state: state, fit: fit, nearness: nearness, eventName: eventName };
 })();

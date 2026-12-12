@@ -45,3 +45,13 @@ The stadium photograph sat under tints that covered the whole frame. They kept e
 
 - **A glow (text-shadow) on the letters alone:** it can't be measured as a ground, and it reads as a halo over bright day photos.
 - **One large plate behind the whole scoreboard:** that is what hid the stadium.
+
+## Revision, 2026-12-12: the shade hugs the words; the bowl is named
+
+David (on Alabama vs Cincinnati at Raymond James Stadium): "I wish it told me what Bowl they are in ... Also the shadow behind the words position seems off".
+
+- **Names:** a team's name and record are now one group (`.sb-words`), and the shade is on that group, reaching a little past it. Before, the shade was on the whole team column below the mark, so it was as wide as the column and hung below a short record.
+- **VS:** the shade is on "VS" itself. On the middle column it took in the space above "VS" and stood as a tall pill.
+- **Final and halftime:** no shade in the middle when its word is hidden (the pill already says Final or Halftime). It left an empty dark pill between the scores.
+- **The bowl:** a bowl or Playoff game names itself over the board on Home ("ReliaQuest Bowl", "CFP Quarterfinal · Cotton Bowl") and over the matchup on Game, where it replaces the "Neutral site" eyebrow. The name is ESPN's own note on the game (`TeamOS.espn` `stage`); any other game shows nothing. Screen readers hear it first.
+- **Checks:** `tools/scoreboardcheck.js` covers the label; `tools/herocontrastcheck.js` and `tools/gameheadcheck.js` draw a bowl game and hold it to AA.
