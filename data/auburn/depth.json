@@ -3,13 +3,13 @@
  "team": "auburn",
  "capability": "depth",
  "tier": "official",
- "sourceUrl": "https://auburntigers.com/documents/08923ffa-a944-45cb-a334-6ea22cd29a83.pdf",
- "pdf": "https://storage.googleapis.com/auburn-prod/2026/08/31/GMXuc8uj2S74pgyG5IJcFBVt3w5bKKFvpwbG3Ilr.pdf",
+ "sourceUrl": "https://auburntigers.com/documents/e5efe3ad-2d3e-49a2-87be-295da5cafc80.pdf",
+ "pdf": "https://storage.googleapis.com/auburn-prod/2026/09/07/VHWmCTrVRcswMrCdpt5XyL1aeauzn2uKOhW83mBr.pdf",
  "sourceLabel": "auburntigers.com",
  "publishedAt": null,
  "title": "Depth chart - vs Baylor",
  "game": "vs Baylor",
- "fetchedAt": "2026-12-12T17:09:04.146396+00:00",
+ "fetchedAt": "2026-12-12T19:09:07.784226+00:00",
  "units": [
   {
    "unit": "Offense",
@@ -203,7 +203,7 @@
          "cl": "So."
         },
         {
-         "no": "74",
+         "no": "97",
          "name": "Jacobe’ Ward",
          "cl": "So."
         }
@@ -819,7 +819,7 @@
        "level": 2,
        "players": [
         {
-         "no": "14",
+         "no": "20",
          "name": "Shamar Arnoux",
          "cl": "So."
         }
