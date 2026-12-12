@@ -133,7 +133,9 @@ Suite.game = (function () {
     if (st === "upcoming" || st === "delayed" || st === "postponed" || st === "canceled") {
       var when = st === "postponed" ? Suite.home.newDate(g) : st === "canceled" ? ko.day : ko.full;
       center = '<div class="gh-center">' +
-        (st === "upcoming" ? (ev ? "" : '<p class="gh-where">' + esc(where) + "</p>")
+        // a bowl at a neutral site names itself over the matchup; a Playoff
+        // game on campus still says who is at home (Codex, #318)
+        (st === "upcoming" ? (ev && g.neutral ? "" : '<p class="gh-where">' + esc(where) + "</p>")
                            : (Suite.scoreboard && Suite.scoreboard.badge ? Suite.scoreboard.badge(g, m.now) : "")) +  // Home's badge: Delayed, Postponed, Canceled (Codex, #280)
         // Never an ellipsis: fit() shrinks it, then takes the abbreviation.
         // A one- or two-letter word stays with its neighbour - never "E" over
