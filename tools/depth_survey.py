@@ -170,15 +170,28 @@ SKIP = re.compile(r"post[\s-]*game|quotes|box\s*score|final\s*book|stats|results
 WANT = re.compile(r"notes|depth|two[\s-]*deep|2[\s-]*deep", re.I)
 
 
-def doc_candidates(page, final, own):
-    """Pregame notes and depth chart documents on a page: [(day, label, url)]."""
+DATA_PAIR = re.compile(r'"((?:https?://|/)[^"\s]{6,300}?)"\s*,\s*"([^"]{3,80})"|"title"\s*:\s*"([^"]{3,80})"\s*,\s*"url"\s*:\s*"([^"]{6,300})"')
+
+
+def doc_candidates(page, final, own, notes_page=False):
+    """Pregame notes and depth chart documents on a page: [(day, label, url)].
+    From its links, and from the page's data, where a script-drawn schedule
+    keeps each game's files as an address beside its title. On a school's
+    own notes page every document counts: its links name the opponent, not
+    the word notes."""
     out, seen = [], set()
+    found = []
     for am in ANCHOR.finditer(page):
         href, inner = am.group(1), am.group(2)
         aria = re.search(r'aria-label="([^"]+)"', am.group(0).split(">", 1)[0])
         label = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", inner))).strip()
-        text = label + " " + (aria.group(1) if aria else "") + " " + href
-        if not WANT.search(text) or SKIP.search(text):
+        found.append((href, label, aria.group(1) if aria else ""))
+    for m in DATA_PAIR.finditer(page):
+        href, label = (m.group(1), m.group(2)) if m.group(1) else (m.group(4), m.group(3))
+        found.append((href, label, ""))
+    for href, label, aria in found:
+        text = label + " " + aria + " " + href
+        if (not notes_page and not WANT.search(text)) or SKIP.search(text):
             continue
         if not (re.search(r"\.pdf(?:$|\?)", href, re.I) or "/documents/" in href):
             continue
@@ -220,8 +233,8 @@ def deep(team, cfg, tries=5):
         except Exception:  # noqa: BLE001
             continue
     docs = []
-    for f, pg in pages:
-        for x in doc_candidates(pg, f, own):
+    for i, (f, pg) in enumerate(pages):
+        for x in doc_candidates(pg, f, own, notes_page=i > 0):
             if x[2] not in [d[2] for d in docs]:
                 docs.append(x)
     depth_first = [d for d in docs if re.search(r"depth|deep", d[1] + d[2], re.I)]
@@ -231,7 +244,11 @@ def deep(team, cfg, tries=5):
     seen = []
     for day, label, u in order[:tries]:
         try:
-            c = chart_page(u)
+            try:
+                c = chart_page(u)
+            except ValueError:
+                u = pdf_url(u)   # a wrapper page around the PDF
+                c = chart_page(u)
         except Exception as e:  # noqa: BLE001
             seen.append("%s %s %s" % (day or "-", label[:20], type(e).__name__))
             continue
