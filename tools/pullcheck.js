@@ -110,19 +110,29 @@ var FILE = { post: "espn-schedule-nd-2025-post.json", schedule: "espn-schedule.j
   await drag(p, [195], down(320, 470));
   await p.waitForTimeout(80);
   ok(/is-refreshing/.test(await indicator(p) || ""), "the indicator turns while the refresh runs");
-  await p.waitForTimeout(800);
+  // Safari's way (David, 2026-12-12): the whole page holds down, the ring in
+  // the gap under the header, never over the hero
+  await p.waitForTimeout(300);
+  var held = await p.evaluate(function () {
+    var m = document.getElementById("main"), i = document.getElementById("pullRefresh"), bar = document.getElementById("appBar");
+    var ib = i.getBoundingClientRect(), mark = i.querySelector(".pull-mark").getBoundingClientRect();
+    return { t: m.style.transform, top: Math.round(ib.top), bar: Math.round(bar.getBoundingClientRect().bottom), h: Math.round(ib.height),
+             markIn: mark.top >= ib.top - 0.5 && mark.bottom <= ib.bottom + 0.5, page: Math.round(m.getBoundingClientRect().top), bottom: Math.round(ib.bottom) };
+  });
+  ok(/translateY\(52px\)/.test(held.t), "the whole page holds down while it refreshes (" + held.t + ")");
+  ok(held.top === held.bar && held.h === 52 && held.markIn && held.page >= held.bottom - 1,
+     "the ring sits in the gap under the header, and the page starts below it (gap " + held.top + "-" + held.bottom + ", page " + held.page + ")");
+  await p.waitForTimeout(500);
   var after = snap(h.counts);
   ok(more(after, before, "schedule") === 1 && more(after, before, "news") === 1 && more(after, before, "team") === 1,
      "the team's schedule, status and news are asked for again, once each");
-  ok(/is-complete/.test(await indicator(p) || ""), "completion stays visible after the refresh settles");
-  // The mark turns with the pull; done, it stands upright, so the check
-  // reads as a check, not on its side (David, 2026-10-24).
-  ok(await p.evaluate(function () { return getComputedStyle(document.querySelector("#pullRefresh .pull-mark")).transform; }) === "none",
-     "the completion mark is upright, not turned with the pull");
-  ok(await p.evaluate(function () { return document.querySelector("#pullRefresh .pull-label").textContent; }) === "Updated",
-     "the indicator gives a clear success state");
-  await p.waitForTimeout(1000);
-  ok(!/is-refreshing|is-pulling|is-complete/.test(await indicator(p) || ""), "the completion state clears after a short pause");
+  await p.waitForTimeout(400);
+  var shut = await p.evaluate(function () {
+    var m = document.getElementById("main"), i = document.getElementById("pullRefresh");
+    return { t: m.style.transform, h: Math.round(i.getBoundingClientRect().height), label: i.querySelector(".pull-label").textContent };
+  });
+  ok(!/is-refreshing|is-pulling/.test(await indicator(p) || "") && shut.h === 0 && shut.t === "" && !shut.label,
+     "refreshed: the gap closes and the page is back where it was, nothing left on screen");
   ok(await p.evaluate(function () { return document.getElementById("pullRefresh").getAttribute("aria-hidden") === "true"; }),
      "the indicator is hidden from assistive technology");
   ok(/^Data refreshed\.$/.test(await p.evaluate(function () { return document.getElementById("live").textContent; })),
@@ -187,14 +197,18 @@ var FILE = { post: "espn-schedule-nd-2025-post.json", schedule: "espn-schedule.j
      "the rest has answered, the summary has not: still refreshing");
   // The completion state shows for a short pause once the summary is in,
   // then clears: look for it while it is up, not at a fixed time after.
-  await gs.page.waitForFunction(function () { var p = document.getElementById("pullRefresh"); return p && /is-complete/.test(p.className); }, null, { timeout: 3000 }).catch(function () {});
-  ok(!/is-refreshing/.test(await indicator(gs.page) || "") && /is-complete/.test(await indicator(gs.page) || "") &&
+  await gs.page.waitForFunction(function () { var p = document.getElementById("pullRefresh"); return p && !/is-refreshing/.test(p.className); }, null, { timeout: 3000 }).catch(function () {});
+  ok(!/is-refreshing/.test(await indicator(gs.page) || "") &&
      /^Data refreshed\.$/.test(await gs.page.evaluate(function () { return document.getElementById("live").textContent; })),
-     "done, with a visible completion state, only once the summary is in");
-  await gs.page.waitForTimeout(1200);
-  ok(!/is-complete/.test(await indicator(gs.page) || ""), "and the completion state clears after its pause");
+     "done only once the summary is in");
+  await gs.page.waitForTimeout(500);
+  ok(await gs.page.evaluate(function () { return Math.round(document.getElementById("pullRefresh").getBoundingClientRect().height) === 0 && !document.getElementById("main").style.transform; }),
+     "and the gap closes");
   gs.ctl.delays.summary = 0; gs.ctl.fail.summary = true;
-  await drag(gs.page, [195], down(320, 470)); await gs.page.waitForTimeout(1200);
+  await drag(gs.page, [195], down(320, 470));
+  var partly = await gs.page.waitForFunction(function () { var p = document.getElementById("pullRefresh"); return p && p.querySelector(".pull-label").textContent === "Partly updated" && p.getBoundingClientRect().height > 40; }, null, { timeout: 3000 }).then(function () { return true; }, function () { return false; });
+  ok(partly, "a refresh that only partly worked says so in the gap for a moment");
+  await gs.page.waitForTimeout(1200);
   ok(/^Some data refreshed\./.test(await gs.page.evaluate(function () { return document.getElementById("live").textContent; })),
      "a summary that fails is reported, not left out");
   await gs.ctx.close();
