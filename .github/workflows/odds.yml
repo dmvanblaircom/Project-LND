@@ -132,7 +132,9 @@ jobs:
               if [ $rc -eq 3 ]; then continue; fi          # not due
               if [ $rc -ne 0 ]; then printf 'depth\t%s\t%s\n' "$t" "$H/depth-$t.log" >> "$H/failed.tsv"; continue; fi
             fi
-            if python3 tools/producers/official_depth.py --team "$t" --season 2026 > "$H/depth-$t.log" 2>&1; then
+            # the season a chart belongs to: from July, this year's; before it, last year's
+            season=$(date -u +%Y); [ "$(date -u +%-m)" -lt 7 ] && season=$((season - 1))
+            if python3 tools/producers/official_depth.py --team "$t" --season "$season" > "$H/depth-$t.log" 2>&1; then
               cat "$H/depth-$t.log"
               date -u +%Y-%m-%dT%H:%M:%SZ > ".cadence/$t"
               printf 'depth\t%s\n' "$t" >> "$H/ok.tsv"; teams="$teams $t"
@@ -335,7 +337,7 @@ jobs:
           # Team by team (David, 2026-11-05): only the teams whose step read them.
           [ -n "$NEWS_PATHS" ]     && add "news" $NEWS_PATHS
           for t in $DEPTH_TEAMS; do
-            add "depth chart" "data/$t/depth.json" "data/$t/depth-history.json"
+            add "depth chart" "data/$t/depth.json" "data/$t/depth-history.json" "data/$t/depth-history-*.json"
             add "availability" "data/$t/availability.json" "data/$t/availability-history.json"
             add "game notes" "data/$t/notes.json"
           done

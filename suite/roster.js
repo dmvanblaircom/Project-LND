@@ -74,7 +74,7 @@ Suite.roster = (function () {
   // Offense | Defense | Special Teams, as links: the unit is part of the
   // route, so Back and a shared link keep it.
   var UNIT_ORDER = ["all", "offense", "defense", "specialteams"];
-  function unitSeg(view, units, key) {
+  function unitSeg(view, units, key, suffix) {
     // Offense | Defense | Special Teams, in that order (0024 §8), whatever
     // order the source lists them in; anything else follows.
     units = units.slice().sort(function (a, b) {
@@ -82,7 +82,7 @@ Suite.roster = (function () {
       return (x < 0 ? 99 : x) - (y < 0 ? 99 : y);
     });
     return '<nav class="seg-light unit-seg" aria-label="Unit">' + units.map(function (u) {
-      return '<a href="#roster/' + view + "/" + esc(u.key) + '"' + (u.key === key ? ' aria-current="page"' : "") + ">" + esc(u.label) + "</a>";
+      return '<a href="#roster/' + view + "/" + esc(u.key) + esc(suffix || "") + '"' + (u.key === key ? ' aria-current="page"' : "") + ">" + esc(u.label) + "</a>";
     }).join("") + "</nav>";
   }
   function pickUnit(units, want) {
@@ -163,7 +163,12 @@ Suite.roster = (function () {
            '<ul class="ro-list">' + rows.join("") + "</ul></section>";
   }
 
-  function history(h) {
+  // Which week's chart is on screen: the game picked, else the newest.
+  function showing(m) { return m.past ? m.past.n : m.history && m.history[0] ? m.history[0].n : null; }
+
+  // Week by week: each game's changes, and that game's whole chart a tap
+  // away (David, 2026-12-12) - #roster/depth/<unit>/game-<n>.
+  function history(h, key, showing) {
     if (!h || h.length < 2) return "";
     return '<details class="card ro-fold"><summary><span class="ro-fold-title">Week by week</span>' +
            '<span class="ro-fold-count">' + h.length + ' charts</span><span class="ro-chev" aria-hidden="true"></span></summary>' +
@@ -172,8 +177,10 @@ Suite.roster = (function () {
                : w.changes.length ? w.changes.length + (w.changes.length === 1 ? " change" : " changes") : "No changes";
              var av = !w.availability ? "" : !w.availability.reported ? "no official availability report"
                : w.availability.out + " out" + (w.availability.questionable ? ", " + w.availability.questionable + " questionable" : "");
+             var see = w.n == null ? "" : w.n === showing ? '<span class="ro-week-see is-on">Showing</span>'
+               : '<a class="ro-week-see" href="#roster/depth/' + esc(key || "offense") + "/game-" + w.n + '">See this chart</a>';
              return '<li><p class="ro-week"><strong>' + esc(w.game) + "</strong> · " + esc(moves) +
-                    (av ? " · " + esc(av) : "") + "</p>" +
+                    (av ? " · " + esc(av) : "") + see + "</p>" +
                     (w.changes.length ? '<ul class="ro-changes">' + w.changes.map(function (c) { return "<li>" + esc(c.text) + "</li>"; }).join("") + "</ul>" : "") +
                     '<p class="ro-week-src">' + external(w.url, w.title || "Source") + "</p></li>";
            }).join("") + "</ol></details>";
@@ -196,16 +203,17 @@ Suite.roster = (function () {
     var stList = st && st.slots.length ? '<section class="df-st"><h3 class="df-st-title">' + esc(st.unit) + "</h3>" +
       '<div class="ro-unit" role="region" aria-label="' + esc(st.unit + " depth chart") + '">' +
         st.slots.map(function (s) { return spotCard(s, m.notes); }).join("") + "</div></section>" : "";
-    if (!f) return head + unitSeg("depth", units, key) +
+    var weeks = history(m.history, key, showing(m));
+    if (!f) return head + unitSeg("depth", units, key, m.suffix) +
       '<div class="ro-unit" role="region" aria-label="' + esc(unit.unit + " depth chart") + '">' +
-        unit.slots.map(function (s) { return spotCard(s, m.notes); }).join("") + "</div>" + stList + history(m.history);
+        unit.slots.map(function (s) { return spotCard(s, m.notes); }).join("") + "</div>" + stList + weeks;
     var spotOf = {};
     f.people.forEach(function (p) { if (p.slot) spotOf[p.slot.label + "#" + p.slot.ordinal] = p.spot.id; });
     var box = m.box || 390, desk = box >= 900;
     var width = desk ? Math.min(920, box - 372) : box;
     var svg = Suite.depthField.svg({ formation: f.formation, people: f.people, mode: desk ? "desktop" : "phone", width: width,
                                      title: unit.unit + " on the field: " + f.formation.label });
-    return head + unitSeg("depth", units, key) +
+    return head + unitSeg("depth", units, key, m.suffix) +
       '<div class="df-wrap' + (desk ? " is-desk" : "") + '">' +
         '<section class="df-card" aria-label="' + esc(unit.unit + ", " + f.formation.label) + '">' +
           '<div class="df-head"><strong>' + esc(unit.unit) + "</strong><span>" + esc(f.formation.label) + "</span></div>" +
@@ -215,7 +223,7 @@ Suite.roster = (function () {
         '<div class="ro-unit df-list" role="region" aria-label="' + esc(unit.unit + " depth chart") + '">' +
           unit.slots.map(function (s) { return spotCard(s, m.notes, spotOf[s.label + "#" + s.ordinal]); }).join("") + "</div>" +
       "</div>" +
-      stList + history(m.history);
+      stList + weeks;
   }
 
   function depthView(m) {
@@ -225,16 +233,26 @@ Suite.roster = (function () {
     var units = d.units.map(function (u) { return { key: u.key, label: u.unit }; });
     var key = pickUnit(units, m.unit);
     var unit = d.units.filter(function (u) { return u.key === key; })[0];
+    // The season over: last season's chart folded to one row, the roster's
+    // space kept for the roster (David, 2026-12-12). Its games stay a tap
+    // away under it.
+    if (m.folded) return '<section class="card ro-folded">' +
+        '<a class="ro-folded-row" href="#roster/depth/' + esc(key) + '/full"><span class="ro-folded-title">' + esc(m.folded.season + " final depth chart") + "</span>" +
+          (d.game ? '<span class="ro-folded-game">' + esc(d.game) + "</span>" : "") + '<span class="ro-folded-show">Show</span></a>' +
+        '<p class="ro-folded-note">Transfers, graduation and the draft will change this chart before next season.</p></section>' +
+        history(m.history, key, null);
     var open = [].concat.apply([], d.units.map(function (u) { return u.slots.filter(function (s) { return s.open; }); })).length;
-    var head = '<section class="card ro-head"><h2 class="ro-title">' + esc(d.title || "Depth Chart") + "</h2>" +
-               '<p class="ro-meta">Official depth chart · ' + external(d.source.url, d.source.label) + "</p>" +
-               (open ? '<p class="ro-meta">' + open + (open === 1 ? " starting job" : " starting jobs") + " still open</p>" : "") +
+    var back = m.past ? '<p class="ro-meta">Game ' + m.past.n + " of " + m.past.total + ' · <a class="ro-back" href="#roster/depth/' + esc(key) + '">Back to the latest chart</a></p>'
+             : m.full ? '<p class="ro-meta"><a class="ro-back" href="#roster/depth/' + esc(key) + '">Fold it away</a></p>' : "";
+    var head = '<section class="card ro-head' + (m.past ? " is-past" : "") + '"><h2 class="ro-title">' + esc(d.title || "Depth Chart") + "</h2>" +
+               '<p class="ro-meta">Official depth chart · ' + external(d.source.url, d.source.label) + "</p>" + back +
+               (open && !m.past ? '<p class="ro-meta">' + open + (open === 1 ? " starting job" : " starting jobs") + " still open</p>" : "") +
                "</section>";
     if (m.field && (m.field.offense || m.field.defense) && Suite.depthField) return fieldView(m, d, head);
-    return head + unitSeg("depth", units, key) +
+    return head + unitSeg("depth", units, key, m.suffix) +
            '<div class="ro-unit" role="region" aria-label="' + esc(unit.unit + " depth chart") + '">' +
              unit.slots.map(function (s) { return spotCard(s, m.notes); }).join("") + "</div>" +
-           history(m.history);
+           history(m.history, key, showing(m));
   }
 
   // ---- Roster ----------------------------------------------------------------
