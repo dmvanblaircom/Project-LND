@@ -45,9 +45,13 @@ def declares(t, *keys):
 # Game notes: the two whole readings, and every team that declares the
 # pronunciation-only reading with where its notes are (F4, from batch 1 on).
 SAY = [t for t in ALL if (teamconfig.load(t).get("sources", {}).get("official") or {}).get("notesReads") == ["pronounce"]]
-ok(with_kind["depth"] == ["notre-dame"] and with_kind["notes"] == sorted(["notre-dame", "ohio-state"] + SAY) and with_kind["beatNews"] == ALL,
+# Depth charts: Notre Dame from its media index, and every team that declares
+# its game notes as the chart's source (F4a, from 2026-12-12)
+CHARTS = [t for t in ALL if (teamconfig.load(t).get("sources", {}).get("official") or {}).get("depthNotes")]
+ok(with_kind["depth"] == sorted(["notre-dame"] + CHARTS) and len(CHARTS) >= 7 and
+   with_kind["notes"] == sorted(["notre-dame", "ohio-state"] + SAY) and with_kind["beatNews"] == ALL,
    "the workflow's loops run for the teams that declare each kind - every team's beat news, the game notes of the two read whole "
-   "and of the %d read for pronunciations, one depth chart: %s" % (len(SAY), with_kind))
+   "and of the %d read for pronunciations, the depth charts of Notre Dame and the %d read from their notes: %s" % (len(SAY), len(CHARTS), with_kind))
 ok(len(SAY) >= 7 and all(declares(t, "sources", "official", "notesIndex") and declares(t, "sources", "official", "notesLink") and
                          declares(t, "sources", "espn", "teamId") for t in SAY),
    "each of them declares its notes page, its own link's label and the roster that referees the names: %s" % SAY)
