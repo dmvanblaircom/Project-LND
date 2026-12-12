@@ -41,10 +41,13 @@ import teamconfig  # noqa: E402
 from official_depth import fetch, pdf_url, request  # noqa: E402
 import notes_survey as ns  # noqa: E402
 
+CHART_EXTRA, NOTES_SEEN = {}, {}
 ANCHOR = re.compile(r'<a\b[^>]*\bhref="([^"]+)"[^>]*>(.*?)</a>', re.S | re.I)
 DEPTH_LINK = re.compile(r"depth[\s_-]*chart|depthchart|two[\s-]*deep", re.I)
 POS = re.compile(r"^(?:QB|RB|TB|FB|HB|WR|XWR|ZWR|SWR|TE|Y|LT|LG|C|RG|RT|OT|OG|OL|DE|DT|NT|NG|DL|EDGE|JACK|BUCK|STAR|SPUR|OLB|ILB|MLB|LB|WLB|SLB|MLB|MIKE|WILL|SAM|NICKEL|NB|NKL|CB|LCB|RCB|BC|FS|SS|S|ROV|PK|K|P|LS|SN|KR|PR|KO|H|HOLD|X|Z|SLOT)\b[\s.:/-]", re.I)
-ESPN_DEPTH = "https://sports.core.api.espn.com/v2/sports/football/leagues/college-football/seasons/%d/teams/%s/depthcharts"
+ESPN_DEPTH = ["https://sports.core.api.espn.com/v2/sports/football/leagues/college-football/seasons/%(season)d/teams/%(id)s/depthcharts",
+              "https://sports.core.api.espn.com/v2/sports/football/leagues/college-football/teams/%(id)s/depthcharts",
+              "https://site.web.api.espn.com/apis/site/v2/sports/football/college-football/teams/%(id)s/depthcharts"]
 
 
 def get_json(url):
@@ -54,13 +57,23 @@ def get_json(url):
 
 def espn(team_id, season):
     """ESPN's depth chart for the team: (status, positions, players, groups)."""
-    url = ESPN_DEPTH % (season, team_id)
-    try:
-        d = get_json(url)
-    except urllib.error.HTTPError as e:
-        return {"status": e.code}
-    except Exception as e:  # noqa: BLE001
-        return {"status": type(e).__name__}
+    tried = []
+    for u in ESPN_DEPTH:
+        url = u % {"season": season, "id": team_id}
+        try:
+            d = get_json(url)
+            break
+        except urllib.error.HTTPError as e:
+            body = ""
+            try:
+                body = re.sub(r"\s+", " ", e.read(300).decode("utf-8", "replace"))[:120]
+            except Exception:  # noqa: BLE001
+                pass
+            tried.append("%s %s" % (e.code, body))
+        except Exception as e:  # noqa: BLE001
+            tried.append(type(e).__name__)
+    else:
+        return {"status": " | ".join(tried)}
     items = d.get("items") or []
     groups, positions, players = [], 0, 0
     for it in items:
@@ -106,15 +119,19 @@ def chart_page(pdf):
     if data[:5] != b"%PDF-":
         raise ValueError("not a PDF")
     pages = PdfReader(io.BytesIO(data)).pages
-    best = None
+    best, mentions, most = None, [], (0, None)
     for i, p in enumerate(pages):
         text = p.extract_text() or ""
-        if not re.search(r"depth|two[\s-]*deep", text, re.I):
-            continue
         lines = [x.strip() for x in text.splitlines() if x.strip()]
         n = sum(1 for x in lines if POS.match(x + " "))
+        if n > most[0]:
+            most = (n, i + 1)
+        if not re.search(r"depth\s*chart|two[\s-]*deep", text, re.I):
+            continue
+        mentions.append(i + 1)
         if n >= 12 and (not best or n > best[1]):
             best = (i + 1, n, [x[:90] for x in lines[:6]], len(pages))
+    CHART_EXTRA[pdf] = {"mentions": mentions[:8], "most_pos": most}
     return best if best else (None, 0, [], len(pages))
 
 
@@ -127,6 +144,7 @@ def notes_doc(team, cfg):
     data, final, _ = fetch(url, 3_000_000)
     page = data.decode("utf-8", "replace")
     links = ns.note_links(page, final)
+    NOTES_SEEN[team] = "%d notes links on %s" % (len(links), final)
     who = ns.REG.get(team, ())
     season = [x for x in links if not x[0] or ns.SEASON_FROM <= x[0] <= ns.TODAY]
     mine = [x for x in season if ns.own(x[1], who)]
@@ -170,9 +188,12 @@ def survey(team, season):
             try:
                 row["notes_chart"] = chart_page(pdf)
             except ValueError:
-                row["notes_chart"] = chart_page(pdf_url(doc[1]))
+                pdf = pdf_url(doc[1])
+                row["notes_chart"] = chart_page(pdf)
+            row["notes_extra"] = CHART_EXTRA.get(pdf)
         except Exception as e:  # noqa: BLE001
             row["notes_error"] = "%s: %s" % (type(e).__name__, str(e)[:80])
+    row["notes_seen"] = NOTES_SEEN.get(team)
     return row
 
 
@@ -212,8 +233,13 @@ def main():
             c = r.get("notes_chart") or (None, 0, [], None)
             print("   notes    %s %s" % (r.get("notes_day") or "(undated)", r["notes_url"]))
             print("   chart    %s" % ("page %s of %s, %s position lines" % (c[0], c[3], c[1]) if c[0] else "none found in %s pages" % c[3]))
+            x = r.get("notes_extra") or {}
+            if x:
+                print("   pages    'depth chart' on %s; most position lines: %s on page %s" % (x.get("mentions") or "none", x["most_pos"][0], x["most_pos"][1]))
             for line in c[2]:
                 print("      | %s" % line)
+        elif r.get("notes_seen"):
+            print("   notes    none picked (%s)" % r["notes_seen"])
         if r.get("notes_error"):
             print("   notes!   %s" % r["notes_error"])
 
