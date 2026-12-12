@@ -101,13 +101,14 @@ var LEAGUE_FORMATIONS = {
 
   // ---- defense ----
 
-  // 4-2-5 nickel, two high, the ball on the left hash (boundary left, field
-  // right): four down linemen, two linebackers at five yards, the nickel
-  // to the field over the slot, a corner at each side at seven, and a
-  // boundary and a field safety at twelve. Notre Dame's official chart:
-  // DE, DT, DT, DE, WILL, MIKE, NICKEL, CB, BOUND, FIELD, CB.
+  // 4-2-5 nickel, two high, the ball in the middle as the offense's is
+  // (David, 2026-12-11: on the hash it read lopsided): four down linemen,
+  // two linebackers at five yards, the nickel over the slot, a corner over
+  // each wide receiver at seven, and two safeties at twelve, each just
+  // outside a hash. Notre Dame's official chart: DE, DT, DT, DE, WILL,
+  // MIKE, NICKEL, CB, BOUND, FIELD, CB.
   "4-2-5": {
-    unit: "defense", label: "4-2-5 nickel", ball: "left-hash",
+    unit: "defense", label: "4-2-5 nickel", ball: "middle",
     spots: [
       { id: "de-l",  tag: "DE",     fill: ["DE#1"],     x: -4.2, y: 1 },
       { id: "dt-l",  tag: "DT",     fill: ["DT#1"],     x: -0.7, y: 1 },
@@ -115,11 +116,11 @@ var LEAGUE_FORMATIONS = {
       { id: "de-r",  tag: "DE",     fill: ["DE#2"],     x: 4.6,  y: 1 },
       { id: "will",  tag: "WILL",   fill: ["WILL#1"],   x: -2.2, y: 5 },
       { id: "mike",  tag: "MIKE",   fill: ["MIKE#1"],   x: 2.2,  y: 5 },
-      { id: "nb",    tag: "NICKEL", fill: ["NICKEL#1", "STAR#1"], x: 14, y: 5 },
-      { id: "cb-b",  tag: "CB",     fill: ["CB#1"],     x: -11,  y: 7 },
-      { id: "cb-f",  tag: "CB",     fill: ["CB#2"],     x: 23,   y: 7 },
-      { id: "s-b",   tag: "S",      fill: ["BOUND#1", "FS#1"],  x: -3, y: 12 },
-      { id: "s-f",   tag: "S",      fill: ["FIELD#1", "SS#1"],  x: 13.5, y: 12 }
+      { id: "nb",    tag: "NICKEL", fill: ["NICKEL#1", "STAR#1"], x: 10, y: 5 },
+      { id: "cb-b",  tag: "CB",     fill: ["CB#1"],     x: -17,  y: 7 },
+      { id: "cb-f",  tag: "CB",     fill: ["CB#2"],     x: 17,   y: 7 },
+      { id: "s-b",   tag: "S",      fill: ["BOUND#1", "FS#1"],  x: -8.5, y: 12 },
+      { id: "s-f",   tag: "S",      fill: ["FIELD#1", "SS#1"],  x: 8.5, y: 12 }
     ]
   }
 };
