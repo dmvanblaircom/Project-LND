@@ -116,12 +116,15 @@ var FILE = { post: "espn-schedule-nd-2025-post.json", schedule: "espn-schedule.j
   var held = await p.evaluate(function () {
     var m = document.getElementById("main"), i = document.getElementById("pullRefresh"), bar = document.getElementById("appBar");
     var ib = i.getBoundingClientRect(), mark = i.querySelector(".pull-mark").getBoundingClientRect();
-    return { t: m.style.transform, top: Math.round(ib.top), bar: Math.round(bar.getBoundingClientRect().bottom), h: Math.round(ib.height),
+    return { inFlow: i.nextElementSibling === m && getComputedStyle(i).position !== "fixed",
+             top: Math.round(ib.top), bar: Math.round(bar.getBoundingClientRect().bottom), h: Math.round(ib.height),
              markIn: mark.top >= ib.top - 0.5 && mark.bottom <= ib.bottom + 0.5, page: Math.round(m.getBoundingClientRect().top), bottom: Math.round(ib.bottom) };
   });
-  ok(/translateY\(52px\)/.test(held.t), "the whole page holds down while it refreshes (" + held.t + ")");
-  ok(held.top === held.bar && held.h === 52 && held.markIn && held.page >= held.bottom - 1,
-     "the ring sits in the gap under the header, and the page starts below it (gap " + held.top + "-" + held.bottom + ", page " + held.page + ")");
+  // in the page itself, not placed on the screen: on an iPhone a fixed strip
+  // measured from the header landed in the middle of the hero (2026-12-12)
+  ok(held.inFlow, "the gap is part of the page, right before the screen - nothing fixed or measured");
+  ok(held.top === held.bar && held.h === 52 && held.markIn && held.page === held.bottom,
+     "the whole page holds down 52px while it refreshes, the ring in the gap under the header (gap " + held.top + "-" + held.bottom + ", page from " + held.page + ")");
   await p.waitForTimeout(500);
   var after = snap(h.counts);
   ok(more(after, before, "schedule") === 1 && more(after, before, "news") === 1 && more(after, before, "team") === 1,
@@ -180,7 +183,7 @@ var FILE = { post: "espn-schedule-nd-2025-post.json", schedule: "espn-schedule.j
   ok((before.summary || 0) >= 1, "(the game's summary was loaded on entry)");
   await drag(g.page, [195], down(320, 470)); await g.page.waitForTimeout(900);
   ok(more(snap(g.counts), before, "summary") >= 1, "a pull asks for the open game's summary again (it was kept five minutes)");
-  ok(await g.page.evaluate(function () { return getComputedStyle(document.documentElement).overscrollBehaviorY; }) === "contain",
+  ok(await g.page.evaluate(function () { return getComputedStyle(document.documentElement).overscrollBehaviorY; }) === "none",
      "the browser's own pull-to-reload is off, so the app is not reloaded under the pull");
   await g.ctx.close();
 
