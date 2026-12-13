@@ -1,7 +1,16 @@
 {
  "team": "indiana",
- "updated": "2026-12-13T10:37:53.859929+00:00",
+ "updated": "2026-12-13T14:07:54.269863+00:00",
  "items": [
+  {
+   "title": "Hep's Talk: Indiana football wins Big Ten Championship, plays at BYU in CFP first round",
+   "link": "https://www.idsnews.com/article/2026/12/indiana-football-podcast-college-football-playoff-first-round-byu",
+   "source": "Indiana Daily Student",
+   "summary": "<figure><div class=\"embed-code\"><iframe data-testid=\"embed-iframe\" style=\"border-radius:12px\" src=\"https://open.spotify.com/embed/episode/1JXrsCEW7vdepD3LYKTfN6/video?utm_source=generator&amp;si=b7e5f77c092640ed\" width=\"624\" height=\"351\" frameborder=\"0\" allowfullscreen=\"\" allow=\"autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture\" loading=\"lazy\"></iframe></div><figcaption>The Indiana Daily Student's football beat reporters talk about the Hoosiers' 31-21 victory over UCLA in the Big Ten Championship and their No. 9 seed in the College Football Playoff. They also preview a",
+   "image": "https://snworksceo.imgix.net/ids/3dbfed3b-b7c4-4b17-8eb2-acdafd27ffb0.sized-1000x1000.png?w=800&h=800",
+   "sourceLogo": null,
+   "published": "2026-12-13T14:00:00+00:00"
+  },
   {
    "title": "Players\u2019 Perspective: Bryce Lindsay and Markus Burton discuss Indiana\u2019s win over UCF",
    "link": "https://on3.com/teams/indiana-hoosiers/news/players-perspective-bryce-lindsay-and-markus-burton-discuss-indianas-win-over-ucf/",
@@ -496,15 +505,6 @@
    "image": "https://snworksceo.imgix.net/ids/27013a5d-d95b-4017-8afb-d8f029014936.sized-1000x1000.jpg?w=800&h=800",
    "sourceLogo": null,
    "published": "2026-12-02T19:13:39+00:00"
-  },
-  {
-   "title": "Hep's Talk: Indiana football sneaks into Big Ten Championship, finishes 10-2 in regular season",
-   "link": "https://www.idsnews.com/article/2026/12/indiana-football-podcast-college-football-playoff-rankings-big-ten-championship",
-   "source": "Indiana Daily Student",
-   "summary": "<figure><div class=\"embed-code\"><iframe data-testid=\"embed-iframe\" style=\"border-radius:12px\" src=\"https://open.spotify.com/embed/episode/7hFUaFE2ormTnLiPQyFehJ/video?utm_source=generator&amp;si=184323d63ab9449f\" width=\"624\" height=\"351\" frameborder=\"0\" allowfullscreen=\"\" allow=\"autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture\" loading=\"lazy\"></iframe></div><figcaption>The Indiana Daily Student's football beat discusses the Hoosiers' 10-2 regular season, their berth in the Big Ten Championship against UCLA at Lucas Oil Stadium in Indianapolis on Saturday and potential",
-   "image": "https://snworksceo.imgix.net/ids/3dbfed3b-b7c4-4b17-8eb2-acdafd27ffb0.sized-1000x1000.png?w=800&h=800",
-   "sourceLogo": null,
-   "published": "2026-12-02T19:01:18+00:00"
   }
  ]
 }
