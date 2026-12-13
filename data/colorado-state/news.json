@@ -1,6 +1,6 @@
 {
  "team": "colorado-state",
- "updated": "2026-12-13T22:37:55.505306+00:00",
+ "updated": "2026-12-13T23:07:54.275626+00:00",
  "items": [
   {
    "title": "Breaking: CSU football to hire Brent Vigen as next head coach",
@@ -10,6 +10,15 @@
    "image": "https://collegian.com/wp-content/uploads/2022/09/09.10.22_footbalVsMiddleTennesee_Rindurkar_0391.jpg",
    "sourceLogo": null,
    "published": "2026-12-13T22:29:12+00:00"
+  },
+  {
+   "title": "Rams Turn To Vigen To Lead Football Program",
+   "link": "https://csurams.com/news/2026/12/13/rams-turn-to-vigen-to-lead-football-program",
+   "source": "Colorado State Athletics",
+   "summary": "<img alt=\"Welcome Brett Vigen\" src=\"https://csurams.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/13/Welcome_Brent_Vigen_-_16_x_9.jpg\" /><br /><br />Veteran coach brings championship pedigree to Fort Collins",
+   "image": "https://csurams.com/images/2026/12/13/Welcome_Brent_Vigen_-_16_x_9.jpg?width=800",
+   "sourceLogo": "https://csurams.com/favicon.ico",
+   "published": "2026-12-13T22:24:00+00:00"
   },
   {
    "title": "Mora, Weber deny allegations made by CSU; university releases new documentation",
@@ -172,15 +181,6 @@
    "image": "https://csurams.com/images/2026/11/24/captains2.jpg?width=800",
    "sourceLogo": "https://csurams.com/favicon.ico",
    "published": "2026-11-25T19:00:00+00:00"
-  },
-  {
-   "title": "Tracy Named Broyles Award Nominee",
-   "link": "https://csurams.com/news/2026/11/24/football-tracy-named-broyles-award-nominee",
-   "source": "Colorado State Athletics",
-   "summary": "<img alt=\"Pryce Tracy\" src=\"https://csurams.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/24/tracy_WEB.jpg\" /><br /><br />First-year offensive coordinator has guided Colorado State to one of the nation's most improved offenses.",
-   "image": "https://csurams.com/images/2026/11/24/tracy_WEB.jpg?width=800",
-   "sourceLogo": "https://csurams.com/favicon.ico",
-   "published": "2026-11-24T20:00:00+00:00"
   }
  ]
 }
