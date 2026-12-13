@@ -1,6 +1,6 @@
 {
  "team": "indiana",
- "updated": "2026-12-13T15:37:59.159706+00:00",
+ "updated": "2026-12-13T17:07:58.573615+00:00",
  "items": [
   {
    "title": "Hep's Talk: Indiana football wins Big Ten Championship, plays at BYU in CFP first round",
@@ -19,6 +19,15 @@
    "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/12134559/image-157.png",
    "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
    "published": "2026-12-12T19:46:46+00:00"
+  },
+  {
+   "title": "FOOTBALL GAMEDAY: at BYU (College Football Playoff First Round)",
+   "link": "https://iuhoosiers.com/news/2026/12/12/football-gameday-at-byu-college-football-playoff-first-round",
+   "source": "Indiana Athletics",
+   "summary": "<img alt=\"Generic | Logo | Indiana\" src=\"https://iuhoosiers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/13/20261205_FB_B1GChampionship_UCLA_DRM_0003.jpg\" /><br /><br />",
+   "image": "https://iuhoosiers.com/images/2026/12/13/20261205_FB_B1GChampionship_UCLA_DRM_0003.jpg?width=800",
+   "sourceLogo": "https://iuhoosiers.com/favicon.ico",
+   "published": "2026-12-12T15:00:00+00:00"
   },
   {
    "title": "Cignetti Talks BYU Challenge and CFP Committee Decision on B1G Live",
@@ -469,15 +478,6 @@
    "image": "https://iuhoosiers.com/images/2026/9/29/20260912_FB_LMD_0099_1_ELWye.jpg?width=800",
    "sourceLogo": "https://iuhoosiers.com/favicon.ico",
    "published": "2026-12-04T00:00:00+00:00"
-  },
-  {
-   "title": "\u2018Full Steam Ahead\u2019 \u2013 Hoosiers Dialed in for Big Ten Title Opportunity",
-   "link": "https://iuhoosiers.com/news/2026/12/3/football-full-steam-ahead-hoosiers-dialed-in-for-big-ten-title-opportunity",
-   "source": "Indiana Athletics",
-   "summary": "<img alt=\"Charlie Becker | Action | Celebration\" src=\"https://iuhoosiers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/3/20261031_FB_Minnesota_LJM_00140.jpg\" /><br /><br />",
-   "image": "https://iuhoosiers.com/images/2026/12/3/20261031_FB_Minnesota_LJM_00140.jpg?width=800",
-   "sourceLogo": "https://iuhoosiers.com/favicon.ico",
-   "published": "2026-12-03T12:00:00+00:00"
   },
   {
    "title": "Indiana football flips former SMU commit Elijajuan Houston",
