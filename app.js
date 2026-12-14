@@ -2948,28 +2948,38 @@ if(navigator.serviceWorker){
 // What a refresh came to, in one word (David, 2026-12-14: "The app should
 // just say updated or not updated and make the decision for what's needed to
 // be updated behind the scenes. Partly updated reads as something broke").
-// Updated: everything the screen in front of the fan is about came back
-// fresh. Not updated: something it shows is still the last copy - and that
-// screen's own "may be outdated" line says so too. A source that only feeds
-// another screen (news, while on Game) refreshes quietly; if it misses, that
-// screen says so when the fan gets there, not this one.
+// Updated: what the screen in front of the fan shows is fresh. Where the
+// screen keeps its own freshness - the "may be outdated" line under the
+// header - its verdict decides, so the two can never disagree (Codex, #325:
+// Home's headlines, Around's selected rating); elsewhere, the sources the
+// screen is about (REFRESH_NEEDS). A source that only feeds another screen
+// refreshes quietly; if it misses, that screen says so when the fan gets
+// there, not this one.
 var REFRESH_NEEDS={
-  home: ["team", "schedule", "scoreboard"],
   game: ["schedule", "summary", "scoreboard"],
-  schedule: ["schedule", "summary"],
-  top25: ["scoreboard", "rankings"],
   outlook: ["fpi", "schedule"],
-  roster: ["roster", "depth", "availability"],
-  news: ["news"],
   stats: ["stats", "players"]
 };
+function freshSourcesFor(screen){
+  try {
+    if(screen==="home"){ var g=heroGame(); return homeSources(!!(g && TeamOS.game.underWay(g))); }
+    if(screen==="top25") return top25Sources();
+    if(screen==="schedule") return scheduleSources();
+    if(screen==="news") return newsFreshSources();
+    if(screen==="roster"){ var v=Suite.nav.current().view || (rosterViews()[0] || {}).id; return rosterFreshSources(v); }
+  } catch(e){ /* a screen not yet drawn: judged by its sources below */ }
+  return null;
+}
 function refreshResult(outcomes, screen){
-  var needs=(REFRESH_NEEDS[screen] || ["team", "schedule"]).concat(["refresh"]);   // "refresh": the refresh itself failed
-  var missed=outcomes.filter(function(o){
+  var sources=screen ? freshSourcesFor(screen) : null;
+  var needs=(sources ? sources.filter(function(x){ return !x.optional; }).map(function(x){ return x.key; })
+                     : (REFRESH_NEEDS[screen] || ["team", "schedule"])).concat(["refresh"]);   // "refresh": the refresh itself failed
+  var missed=outcomes.some(function(o){
     return needs.indexOf(o.key)>-1 && !(o.outcome==="network" || o.outcome==="current");
-  }).length;
+  });
+  var stale=sources ? TeamOS.freshness.summary(sources, { now:new Date(), online:true }).state!=="fresh" : false;
   var t=new Date().toLocaleTimeString([],{hour:"numeric",minute:"2-digit"});
-  if(!missed) return { ok:true, say:"Data refreshed.", note:"Refreshed at "+t+"." };
+  if(!missed && !stale) return { ok:true, say:"Data refreshed.", note:"Refreshed at "+t+"." };
   return { ok:false, say:"Couldn\u2019t refresh. Showing the last data this device saw.",
            note:"Couldn\u2019t refresh at "+t+". Showing the last data this device saw." };
 }

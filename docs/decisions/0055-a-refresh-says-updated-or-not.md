@@ -13,17 +13,17 @@ A refresh (pull to refresh, or Settings' Refresh Data) reports one of two outcom
 
 There is no "partly updated."
 
-## What each screen is about (`REFRESH_NEEDS` in `app.js`)
+## What each screen is about
+
+One rule: a refresh counts as updated when the screen's own "may be outdated" line would stay quiet. A refresh never says "Couldn't update" about data the screen doesn't show, and never says "Updated" while that screen's own line says it's out of date.
+
+- **Screens with their own freshness line** (Home, Schedule, Around, Roster, News): the refresh asks that line. It uses the same sources the line does, so Home counts its news (The Wire, Latest News), and Around counts the rating the fan has open (FPI or SP+). Sources a screen marks optional (Home's weather, say) don't count.
+- **Screens without one** use `REFRESH_NEEDS` in `app.js`:
 
 | Screen | Must come back fresh |
 |---|---|
-| Home | team status, schedule, scores |
 | Game | schedule, the game's summary, scores |
-| Schedule | schedule, the open game's summary |
-| Around | scores, rankings |
 | Season Outlook | ratings, schedule |
-| Roster | roster, depth chart, availability |
-| News | news |
 | Stats | team and player stats |
 | anything else (Settings, More) | team status, schedule |
 
@@ -38,4 +38,4 @@ The partial outcome of the October refresh design ("Some data refreshed. N sourc
 - `tools/pullcheck.js`: on Game, a failed summary reads "Couldn't update"; failed news reads "Updated."
 - `tools/moreflowcheck.js`: on Settings, other sources missing still reads "Data refreshed."
 - `tools/notescheck.js`: reads each source's outcome from `window.__refreshOutcomes`, which the words no longer carry.
-- `tools/appreviewcheck.js`: a refresh that throws still ends, and says it could not refresh.
+- `tools/appreviewcheck.js`: a refresh that throws still ends, and says it could not refresh. Home with fresh data is Updated; Home with news missing is not; Home missing only its optional weather is; Around with its open rating missing is not; Game ignores news.

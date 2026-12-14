@@ -159,9 +159,13 @@ var FILE = { post: "espn-schedule-nd-2025-post.json", schedule: "espn-schedule.j
   ok(await p.evaluate(function () { return scrollY; }) > 0, "(the page is scrolled down)");
   await drag(p, [195], down(320, 470)); await p.waitForTimeout(600);
   ok(more(snap(h.counts), before, "schedule") === 0, "a pull with the page scrolled down: that is the page scrolling");
-  await p.evaluate(function () { scrollTo(0, 0); });
+  await p.evaluate(function () { scrollTo(0, 0); }); await p.waitForTimeout(100);
 
   console.log("one at a time");
+  // The answers take 1.5s here, not 0.4s: the second pull, the move to
+  // Settings and the button press must all land while the first refresh is
+  // still out, and on a slow run 0.4s was not enough (2026-12-14)
+  Object.keys(FILE).forEach(function (k) { h.ctl.delays[k] = 1500; });
   before = snap(h.counts);
   await drag(p, [195], down(320, 470));
   await drag(p, [195], down(320, 470));
@@ -172,7 +176,8 @@ var FILE = { post: "espn-schedule-nd-2025-post.json", schedule: "espn-schedule.j
   // would wait for the button to stop being redrawn, i.e. for it to finish)
   ok(await p.evaluate(function () { var b = document.querySelector("#screenSettings [data-refresh]"); b.click(); return document.getElementById("pullRefresh").className; }).then(function (c) { return /is-refreshing/.test(c); }),
      "(Refresh Data pressed while the pull's refresh is under way)");
-  await p.waitForTimeout(1900);
+  await p.waitForFunction(function () { return !/is-refreshing/.test(document.getElementById("pullRefresh").className); }, null, { timeout: 8000 }).catch(function () {});
+  await p.waitForTimeout(300);
   ok(more(snap(h.counts), before, "schedule") === 1, "a second pull, and Refresh Data pressed meanwhile, join it: one request");
   await h.ctx.close();
 
