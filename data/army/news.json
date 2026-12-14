@@ -1,7 +1,16 @@
 {
  "team": "army",
- "updated": "2026-12-14T22:07:50.505690+00:00",
+ "updated": "2026-12-14T23:07:57.201890+00:00",
  "items": [
+  {
+   "title": "Monday Morning QB \u2013 Navy",
+   "link": "https://on3.com/sites/go-black-knights/news/monday-morning-qb-navy/",
+   "source": "GoBlackKnights",
+   "summary": "This is premium content.",
+   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/14163402/2026-12-12T230615Z_1144172787_MT1USATODAY30578892_RTRMADP_3_NCAA-FOOTBALL-NAVY-AT-ARMY.jpg",
+   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
+   "published": "2026-12-14T22:39:06+00:00"
+  },
   {
    "title": "Jeff Monken Named Paul \u201cBear\u201d Bryant National Coach of the Week",
    "link": "https://goarmywestpoint.com/news/2026/12/14/football-jeff-monken-named-paul-bear-bryant-national-coach-of-the-week",
@@ -217,15 +226,6 @@
    "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/11/18203647/2026-10-23T022027Z_1687756323_MT1USATODAY30158797_RTRMADP_3_NCAA-FOOTBALL-EAST-CAROLINA-AT-MEMPHIS.jpg",
    "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
    "published": "2026-11-19T02:43:34+00:00"
-  },
-  {
-   "title": "What to Expect: Army vs. East Carolina",
-   "link": "https://on3.com/sites/go-black-knights/news/what-to-expect-army-vs-east-carolina/",
-   "source": "GoBlackKnights",
-   "summary": "Senior Day at Michie Stadium. Bowl eligibility on the line. Saturday, Nov. 21, 12:00 p.m. ET, CBS Sports Network. Army (5-4, 4-2 American) returns from its bye week with bowl eligibility within reach. One win in its final three games would secure a postseason berth for the third consecutive season, beginning with Saturday\u2019s Senior Day [&#8230;]",
-   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/11/18201559/2026-10-23T013005Z_320548676_MT1USATODAY30158796_RTRMADP_3_NCAA-FOOTBALL-EAST-CAROLINA-AT-MEMPHIS-1-e1795054693236.jpg",
-   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
-   "published": "2026-11-19T02:19:35+00:00"
   }
  ]
 }

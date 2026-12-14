@@ -3,13 +3,13 @@
  "team": "texas-tech",
  "capability": "depth",
  "tier": "official",
- "sourceUrl": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/texastech.com/documents/2026/11/30/2026_Texas_Tech_Game_Notes_-_GM13_-_Utah.pdf",
- "pdf": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/texastech.com/documents/2026/11/30/2026_Texas_Tech_Game_Notes_-_GM13_-_Utah.pdf",
+ "sourceUrl": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/texastech.com/documents/2026/12/14/2026_Texas_Tech_Game_Notes_-_GM14_-_Miami.pdf",
+ "pdf": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/texastech.com/documents/2026/12/14/2026_Texas_Tech_Game_Notes_-_GM14_-_Miami.pdf",
  "sourceLabel": "texastech.com",
- "publishedAt": "2026-11-30",
- "title": "Depth chart - vs Utah",
- "game": "vs Utah",
- "fetchedAt": "2026-12-12T11:31:13.244323+00:00",
+ "publishedAt": "2026-12-14",
+ "title": "Depth chart - at Miami",
+ "game": "at Miami",
+ "fetchedAt": "2026-12-14T23:09:46.030265+00:00",
  "units": [
   {
    "unit": "Offense",
@@ -601,7 +601,7 @@
        "players": [
         {
          "no": "18",
-         "name": "S’Vioarean Martin",
+         "name": "S'Vioarean Martin",
          "cl": "Fr."
         }
        ]
@@ -929,5 +929,16 @@
    ]
   }
  ],
- "changes": []
+ "changes": [
+  {
+   "kind": "enters",
+   "name": "S'Vioarean Martin",
+   "text": "S'Vioarean Martin enters the depth chart at CB 1, second team"
+  },
+  {
+   "kind": "leaves",
+   "name": "S’Vioarean Martin",
+   "text": "S’Vioarean Martin is off the depth chart"
+  }
+ ]
 }
