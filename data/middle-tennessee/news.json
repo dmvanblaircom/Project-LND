@@ -1,7 +1,16 @@
 {
  "team": "middle-tennessee",
- "updated": "2026-12-13T23:08:00.932531+00:00",
+ "updated": "2026-12-14T16:08:09.314108+00:00",
  "items": [
+  {
+   "title": "Browne honored by AFCA",
+   "link": "https://goblueraiders.com/news/2026/12/14/football-browne-honored-by-afca",
+   "source": "Middle Tennessee Athletics",
+   "summary": "<img alt=\"Christopher Browne\" src=\"https://goblueraiders.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/chris_browne_35under35_16x9.png\" /><br /><br />WACO, Tex. - The AFCA 35 Under 35 Coaches Leadership Institute, presented by Riddell InSite Analytics, announced its 2027 participants and Middle Tennessee's Christopher Browne was on the list.",
+   "image": "https://goblueraiders.com/images/2026/12/12/chris_browne_35under35_16x9.png?width=800",
+   "sourceLogo": "https://goblueraiders.com/favicon.ico",
+   "published": "2026-12-14T16:00:00+00:00"
+  },
   {
    "title": "Gagliano to enter transfer portal, will not play in Myrtle Beach Bowl",
    "link": "https://goblueraiders.com/news/2026/12/12/football-gagliano-to-enter-transfer-portal-will-not-play-in-myrtle-beach-bowl",
@@ -100,15 +109,6 @@
    "image": "https://goblueraiders.com/images/2026/11/21/FB-SH-Recap.png?width=800",
    "sourceLogo": "https://goblueraiders.com/favicon.ico",
    "published": "2026-11-22T01:04:00+00:00"
-  },
-  {
-   "title": "Blue Raiders go for bowl eligibility at Sam Houston Saturday",
-   "link": "https://goblueraiders.com/news/2026/11/20/football-blue-raiders-go-for-bowl-eligibility-at-sam-houston-saturday",
-   "source": "Middle Tennessee Athletics",
-   "summary": "<img alt=\"Sam Houston Preview\" src=\"https://goblueraiders.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/19/Sam_Houston_Preview.png\" /><br /><br />",
-   "image": "https://goblueraiders.com/images/2026/11/19/Sam_Houston_Preview.png?width=800",
-   "sourceLogo": "https://goblueraiders.com/favicon.ico",
-   "published": "2026-11-20T18:00:00+00:00"
   }
  ]
 }
