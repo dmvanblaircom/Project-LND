@@ -95,11 +95,39 @@ console.log("a tick whose schedule poll failed still brings its scoreboard to Ho
   var ctx = vm.createContext({ Date: Date, MORE: { p: null, refreshing: false, result: null },
     paintMore: function () { painted++; },
     refreshAll: function () { return Promise.reject(new Error("a renderer threw")); } });
-  run(ctx, ["refreshResult", "manualRefresh"]);
+  run(ctx, ["refreshResult", "manualRefresh"], constant("REFRESH_NEEDS"));
   return ctx.manualRefresh().then(function (r) {
     ok(ctx.MORE.p === null && ctx.MORE.refreshing === false, "the refresh ended: Refresh Data and pull to refresh work again");
     ok(/Couldn.t refresh/.test(r.say), "and it says it could not refresh (" + r.say + ")");
   }, function () { ok(false, "manualRefresh rejected; the refresh never ends"); });
+}).then(function () {
+  // One word, and the screen's own: where a screen keeps its freshness (the
+  // "may be outdated" line), that verdict decides (Codex, #325)
+  console.log("a refresh is judged by the screen's own freshness");
+  var now = Date.now(), FRESH = require("fs").readFileSync(require("path").join(__dirname, "..", "teamos", "freshness.js"), "utf8");
+  function judge(screen, sources, outcomes) {
+    var ctx = vm.createContext({ Date: Date, Suite: { nav: { current: function () { return { screen: screen, view: null }; } } },
+      heroGame: function () { return null; }, homeSources: function () { return sources; }, top25Sources: function () { return sources; },
+      scheduleSources: function () { return sources; }, newsFreshSources: function () { return sources; },
+      rosterFreshSources: function () { return sources; }, rosterViews: function () { return [{ id: "depth" }]; } });
+    vm.runInContext(FRESH, ctx);
+    ctx.TeamOS.game = { underWay: function () { return false; } };
+    run(ctx, ["freshSourcesFor", "refreshResult"], constant("REFRESH_NEEDS"));
+    return ctx.refreshResult(outcomes, screen);
+  }
+  var ok3 = [{ key: "team", outcome: "network" }, { key: "schedule", outcome: "network" }, { key: "scoreboard", outcome: "network" }];
+  var homeFresh = [{ key: "schedule", fetchedAt: now, maxAgeMs: 12 * 36e5 }, { key: "news", fetchedAt: now, maxAgeMs: 24 * 36e5 }];
+  var homeNewsOld = [{ key: "schedule", fetchedAt: now, maxAgeMs: 12 * 36e5 }, { key: "news", fetchedAt: now - 1e3, cached: true }];
+  ok(judge("home", homeFresh, ok3.concat([{ key: "news", outcome: "network" }])).ok === true, "Home, everything it shows fresh: Updated");
+  ok(judge("home", homeNewsOld, ok3.concat([{ key: "news", outcome: "failed" }])).ok === false,
+     "Home, its headlines still the last copy: Couldn't update - as its own outdated line says");
+  ok(judge("home", homeFresh.concat([{ key: "weather", optional: true, missing: true }]), ok3.concat([{ key: "weather", outcome: "failed" }])).ok === true,
+     "Home, only an optional source (the weather) missed: Updated");
+  var rating = [{ key: "sp-plus", fetchedAt: now - 1e3, cached: true }];
+  ok(judge("top25", rating, [{ key: "scoreboard", outcome: "network" }, { key: "sp-plus", outcome: "failed" }]).ok === false,
+     "Around on a rating: that rating still the last copy is Couldn't update (Codex, #325)");
+  ok(judge("game", null, [{ key: "schedule", outcome: "network" }, { key: "summary", outcome: "network" }, { key: "scoreboard", outcome: "network" }, { key: "news", outcome: "failed" }]).ok === true,
+     "Game, its own sources fresh: Updated, whatever news did");
 }).then(function () {
   console.log("the team's status from the worker's copy counts as cached");
   var ctx = vm.createContext({ SRC: {}, Date: Date, HOME: {}, paintHome: function () {}, Suite: { nav: { current: function () { return { screen: "home" }; } } },

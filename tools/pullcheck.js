@@ -159,9 +159,13 @@ var FILE = { post: "espn-schedule-nd-2025-post.json", schedule: "espn-schedule.j
   ok(await p.evaluate(function () { return scrollY; }) > 0, "(the page is scrolled down)");
   await drag(p, [195], down(320, 470)); await p.waitForTimeout(600);
   ok(more(snap(h.counts), before, "schedule") === 0, "a pull with the page scrolled down: that is the page scrolling");
-  await p.evaluate(function () { scrollTo(0, 0); });
+  await p.evaluate(function () { scrollTo(0, 0); }); await p.waitForTimeout(100);
 
   console.log("one at a time");
+  // The answers take 1.5s here, not 0.4s: the second pull, the move to
+  // Settings and the button press must all land while the first refresh is
+  // still out, and on a slow run 0.4s was not enough (2026-12-14)
+  Object.keys(FILE).forEach(function (k) { h.ctl.delays[k] = 1500; });
   before = snap(h.counts);
   await drag(p, [195], down(320, 470));
   await drag(p, [195], down(320, 470));
@@ -172,7 +176,8 @@ var FILE = { post: "espn-schedule-nd-2025-post.json", schedule: "espn-schedule.j
   // would wait for the button to stop being redrawn, i.e. for it to finish)
   ok(await p.evaluate(function () { var b = document.querySelector("#screenSettings [data-refresh]"); b.click(); return document.getElementById("pullRefresh").className; }).then(function (c) { return /is-refreshing/.test(c); }),
      "(Refresh Data pressed while the pull's refresh is under way)");
-  await p.waitForTimeout(1900);
+  await p.waitForFunction(function () { return !/is-refreshing/.test(document.getElementById("pullRefresh").className); }, null, { timeout: 8000 }).catch(function () {});
+  await p.waitForTimeout(300);
   ok(more(snap(h.counts), before, "schedule") === 1, "a second pull, and Refresh Data pressed meanwhile, join it: one request");
   await h.ctx.close();
 
@@ -207,13 +212,22 @@ var FILE = { post: "espn-schedule-nd-2025-post.json", schedule: "espn-schedule.j
   await gs.page.waitForTimeout(500);
   ok(await gs.page.evaluate(function () { return Math.round(document.getElementById("pullRefresh").getBoundingClientRect().height) === 0 && !document.getElementById("main").style.transform; }),
      "and the gap closes");
+  // One word, decided by what the screen is about (David, 2026-12-14: "The
+  // app should just say updated or not updated"): on Game, a summary that
+  // fails is not updated; news that fails is not Game's to report
   gs.ctl.delays.summary = 0; gs.ctl.fail.summary = true;
   await drag(gs.page, [195], down(320, 470));
-  var partly = await gs.page.waitForFunction(function () { var p = document.getElementById("pullRefresh"); return p && p.querySelector(".pull-label").textContent === "Partly updated" && p.getBoundingClientRect().height > 40; }, null, { timeout: 3000 }).then(function () { return true; }, function () { return false; });
-  ok(partly, "a refresh that only partly worked says so in the gap for a moment");
+  var notUp = await gs.page.waitForFunction(function () { var p = document.getElementById("pullRefresh"); return p && p.querySelector(".pull-label").textContent === "Couldn't update" && p.getBoundingClientRect().height > 40; }, null, { timeout: 3000 }).then(function () { return true; }, function () { return false; });
+  ok(notUp, "on Game, the game's own summary failing: Couldn't update, in the gap for a moment");
   await gs.page.waitForTimeout(1200);
-  ok(/^Some data refreshed\./.test(await gs.page.evaluate(function () { return document.getElementById("live").textContent; })),
-     "a summary that fails is reported, not left out");
+  ok(/^Couldn.t refresh\./.test(await gs.page.evaluate(function () { return document.getElementById("live").textContent; })),
+     "and that is what is announced - nothing partial");
+  gs.ctl.fail.summary = false; gs.ctl.fail.news = true;
+  await drag(gs.page, [195], down(320, 470));
+  await gs.page.waitForFunction(function () { var p = document.getElementById("pullRefresh"); return p && !/is-refreshing/.test(p.className); }, null, { timeout: 4000 }).catch(function () {});
+  var quiet = await gs.page.evaluate(function () { var p = document.getElementById("pullRefresh"); return { label: p.querySelector(".pull-label").textContent, live: document.getElementById("live").textContent }; });
+  ok(!quiet.label && /^Data refreshed\.$/.test(quiet.live), "on Game, news failing: Updated - the gap just closes; news says so on its own screen (" + quiet.live + ")");
+  gs.ctl.fail.news = false;
   await gs.ctx.close();
 
   console.log("a pull that starts on a button");

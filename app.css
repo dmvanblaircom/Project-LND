@@ -1787,8 +1787,6 @@ html:not([data-choosing]),html:not([data-choosing]) body{overscroll-behavior-y:n
 .pull.is-refreshing .pull-mark{animation:pull-turn .8s linear infinite}
 .pull.is-complete .pull-mark{border-color:var(--s-win);position:relative;animation:none;transform:none}
 .pull.is-complete .pull-mark:after{content:"";position:absolute;left:3px;top:4px;width:7px;height:3px;border-left:2px solid var(--s-win);border-bottom:2px solid var(--s-win);transform:rotate(-45deg)}
-.pull.is-partial .pull-mark{border-color:var(--t-accent-on-light)}
-.pull.is-partial .pull-mark:after{border-color:var(--t-accent-on-light)}
 .pull.is-failed .pull-mark{border-color:var(--s-loss)}
 .pull.is-failed .pull-mark:after{content:"!";left:0;top:-1px;width:100%;height:100%;border:0;transform:none;color:var(--s-loss);font-size:.8rem;text-align:center;line-height:1.1rem}
 @keyframes pull-turn{to{transform:rotate(360deg)}}

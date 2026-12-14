@@ -409,7 +409,7 @@ Suite.nav = (function () {
     function show(d, armed) {
       clearTimers();
       var el = indicator();
-      el.classList.remove("is-complete", "is-partial", "is-failed", "is-refreshing");
+      el.classList.remove("is-complete", "is-failed", "is-refreshing");
       el.querySelector(".pull-label").textContent = "";
       el.style.setProperty("--pull", String(Math.min(1, d / PULL_ARM)));
       el.classList.toggle("is-armed", armed);
@@ -419,23 +419,23 @@ Suite.nav = (function () {
     function hide() {
       clearTimers();
       if (!ind) return;
-      ind.classList.remove("is-pulling", "is-armed", "is-refreshing", "is-complete", "is-partial", "is-failed");
+      ind.classList.remove("is-pulling", "is-armed", "is-refreshing", "is-complete", "is-failed");
       ind.querySelector(".pull-label").textContent = "";
       open(0, true);
     }
+    // Updated or not, and nothing in between (David, 2026-12-14): the app
+    // decides what the screen needs (app.js refreshResult); updated, the gap
+    // simply closes, as Safari's does; not, it says so for a moment first.
     function finish(result) {
       var el = indicator();
-      var say = result && typeof result.say === "string" ? result.say : "";
-      var partial = /^Some data refreshed\./.test(say);
-      var failed = /^Couldn.t refresh\./.test(say);
+      var failed = !result || result.ok === false;
       el.classList.remove("is-refreshing", "is-pulling", "is-armed");
       el.classList.add("is-complete");
       busy = false;
       clearTimers();
-      if (!partial && !failed) { hide(); return; }        // refreshed: the gap simply closes, as Safari's does
-      if (partial) el.classList.add("is-partial");
-      if (failed) el.classList.add("is-failed");
-      el.querySelector(".pull-label").textContent = failed ? "Couldn't update" : "Partly updated";
+      if (!failed) { hide(); return; }
+      el.classList.add("is-failed");
+      el.querySelector(".pull-label").textContent = "Couldn't update";
       hideTimer = setTimeout(hide, PULL_RESULT_MS);
     }
     main.addEventListener("touchstart", function (e) {
@@ -459,7 +459,7 @@ Suite.nav = (function () {
       clearTimers();
       busy = true;
       var el = indicator(), startedAt = Date.now();
-      el.classList.remove("is-pulling", "is-armed", "is-complete", "is-partial", "is-failed");
+      el.classList.remove("is-pulling", "is-armed", "is-complete", "is-failed");
       el.classList.add("is-refreshing");
       el.querySelector(".pull-label").textContent = "";
       open(PULL_HOLD, true);
@@ -468,7 +468,7 @@ Suite.nav = (function () {
       Promise.resolve(p).then(function (result) {
         setTimeout(function () { finish(result); }, Math.max(0, PULL_MIN_SPIN - (Date.now() - startedAt)));
       }, function () {
-        setTimeout(function () { finish({ say: "Couldn't refresh." }); }, Math.max(0, PULL_MIN_SPIN - (Date.now() - startedAt)));
+        setTimeout(function () { finish({ ok: false }); }, Math.max(0, PULL_MIN_SPIN - (Date.now() - startedAt)));
       });
     }, { passive: true });
     main.addEventListener("touchcancel", function () { start = null; dist = 0; if (!busy) hide(); }, { passive: true });

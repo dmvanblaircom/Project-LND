@@ -209,7 +209,10 @@ var THREE_DAYS = new Date(Date.now() - 3 * 864e5).toUTCString();
   ok(f1.focus, "focus is back on Refresh Data");
   f.st.mode.team = "ok"; f.st.mode.schedule = "ok"; f.st.mode.scoreboard = "ok"; f.st.mode.beat = "ok"; f.st.mode.odds = "ok"; f.st.mode.snap = "ok"; f.st.mode.roster = "ok";
   var f2 = await refresh(f);
-  ok(/some|part/i.test(f2.live) && !/^Data refreshed/.test(f2.live), "some failing is a partial refresh: '" + f2.live + "'");
+  // one word, decided by what the screen is about (David, 2026-12-14): on
+  // Settings that is the team and its schedule; a source that feeds another
+  // screen refreshes quietly
+  ok(/^Data refreshed/.test(f2.live), "what Settings shows came back: refreshed, though other sources missed: '" + f2.live + "'");
   Object.keys(f.st.mode).forEach(function (k) { f.st.mode[k] = "ok"; });
   f.st.mode.schedule = "bad";
   var f3 = await refresh(f);
