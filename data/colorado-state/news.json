@@ -1,7 +1,16 @@
 {
  "team": "colorado-state",
- "updated": "2026-12-13T23:07:54.275626+00:00",
+ "updated": "2026-12-14T22:07:53.119363+00:00",
  "items": [
+  {
+   "title": "Tune In to Brent Vigen's Introductory Press Conference",
+   "link": "https://csurams.com/news/2026/12/14/football-tune-into-brent-vigens-introductory-press-conference",
+   "source": "Colorado State Athletics",
+   "summary": "<img alt=\"Vigen Press Conference\" src=\"https://csurams.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/14/16x9.jpg\" /><br /><br />",
+   "image": "https://csurams.com/images/2026/12/14/16x9.jpg?width=800",
+   "sourceLogo": "https://csurams.com/favicon.ico",
+   "published": "2026-12-14T21:30:00+00:00"
+  },
   {
    "title": "Breaking: CSU football to hire Brent Vigen as next head coach",
    "link": "https://collegian.com/articles/sports/2026/12/category-news-breaking-csu-football-hires-brent-vigen-as-next-head-coach/",
@@ -172,15 +181,6 @@
    "image": "https://csurams.com/images/2026/11/18/MMfinal.jpg?width=800",
    "sourceLogo": "https://csurams.com/favicon.ico",
    "published": "2026-11-26T21:00:00+00:00"
-  },
-  {
-   "title": "Six Years as Rams and No Regrets",
-   "link": "https://csurams.com/news/2026/11/25/ramwire-six-years-as-rams-and-no-regrets",
-   "source": "Colorado State Athletics",
-   "summary": "<img alt=\"RW\" src=\"https://csurams.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/24/captains2.jpg\" /><br /><br />Mitchell, Wa-Kalonji share the field one last time at CSU",
-   "image": "https://csurams.com/images/2026/11/24/captains2.jpg?width=800",
-   "sourceLogo": "https://csurams.com/favicon.ico",
-   "published": "2026-11-25T19:00:00+00:00"
   }
  ]
 }
