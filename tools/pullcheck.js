@@ -207,13 +207,22 @@ var FILE = { post: "espn-schedule-nd-2025-post.json", schedule: "espn-schedule.j
   await gs.page.waitForTimeout(500);
   ok(await gs.page.evaluate(function () { return Math.round(document.getElementById("pullRefresh").getBoundingClientRect().height) === 0 && !document.getElementById("main").style.transform; }),
      "and the gap closes");
+  // One word, decided by what the screen is about (David, 2026-12-14: "The
+  // app should just say updated or not updated"): on Game, a summary that
+  // fails is not updated; news that fails is not Game's to report
   gs.ctl.delays.summary = 0; gs.ctl.fail.summary = true;
   await drag(gs.page, [195], down(320, 470));
-  var partly = await gs.page.waitForFunction(function () { var p = document.getElementById("pullRefresh"); return p && p.querySelector(".pull-label").textContent === "Partly updated" && p.getBoundingClientRect().height > 40; }, null, { timeout: 3000 }).then(function () { return true; }, function () { return false; });
-  ok(partly, "a refresh that only partly worked says so in the gap for a moment");
+  var notUp = await gs.page.waitForFunction(function () { var p = document.getElementById("pullRefresh"); return p && p.querySelector(".pull-label").textContent === "Couldn't update" && p.getBoundingClientRect().height > 40; }, null, { timeout: 3000 }).then(function () { return true; }, function () { return false; });
+  ok(notUp, "on Game, the game's own summary failing: Couldn't update, in the gap for a moment");
   await gs.page.waitForTimeout(1200);
-  ok(/^Some data refreshed\./.test(await gs.page.evaluate(function () { return document.getElementById("live").textContent; })),
-     "a summary that fails is reported, not left out");
+  ok(/^Couldn.t refresh\./.test(await gs.page.evaluate(function () { return document.getElementById("live").textContent; })),
+     "and that is what is announced - nothing partial");
+  gs.ctl.fail.summary = false; gs.ctl.fail.news = true;
+  await drag(gs.page, [195], down(320, 470));
+  await gs.page.waitForFunction(function () { var p = document.getElementById("pullRefresh"); return p && !/is-refreshing/.test(p.className); }, null, { timeout: 4000 }).catch(function () {});
+  var quiet = await gs.page.evaluate(function () { var p = document.getElementById("pullRefresh"); return { label: p.querySelector(".pull-label").textContent, live: document.getElementById("live").textContent }; });
+  ok(!quiet.label && /^Data refreshed\.$/.test(quiet.live), "on Game, news failing: Updated - the gap just closes; news says so on its own screen (" + quiet.live + ")");
+  gs.ctl.fail.news = false;
   await gs.ctx.close();
 
   console.log("a pull that starts on a button");

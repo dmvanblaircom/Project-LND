@@ -193,10 +193,13 @@ console.log("2-3. on screen");
     await go(r.page, "#settings");
     await r.page.click("#screenSettings [data-refresh]");
     await r.page.waitForTimeout(2500);
-    var live = await r.page.evaluate(function () { return document.getElementById("live").textContent; });
+    // each source's outcome (the words say only updated or not, 2026-12-14)
+    var n = await r.page.evaluate(function () {
+      var o = window.__refreshOutcomes;
+      return o ? o.filter(function (x) { return !(x.outcome === "network" || x.outcome === "current"); }).length : -1;
+    });
     await r.ctx.close();
-    var m = /(\d+) sources? couldn/.exec(live);
-    return m ? +m[1] : (/^Data refreshed/.test(live) ? 0 : -1);
+    return n;
   }
   var base0 = await unreached({});
   ok(base0 >= 0, "Refresh Data with the notes answering: " + base0 + " other sources unreached");

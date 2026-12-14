@@ -95,7 +95,7 @@ console.log("a tick whose schedule poll failed still brings its scoreboard to Ho
   var ctx = vm.createContext({ Date: Date, MORE: { p: null, refreshing: false, result: null },
     paintMore: function () { painted++; },
     refreshAll: function () { return Promise.reject(new Error("a renderer threw")); } });
-  run(ctx, ["refreshResult", "manualRefresh"]);
+  run(ctx, ["refreshResult", "manualRefresh"], constant("REFRESH_NEEDS"));
   return ctx.manualRefresh().then(function (r) {
     ok(ctx.MORE.p === null && ctx.MORE.refreshing === false, "the refresh ended: Refresh Data and pull to refresh work again");
     ok(/Couldn.t refresh/.test(r.say), "and it says it could not refresh (" + r.say + ")");

@@ -2945,16 +2945,32 @@ if(navigator.serviceWorker){
   navigator.serviceWorker.addEventListener("controllerchange", askVersion);
   if(navigator.serviceWorker.ready) navigator.serviceWorker.ready.then(function(){ setTimeout(askVersion, 0); });
 }
-// What a refresh came to, in words: every step's outcome, not the browser's
-// idea of being online (catch-up review 1.2).
-function refreshResult(outcomes){
-  var fresh=outcomes.filter(function(o){ return o.outcome==="network" || o.outcome==="current"; }).length;
-  var stale=outcomes.length-fresh;
+// What a refresh came to, in one word (David, 2026-12-14: "The app should
+// just say updated or not updated and make the decision for what's needed to
+// be updated behind the scenes. Partly updated reads as something broke").
+// Updated: everything the screen in front of the fan is about came back
+// fresh. Not updated: something it shows is still the last copy - and that
+// screen's own "may be outdated" line says so too. A source that only feeds
+// another screen (news, while on Game) refreshes quietly; if it misses, that
+// screen says so when the fan gets there, not this one.
+var REFRESH_NEEDS={
+  home: ["team", "schedule", "scoreboard"],
+  game: ["schedule", "summary", "scoreboard"],
+  schedule: ["schedule", "summary"],
+  top25: ["scoreboard", "rankings"],
+  outlook: ["fpi", "schedule"],
+  roster: ["roster", "depth", "availability"],
+  news: ["news"],
+  stats: ["stats", "players"]
+};
+function refreshResult(outcomes, screen){
+  var needs=(REFRESH_NEEDS[screen] || ["team", "schedule"]).concat(["refresh"]);   // "refresh": the refresh itself failed
+  var missed=outcomes.filter(function(o){
+    return needs.indexOf(o.key)>-1 && !(o.outcome==="network" || o.outcome==="current");
+  }).length;
   var t=new Date().toLocaleTimeString([],{hour:"numeric",minute:"2-digit"});
-  if(!stale) return { say:"Data refreshed.", note:"Refreshed at "+t+"." };
-  if(fresh) return { say:"Some data refreshed. "+stale+(stale===1?" source":" sources")+" couldn\u2019t be reached; showing the last data for "+(stale===1?"it":"them")+".",
-                     note:"Partly refreshed at "+t+". Some data may be outdated." };
-  return { say:"Couldn\u2019t refresh. Showing the last data this device saw.",
+  if(!missed) return { ok:true, say:"Data refreshed.", note:"Refreshed at "+t+"." };
+  return { ok:false, say:"Couldn\u2019t refresh. Showing the last data this device saw.",
            note:"Couldn\u2019t refresh at "+t+". Showing the last data this device saw." };
 }
 // The manual refresh. Settings' Refresh Data and a pull down on any screen
@@ -2968,7 +2984,10 @@ function manualRefresh(){
   // the rest of the visit, Refresh Data dead and every pull joining it (code
   // review, 2026-11-09): it ends, and says it could not refresh.
   MORE.p=refreshAll(false).catch(function(){ return [{ key:"refresh", outcome:"failed" }]; }).then(function(outcomes){
-    var r=refreshResult(outcomes);
+    // judged by the screen the fan is on when it finishes
+    var nav=typeof Suite!=="undefined" && Suite.nav && Suite.nav.current ? Suite.nav.current() : null;
+    var r=refreshResult(outcomes, nav ? nav.screen : null);
+    if(typeof window!=="undefined") window.__refreshOutcomes=outcomes;   // each source's outcome, for the checks: the words say only updated or not
     MORE.refreshing=false; MORE.p=null; MORE.result=r.note; paintMore();
     return r;
   });
