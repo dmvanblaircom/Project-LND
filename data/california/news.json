@@ -1,6 +1,6 @@
 {
  "team": "california",
- "updated": "2026-12-14T17:07:57.965788+00:00",
+ "updated": "2026-12-14T17:37:51.824787+00:00",
  "items": [
   {
    "title": "Cal O-lineman Justin Hasenhuetl Plans to Enter Transfer Portal",
@@ -10,6 +10,15 @@
    "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_947,h_532,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/voltaxMediaLibrary/mmsport/cal_sports_report/01m9tqy6537p5s65hgwn.jpg",
    "sourceLogo": "https://images2.minutemediacdn.com/image/upload/v1720431406/SI/ON_SI-Favicon_B_96x96_3.ico",
    "published": "2026-12-14T17:04:34+00:00"
+  },
+  {
+   "title": "Lopa Selected To Associated Press All-America Team",
+   "link": "https://calbears.com/news/2026/12/14/football-lopa-selected-to-associated-press-all-america-team",
+   "source": "Cal Athletics",
+   "summary": "<img alt=\"Kingston Lopa vs. Pitt (11.28.2026)\" src=\"https://calbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/14/Kingston_Lopa_vs_Pitt___11.28.26_BA_0042__1_.JPG\" /><br /><br />Cal Safety Named To Second-Team Defense",
+   "image": "https://calbears.com/images/2026/12/14/Kingston_Lopa_vs_Pitt___11.28.26_BA_0042__1_.JPG?width=800",
+   "sourceLogo": "https://calbears.com/favicon.ico",
+   "published": "2026-12-14T17:00:00+00:00"
   },
   {
    "title": "Cal Football's Offensive Transfer Portal Needs",
@@ -334,15 +343,6 @@
    "image": "https://calbears.com/images/2026/12/4/ACC-Honors-Web.jpg?width=800",
    "sourceLogo": "https://calbears.com/favicon.ico",
    "published": "2026-12-04T17:00:00+00:00"
-  },
-  {
-   "title": "Pro Bears Week 12: Goff Throws For Over 300 Yards, Williams Picks Off Josh Allen",
-   "link": "https://calbears.com/news/2026/12/3/football-pro-bears-week-12-goff-throws-for-over-300-yards-williams-picks-off-josh-allen",
-   "source": "Cal Athletics",
-   "summary": "<img alt=\"2026 Pro Bears Title Slide\" src=\"https://calbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/9/16/2026_Pro_Bears_1920x1080.png\" /><br /><br />Multiple Bears Part Of Thrilling Thanksgiving Weekend Slate",
-   "image": "https://calbears.com/images/2026/9/16/2026_Pro_Bears_1920x1080.png?width=800",
-   "sourceLogo": "https://calbears.com/favicon.ico",
-   "published": "2026-12-03T21:30:00+00:00"
   }
  ]
 }
