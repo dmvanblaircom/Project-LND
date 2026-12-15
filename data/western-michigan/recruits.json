@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2711",
  "classYear": 2027,
- "listed": 15,
+ "listed": 14,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -19,19 +19,6 @@
    "rank": 146,
    "positionRank": 27,
    "stateRank": 26,
-   "status": "Verbal"
-  },
-  {
-   "id": "274558",
-   "name": "Braheem Battles",
-   "position": "DT",
-   "highSchool": null,
-   "city": "Allentown",
-   "state": "PA",
-   "grade": 73,
-   "rank": 214,
-   "positionRank": 15,
-   "stateRank": 4,
    "status": "Verbal"
   },
   {
@@ -204,5 +191,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-05T02:14Z"
+ "fetchedAt": "2026-12-15T08:41Z"
 }

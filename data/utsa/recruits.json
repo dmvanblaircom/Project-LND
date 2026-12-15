@@ -5,9 +5,22 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2636",
  "classYear": 2027,
- "listed": 15,
+ "listed": 20,
  "committedElsewhere": 0,
  "recruits": [
+  {
+   "id": "265143",
+   "name": "Ethan Kimmie",
+   "position": "WR",
+   "highSchool": "Zachary High School",
+   "city": "Zachary",
+   "state": "LA",
+   "grade": 79,
+   "rank": null,
+   "positionRank": 58,
+   "stateRank": 13,
+   "status": "Signed"
+  },
   {
    "id": "262551",
    "name": "Sa'Nir Brooks",
@@ -19,7 +32,7 @@
    "rank": null,
    "positionRank": 41,
    "stateRank": 13,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271145",
@@ -71,7 +84,7 @@
    "rank": null,
    "positionRank": 192,
    "stateRank": 145,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "271747",
@@ -113,6 +126,45 @@
    "status": "Verbal"
   },
   {
+   "id": "274747",
+   "name": "Solomon Efunbajo",
+   "position": "DE",
+   "highSchool": "The St. James Performance Academy",
+   "city": "Fairfax",
+   "state": "VA",
+   "grade": 73,
+   "rank": null,
+   "positionRank": 179,
+   "stateRank": 46,
+   "status": "Signed"
+  },
+  {
+   "id": "271568",
+   "name": "Suhaib Ramseur",
+   "position": "WR",
+   "highSchool": "Ridge Point High School",
+   "city": "Missouri City",
+   "state": "TX",
+   "grade": 73,
+   "rank": null,
+   "positionRank": 247,
+   "stateRank": 245,
+   "status": "Signed"
+  },
+  {
+   "id": "273196",
+   "name": "Zion Garrett",
+   "position": "ILB",
+   "highSchool": "Carrollwood Day School",
+   "city": "Tampa",
+   "state": "FL",
+   "grade": 73,
+   "rank": null,
+   "positionRank": 73,
+   "stateRank": 191,
+   "status": "Signed"
+  },
+  {
    "id": "273145",
    "name": "Simon Johnson-Watson",
    "position": "OT",
@@ -136,7 +188,7 @@
    "rank": null,
    "positionRank": 111,
    "stateRank": 291,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "274734",
@@ -149,7 +201,7 @@
    "rank": null,
    "positionRank": null,
    "stateRank": null,
-   "status": "Verbal"
+   "status": "Signed"
   },
   {
    "id": "275201",
@@ -158,6 +210,19 @@
    "highSchool": "Timpson High School",
    "city": "Timpson",
    "state": "TX",
+   "grade": 43,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
+  },
+  {
+   "id": "273197",
+   "name": "Cornelius Moore",
+   "position": "OT",
+   "highSchool": "Dr. Martin Luther King Jr. College Preparatory High School",
+   "city": "Chicago",
+   "state": "IL",
    "grade": 43,
    "rank": null,
    "positionRank": null,
@@ -204,5 +269,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-11T22:11Z"
+ "fetchedAt": "2026-12-15T08:41Z"
 }

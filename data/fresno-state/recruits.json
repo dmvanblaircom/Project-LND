@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "278",
  "classYear": 2027,
- "listed": 26,
+ "listed": 27,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -110,6 +110,19 @@
    "rank": null,
    "positionRank": 83,
    "stateRank": 120,
+   "status": "Signed"
+  },
+  {
+   "id": "274948",
+   "name": "Kamani Jackson",
+   "position": "CB",
+   "highSchool": null,
+   "city": "Fairfield",
+   "state": "CA",
+   "grade": 73,
+   "rank": 206,
+   "positionRank": 38,
+   "stateRank": 38,
    "status": "Signed"
   },
   {
@@ -347,5 +360,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-08T12:11Z"
+ "fetchedAt": "2026-12-15T08:39Z"
 }
