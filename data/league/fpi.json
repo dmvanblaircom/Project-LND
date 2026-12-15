@@ -8,7 +8,7 @@
  "seasonType": 2,
  "week": null,
  "weekText": null,
- "sourceUpdated": "2026-12-14T09:00Z",
+ "sourceUpdated": "2026-12-15T09:00Z",
  "teams": [
   {
    "espnId": "61",
@@ -55,7 +55,7 @@
    },
    "prev": {
     "playoff": 100.0,
-    "title": 25.0
+    "title": 24.9
    }
   },
   {
@@ -1504,7 +1504,7 @@
    "abbr": "WVU",
    "rank": 63,
    "rating": 1.0,
-   "rankChange": 1,
+   "rankChange": 0,
    "record": "5-7",
    "odds": {
     "playoff": 0.0,
@@ -1528,7 +1528,7 @@
    "abbr": "MEM",
    "rank": 64,
    "rating": 1.0,
-   "rankChange": -1,
+   "rankChange": 0,
    "record": "8-4",
    "odds": {
     "playoff": 0.0,
@@ -1792,7 +1792,7 @@
    "abbr": "LT",
    "rank": 75,
    "rating": -1.4,
-   "rankChange": 1,
+   "rankChange": 0,
    "record": "9-4",
    "odds": {
     "playoff": 0.0,
@@ -1816,7 +1816,7 @@
    "abbr": "UTSA",
    "rank": 76,
    "rating": -1.4,
-   "rankChange": -1,
+   "rankChange": 0,
    "record": "11-2",
    "odds": {
     "playoff": 0.0,
@@ -2032,7 +2032,7 @@
    "abbr": "WMU",
    "rank": 85,
    "rating": -4.5,
-   "rankChange": 1,
+   "rankChange": 0,
    "record": "8-4",
    "odds": {
     "playoff": 0.0,
@@ -2056,7 +2056,7 @@
    "abbr": "FAU",
    "rank": 86,
    "rating": -4.6,
-   "rankChange": 1,
+   "rankChange": 0,
    "record": "8-4",
    "odds": {
     "playoff": 0.0,
@@ -2080,7 +2080,7 @@
    "abbr": "USU",
    "rank": 87,
    "rating": -4.6,
-   "rankChange": 1,
+   "rankChange": 0,
    "record": "5-7",
    "odds": {
     "playoff": 0.0,
@@ -2104,7 +2104,7 @@
    "abbr": "GT",
    "rank": 88,
    "rating": -4.7,
-   "rankChange": 1,
+   "rankChange": 0,
    "record": "3-9",
    "odds": {
     "playoff": 0.0,
@@ -2128,7 +2128,7 @@
    "abbr": "USF",
    "rank": 89,
    "rating": -4.8,
-   "rankChange": 1,
+   "rankChange": 0,
    "record": "7-5",
    "odds": {
     "playoff": 0.0,
@@ -2152,7 +2152,7 @@
    "abbr": "BC",
    "rank": 90,
    "rating": -4.9,
-   "rankChange": 1,
+   "rankChange": 0,
    "record": "5-7",
    "odds": {
     "playoff": 0.0,
@@ -2176,7 +2176,7 @@
    "abbr": "NAVY",
    "rank": 91,
    "rating": -4.9,
-   "rankChange": -6,
+   "rankChange": 0,
    "record": "5-7",
    "odds": {
     "playoff": 0.0,
@@ -3323,5 +3323,5 @@
    }
   }
  ],
- "fetchedAt": "2026-12-14T21:37Z"
+ "fetchedAt": "2026-12-15T10:07Z"
 }
