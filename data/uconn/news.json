@@ -1,7 +1,16 @@
 {
  "team": "uconn",
- "updated": "2026-12-14T19:38:04.338401+00:00",
+ "updated": "2026-12-15T13:38:06.845842+00:00",
  "items": [
+  {
+   "title": "Huskies Ready For Bowl Match-Up with Florida Atlantic",
+   "link": "https://uconnhuskies.com/news/2026/12/15/football-huskies-ready-for-bowl-match-up-with-florida-atlantic",
+   "source": "UConn Athletics",
+   "summary": "<img alt=\"Boca Raton Bowl\" src=\"https://uconnhuskies.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/14/Peterson_12.12.26.jpeg\" /><br /><br />2026 CURE Auto Insurance Boca Raton Bowl",
+   "image": "https://uconnhuskies.com/images/2026/12/14/Peterson_12.12.26.jpeg?width=800",
+   "sourceLogo": "https://uconnhuskies.com/favicon.ico",
+   "published": "2026-12-15T13:00:00+00:00"
+  },
   {
    "title": "WATCH: Boca Raton Bowl Weekly Press Conference",
    "link": "https://uconnhuskies.com/news/2026/12/13/football-watch-boca-raton-bowl-weekly-press-conference",
@@ -91,15 +100,6 @@
    "image": "https://uconnhuskies.com/images/2026/11/21/ODU_J_Lista_2_zjRvV.jpg?width=800",
    "sourceLogo": "https://uconnhuskies.com/favicon.ico",
    "published": "2026-11-22T01:05:00+00:00"
-  },
-  {
-   "title": "Huskies Host ODU for Senior Day",
-   "link": "https://uconnhuskies.com/news/2026/11/18/football-huskies-host-odu-for-senior-day",
-   "source": "UConn Athletics",
-   "summary": "<img alt=\"UConn Football\" src=\"https://uconnhuskies.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/18/KBP_0653.jpg\" /><br /><br />Media Coverage",
-   "image": "https://uconnhuskies.com/images/2026/11/18/KBP_0653.jpg?width=800",
-   "sourceLogo": "https://uconnhuskies.com/favicon.ico",
-   "published": "2026-11-18T23:59:00+00:00"
   }
  ]
 }
