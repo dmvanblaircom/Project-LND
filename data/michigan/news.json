@@ -1,7 +1,16 @@
 {
  "team": "michigan",
- "updated": "2026-12-15T12:08:04.467198+00:00",
+ "updated": "2026-12-15T12:37:55.696238+00:00",
  "items": [
+  {
+   "title": "Registration for 2027 Big House 5K to Open Jan. 15",
+   "link": "https://mgoblue.com/news/2026/12/15/registration-for-2027-big-house-5k-to-open-jan-15",
+   "source": "Michigan Athletics",
+   "summary": "<img alt=\"2026 Big House 5K\" src=\"https://mgoblue.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/4/12/MPHOTO_ATH_BigHouse5K_DC032.JPG\" /><br /><br />Run or walk through Michigan's campus and finish on the 50-yard line of the Big House on Sunday, April 18, while supporting six local nonprofit organizations.",
+   "image": "https://mgoblue.com/images/2026/4/12/MPHOTO_ATH_BigHouse5K_DC032.JPG?width=800",
+   "sourceLogo": "https://mgoblue.com/favicon.ico",
+   "published": "2026-12-15T12:24:00+00:00"
+  },
   {
    "title": "Newsstand: Wake Forest acknowledges 'most' assistants heading to Michigan",
    "link": "https://on3.com/teams/michigan-wolverines/news/newsstand-wake-forest-acknowledges-most-assistants-heading-to-michigan/",
@@ -415,15 +424,6 @@
    "image": "https://mgoblue.com/images/2026/11/28/20261128-fbl-osu-bowles-1.jpg?width=800",
    "sourceLogo": "https://mgoblue.com/favicon.ico",
    "published": "2026-11-28T20:43:00+00:00"
-  },
-  {
-   "title": "Game Center: Michigan at Ohio State",
-   "link": "https://mgoblue.com/news/2026/11/28/football-what-you-need-to-know-michigan-at-ohio-state",
-   "source": "Michigan Athletics",
-   "summary": "<img alt=\"Enow Etta\" src=\"https://mgoblue.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/28/20261128-fbl-etta.jpg\" /><br /><br />Get full team stats, game leaders and more from Michigan's regular-season finale against Ohio State.",
-   "image": "https://mgoblue.com/images/2026/11/28/20261128-fbl-etta.jpg?width=800",
-   "sourceLogo": "https://mgoblue.com/favicon.ico",
-   "published": "2026-11-28T19:46:00+00:00"
   }
  ]
 }
