@@ -1,7 +1,16 @@
 {
  "team": "central-michigan",
- "updated": "2026-12-06T19:37:56.390635+00:00",
+ "updated": "2026-12-16T20:07:58.807541+00:00",
  "items": [
+  {
+   "title": "Central Michigan Football Postseason Media Day",
+   "link": "https://cmuchippewas.com/news/2026/12/16/central-michigan-football-postseason-media-day",
+   "source": "CMU Athletics",
+   "summary": "<img alt=\"2026 FB Bowl Game Press Conference \" src=\"https://cmuchippewas.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/16/_drinkall_matt_fb_JPR_9810_8wVa2.jpg\" /><br /><br />",
+   "image": "https://cmuchippewas.com/images/2026/12/16/_drinkall_matt_fb_JPR_9810_8wVa2.jpg?width=800",
+   "sourceLogo": "https://cmuchippewas.com/favicon.ico",
+   "published": "2026-12-16T19:48:00+00:00"
+  },
   {
    "title": "Central Michigan Accepts 68 Ventures Bowl Invitation",
    "link": "https://cmuchippewas.com/news/2026/12/6/football-central-michigan-accepts-68-ventures-bowl-invitation",
@@ -82,15 +91,6 @@
    "image": "https://cmuchippewas.com/images/2026/11/12/townsend_brock_fb10_ALG_6247.jpg?width=800",
    "sourceLogo": "https://cmuchippewas.com/favicon.ico",
    "published": "2026-11-25T16:11:00+00:00"
-  },
-  {
-   "title": "News & Notes: Chippewas Travel to Ball State for Final Regular Season Game on Saturday at Noon (CBS Sports Network)",
-   "link": "https://cmuchippewas.com/news/2026/11/24/football-news-notes-chippewas-travel-to-ball-state-for-final-regular-season-game-on-saturday-at-noon-cbs-sports-network",
-   "source": "CMU Athletics",
-   "summary": "<img alt=\"Ball State Game Preview Graphic\" src=\"https://cmuchippewas.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/24/13-BallState-2.jpg\" /><br /><br />GAME 12: CENTRAL MICHIGAN (5-6, 3-4 MAC) AT BALL STATE (3-8, 2-5 MAC)",
-   "image": "https://cmuchippewas.com/images/2026/11/24/13-BallState-2.jpg?width=800",
-   "sourceLogo": "https://cmuchippewas.com/favicon.ico",
-   "published": "2026-11-25T01:57:00+00:00"
   }
  ]
 }

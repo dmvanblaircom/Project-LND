@@ -1,6 +1,6 @@
 {
  "team": "tcu",
- "updated": "2026-12-16T18:38:09.428656+00:00",
+ "updated": "2026-12-16T20:08:14.403908+00:00",
  "items": [
   {
    "title": "TCU Football Adds Big Ten Foe to Updated 2027 Schedule",
@@ -91,15 +91,6 @@
    "image": "https://tcu360.com/wp-content/uploads/2026/12/IMG_0009.jpeg",
    "sourceLogo": "https://tcu360.com/wp-content/uploads/2020/11/cropped-tcu360logo-square-32x32.jpg",
    "published": "2026-12-12T01:15:04+00:00"
-  },
-  {
-   "title": "Tune In: Jason Eck Introductory Press Conference",
-   "link": "https://gofrogs.com/news/2026/12/10/football-tune-in-jason-eck-introduction-press-conference",
-   "source": "TCU Athletics",
-   "summary": "<img alt=\"Jason Eck Press Conference Graphic\" src=\"https://gofrogs.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/10/261209_FB_JasonEckIntroduction_TuneIn-16x9.png\" /><br /><br />",
-   "image": "https://gofrogs.com/images/2026/12/10/261209_FB_JasonEckIntroduction_TuneIn-16x9.png?width=800",
-   "sourceLogo": "https://gofrogs.com/favicon.ico",
-   "published": "2026-12-10T19:17:00+00:00"
   },
   {
    "title": "Gary Patterson Inducted to College Football Hall of Fame Class of 2026",
@@ -307,6 +298,15 @@
    "image": "https://gofrogs.com/images/logos/site/site.png",
    "sourceLogo": "https://gofrogs.com/favicon.ico",
    "published": "2026-11-27T05:26:00+00:00"
+  },
+  {
+   "title": "Frogs Head to Lubbock for Thanksgiving Showdown",
+   "link": "https://gofrogs.com/news/2026/11/25/football-frogs-head-to-lubbock-for-thanksgiving-showdown",
+   "source": "TCU Athletics",
+   "summary": "<img alt=\"Adam Schobel reads the field vs. Utah\" src=\"https://gofrogs.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/22/261121_GAME11_INGAME_MG-9435.jpg\" /><br /><br />",
+   "image": "https://gofrogs.com/images/2026/11/22/261121_GAME11_INGAME_MG-9435.jpg?width=800",
+   "sourceLogo": "https://gofrogs.com/favicon.ico",
+   "published": "2026-11-25T21:18:00+00:00"
   }
  ]
 }
