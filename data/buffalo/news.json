@@ -1,7 +1,16 @@
 {
  "team": "buffalo",
- "updated": "2026-12-14T16:07:59.489611+00:00",
+ "updated": "2026-12-16T08:00:13.944621+00:00",
  "items": [
+  {
+   "title": "Bulls Fall to North Texas in Frisco Football Classic",
+   "link": "https://ubbulls.com/news/2026/12/16/bulls-fall-to-north-texas-in-frisco-football-classic",
+   "source": "UB Athletics",
+   "summary": "<img alt=\"Kobi Blackwell intercepting a pass\" src=\"https://ubbulls.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/16/2Q-2.jpg\" /><br /><br />FRISCO, TX \u2013 The University at Buffalo football team dropped a hard-fought clash with North Texas, 44-35, in the Frisco Football Classic on Tuesday night at the Ford Center.",
+   "image": "https://ubbulls.com/images/2026/12/16/2Q-2.jpg?width=800",
+   "sourceLogo": "https://ubbulls.com/favicon.ico",
+   "published": "2026-12-16T07:44:00+00:00"
+  },
   {
    "title": "Dougherty Selected for AFCA 35 Under 35 Coaches Leadership Institute",
    "link": "https://ubbulls.com/news/2026/12/14/football-dougherty-selected-for-afca-35-under-35-coaches-leadership-institute",
@@ -82,15 +91,6 @@
    "image": "https://ubbulls.com/images/2026/10/24/HUDDLE-CELEB-20261024fb-2041-web.jpg?width=800",
    "sourceLogo": "https://ubbulls.com/favicon.ico",
    "published": "2026-12-01T19:43:00+00:00"
-  },
-  {
-   "title": "Bulls Clinch Spot in MAC Title Game with Win over Akron",
-   "link": "https://ubbulls.com/news/2026/11/27/football-bulls-clinch-spot-in-mac-title-game-with-win-over-akron",
-   "source": "UB Athletics",
-   "summary": "<img alt=\"Buffalo tackling AKron player\" src=\"https://ubbulls.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/27/1Q__2_.jpg\" /><br /><br />AKRON, OH \u2013 The University at Buffalo football team held off Akron, 17-9, on Friday afternoon at InfoCision Stadium to clinch a spot in the Mid-American Conference Championship game. The Bulls will face Toledo on December 5 at Ford Field in Detroit.",
-   "image": "https://ubbulls.com/images/2026/11/27/1Q__2_.jpg?width=800",
-   "sourceLogo": "https://ubbulls.com/favicon.ico",
-   "published": "2026-11-27T21:07:00+00:00"
   }
  ]
 }
