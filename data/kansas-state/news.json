@@ -1,7 +1,16 @@
 {
  "team": "kansas-state",
- "updated": "2026-12-16T16:38:11.543534+00:00",
+ "updated": "2026-12-16T18:07:58.479677+00:00",
  "items": [
+  {
+   "title": "Wildcats in the NFL \u2013 Week 14",
+   "link": "https://www.kstatesports.com/news/2026/12/16/football-wildcats-in-the-nfl-week-14",
+   "source": "K-State Athletics",
+   "summary": "<img alt=\"Marques Sigle 2026\" src=\"https://www.kstatesports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/16/Sigle49ers.jpg\" /><br /><br />Each week throughout the 2026 season, k-statesports.com recaps the action for the 16 former Kansas State football players currently in the NFL.",
+   "image": "https://www.kstatesports.com/images/2026/12/16/Sigle49ers.jpg?width=800",
+   "sourceLogo": "https://www.kstatesports.com/favicon.ico",
+   "published": "2026-12-16T17:58:00+00:00"
+  },
   {
    "title": "What the return of Kansas State RB Rodney Fields means for the Wildcats",
    "link": "https://on3.com/teams/kansas-state-wildcats/news/what-the-return-of-kansas-state-rb-rodney-fields-means-for-the-wildcats/",
@@ -433,15 +442,6 @@
    "image": "https://www.kstatesports.com/images/2026/11/28/ISU_Recap.jpg?width=800",
    "sourceLogo": "https://www.kstatesports.com/favicon.ico",
    "published": "2026-11-28T23:11:00+00:00"
-  },
-  {
-   "title": "Wildcats in the NFL \u2013 Week 11",
-   "link": "https://www.kstatesports.com/news/2026/11/24/football-wildcats-in-the-nfl-week-11",
-   "source": "K-State Athletics",
-   "summary": "<img alt=\"Cooper Beebe Cowboys 2026\" src=\"https://www.kstatesports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/24/Beebe.jpg\" /><br /><br />Each week throughout the 2026 season, k-statesports.com recaps the action for the 17 former Kansas State football players currently in the NFL.",
-   "image": "https://www.kstatesports.com/images/2026/11/24/Beebe.jpg?width=800",
-   "sourceLogo": "https://www.kstatesports.com/favicon.ico",
-   "published": "2026-11-24T15:27:00+00:00"
   }
  ]
 }
