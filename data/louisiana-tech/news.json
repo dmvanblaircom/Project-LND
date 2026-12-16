@@ -1,7 +1,17 @@
 {
  "team": "louisiana-tech",
- "updated": "2026-12-15T11:37:56.996237+00:00",
+ "updated": "2026-12-16T02:08:06.104558+00:00",
  "items": [
+  {
+   "title": "BTB Radio: Cumbie's Tenure Ends in Ruston, League Play Begins on Hardwood",
+   "link": "https://on3.com/sites/bleed-tech-blue/news/btb-radio-cumbies-tenure-ends-in-ruston-league-play-begins-on-hardwood/",
+   "source": "Bleed Tech Blue",
+   "summary": "BC and Nick Brown break down Sonny Cumbie's decision to leave Tech for New Mexico.",
+   "image": null,
+   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
+   "published": "2026-12-16T02:07:40+00:00",
+   "imageTried": true
+  },
   {
    "title": "Tracking Every Louisiana Tech Player Entering the Transfer Portal",
    "link": "https://on3.com/sites/bleed-tech-blue/news/tracking-every-louisiana-tech-player-entering-the-transfer-portal/",
@@ -163,15 +173,6 @@
    "image": "https://latechsports.com/images/2026/12/4/story_image_SBC_champ_recap.png?width=800",
    "sourceLogo": "https://latechsports.com/favicon.ico",
    "published": "2026-12-05T04:20:00+00:00"
-  },
-  {
-   "title": "GAME DAY PRIMER: Louisiana Tech vs Georgia Southern (Sun Belt Championship)",
-   "link": "https://on3.com/sites/bleed-tech-blue/news/game-day-primer-louisiana-tech-vs-georgia-southern-sun-belt-championship/",
-   "source": "Bleed Tech Blue",
-   "summary": "Before kickoff, catch up on everything you need with our game preview and this week\u2019s full coverage at BleedTechBlue.",
-   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/03143059/Franklin.jpeg",
-   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
-   "published": "2026-12-04T12:45:00+00:00"
   },
   {
    "title": "Finley, Jackson Jr. Headline 16 Bulldog All-Sun Belt Selections",
