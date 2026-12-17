@@ -1,7 +1,16 @@
 {
  "team": "boise-state",
- "updated": "2026-12-17T20:37:52.573778+00:00",
+ "updated": "2026-12-17T21:38:04.948234+00:00",
  "items": [
+  {
+   "title": "It\u2019s About Us",
+   "link": "https://broncosports.com/news/2026/12/17/football-its-about-us",
+   "source": "Boise State Athletics",
+   "summary": "<img alt=\"Roger Carreon B1 Feature webslider\" src=\"https://broncosports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/16/BSU26_B1_Feature_Roger_WEB.jpg\" /><br /><br />",
+   "image": "https://broncosports.com/images/2026/12/16/BSU26_B1_Feature_Roger_WEB.jpg?width=800",
+   "sourceLogo": "https://broncosports.com/favicon.ico",
+   "published": "2026-12-17T21:00:00+00:00"
+  },
   {
    "title": "National experts aren't giving Boise State much of a chance against Texas in College Football Playoff",
    "link": "https://www.si.com/college/boise-state/football/what-boise-state-vs-texas-expert-picks-tell-us-to-expect-in-college-football-playoff-matchup?utm_source=RSS",
@@ -217,15 +226,6 @@
    "image": "https://broncosports.com/images/2026/12/9/DSC_3314.jpg?width=800",
    "sourceLogo": "https://broncosports.com/favicon.ico",
    "published": "2026-12-10T01:30:00+00:00"
-  },
-  {
-   "title": "NFL Broncos: Week 14",
-   "link": "https://broncosports.com/news/2026/12/9/football-nfl-broncos-week-14",
-   "source": "Boise State Athletics",
-   "summary": "<img alt=\"NFL Broncos Week 14 webslider\" src=\"https://broncosports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/9/FB26_Broncos_In_NFL_W14.jpg\" /><br /><br />Broncos have 11 former players in action, including two in primetime",
-   "image": "https://broncosports.com/images/2026/12/9/FB26_Broncos_In_NFL_W14.jpg?width=800",
-   "sourceLogo": "https://broncosports.com/favicon.ico",
-   "published": "2026-12-09T22:00:00+00:00"
   },
   {
    "title": "Broncos earn CFP berth, draws Texas in first round",
