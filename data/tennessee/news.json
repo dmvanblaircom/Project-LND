@@ -1,7 +1,25 @@
 {
  "team": "tennessee",
- "updated": "2026-12-17T13:08:03.203542+00:00",
+ "updated": "2026-12-17T13:38:10.705809+00:00",
  "items": [
+  {
+   "title": "Price Check: Tennessee football rested and ready for Iowa",
+   "link": "https://on3.com/teams/tennessee-volunteers/news/price-check-tennessee-iowa-george-macintyre-justin-baker-ory-williams/",
+   "source": "On3",
+   "summary": "This is premium content.",
+   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/10/29132220/DeSean-Bishop.png",
+   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
+   "published": "2026-12-17T13:15:00+00:00"
+  },
+  {
+   "title": "Unprecedented TV Coverage Descends On Neyland Stadium for CFP First Round Showdown",
+   "link": "https://utsports.com/news/2026/12/17/football-unprecedented-wall-to-wall-tv-coverage-decends-on-neyland-stadium-for-cfp-first-round-showdown",
+   "source": "Tennessee Athletics",
+   "summary": "<img alt=\"CFP Neyland \" src=\"https://utsports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/16/FB_CFP_Keyart_2026_v1_Web.jpg\" /><br /><br />The largest on-campus television event in Tennessee history descends on Knoxville this weekend as the No. 6 Volunteers host the College Football Playoff First Round against No. 11 Iowa at noon ET Saturday.",
+   "image": "https://utsports.com/images/2026/12/16/FB_CFP_Keyart_2026_v1_Web.jpg?width=800",
+   "sourceLogo": "https://utsports.com/favicon.ico",
+   "published": "2026-12-17T13:03:00+00:00"
+  },
   {
    "title": "Three Iowa Hawkeyes Players To Know Before Tennessee\u2019s CFP Opener",
    "link": "https://www.si.com/college/tennessee/football/three-iowa-hawkeyes-players-to-know-before-tennessee-s-cfp-opener-01m9zy8fdynb?utm_source=RSS",
@@ -327,15 +345,6 @@
    "published": "2026-12-15T19:19:58+00:00"
   },
   {
-   "title": "Two-minute drill: Jim Knowles explains Year 1 success and Iowa",
-   "link": "https://on3.com/teams/tennessee-volunteers/news/tennessee-iowa-college-football-playoff-neyland-stadium-jim-knowles/",
-   "source": "On3",
-   "summary": "Defensive coordinator Jim Knowles was confident in his squad heading into the season. As the year has progressed, the defense has continued to improve in all areas.",
-   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/08/06114654/img_0160-2.jpeg",
-   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
-   "published": "2026-12-15T18:38:06+00:00"
-  },
-  {
    "title": "Iowa Hawkeyes Insider Details What Tennessee Football Needs to Know Ahead of Kickoff",
    "link": "https://www.si.com/college/tennessee/football/iowa-hawkeyes-insider-details-what-tennessee-football-needs-to-know-ahead-of-kickoff-01m9xcea4xaq?utm_source=RSS",
    "source": "Tennessee On SI",
@@ -460,15 +469,6 @@
    "image": "https://utsports.com/images/2026/12/10/FB_ALL_America_Web_2026.jpg?width=800",
    "sourceLogo": "https://utsports.com/favicon.ico",
    "published": "2026-12-09T20:16:00+00:00"
-  },
-  {
-   "title": "Ranvier & Gilliam Garner SEC Postseason Award Recognition",
-   "link": "https://utsports.com/news/2026/12/9/football-ranvier-gilliam-garner-sec-postseason-award-recognition",
-   "source": "Tennessee Athletics",
-   "summary": "<img alt=\"Ranvier_Gilliam 2026 SEC Postseason Awards\" src=\"https://utsports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/9/Ranvier_Gilliam_SEC_Postseason_Awards.jpg\" /><br /><br />Ranvier and Gilliam take home SEC postseason awards after standout junior campaigns.",
-   "image": "https://utsports.com/images/2026/12/9/Ranvier_Gilliam_SEC_Postseason_Awards.jpg?width=800",
-   "sourceLogo": "https://utsports.com/favicon.ico",
-   "published": "2026-12-09T19:00:00+00:00"
   }
  ]
 }
