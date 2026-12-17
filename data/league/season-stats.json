@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-12-16T22:15:24Z",
+ "builtAt": "2026-12-17T18:42:15Z",
  "ranked": {
   "passOffense": true,
   "turnoverMargin": true
@@ -34,7 +34,7 @@
      "tied": false
     },
     "turnoverMargin": {
-     "rank": 33,
+     "rank": 32,
      "tied": true
     }
    },
@@ -166,7 +166,7 @@
    "passAllowed": 203.8,
    "ranks": {
     "passOffense": {
-     "rank": 76,
+     "rank": 75,
      "tied": true
     },
     "turnoverMargin": {
@@ -255,7 +255,7 @@
      "tied": false
     },
     "turnoverMargin": {
-     "rank": 33,
+     "rank": 32,
      "tied": true
     }
    },
@@ -374,7 +374,7 @@
      "tied": true
     },
     "turnoverMargin": {
-     "rank": 17,
+     "rank": 18,
      "tied": true
     }
    },
@@ -442,7 +442,7 @@
      "tied": false
     },
     "turnoverMargin": {
-     "rank": 24,
+     "rank": 25,
      "tied": true
     }
    },
@@ -472,7 +472,7 @@
    "passAllowed": 200.8,
    "ranks": {
     "passOffense": {
-     "rank": 89,
+     "rank": 90,
      "tied": false
     },
     "turnoverMargin": {
@@ -561,7 +561,7 @@
      "tied": false
     },
     "turnoverMargin": {
-     "rank": 24,
+     "rank": 25,
      "tied": true
     }
    },
@@ -625,11 +625,11 @@
    "passAllowed": 225.6,
    "ranks": {
     "passOffense": {
-     "rank": 76,
+     "rank": 75,
      "tied": true
     },
     "turnoverMargin": {
-     "rank": 37,
+     "rank": 36,
      "tied": true
     }
    },
@@ -663,7 +663,7 @@
      "tied": false
     },
     "turnoverMargin": {
-     "rank": 33,
+     "rank": 32,
      "tied": true
     }
    },
@@ -676,11 +676,11 @@
    "passAllowed": 282.8,
    "ranks": {
     "passOffense": {
-     "rank": 90,
+     "rank": 91,
      "tied": false
     },
     "turnoverMargin": {
-     "rank": 17,
+     "rank": 18,
      "tied": true
     }
    },
@@ -748,7 +748,7 @@
      "tied": false
     },
     "turnoverMargin": {
-     "rank": 33,
+     "rank": 32,
      "tied": true
     }
    },
@@ -833,7 +833,7 @@
      "tied": false
     },
     "turnoverMargin": {
-     "rank": 37,
+     "rank": 36,
      "tied": true
     }
    },
@@ -901,7 +901,7 @@
      "tied": false
     },
     "turnoverMargin": {
-     "rank": 17,
+     "rank": 18,
      "tied": true
     }
    },
@@ -969,7 +969,7 @@
      "tied": false
     },
     "turnoverMargin": {
-     "rank": 17,
+     "rank": 18,
      "tied": true
     }
    },
@@ -986,7 +986,7 @@
      "tied": false
     },
     "turnoverMargin": {
-     "rank": 24,
+     "rank": 25,
      "tied": true
     }
    },
@@ -1003,7 +1003,7 @@
      "tied": false
     },
     "turnoverMargin": {
-     "rank": 17,
+     "rank": 18,
      "tied": true
     }
    },
@@ -1190,7 +1190,7 @@
      "tied": false
     },
     "turnoverMargin": {
-     "rank": 24,
+     "rank": 25,
      "tied": true
     }
    },
@@ -1207,7 +1207,7 @@
      "tied": false
     },
     "turnoverMargin": {
-     "rank": 37,
+     "rank": 36,
      "tied": true
     }
    },
@@ -1224,7 +1224,7 @@
      "tied": false
     },
     "turnoverMargin": {
-     "rank": 17,
+     "rank": 18,
      "tied": true
     }
    },
@@ -1305,7 +1305,7 @@
    "passAllowed": 171.4,
    "ranks": {
     "passOffense": {
-     "rank": 75,
+     "rank": 74,
      "tied": false
     },
     "turnoverMargin": {
@@ -1496,7 +1496,7 @@
      "tied": false
     },
     "turnoverMargin": {
-     "rank": 17,
+     "rank": 18,
      "tied": true
     }
    },
@@ -1547,7 +1547,7 @@
      "tied": false
     },
     "turnoverMargin": {
-     "rank": 37,
+     "rank": 36,
      "tied": true
     }
    },
@@ -1696,7 +1696,7 @@
    "passAllowed": 237.2,
    "ranks": {
     "passOffense": {
-     "rank": 91,
+     "rank": 92,
      "tied": false
     },
     "turnoverMargin": {
@@ -1725,21 +1725,21 @@
    "takeaways": 12
   },
   "278": {
-   "games": 12,
+   "games": 13,
    "giveaways": 10,
-   "passAllowed": 249.7,
+   "passAllowed": 250.7,
    "ranks": {
     "passOffense": {
-     "rank": 74,
+     "rank": 77,
      "tied": false
     },
     "turnoverMargin": {
-     "rank": 24,
+     "rank": 15,
      "tied": true
     }
    },
-   "rushAllowed": 160.6,
-   "takeaways": 16
+   "rushAllowed": 154.7,
+   "takeaways": 18
   },
   "290": {
    "games": 13,
@@ -1870,7 +1870,7 @@
      "tied": false
     },
     "turnoverMargin": {
-     "rank": 24,
+     "rank": 25,
      "tied": true
     }
    },
@@ -1921,7 +1921,7 @@
      "tied": false
     },
     "turnoverMargin": {
-     "rank": 37,
+     "rank": 36,
      "tied": true
     }
    },
@@ -2006,7 +2006,7 @@
      "tied": false
     },
     "turnoverMargin": {
-     "rank": 37,
+     "rank": 36,
      "tied": true
     }
    },
@@ -2091,7 +2091,7 @@
      "tied": false
     },
     "turnoverMargin": {
-     "rank": 24,
+     "rank": 25,
      "tied": true
     }
    },
@@ -2116,20 +2116,20 @@
    "takeaways": 9
   },
   "6": {
-   "games": 12,
-   "giveaways": 9,
-   "passAllowed": 240.6,
+   "games": 13,
+   "giveaways": 11,
+   "passAllowed": 237.1,
    "ranks": {
     "passOffense": {
-     "rank": 92,
+     "rank": 89,
      "tied": false
     },
     "turnoverMargin": {
-     "rank": 24,
+     "rank": 36,
      "tied": true
     }
    },
-   "rushAllowed": 159.9,
+   "rushAllowed": 162.9,
    "takeaways": 15
   },
   "61": {
@@ -2295,7 +2295,7 @@
      "tied": false
     },
     "turnoverMargin": {
-     "rank": 24,
+     "rank": 25,
      "tied": true
     }
    },

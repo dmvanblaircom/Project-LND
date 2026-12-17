@@ -975,7 +975,7 @@
       "wins": 3,
       "losses": 4
      },
-     "overall": "6-6"
+     "overall": "7-6"
     },
     {
      "espnId": "328",
@@ -1207,7 +1207,7 @@
       "wins": 5,
       "losses": 3
      },
-     "overall": "7-5",
+     "overall": "7-6",
      "division": "Sun Belt - West"
     },
     {
@@ -1303,5 +1303,5 @@
    ]
   }
  ],
- "fetchedAt": "2026-12-16T22:15Z"
+ "fetchedAt": "2026-12-17T18:42Z"
 }
