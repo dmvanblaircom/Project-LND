@@ -1,7 +1,16 @@
 {
  "team": "iowa",
- "updated": "2026-12-17T13:07:53.971254+00:00",
+ "updated": "2026-12-17T15:07:54.977533+00:00",
  "items": [
+  {
+   "title": "Meet the Vols: Tennessee's Most Important Players Against Iowa Football",
+   "link": "https://www.si.com/college/iowa/football/iowa-football-tennessee-cfp-meet-vols-top-players?utm_source=RSS",
+   "source": "Iowa On SI",
+   "summary": "Tennessee, like Iowa, is loaded with talent. Here are the players who are the most important against the Iowa Hawkeyes.",
+   "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_3947,h_2220,x_753,y_101/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/inside_the_hawkeyes/01m9x8xw5gp9fjzzww18.jpg",
+   "sourceLogo": "https://images2.minutemediacdn.com/image/upload/v1720431406/SI/ON_SI-Favicon_B_96x96_3.ico",
+   "published": "2026-12-17T15:00:00+00:00"
+  },
   {
    "title": "Iowa vs. Tennessee CFP Injury Update: Who's Out? Who's Questionable?",
    "link": "https://www.si.com/college/iowa/football/iowa-football-tennessee-cfp-injury-update?utm_source=RSS",
@@ -52,10 +61,9 @@
    "link": "https://hawkeyesports.com/news/2026/12/16/lj-phillips-awarded-duke-slater-golden-gavel",
    "source": "Iowa Athletics",
    "summary": "LJ Phillips is the recipient of the 2026 Duke Slater Golden Gavel Award.",
-   "image": null,
+   "image": "https://hawkeyesports.com/imgproxy/HoapoI36P9WqqYnGrt4hY4a0XZpTXE-bIx7PQ_DJk30/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2hhd2tleWVzcG9ydHMtcHJvZC8yMDI2LzEyLzE3L1E5ZHRBa3I1cEZqSWhhaHJWTGZBeWtVS1VrRUpvbzJtdDZoUnJIQ0UuanBn.jpg",
    "sourceLogo": "https://hawkeyesports.com/favicon.ico",
-   "published": "2026-12-17T01:12:10+00:00",
-   "imageTried": true
+   "published": "2026-12-17T01:12:10+00:00"
   },
   {
    "title": "KIRK SPEAKS: Tennessee",
@@ -524,15 +532,6 @@
    "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4691,h_2638,x_500,y_107/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/inside_the_hawkeyes/01m9r7k6y2znjxbfmqxz.jpg",
    "sourceLogo": "https://images2.minutemediacdn.com/image/upload/v1720431406/SI/ON_SI-Favicon_B_96x96_3.ico",
    "published": "2026-12-13T18:00:00+00:00"
-  },
-  {
-   "title": "Hawkeye History: Does the Past Between Iowa and Tennessee Matter for the CFP?",
-   "link": "https://www.si.com/college/iowa/football/iowa-football-tennessee-cfp-history?utm_source=RSS",
-   "source": "Iowa On SI",
-   "summary": "Iowa and Tennessee aren't total strangers. The two programs have familiarity with each other, but does that play into this College Football Playoff clash?",
-   "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_2208,h_1242,x_406,y_72/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/inside_the_hawkeyes/01m9r5stgp22vt8h9v31.jpg",
-   "sourceLogo": "https://images2.minutemediacdn.com/image/upload/v1720431406/SI/ON_SI-Favicon_B_96x96_3.ico",
-   "published": "2026-12-13T17:19:35+00:00"
   }
  ]
 }
