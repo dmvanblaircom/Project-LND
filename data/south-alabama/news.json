@@ -1,7 +1,16 @@
 {
  "team": "south-alabama",
- "updated": "2026-12-15T19:38:06.174773+00:00",
+ "updated": "2026-12-17T05:38:01.637499+00:00",
  "items": [
+  {
+   "title": "South Alabama Falls in Historic TransPerfect San Juan Bowl Game",
+   "link": "https://usajaguars.com/news/2026/12/16/football-south-alabama-falls-in-historic-transperfect-san-juan-bowl-game.aspx",
+   "source": "South Alabama Athletics",
+   "summary": "<img alt=\"Bowl game recap\" src=\"https://usajaguars.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/17/DSC09114.jpg\" /><br /><br />SAN JUAN, Puerto Rico \u2013 South Alabama (7-6, 5-3 SBC) wrapped up the 2026 season at the TransPerfect San Juan Bowl in San Juan, Puerto Rico, falling 38-7 against Fresno State (7-6, 3-4 Pac-12) on Wednesday night.",
+   "image": "https://usajaguars.com/images/2026/12/17/DSC09114.jpg?width=800",
+   "sourceLogo": "https://usajaguars.com/favicon.ico",
+   "published": "2026-12-17T05:26:00+00:00"
+  },
   {
    "title": "South Alabama and Fresno State Slated for San Juan Bowl",
    "link": "https://usajaguars.com/news/2026/12/15/football-south-alabama-and-fresno-state-slated-for-san-juan-bowl.aspx",
@@ -82,15 +91,6 @@
    "image": "https://usajaguars.com/images/2026/11/19/Game_Week_G11-_Web.png?width=800",
    "sourceLogo": "https://usajaguars.com/favicon.ico",
    "published": "2026-11-19T19:00:00+00:00"
-  },
-  {
-   "title": "Trae'von Dunbar Crowned Sun Belt Offensive Player of the Week",
-   "link": "https://usajaguars.com/news/2026/11/16/football-trae-von-dunbar-crowned-sun-belt-offensive-player-of-the-week.aspx",
-   "source": "South Alabama Athletics",
-   "summary": "<img alt=\"Trae'von Dunbar SBC POTW \" src=\"https://usajaguars.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/16/IMG_8757.jpg\" /><br /><br />MOBILE -- Running back Trae'von Dunbar was named the Sun Belt Offensive Player of the Week, as announced by the league office on Monday afternoon.",
-   "image": "https://usajaguars.com/images/2026/11/16/IMG_8757.jpg?width=800",
-   "sourceLogo": "https://usajaguars.com/favicon.ico",
-   "published": "2026-11-16T19:11:00+00:00"
   }
  ]
 }
