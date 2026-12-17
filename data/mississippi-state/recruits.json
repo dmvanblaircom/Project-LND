@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "344",
  "classYear": 2027,
- "listed": 15,
+ "listed": 16,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -126,6 +126,19 @@
    "status": "Signed"
   },
   {
+   "id": "274975",
+   "name": "Lo'Kavion Jackson",
+   "position": "S",
+   "highSchool": null,
+   "city": "Lynn Haven",
+   "state": "FL",
+   "grade": 75,
+   "rank": 44,
+   "positionRank": 3,
+   "stateRank": 7,
+   "status": "Signed"
+  },
+  {
    "id": "272802",
    "name": "Ke'Vontae Pitts",
    "position": "CB",
@@ -204,5 +217,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-15T08:40Z"
+ "fetchedAt": "2026-12-17T01:41Z"
 }

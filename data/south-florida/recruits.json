@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "58",
  "classYear": 2027,
- "listed": 27,
+ "listed": 26,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -308,19 +308,6 @@
    "status": "Signed"
   },
   {
-   "id": "272972",
-   "name": "Tony Brown",
-   "position": "S",
-   "highSchool": "Fletcher Senior High School",
-   "city": "Neptune Beach",
-   "state": "FL",
-   "grade": 73,
-   "rank": null,
-   "positionRank": 210,
-   "stateRank": 228,
-   "status": "Verbal"
-  },
-  {
    "id": "274669",
    "name": "Julian Eliscard",
    "position": "OT",
@@ -360,5 +347,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-08T12:17Z"
+ "fetchedAt": "2026-12-17T01:42Z"
 }

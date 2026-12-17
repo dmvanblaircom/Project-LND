@@ -256,19 +256,6 @@
    "status": "Signed"
   },
   {
-   "id": "274975",
-   "name": "Lo'Kavion Jackson",
-   "position": "S",
-   "highSchool": null,
-   "city": "Lynn Haven",
-   "state": "FL",
-   "grade": 75,
-   "rank": 44,
-   "positionRank": 3,
-   "stateRank": 7,
-   "status": "Signed"
-  },
-  {
    "id": "274681",
    "name": "Xavier Endicott",
    "position": "OG",
@@ -319,7 +306,20 @@
    "positionRank": 84,
    "stateRank": 58,
    "status": "Signed"
+  },
+  {
+   "id": "275463",
+   "name": "Mike Bass",
+   "position": "WR",
+   "highSchool": "Central High School",
+   "city": "Phenix City",
+   "state": "AL",
+   "grade": 44,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-07T15:41Z"
+ "fetchedAt": "2026-12-17T01:41Z"
 }

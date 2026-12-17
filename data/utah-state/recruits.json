@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "328",
  "classYear": 2027,
- "listed": 9,
+ "listed": 10,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -74,6 +74,19 @@
    "status": "Signed"
   },
   {
+   "id": "275540",
+   "name": "Darren Williams",
+   "position": "RB",
+   "highSchool": "The St. James Performance Academy",
+   "city": "Fairfax",
+   "state": "VA",
+   "grade": 43,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Verbal"
+  },
+  {
    "id": "275195",
    "name": "M.J. Bateman",
    "position": "DE",
@@ -126,5 +139,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-08T12:19Z"
+ "fetchedAt": "2026-12-17T01:42Z"
 }
