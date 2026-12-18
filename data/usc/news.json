@@ -1,7 +1,16 @@
 {
  "team": "usc",
- "updated": "2026-12-18T21:38:11.743002+00:00",
+ "updated": "2026-12-18T22:08:12.763742+00:00",
  "items": [
+  {
+   "title": "USC Football: QB Jayden Maiava will play in Las Vegas Bowl",
+   "link": "https://on3.com/teams/usc-trojans/news/usc-football-qb-jayden-maiava-will-play-in-las-vegas-bowl/",
+   "source": "On3",
+   "summary": "USC football QB Jayden Maiava will play in the Las Vegas Bowl against Ole Miss despite his NFL aspirations.",
+   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2025/09/21030219/maiava-4.png",
+   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
+   "published": "2026-12-18T21:54:21+00:00"
+  },
   {
    "title": "USC Football: DL Alex VanSumeren returning to USC",
    "link": "https://on3.com/teams/usc-trojans/news/usc-football-dl-alex-vansumeren-returning-to-usc/",
@@ -10,15 +19,6 @@
    "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/10202852/SCLOGO-4.png",
    "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
    "published": "2026-12-18T21:34:45+00:00"
-  },
-  {
-   "title": "USC Football: QB Jayden Maiava will play in Las Vegas Bowl",
-   "link": "https://on3.com/teams/usc-trojans/news/usc-football-qb-jayden-maiava-will-play-in-las-vegas-bowl/",
-   "source": "On3",
-   "summary": "USC football QB Jayden Maiava will play in the Las Vegas Bowl against Ole Miss despite his NFL aspirations.",
-   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2025/09/21030219/maiava-4.png",
-   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
-   "published": "2026-12-18T21:19:07+00:00"
   },
   {
    "title": "How the USC Trojans Landed Safety Recruit Gavin Williams Over Notre Dame",
@@ -39,7 +39,7 @@
    "published": "2026-12-18T18:00:00+00:00"
   },
   {
-   "title": "USC DT Roster Review: Jide Abasiri, Floyd Boucard & outlook",
+   "title": "USC DT Roster Review: Jide Abasiri, Alex VanSumeren returns",
    "link": "https://on3.com/teams/usc-trojans/news/usc-dt-roster-review-jide-abasiri-floyd-boucard-outlook/",
    "source": "On3",
    "summary": "WeAreSC.com senior writer Chris Trevino gives a Roster Review of USC football after some transfer, NFL announcements for the defensive tackle room.",
