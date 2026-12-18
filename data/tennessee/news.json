@@ -1,6 +1,6 @@
 {
  "team": "tennessee",
- "updated": "2026-12-18T14:08:21.056681+00:00",
+ "updated": "2026-12-18T14:38:13.985176+00:00",
  "items": [
   {
    "title": "Tennessee vs Iowa: Examining the key matchup",
@@ -12,7 +12,16 @@
    "published": "2026-12-18T14:01:00+00:00"
   },
   {
-   "title": "War Room -- Tennessee playoff football, hoops news and more",
+   "title": "FB PREVIEW: #6 Tennessee & #11 Iowa Face Off in First Ever CFP Game at Neyland Stadium",
+   "link": "https://utsports.com/news/2026/12/18/football-fb-preview-6-tennessee-11-iowa-face-off-in-first-ever-cfp-game-at-neyland-stadium",
+   "source": "Tennessee Athletics",
+   "summary": "<img alt=\"FB Preview: CFP First Round vs. Iowa (2026)\" src=\"https://utsports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/17/FB_CFP_Matchup_Annoucement_2026_v2_Web.jpg\" /><br /><br />Vols and Hawkeyes set to sqaure off in first round of 2026 College Football Playoff.",
+   "image": "https://utsports.com/images/2026/12/17/FB_CFP_Matchup_Annoucement_2026_v2_Web.jpg?width=800",
+   "sourceLogo": "https://utsports.com/favicon.ico",
+   "published": "2026-12-18T14:00:00+00:00"
+  },
+  {
+   "title": "War Room: Tennessee playoff football, hoops news and more",
    "link": "https://on3.com/teams/tennessee-volunteers/news/tennessee-iowa-college-football-playoff-neyland-stadium-kirk-ferentz-josh-heupel-9/",
    "source": "On3",
    "summary": "Tennessee host Iowa in the College Football Playoff. Get the latest football news, recruiting/transfer rumblings and hoops intel inside the Volquest War Room.",
@@ -73,6 +82,15 @@
    "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/11/23174805/Iowa-29.png",
    "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
    "published": "2026-12-17T19:07:08+00:00"
+  },
+  {
+   "title": "Join us for Tennessee\u2019s College Football Playoff games on the SB Nation app",
+   "link": "https://www.rockytoptalk.com/tennessee_volunteer_football/50415/join-us-for-tennessees-college-football-playoff-games-on-the-sb-nation-app",
+   "source": "Rocky Top Talk",
+   "summary": "Almost four months ago, we announced the release of our new app, which you can find here or by searching SB Nation in your neighborhood app store. The app is available in North America, and we\u2019re working on Europe and the rest of the world as we speak! Quite a few of you have downloaded [&#8230;]",
+   "image": "https://platform.rockytoptalk.com/wp-content/uploads/sites/136/2026/11/gettyimages-2307318958.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "sourceLogo": null,
+   "published": "2026-12-17T18:54:03+00:00"
   },
   {
    "title": "College GameDay Announces Guest Picker for Tennessee vs. Iowa Football",
@@ -460,15 +478,6 @@
    "image": "https://utsports.com/images/2026/12/10/FB_WEB_ALL_SEC_FRESHMAN_TEAM_26-27.jpg?width=800",
    "sourceLogo": "https://utsports.com/favicon.ico",
    "published": "2026-12-10T19:00:00+00:00"
-  },
-  {
-   "title": "Tennessee Football 2026 All-Americans",
-   "link": "https://utsports.com/news/2026/12/9/tennessee-football-2026-all-americans",
-   "source": "Tennessee Athletics",
-   "summary": "<img alt=\"2026 Tennessee FB All-America BSI image\" src=\"https://utsports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/10/FB_ALL_America_Web_2026.jpg\" /><br /><br />A complete listing of Tennessee football's 2026 All-Americans.",
-   "image": "https://utsports.com/images/2026/12/10/FB_ALL_America_Web_2026.jpg?width=800",
-   "sourceLogo": "https://utsports.com/favicon.ico",
-   "published": "2026-12-09T20:16:00+00:00"
   }
  ]
 }
