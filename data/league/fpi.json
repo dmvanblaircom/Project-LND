@@ -8,7 +8,7 @@
  "seasonType": 2,
  "week": null,
  "weekText": null,
- "sourceUpdated": "2026-12-17T09:00Z",
+ "sourceUpdated": "2026-12-18T09:00Z",
  "teams": [
   {
    "espnId": "61",
@@ -3323,5 +3323,5 @@
    }
   }
  ],
- "fetchedAt": "2026-12-17T12:07Z"
+ "fetchedAt": "2026-12-18T10:07Z"
 }
