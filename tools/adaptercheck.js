@@ -778,7 +778,8 @@ eq(filled[1], { key:"pointsAllowed", label:"Points allowed", value:"13.0", rank:
 
 // ---- news ----
 var newsFixture = JSON.parse(read("tools/fixtures/espn-news.json"));
-var NEWS = ["title","link","image","source","publishedAt"];
+// summary: the story's own line, for Suite's preview of it (David, 2026-12-19)
+var NEWS = ["title","summary","link","image","source","publishedAt"];
 var NEWSLEAK = /articles|headline|links|href|images|published\b|categories|description|byline|espncdn|api\.espn/i;
 
 console.log("newsUrl");
@@ -799,10 +800,12 @@ eq(items.map(function (n) { return new Date(n.publishedAt).toISOString(); }),
    ["2026-09-15T10:40:51.000Z","2026-09-18T10:11:31.000Z","2026-09-07T04:18:07.000Z","2026-09-17T13:51:53.000Z"],
    "kept in the feed's own order - the view sorts, the adapter does not");
 eq(items[1], { title:"College football Week 3 preview: Can Ole Miss take down LSU?",
+               summary:"This weekend's schedule has plenty of intriguing matchups beyond the little tuss",
                link:"https://www.espn.com/college-football/story/_/id/49965321/college-football-week-3-preview-ole-miss-revenge-lsu",
                image:"https://a.espncdn.com/photo/2026/0917/r1718150_608x342_16-9.jpg",
                source:"ESPN", publishedAt: Date.parse("2026-09-18T10:11:31Z") },
-   "a full article: headline, web link, first image, source label, timestamp");
+   "a full article: headline, summary, web link, first image, source label, timestamp");
+eq(TeamOS.espn.news({ articles: [{ headline:"No summary", published:"2026-09-01T00:00:00Z", links:{ web:{ href:"https://x/y" } } }] })[0].summary, "", "no description -> empty string (the preview shows no summary)");
 eq(TeamOS.espn.news({ articles: [{ headline:"No picture", published:"2026-09-01T00:00:00Z", links:{ web:{ href:"https://x/y" } } }] })[0].image, "", "no image -> empty string (the view skips the <img>)");
 eq(TeamOS.espn.news({ articles: [{ headline:"No date", links:{ web:{ href:"https://x/y" } } }] })[0].publishedAt, null, "no date -> null (the view shows no date and sorts it last)");
 eq(TeamOS.espn.news({ articles: [{ headline:"Evil", links:{ web:{ href:"javascript:alert(1)" } } }] }), [],

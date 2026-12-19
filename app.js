@@ -895,7 +895,111 @@ function syncSheet(route){
     if(row && route && route.screen==="top25") row.focus({ preventScroll:true });
   }
 }
-document.addEventListener("keydown", function(e){ if(SHEET.id && e.key==="Escape") closeSheet(); });
+document.addEventListener("keydown", function(e){
+  if(e.key!=="Escape") return;
+  if(STORY.item) closeStory(); else if(SHEET.id) closeSheet();
+});
+
+// ---- a story before it leaves Suite (David, 2026-12-19: "make sure there
+// is always a path back to Suite while reading a news article") ----
+// A tap on a story opens its preview in a sheet (Suite.more.story): Read on
+// <source> opens the original, and closing that comes back to the sheet,
+// over the place the fan was. A modified click (new tab, new window) still
+// goes straight to the original, as a link should.
+var STORY={ item:null, from:null };
+function storyHost(){
+  var h=$("storyHost");
+  if(!h){
+    h=document.createElement("div"); h.id="storyHost"; h.hidden=true;
+    h.addEventListener("click", function(e){ if(e.target.closest && e.target.closest("[data-close]")) closeStory(); });
+    document.body.appendChild(h);
+  }
+  return h;
+}
+function storyFor(link){
+  if(!link) return null;
+  var lists=[NEWS.items||[], NEWS_OPP.items||[]];
+  for(var i=0;i<lists.length;i++) for(var j=0;j<lists[i].length;j++) if(lists[i][j].link===link) return lists[i][j];
+  return null;
+}
+function storyInert(on){
+  ["appBar","main","navbar"].forEach(function(k){ var el=$(k); if(el){ if(on) el.setAttribute("inert",""); else el.removeAttribute("inert"); } });
+  document.documentElement.classList.toggle("sheet-open", on);
+}
+function openStory(a, from){
+  STORY.item=a; STORY.from=from||null;
+  storyInert(true);
+  Suite.more.story(storyHost(), a, Date.now());
+  var t=document.querySelector("#storyHost .sy-title"); if(t) t.focus({ preventScroll:true });
+  savePlace();
+}
+// The story's own row on the screen showing, for focus to return to when
+// the sheet was opened by a reload rather than a tap (Codex, #329)
+function storyOpener(link){
+  var rows=document.querySelectorAll("a.news-card, a.wire-row, a.nw-row");
+  for(var i=0;i<rows.length;i++) if(rows[i].getAttribute("href")===link && rows[i].offsetParent) return rows[i];
+  return null;
+}
+function closeStory(){
+  if(!STORY.item) return;
+  var from=STORY.from && document.contains(STORY.from) ? STORY.from : storyOpener(STORY.item.link);
+  STORY.item=null; STORY.from=null;
+  Suite.more.story(storyHost(), null);
+  if(!SHEET.id) storyInert(false);
+  if(from && document.contains(from)) from.focus({ preventScroll:true });
+  savePlace();
+}
+document.addEventListener("click", function(e){
+  if(e.defaultPrevented || e.button!==0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+  var a=e.target.closest && e.target.closest("a.news-card, a.wire-row, a.nw-row");
+  if(!a) return;
+  var item=storyFor(a.getAttribute("href"));
+  if(!item) return;                                  // not one Suite holds: the link as it is
+  e.preventDefault();
+  openStory(item, a);
+});
+
+// ---- the fan's place, kept across a reload ----
+// iOS may reload a home-screen app while the fan reads a story outside it;
+// it then opened on Home, the place and the story lost (David, 2026-12-19).
+// The screen, the scroll and the story open are kept as the app is left,
+// and a launch within half an hour opens there again. A link the fan opened
+// to somewhere in particular wins over it.
+var PLACE_KEY="suite-place", PLACE_FOR=30*60e3;
+function savePlace(){
+  try{
+    localStorage.setItem(PLACE_KEY, JSON.stringify({ team:TEAM.id, hash:location.hash, y:Math.round(window.scrollY||0),
+                                                     story: STORY.item ? STORY.item.link : null, at:Date.now() }));
+  }catch(e){}
+}
+document.addEventListener("visibilitychange", function(){ if(document.visibilityState==="hidden") savePlace(); });
+window.addEventListener("pagehide", savePlace);
+function placeToRestore(){
+  var p=null;
+  try{ p=JSON.parse(localStorage.getItem(PLACE_KEY)||"null"); }catch(e){ return null; }
+  if(!p || p.team!==TEAM.id || typeof p.hash!=="string" || !(Date.now()-p.at>=0 && Date.now()-p.at<PLACE_FOR)) return null;
+  var h=location.hash;
+  if(h && h!=="#" && h!=="#home") return null;
+  return p;
+}
+// The scroll once the page is long enough to hold it, and the story once
+// its list has loaded - each for a few seconds at most, and not at all once
+// the fan touches, scrolls or types.
+function restorePlace(p){
+  if(!p) return;
+  var until=Date.now()+8000, scrolled=!(p.y>0), opened=!p.story, stop=false;
+  function cancel(){ stop=true; }
+  ["touchstart","wheel","keydown","mousedown"].forEach(function(ev){ window.addEventListener(ev, cancel, { once:true, passive:true }); });
+  (function tick(){
+    if(stop) return;
+    if(!scrolled && document.documentElement.scrollHeight >= p.y + innerHeight*0.5){ window.scrollTo(0, p.y); scrolled=true; }
+    if(!opened){ var a=storyFor(p.story); if(a){ openStory(a, null); opened=true; } }
+    if((!scrolled || !opened) && Date.now()<until) setTimeout(tick, 200);
+  })();
+}
+// A new screen closes the story: Back on Android, a link elsewhere.
+Suite.nav.on(function(){ if(STORY.item) closeStory(); });
+
 // The week picker (suite/top25.js): a week is a route, so Back walks the weeks.
 document.addEventListener("change", function(e){
   var s=e.target && e.target.closest && e.target.closest("#screenTop25 select[data-week]");
@@ -1578,7 +1682,7 @@ function beatItem(i){
   var t=i.published ? Date.parse(i.published) : NaN;
   function picture(u){ return /^https?:\/\/\S+$/i.test(String(u||"")) ? u : ""; }
   return { title:i.title, link:i.link, image:picture(i.image), sourceLogo:picture(i.sourceLogo),
-           source:i.source, publishedAt: isNaN(t) ? null : t };
+           source:i.source, summary: typeof i.summary==="string" ? i.summary : "", publishedAt: isNaN(t) ? null : t };
 }
 // Every source's stories -> one NewsItem[], newest first, one story per
 // headline. Home and the full News list read the same list. Only a plain
@@ -3304,9 +3408,12 @@ setInterval(function(){
 // Roster's views follow what this team has (TeamOS.roster.views): a team
 // without a depth chart or an availability report has no empty tabs.
 Suite.nav.setViews("roster", rosterViews());
+var PLACE=placeToRestore();
+if(PLACE && PLACE.hash && PLACE.hash!==location.hash) history.replaceState(history.state, "", location.pathname+location.search+PLACE.hash);
 Suite.nav.start();
 load();
 liftLaunchWhenReady();
+restorePlace(PLACE);
 
 // The launch screen (index.html; David 2026-10-01: "about 3 seconds and
 // clean") lifts when two things are true. Its animation has played - MIN
