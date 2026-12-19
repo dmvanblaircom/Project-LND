@@ -14,7 +14,10 @@
                 Game), oppMark(providerId) -> url, now (Date),
                 weather { tempF, sky } | null, line (one extra sentence for
                 a final: a milestone it made) }
-       opts   { variant: "home" | "game",
+       opts   { variant: "home" | "game" - one scoreboard on both screens
+                (David, 2026-12-19: Home's row; Game adds its extras under it),
+                lead, fx, extra: html over the badge, over the photo's
+                light, and under the facts - Game's own additions,
                 cta: { href, label } - Home's way into Game,
                 zone: the venue's IANA zone, when the caller knows it better
                 (a forecast's); otherwise the venue's state decides, then the
@@ -239,7 +242,7 @@ Suite.scoreboard = (function () {
   // When and where, under the board: the day, kickoff time and broadcast; the
   // venue and its city; then the kickoff weather and the market's line as
   // quiet facts (decision 0025: the line only before kickoff, never live).
-  function facts(m, st) {
+  function facts(m, st, v) {
     var g = m.game, out = "", w = m.weather, ko = ui.kickoff(g.date, g.timeSet);
     var pre = st === "upcoming" || st === "delayed" || st === "postponed";
     if (pre) {
@@ -247,6 +250,8 @@ Suite.scoreboard = (function () {
       out += '<p class="stage-when">' + when.map(function (x) { return '<span class="nb">' + esc(x) + "</span>"; }).join('<span class="dot" aria-hidden="true"> · </span>') + "</p>";
       if (g.venue) out += '<p class="stage-where">' + esc(g.venue) + (g.city ? '<span class="dot" aria-hidden="true"> · </span>' + esc(g.city + (g.venueState ? ", " + g.venueState : "")) : "") + "</p>";
     } else if (st === "final") out += '<p class="stage-when"><span class="nb">' + esc(ko.day) + "</span></p>";
+    // Game keeps the conditions in its own fuller strip under the stage
+    if (v === "game") return out;
     var chips = [];
     if (w && (pre || live(st)))
       chips.push('<li class="sf sf-wx"><span class="sf-k">' + (live(st) ? "Now" : "Kickoff") + '</span><span class="sf-v">' +
@@ -298,13 +303,14 @@ Suite.scoreboard = (function () {
     var near = g && st === "upcoming" ? nearness(g, m.now || new Date()) : null;
     var img = photoHtml(ph);
     return '<div class="stage stage-' + v + " st-" + st + (near ? " cd-" + near : "") + ' on-dark art-' + (atm || "none") + (ph ? " has-photo venue-" + esc(ph.key) : " no-photo") + '">' +
-             img + '<div class="stage-art" aria-hidden="true"></div>' +
+             img + '<div class="stage-art" aria-hidden="true"></div>' + (opts.fx || "") +
              '<div class="stage-inner">' +
+               (opts.lead || "") +
                (g ? badge(g, m.now) : "") +
                (g && eventName(g) ? '<p class="stage-event">' + esc(eventName(g)) + "</p>" : "") +
                (g ? board(m, opts) : (opts.body || "")) +
                (g && m.line ? '<p class="stage-line">' + esc(m.line) + "</p>" : "") +
-               (g && v === "home" ? facts(m, st) : "") + cta + "</div></div>";
+               (g ? facts(m, st, v) : "") + (opts.extra || "") + cta + "</div></div>";
   }
 
   // Swap both names to abbreviations when either will not fit (never an

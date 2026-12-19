@@ -284,9 +284,11 @@ function headHtml(game) {
 }
 var PRE = Object.assign({}, WG, { state: "pre", status: "scheduled", hasStarted: false, started: false, us: null, them: null });
 var bowlHead = headHtml(Object.assign({}, PRE, { neutral: true, home: false, stage: { kind: "bowl", round: null, bowl: "Pinstripe Bowl", last: true, text: "Pinstripe Bowl" } }));
-ok(/class="gh-event"[^>]*>Pinstripe Bowl</.test(bowlHead) && !/gh-where/.test(bowlHead), "a bowl at a neutral site: the bowl over the matchup, no 'Neutral site'");
+ok(/class="stage-event">Pinstripe Bowl</.test(bowlHead) && !/Neutral site/.test(bowlHead), "a bowl at a neutral site: the bowl over the matchup, no 'Neutral site'");
 var campus = headHtml(Object.assign({}, PRE, { neutral: false, home: true, stage: { kind: "playoff", round: "First Round", bowl: null, last: false, text: "College Football Playoff First Round Game" } }));
-ok(/class="gh-event"[^>]*>CFP First Round</.test(campus) && /class="gh-where">Home vs</.test(campus), "a Playoff game on campus keeps 'Home vs' (Codex, #318)");
+// a Playoff game on campus still says who is at home (Codex, #318): "vs",
+// Home's word for a home game, where an away one says "at"
+ok(/class="stage-event">CFP First Round</.test(campus) && /class="sb-vs">vs</.test(campus), "a Playoff game on campus says vs, at home, as Home does");
 
 // ---- Plays: scoring drives (David, 2026-10-01, with a fan's feedback) ----
 console.log("Plays: each score opens the drive that made it (real final, Notre Dame v Wisconsin)");
@@ -340,13 +342,13 @@ function headHtml(game) {
 var liveG = Object.assign({}, WG, { id: "401858467", state: "in", status: "live", period: 1, clock: "4:37", us: "0", them: "0",
                                     oppName: "Purdue", oppAbbr: "PUR", situation: null });
 var hd = headHtml(liveG);
-ok(/gh-team us[\s\S]*gh-ball[\s\S]*gh-team them/.test(hd) && (hd.match(/gh-ball/g) || []).length === 1,
+ok(/sb-score-us[^"]*has-ball[\s\S]*?poss-ball/.test(hd) && (hd.match(/class="poss-ball"/g) || []).length === 1,
    "one football, on Notre Dame's side, from the summary");
 ok(/has the ball/.test(hd), "and said: 'has the ball'");
 var hd2 = headHtml(Object.assign({}, liveG, { situation: { possession: "them" } }));
-ok(/gh-team them[\s\S]*gh-ball/.test(hd2) && !/gh-team us">[^]*?gh-ball[^]*?gh-team them/.test(hd2),
+ok(/sb-score-them[^"]*has-ball/.test(hd2) && !/sb-score-us[^"]*has-ball/.test(hd2),
    "the league's live state wins when it has one: Purdue's side");
-ok(!/gh-ball/.test(headHtml(Object.assign({}, liveG, { state: "post", status: "final" })) ), "no football once it is over");
+ok(!/poss-ball/.test(headHtml(Object.assign({}, liveG, { state: "post", status: "final" })) ), "no football once it is over");
 // Home's stage shows possession the same way as Game's header: the same
 // football beside the score (David, 2026-12-06), not a bar under it.
 (function () {
@@ -354,7 +356,7 @@ ok(!/gh-ball/.test(headHtml(Object.assign({}, liveG, { state: "post", status: "f
   var gh = headHtml(g), hh = homeHero(g);
   ok(/sb-score-them[^"]*has-ball[^>]*>[\s\S]*?poss-ball/.test(hh) && (hh.match(/class="poss-ball"/g) || []).length === 1,
      "Home: one football, beside the score of the side with the ball");
-  ok(/gh-team them[\s\S]*poss-ball/.test(gh), "Game: the same football (poss-ball) on the same side");
+  ok(/sb-score-them[^"]*has-ball[^>]*>[\s\S]*?poss-ball/.test(gh), "Game: the same football (poss-ball) on the same side");
 })();
 
 // ---- the weather and the line sit under the game, not in a corner (David, 2026-10-01) ----
@@ -368,7 +370,7 @@ function headWith(game, weather) {
 }
 var preG = Object.assign({}, WG, { state: "pre", status: "scheduled", us: null, them: null, odds: { line: "ND -22.5", total: 46.5 } });
 var ph = headWith(preG, { tempF: 74, sky: "overcast", windMph: 10 });
-ok(ph.indexOf('class="gh-extra"') > ph.lastIndexOf("gh-countdown") && ph.lastIndexOf("gh-countdown") > ph.indexOf("gh-row"),
+ok(ph.indexOf('class="gh-extra"') > ph.lastIndexOf("sb-cd") && ph.lastIndexOf("sb-cd") > ph.indexOf("sb-board"),
    "after the teams and the countdown, not before them");
 ok(/gh-wx[\s\S]*74°F[\s\S]*gh-odds[\s\S]*ND -22\.5[\s\S]*O\/U 46\.5/.test(ph), "weather first, then the line, each its own half");
 ok(!/gh-extra/.test(headWith(Object.assign({}, preG, { odds: null }), null)), "and no empty row when there is neither");
@@ -377,17 +379,17 @@ ok(!/gh-extra/.test(headWith(Object.assign({}, preG, { odds: null }), null)), "a
 console.log("Game header at halftime and at the final");
 var halfHead = headHtml(Object.assign({}, liveG, { period: 2, clock: "0:00", detail: "Halftime",
   situation: { short: "2nd & 10", spot: "PUR 28", possession: null } }));
-ok(/class="stage-pill pill-half"><span>Halftime</.test(halfHead) && !/0:00/.test(halfHead) && !/gh-clock/.test(halfHead),
+ok(/class="stage-pill pill-half"><span>Halftime</.test(halfHead) && !/0:00/.test(halfHead) && !/sb-clock/.test(halfHead),
    "halftime says Halftime once, in the same badge as Home - not 2ND · 0:00 (David, 2026-11-25)");
-ok(!/gc-situation/.test(halfHead), "and no down & distance: no one has the ball");
+ok(!/sb-sit/.test(halfHead), "and no down & distance: no one has the ball");
 ok(/Halftime\. Notre Dame/.test(halfHead), "and a screen reader hears Halftime");
 var recvHead = headHtml(Object.assign({}, liveG, { period: 2, clock: "0:00", detail: "Halftime",
   situation: { short: "2nd & 10", spot: "PUR 28", possession: null, receives: "us" } }));
-ok(/class="gc-situation gh-half"><span>Notre Dame gets the ball to start the 2nd half<\/span>/.test(recvHead), "at halftime a full-width line says who gets the ball to start the 2nd half, in Home's words (David, 2026-11-25)");
-ok(!/gh-ball/.test(recvHead), "and no football: no one has the ball at halftime (David, 2026-10-14)");
+ok(/class="sb-sit"><span>Notre Dame gets the ball to start the 2nd half<\/span>/.test(recvHead), "at halftime a full-width line says who gets the ball to start the 2nd half, in Home's words (David, 2026-11-25)");
+ok(!/poss-ball|sb-sit-ball/.test(recvHead), "and no football: no one has the ball at halftime (David, 2026-10-14)");
 ok(/Notre Dame gets the ball to start the second half\./.test(recvHead), "and a screen reader hears it");
 var liveHead = headHtml(Object.assign({}, liveG, { situation: { short: "2nd & 10", spot: "PUR 28", possession: "us" } }));
-ok(/gc-situation"><span>2nd &amp; 10<\/span><span>PUR 28<\/span>/.test(liveHead), "a running game keeps its down & distance");
+ok(/sb-dd">2nd &amp; 10<\/span> <span class="sb-spot">at PUR 28</.test(liveHead), "a running game keeps its down & distance");
 var finalHead = headHtml(Object.assign({}, liveG, { state: "post", status: "final", usRecord: "4-0", oppRecord: "1-3" }));
 // One badge for a game's state, the same on Home's stage and Game's header
 // (David, 2026-11-25: the two LIVE badges looked different)
@@ -425,7 +427,7 @@ var noScoreFinal = Object.assign({}, liveG, { state: "post", status: "final", us
 console.log("Final winner emphasis follows the score, including a team loss");
 [[41,13,"us"],[13,41,"them"],[0,13,"them"],[24,24,null],[null,13,null]].forEach(function(x){
   var g=Object.assign({},noScoreFinal,{us:x[0],them:x[1]});
-  [["Home",homeHero(g),"sb-team sb-"],["Game",headHtml(g),"gh-team "]].forEach(function(c){
+  [["Home",homeHero(g),"sb-team sb-"],["Game",headHtml(g),"sb-team sb-"]].forEach(function(c){
     var winners=c[1].match(new RegExp(c[2]+'(us|them) is-winner','g'))||[];
     ok(x[2] ? winners.length===1 && winners[0]===c[2]+x[2]+" is-winner" : winners.length===0,
        c[0]+": "+x[0]+" to "+x[1]+" highlights "+(x[2]||"neither side"));
@@ -442,13 +444,13 @@ ok(/class="sb-sit"><span>Purdue gets the ball to start the 2nd half<\/span>/.tes
    "Home at halftime: the line and a screen reader say who gets the ball to start the second half, by name");
 ok(/sb-sit-ball/.test(homeHero(Object.assign({}, liveG, { situation: { short: "2nd & 10", spot: "PUR 28", possession: "us" } }))),
    "Home in play: the football is still there");
-[["Home", homeHero(noScoreFinal), "sb-score"], ["Game", headHtml(noScoreFinal), "gh-score"]].forEach(function (c) {
+[["Home", homeHero(noScoreFinal), "sb-score"], ["Game", headHtml(noScoreFinal), "sb-score"]].forEach(function (c) {
   ok(!new RegExp(c[2]).test(c[1]), c[0] + ": no score is drawn for either team");
   ok(/Final\. Notre Dame (at|versus) [^.]*Purdue\./.test(c[1]) && !/Notre Dame 0,/.test(c[1]),
      c[0] + ": a screen reader hears Final and the matchup, not 0 to 0");
 });
 var zeroZero = Object.assign({}, noScoreFinal, { us: "0", them: "0" });
-[["Home", homeHero(zeroZero), "sb-n"], ["Game", headHtml(zeroZero), "gh-score"]].forEach(function (c) {
+[["Home", homeHero(zeroZero), "sb-n"], ["Game", headHtml(zeroZero), "sb-n"]].forEach(function (c) {
   ok((c[1].match(new RegExp('class="' + c[2] + '">0', "g")) || []).length === 2 && /Notre Dame 0, [^.]*Purdue 0/.test(c[1]),
      c[0] + ": a real 0-0 is still a score, drawn and read");
 });

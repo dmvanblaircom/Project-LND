@@ -21,7 +21,7 @@ function ok(c, msg) { count++; if (!c) fails++; console.log((c ? "  ok   " : "  
         await stage.paint(o.page, st, { screen: scr, opp: ["26", "UCLA", "UCLA"] });
         await stage.settle(o.page);
         got[scr] = await o.page.evaluate(function (s) {
-          return [].map.call(document.querySelectorAll(s === "game" ? "#screenGame .gh-name" : "#screenHome .sb-name"),
+          return [].map.call(document.querySelectorAll(s === "game" ? "#screenGame .sb-name" : "#screenHome .sb-name"),
                              function (e) { return e.innerText.replace(/\s+/g, " ").trim(); }).join(" / ");
         }, scr);
         await o.ctx.close();

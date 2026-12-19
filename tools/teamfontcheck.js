@@ -77,7 +77,7 @@ function fixture(url) {
   // team's own display face (Phase 2 spec §3.2).
   var nums = await o.page.evaluate(function () {
     // ranks and records too, on Around and Schedule (Codex, #238)
-    return [".sb-score", ".gh-score", ".sb-clock", ".sb-cd-n", ".cd-n", ".tg-rank", ".tg-rec", ".sc-record"].map(function (c) {
+    return [".sb-score", ".sb-clock", ".sb-cd-n", ".tg-rank", ".tg-rec", ".sc-record"].map(function (c) {
       var el = document.createElement("span"); el.className = c.slice(1); document.body.appendChild(el);
       var f = getComputedStyle(el).fontFamily; el.remove(); return f;
     });
@@ -96,28 +96,27 @@ function fixture(url) {
   ok(await o.page.evaluate(function () { return document.documentElement.scrollWidth <= innerWidth; }), "and nothing scrolls sideways");
   await o.ctx.close();
 
+  // Game's header is Home's stage now (David, 2026-12-19): its names and
+  // countdown are the board's, held to the same rules in the wider face
   console.log("Ohio State's Game hero in its own (wider) face (David, 2026-10-07: 'MARYL...', 'HOURSMINUTES')");
   for (var w of [390, 320]) {
     var gh = await open("/?team=ohio-state#game", { width: w, at: "2026-10-07T22:08:00Z" });
-    await gh.page.waitForSelector("#screenGame .gh-countdown", { timeout: 8000 }).catch(function () {});
+    await gh.page.waitForSelector("#screenGame .sb-name", { timeout: 8000 }).catch(function () {});
     // Measured as drawn - the text's own laid-out box against the box it
     // must stay inside - so it holds whatever the markup.
     var hero = await gh.page.evaluate(function () {
       function textBox(n) { var r = document.createRange(); r.selectNodeContents(n); return r.getBoundingClientRect(); }
-      var opp = document.querySelector("#screenGame .gh-opp");
-      var ob = opp && opp.getBoundingClientRect(), ot = opp && textBox(opp);
-      var cells = [].map.call(document.querySelectorAll("#screenGame .cd-cell"), function (c) {
-        var l = c.querySelector(".cd-l"), shown = [].filter.call(l.querySelectorAll("span"), function (x) { return x.offsetWidth; })[0] || l;
-        var cb = c.getBoundingClientRect(), tb = textBox(shown);
-        return { label: shown.textContent, inside: tb.left >= cb.left - 0.5 && tb.right <= cb.right + 0.5 };
+      var names = [].map.call(document.querySelectorAll("#screenGame .sb-name"), function (n) {
+        var b = n.getBoundingClientRect(), t = textBox(n);
+        return { text: n.innerText, fits: t.width <= b.width + 0.5 && getComputedStyle(n).textOverflow !== "ellipsis" };
       });
-      return { opp: opp ? opp.innerText : null, oppName: opp && opp.querySelector(".go-full") ? opp.querySelector(".go-full").textContent : opp && opp.textContent,
-               oppFits: !!opp && ot.width <= ob.width + 0.5 && getComputedStyle(opp).textOverflow !== "ellipsis", cells: cells };
+      var cd = document.querySelector("#screenGame .sb-cd-n"), hb = document.querySelector("#screenGame .game-head").getBoundingClientRect();
+      var cb = cd && textBox(cd);
+      return { names: names, cd: cd ? cd.textContent : null, cdIn: !!cd && cb.left >= hb.left - 0.5 && cb.right <= hb.right + 0.5 };
     });
-    ok(hero.oppFits && hero.opp === hero.oppName.toUpperCase(),
-       w + "px: the opponent's name whole, never cut (" + hero.opp + ")");
-    ok(hero.cells.length === 3 && hero.cells.every(function (c) { return c.inside; }),
-       w + "px: each countdown label inside its own cell (" + hero.cells.map(function (c) { return c.label; }).join(" | ") + ")");
+    ok(hero.names.length === 2 && hero.names.every(function (n) { return n.fits; }),
+       w + "px: both names whole, never cut (" + hero.names.map(function (n) { return n.text; }).join(" | ") + ")");
+    ok(hero.cdIn, w + "px: the countdown inside the header (" + hero.cd + ")");
     await gh.ctx.close();
   }
 
