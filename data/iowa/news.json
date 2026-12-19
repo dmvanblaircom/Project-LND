@@ -1,6 +1,6 @@
 {
  "team": "iowa",
- "updated": "2026-12-19T16:08:13.539446+00:00",
+ "updated": "2026-12-19T16:38:00.837040+00:00",
  "items": [
   {
    "title": "Live from the Press Box",
@@ -417,15 +417,6 @@
    "published": "2026-12-16T03:17:18+00:00"
   },
   {
-   "title": "Hawkeye defense ready for Volunteer offensive attack",
-   "link": "https://on3.com/teams/iowa-hawkeyes/news/hawkeye-defense-ready-for-volunteer-offensive-attack/",
-   "source": "On3",
-   "summary": "The Iowa players on the defensive side of the ball discuss their prep for the upcoming College Football Playoff game against Tennessee.",
-   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/15205813/Iowa-Buff-Hawthorne-hookly.png",
-   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
-   "published": "2026-12-16T03:00:50+00:00"
-  },
-  {
    "title": "Guide to Postseason Big Ten football",
    "link": "https://dailyiowan.com/2026/12/15/guide-to-postseason-big-ten-football/",
    "source": "The Daily Iowan",
@@ -541,6 +532,15 @@
    "image": "https://dailyiowan.com/wp-content/uploads/2026/11/2026_11_21_FBIllinois_SD_RS020.jpg",
    "sourceLogo": null,
    "published": "2026-12-15T17:48:30+00:00"
+  },
+  {
+   "title": "Hawkeyes Earn CSC Academic All-District Recognition",
+   "link": "https://hawkeyesports.com/news/2026/12/15/hawkeyes-earn-csc-academic-all-district-recognition",
+   "source": "Iowa Athletics",
+   "summary": "Allison Berent, Jaimie Marquardt, Jenna Meitzler and Hannah Whittingstall earned Academic All-District recognition from the College Sports Communicators (CSC) on Tuesday morning.",
+   "image": "https://hawkeyesports.com/imgproxy/7J5oMGpvaigA9yTSM66ZsD13B9Ldk4Id4VIpmcDz0Vk/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2hhd2tleWVzcG9ydHMtcHJvZC8yMDI2LzEyLzE1LzB4OWoxZ295cEdCOGF2Wmtuc2NXTnF6RUFPOTduanl6V053OFJXcGIuanBn.jpg",
+   "sourceLogo": "https://hawkeyesports.com/favicon.ico",
+   "published": "2026-12-15T17:45:58+00:00"
   }
  ]
 }
