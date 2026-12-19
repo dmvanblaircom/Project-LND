@@ -2077,8 +2077,8 @@ html:not([data-choosing]),html:not([data-choosing]) body{overscroll-behavior-y:n
 .sb-cd{display:flex;flex-direction:column;align-items:center;gap:.15rem;margin:var(--s-space-2) 0 0}
 .sb-cd-k{font-family:var(--t-font-ui);font-weight:800;font-size:var(--s-type-xs);letter-spacing:.18em;text-transform:uppercase;color:var(--r-stage-ink)}
 .sb-cd-n{font-family:var(--s-font-score);font-weight:var(--s-num-primary);font-size:var(--s-type-2xl);line-height:1;letter-spacing:.02em;text-transform:uppercase;font-variant-numeric:tabular-nums}
-.sb-cd-day .sb-cd-n,.sb-cd-near .sb-cd-n{font-size:var(--s-type-3xl)}
-.sb-cd-near .sb-cd-n{text-shadow:0 0 22px rgba(var(--r-stage-glow-rgb),.6)}
+.sb-cd-day .sb-cd-n,.sb-cd-near .sb-cd-n,.sb-cd-now .sb-cd-n{font-size:var(--s-type-3xl)}
+.sb-cd-near .sb-cd-n,.sb-cd-now .sb-cd-n{text-shadow:0 0 22px rgba(var(--r-stage-glow-rgb),.6)}
 
 /* ---- the facts a fan plans around: quiet chips ---- */
 .stage-facts{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:var(--s-space-2);margin:0;padding:0}
@@ -2103,7 +2103,7 @@ html:not([data-choosing]),html:not([data-choosing]) body{overscroll-behavior-y:n
   .sb-score{font-size:clamp(4rem,11cqi,6rem)}
   .sb-clock{font-size:var(--s-type-2xl)}
   .sb-cd-n{font-size:var(--s-type-3xl)}
-  .sb-cd-day .sb-cd-n,.sb-cd-near .sb-cd-n{font-size:3.5rem}
+  .sb-cd-day .sb-cd-n,.sb-cd-near .sb-cd-n,.sb-cd-now .sb-cd-n{font-size:3.5rem}
 }
 @media (prefers-reduced-motion:reduce){.sb-score.is-new .sb-n{animation:none;color:var(--r-stage-mark)}}
 
