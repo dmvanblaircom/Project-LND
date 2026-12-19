@@ -86,6 +86,21 @@ function near(ms) { return SB.nearness({ date: new Date(t0.getTime() + ms).toISO
 ok(near(4 * 864e5) === "far" && near(864e5 + 2 * 36e5) === "eve" && near(5 * 36e5) === "day" && near(75 * 6e4) === "near",
    "days away: a line; tomorrow; game day; the last two hours");
 ok(SB.nearness({ date: t0.toISOString(), timeSet: false }, t0) === null, "no kickoff time: no countdown");
+// never "0 min", never nothing while the kickoff is late (David, 2026-12-19)
+ok(near(30e3) === "now" && near(-10 * 6e4) === "now" && near(-29 * 6e4) === "now",
+   "the last minute, and the minutes after the kickoff time until it starts: now");
+ok(near(-31 * 6e4) === null, "half an hour past it, not started: no countdown");
+function cdOf(ms) {
+  var g = game({ status: "pre", state: "pre", hasStarted: false, date: new Date(t0.getTime() + ms).toISOString(), us: null, them: null });
+  return SB.board({ team: team, game: g, now: t0 });
+}
+var any = cdOf(30e3);
+ok(/sb-cd-now" aria-label="Kickoff any minute"><span class="sb-cd-k"[^>]*>Kickoff<\/span><span class="sb-cd-n"[^>]*>Any minute</.test(any),
+   "30 seconds out: KICKOFF / ANY MINUTE, not 0 MIN");
+ok(/>Any minute</.test(cdOf(-5 * 6e4)), "five minutes past the kickoff time, not yet live: still ANY MINUTE");
+ok(/>2 min</.test(cdOf(90e3)) && !/>0 min</.test(cdOf(61e3)), "minutes round up: 90 seconds out is 2 min, never 0 min");
+ok(/pill-next"><span>Game day</.test(SB.stage({ team: team, game: game({ status: "pre", state: "pre", hasStarted: false, date: new Date(t0.getTime() - 5 * 6e4).toISOString(), us: null, them: null }), now: t0 })),
+   "and the badge still says Game day");
 
 console.log("the bowl or Playoff round the game is (David, 2026-12-12)");
 var bowlG = game({ status: "scheduled", state: "pre", hasStarted: false, neutral: true, home: false, us: null, them: null,

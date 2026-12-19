@@ -137,9 +137,16 @@ Suite.scoreboard = (function () {
     var ko = new Date(g.date), d0 = new Date(now.getFullYear(), now.getMonth(), now.getDate());
     return Math.round((new Date(ko.getFullYear(), ko.getMonth(), ko.getDate()) - d0) / 864e5);
   }
+  // The last minute, and the minutes after the kickoff time until the
+  // source says the game has started, are "now": KICKOFF / ANY MINUTE, never
+  // "0 min" or nothing (David, 2026-12-19). Half an hour past it, a game
+  // still not started is no longer about to - the countdown goes.
+  var ANY_MINUTE_FOR = 30 * 6e4;
   function nearness(g, now) {
     var ms = Date.parse(g.date) - now.getTime();
-    if (!(ms > 0) || g.timeSet === false) return null;
+    if (g.timeSet === false || isNaN(ms)) return null;
+    if (ms <= 6e4 && ms > -ANY_MINUTE_FOR) return "now";
+    if (!(ms > 0)) return null;
     if (ms <= 2 * 36e5) return "near";
     var days = calDays(g, now);
     return days <= 0 ? "day" : days === 1 ? "eve" : "far";
@@ -153,8 +160,12 @@ Suite.scoreboard = (function () {
     if (st !== "upcoming") return "";
     var near = nearness(g, now);
     if (!near) return "";
+    if (near === "now")
+      return '<p class="sb-cd sb-cd-now" aria-label="Kickoff any minute"><span class="sb-cd-k" aria-hidden="true">Kickoff</span>' +
+             '<span class="sb-cd-n" aria-hidden="true">Any minute</span></p>';
     var ms = Date.parse(g.date) - now.getTime();
-    var d = Math.floor(ms / 864e5), h = Math.floor(ms % 864e5 / 36e5), mi = Math.floor(ms % 36e5 / 6e4);
+    // whole minutes, rounded up: 30 seconds out is "1 min", never "0 min"
+    var tm = Math.ceil(ms / 6e4), d = Math.floor(tm / 1440), h = Math.floor(tm % 1440 / 60), mi = tm % 60;
     function said(n, one) { return n + " " + one + (n === 1 ? "" : "s"); }
     var label = "Kickoff in " + (d ? said(d, "day") + ", " : "") + said(h, "hour") + ", " + said(mi, "minute");
     var ko = ui.kickoff(g.date, g.timeSet);
@@ -177,7 +188,7 @@ Suite.scoreboard = (function () {
     if (st === "delayed") return { k: "paused", t: "Delayed" };
     if (st === "postponed") return { k: "off", t: "Postponed" };
     if (st === "canceled") return { k: "off", t: "Canceled" };
-    if (st === "upcoming") { var n = nearness(g, now || new Date()); return n === "day" || n === "near" ? { k: "next", t: "Game day" } : { k: "next", t: "Next game" }; }
+    if (st === "upcoming") { var n = nearness(g, now || new Date()); return n === "day" || n === "near" || n === "now" ? { k: "next", t: "Game day" } : { k: "next", t: "Next game" }; }
     return null;
   }
 
