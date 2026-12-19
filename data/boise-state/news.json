@@ -1,7 +1,16 @@
 {
  "team": "boise-state",
- "updated": "2026-12-19T18:38:10.722631+00:00",
+ "updated": "2026-12-19T19:08:08.819892+00:00",
  "items": [
+  {
+   "title": "College Football Playoff Gameday Availability Report",
+   "link": "https://broncosports.com/news/2026/12/19/college-football-playoff-gameday-availability-report",
+   "source": "Boise State Athletics",
+   "summary": "<img alt=\"Availability Report at Texas\" src=\"https://broncosports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/16/FB25_Availability_Report_WEB_at_Texas.png\" /><br /><br />All CFP availability reports can be found at CollegeFootballPlayoff.com.",
+   "image": "https://broncosports.com/images/2026/12/16/FB25_Availability_Report_WEB_at_Texas.png?width=800",
+   "sourceLogo": "https://broncosports.com/favicon.ico",
+   "published": "2026-12-19T19:00:00+00:00"
+  },
   {
    "title": "Closing point spread, betting odds for Boise State vs. Texas in College Football Playoff",
    "link": "https://www.si.com/college/boise-state/football/closing-point-spread-betting-odds-for-boise-state-vs-texas-in-college-football-playoff?utm_source=RSS",
@@ -219,15 +228,6 @@
    "published": "2026-12-12T02:00:00+00:00"
   },
   {
-   "title": "Carreon, Riley Earn All-America Honors From Sports Illustrated",
-   "link": "https://broncosports.com/news/2026/12/11/football-carreon-riley-earn-all-america-honors-from-sports-illustrated",
-   "source": "Boise State Athletics",
-   "summary": "<img alt=\"Dylan Riley and Roger Carreon at Colorado State\" src=\"https://broncosports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/10/cropped_KH_FBvsCSU_047.jpg\" /><br /><br />BOISE, Idaho \u2013 Boise State offensive lineman Roger Carreon and running back Dylan Riley earned All-America honors from Sports Illustrated. Carreon, a fifth year from Jal, N.M., secured first team recognition while Riley, a junior from Moreno Valley, Calif., was tabbed to the second team.",
-   "image": "https://broncosports.com/images/2026/12/10/cropped_KH_FBvsCSU_047.jpg?width=800",
-   "sourceLogo": "https://broncosports.com/favicon.ico",
-   "published": "2026-12-11T23:00:00+00:00"
-  },
-  {
    "title": "Broncos earn CFP berth, draws Texas in first round",
    "link": "https://www.arbiteronline.com/2026/12/07/broncos-earn-cfp-berth/",
    "source": "The Arbiter",
@@ -313,7 +313,7 @@
    "link": "https://www.arbiteronline.com/2026/10/24/boise-state-escapes-pullman-with-victory-after-dominant-fourth-quarter/",
    "source": "The Arbiter",
    "summary": "<p>Boise State battled through a dogfight in Pullman, pulling away from Washington State with three touchdowns in the fourth quarter for a 31-10 win that kept the Broncos (6-1, 3-0 Pac-12) unbeaten in conference play.</p>\n<p>The post <a href=\"https://www.arbiteronline.com/2026/10/24/boise-state-escapes-pullman-with-victory-after-dominant-fourth-quarter/\">Boise State escapes Pullman with victory after dominant fourth quarter</a> appeared first on <a href=\"https://www.arbiteronline.com\">The Arbiter</a>.</p>",
-   "image": null,
+   "image": "https://www.arbiteronline.com/wp-content/uploads/2026/10/resize.webp",
    "sourceLogo": "https://i0.wp.com/www.arbiteronline.com/wp-content/uploads/2020/08/cropped-27023544_10154854741020666_3559191663455056486_o.png?fit=32%2C32&ssl=1",
    "published": "2026-10-25T05:51:56+00:00"
   }
