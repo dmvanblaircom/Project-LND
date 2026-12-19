@@ -80,7 +80,6 @@ Suite.game = (function () {
   // was. Game adds, under it, the records and the conditions strip.
   function header(m) {
     var g = m.game, st = state(g);
-    var ev = Suite.scoreboard.eventName(g);
     // Who has the ball: the league's live state (as on Home - decision
     // 0010), else the game's summary, which only Game has
     var sit = g.situation || {};
@@ -101,29 +100,9 @@ Suite.game = (function () {
       fx: m.weatherFx === "rain" || m.weatherFx === "snow" ? '<div class="wx-fx wx-' + m.weatherFx + '" aria-hidden="true"></div>' : "",
       extra: tertiary(g, st, m.weather)
     });
-    return '<section class="game-head gh-' + st + '" aria-label="' + esc((ev ? ev + ". " : "") + summary(m, st)) + '">' + body + "</section>";
-  }
-
-  function summary(m, st) {
-    var g = m.game, opp = (g.oppRank ? "#" + g.oppRank + " " : "") + g.oppName;
-    var vs = g.home || g.neutral ? " versus " : " at ";
-    if (st === "final" && !TeamOS.game.scored(g)) return "Final. " + m.team.name + vs + opp + ".";
-    if (st === "live" || st === "paused" || st === "final") {
-      var line = m.team.name + " " + (g.us || 0) + ", " + opp + " " + (g.them || 0);
-      if (st === "final") return "Final. " + line + ".";
-      if (st === "paused") return (g.status === "suspended" ? "Suspended" : "Delayed") + ", " + ordinal(g.period) + " quarter. " + line + ".";
-      // 0:00 in the 4th before the source says final: the badge says End of
-      // game, and so does what a screen reader hears (Codex, #280)
-      if (TeamOS.game.endOfGame && TeamOS.game.endOfGame(g)) return "End of game, not yet final. " + line + ".";
-      if (TeamOS.game.halftime(g)) return "Halftime. " + line + "." +
-        (g.situation && g.situation.receives ? " " + (g.situation.receives === "us" ? m.team.name : g.oppName) + " gets the ball to start the second half." : "");
-      return "Live, " + ordinal(g.period) + " quarter" + (g.clock ? ", " + g.clock : "") + ". " + line + "." +
-        (g.situation && g.situation.short ? " " + g.situation.short + (g.situation.spot ? " at " + g.situation.spot : "") + "." : "");
-    }
-    var ko = ui.kickoff(g.date, g.timeSet);
-    if (st === "postponed") return "Postponed. " + m.team.name + vs + opp + ". " + Suite.home.newDate(g) + ".";
-    if (st === "canceled") return "Canceled. " + m.team.name + vs + opp + ", " + ko.day + ".";
-    return (st === "delayed" ? "Delayed. " : "") + m.team.name + vs + opp + ", " + ko.full + (g.net ? ", on " + g.net : "") + ".";
+    // one named region for the game: the scoreboard's own (Codex, #327);
+    // the header around it is unnamed, so the matchup is not heard twice
+    return '<div class="game-head gh-' + st + '">' + body + "</div>";
   }
 
   // ---- the view strip (live and final only) -------------------------------------
