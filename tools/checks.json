@@ -87,6 +87,7 @@
   { "id": "teamcheck.js", "kind": "browser", "secs": 240, "run": "ALLOW_PROVIDER_IMAGES=1 node tools/teamcheck.js" },
   { "id": "swipecheck.js", "kind": "browser", "secs": 20, "run": "node tools/swipecheck.js" },
   { "id": "pullcheck.js", "kind": "browser", "secs": 32, "run": "node tools/pullcheck.js" },
+  { "id": "storycheck.js", "kind": "browser", "secs": 15, "run": "node tools/storycheck.js" },
   { "id": "teamfontcheck.js", "kind": "browser", "secs": 19, "run": "node tools/teamfontcheck.js" },
   { "id": "herocontrastcheck.js", "kind": "browser", "secs": 170, "run": "node tools/herocontrastcheck.js" },
   { "id": "darkgroundcheck.js", "kind": "browser", "secs": 60, "run": "node tools/darkgroundcheck.js" },

@@ -1073,8 +1073,8 @@ a.tg-row:focus-visible{outline:3px solid var(--t-surface);outline-offset:-3px}
    the board from the bottom on a phone and sits centred on a wide screen,
    above the nav, and scrolls inside itself; the page under it holds still. */
 html.sheet-open,html.sheet-open body{overflow:hidden}
-#sheetHost,#switchHost{position:fixed;inset:0;z-index:90;display:flex;align-items:flex-end;justify-content:center}
-#sheetHost[hidden],#switchHost[hidden]{display:none}
+#sheetHost,#switchHost,#storyHost{position:fixed;inset:0;z-index:90;display:flex;align-items:flex-end;justify-content:center}
+#sheetHost[hidden],#switchHost[hidden],#storyHost[hidden]{display:none}
 .sh-scrim{position:absolute;inset:0;background:rgba(15,27,45,.45)}
 .sh{position:relative;display:flex;flex-direction:column;width:100%;max-width:34rem;max-height:min(88vh,88dvh);
   background:var(--s-surface);border-radius:var(--s-radius-card) var(--s-radius-card) 0 0;box-shadow:var(--s-shadow-raise);
@@ -1088,7 +1088,7 @@ html.sheet-open,html.sheet-open body{overflow:hidden}
 @keyframes mark-wait{from{visibility:hidden}}
 .sh.tall .sh-body{flex:1 1 auto}
 @media (min-width:48rem){
-  #sheetHost{align-items:center}
+  #sheetHost,#storyHost{align-items:center}
   .sh{border-radius:var(--s-radius-card);max-height:min(80vh,80dvh)}
   .sh.tall{height:min(80vh,80dvh)}
 }
@@ -1096,6 +1096,18 @@ html.sheet-open,html.sheet-open body{overflow:hidden}
 .sh-top{display:flex;align-items:center;gap:.5rem;padding:.6rem .5rem .4rem 1rem;border-bottom:1px solid var(--s-line)}
 .sh-title{flex:1;min-width:0;margin:0;font-family:var(--t-font-display);font-weight:700;font-size:1.05rem;line-height:1.25;color:var(--s-ink)}
 .sh-title:focus{outline:none}
+/* A story's preview (David, 2026-12-19): the photo, the headline, when and
+   from whom, its summary, and the way out to the original - and back. */
+.sy-from{flex:1;min-width:0;margin:0;font-family:var(--t-font-ui);font-weight:800;font-size:var(--s-type-xs);letter-spacing:.12em;text-transform:uppercase;color:var(--s-muted)}
+.sy-body{display:flex;flex-direction:column;gap:.6rem;padding:1rem}
+.sy-img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:var(--s-radius-ctl);background:var(--s-inset)}
+.sy-title{margin:0;font-family:var(--t-font-display);font-weight:800;font-size:1.3rem;line-height:1.2;color:var(--s-ink)}
+.sy-title:focus{outline:none}
+.sy-meta{margin:0;font-size:var(--s-type-sm);color:var(--s-muted)}
+.sy-sum{margin:0;font-size:1rem;line-height:1.5;color:var(--s-ink)}
+.sy-read{align-self:stretch;justify-content:center;margin-top:.4rem}
+.sy-read .ext{width:1rem;height:1rem}
+.sy-back{margin:0;font-size:var(--s-type-sm);color:var(--s-muted);text-align:center}
 .sh-close{display:flex;align-items:center;justify-content:center;width:2.75rem;height:2.75rem;border:0;border-radius:50%;background:none;color:var(--s-ink-2);cursor:pointer}
 .sh-close svg{width:1.3rem;height:1.3rem;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round}
 .sh-close:focus-visible{outline:3px solid var(--t-surface);outline-offset:-3px}

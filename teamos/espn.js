@@ -1522,8 +1522,9 @@ TeamOS.espn = (function () {
       return !!st && st.completed===true;
     },
 
-    // ESPN's team news -> NewsItem[], in the feed's own order (ESPN does not
-    // sort it; the view does). Articles with no headline or no web link are
+    // ESPN's team news -> NewsItem[] { title, summary, link, image, source,
+    // publishedAt }, in the feed's own order (ESPN does not sort it; the
+    // view does). Articles with no headline or no web link are
     // dropped here - nothing could be shown for them. A link or image that
     // is not plain http(s) is no link at all: it is written into an href or
     // src, and a javascript: address there would run on a tap.
@@ -1532,6 +1533,8 @@ TeamOS.espn = (function () {
         var t=a.published ? Date.parse(a.published) : NaN;
         return {
           title:       str(a.headline),
+          // the story's own one-line summary, for Suite's preview of it
+          summary:     str(a.description),
           link:        webUrl(a.links&&a.links.web&&a.links.web.href),
           image:       webUrl(a.images&&a.images[0]&&a.images[0].url) || "",
           source:      "ESPN",

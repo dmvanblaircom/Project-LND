@@ -326,5 +326,35 @@ Suite.more = (function () {
     put(host, "about", product + sources + photos + legal);
   }
 
-  return { menu: menu, news: news, settings: settings, feedback: feedback, about: about };
+  /* A story, before it leaves Suite (David, 2026-12-19: "make sure there is
+     always a path back to Suite while reading a news article"): the
+     headline, the photo, the source and its summary in a sheet over the
+     page, and Read on <source> to open the original. The fan leaves only
+     when they choose to, and closing the original comes back to this
+     sheet, over the place they were. Suite cannot put a button on another
+     site's page; this is the way back it can give. */
+  var CLOSE = '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg>';
+  function storySheet(host, a, now) {
+    if (!host) return;
+    if (!a) { host.hidden = true; host.innerHTML = ""; return; }
+    var src = a.source || "the source";
+    // the source is the sheet's own heading; the line under the headline says when
+    var meta = ui.ago(a.publishedAt, now || Date.now()) || "";
+    host.hidden = false;
+    host.innerHTML = '<div class="sh-scrim" data-close></div>' +
+      '<section class="sh sy" role="dialog" aria-modal="true" aria-labelledby="syTitle" data-no-swipe data-no-pull>' +
+        '<div class="sh-top"><p class="sy-from">' + esc(src) + "</p>" +
+          '<button type="button" class="sh-close" data-close aria-label="Close">' + CLOSE + "</button></div>" +
+        '<div class="sh-body sy-body">' +
+          (a.image ? '<img class="sy-img" src="' + esc(a.image) + '" alt="" decoding="async" data-fallback>' : "") +
+          '<h2 class="sy-title" id="syTitle" tabindex="-1">' + esc(a.title) + "</h2>" +
+          (meta ? '<p class="sy-meta">' + esc(meta) + "</p>" : "") +
+          (a.summary ? '<p class="sy-sum">' + esc(a.summary) + "</p>" : "") +
+          '<a class="btn btn-primary sy-read" href="' + esc(a.link) + '" target="_blank" rel="noopener noreferrer">Read on ' + esc(src) +
+            EXTERNAL + '<span class="sr-only"> (opens the original story)</span></a>' +
+          '<p class="sy-back">The story opens over Suite. Close it to come back here.</p>' +
+        "</div></section>";
+  }
+
+  return { menu: menu, news: news, settings: settings, feedback: feedback, about: about, story: storySheet };
 })();
