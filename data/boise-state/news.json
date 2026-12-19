@@ -1,7 +1,16 @@
 {
  "team": "boise-state",
- "updated": "2026-12-19T23:08:04.567129+00:00",
+ "updated": "2026-12-19T23:38:02.790292+00:00",
  "items": [
+  {
+   "title": "Injuries mount for Boise State during College Football Playoff matchup with Texas",
+   "link": "https://www.si.com/college/boise-state/football/injuries-mount-for-boise-state-during-college-football-playoff-matchup-with-texas?utm_source=RSS",
+   "source": "Boise State On SI",
+   "summary": "Quarterback Maddux Madsen exited game in second quarter",
+   "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_2820,h_1586,x_0,y_288/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/boise_state_broncos/01ma89k72nfqj6rwaks3.jpg",
+   "sourceLogo": "https://images2.minutemediacdn.com/image/upload/v1720431406/SI/ON_SI-Favicon_B_96x96_3.ico",
+   "published": "2026-12-19T23:21:17+00:00"
+  },
   {
    "title": "Boise State quarterback Maddux Madsen exits CFP game against Texas due to injury",
    "link": "https://www.si.com/college/boise-state/football/boise-state-quarterback-maddux-madsen-exits-cfp-game-against-texas-due-to-injury?utm_source=RSS",
@@ -192,15 +201,6 @@
    "published": "2026-12-15T19:00:00+00:00"
   },
   {
-   "title": "Texas coach Steve Sarkisian explains what makes Boise State a dangerous playoff opponent",
-   "link": "https://www.si.com/college/boise-state/football/texas-coach-steve-sarkisian-on-boise-state-i-don-t-think-the-stage-is-going-to-be-too-big-for-them?utm_source=RSS",
-   "source": "Boise State On SI",
-   "summary": "Sarkisian praises Boise State\u2019s offensive balance and experience during Monday\u2019s press conference ahead of first-round CFP matchup",
-   "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_3200,h_1800,x_0,y_31/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/boise_state_broncos/01m9x956cestvmcn0f6m.jpg",
-   "sourceLogo": "https://images2.minutemediacdn.com/image/upload/v1720431406/SI/ON_SI-Favicon_B_96x96_3.ico",
-   "published": "2026-12-15T16:43:36+00:00"
-  },
-  {
    "title": "Riley, Carreon Voted Associated Press All-America",
    "link": "https://broncosports.com/news/2026/12/14/football-riley-carreon-voted-associated-press-all-america",
    "source": "Boise State Athletics",
@@ -313,7 +313,7 @@
    "link": "https://www.arbiteronline.com/2026/10/24/boise-state-escapes-pullman-with-victory-after-dominant-fourth-quarter/",
    "source": "The Arbiter",
    "summary": "<p>Boise State battled through a dogfight in Pullman, pulling away from Washington State with three touchdowns in the fourth quarter for a 31-10 win that kept the Broncos (6-1, 3-0 Pac-12) unbeaten in conference play.</p>\n<p>The post <a href=\"https://www.arbiteronline.com/2026/10/24/boise-state-escapes-pullman-with-victory-after-dominant-fourth-quarter/\">Boise State escapes Pullman with victory after dominant fourth quarter</a> appeared first on <a href=\"https://www.arbiteronline.com\">The Arbiter</a>.</p>",
-   "image": null,
+   "image": "https://www.arbiteronline.com/wp-content/uploads/2026/10/resize.webp",
    "sourceLogo": "https://i0.wp.com/www.arbiteronline.com/wp-content/uploads/2020/08/cropped-27023544_10154854741020666_3559191663455056486_o.png?fit=32%2C32&ssl=1",
    "published": "2026-10-25T05:51:56+00:00"
   }
