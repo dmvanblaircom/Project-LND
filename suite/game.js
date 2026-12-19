@@ -59,165 +59,50 @@ Suite.game = (function () {
 
   // ---- header -----------------------------------------------------------------
 
-  function countdown(g, now) {
-    if (g.timeSet === false) return "";
-    var ms = Date.parse(g.date) - now.getTime();
-    if (!(ms > 0)) return "";
-    var d = Math.floor(ms / 864e5), h = Math.floor(ms % 864e5 / 36e5), m = Math.floor(ms % 36e5 / 6e4);
-    // Each label with a short form, for a face too wide for the long one
-    // in the hero's middle column (fit(): "HOURSMINUTES", David 2026-10-07).
-    function cell(n, l, s) { return '<span class="cd-cell"><span class="cd-n">' + n + '</span><span class="cd-l"><span class="lbl-long">' + l +
-                                    '</span><span class="lbl-short">' + s + "</span></span></span>"; }
-    return '<p class="gh-countdown" aria-label="Kickoff in ' + d + " days, " + h + " hours, " + m + ' minutes">' +
-           '<span aria-hidden="true">' + cell(d, d === 1 ? "Day" : "Days", d === 1 ? "Day" : "Days") +
-           cell(h, h === 1 ? "Hour" : "Hours", h === 1 ? "Hr" : "Hrs") +
-           cell(m, m === 1 ? "Minute" : "Minutes", "Min") + "</span></p>";
-  }
-
-  // Which side has the ball while it is live: the league's live state on the
-  // game (the scoreboard, as on Home - decision 0010), else the game summary.
-  function hasBall(m, us, st) {
-    if (st !== "live" && st !== "paused") return false;
-    var g = m.game, side = us ? "us" : "them";
-    // At halftime no one has the ball; the pill under the score says who
-    // gets it to start the second half (David, 2026-10-14).
-    if (TeamOS.game.halftime(g)) return false;
-    if (g.situation && g.situation.possession) return g.situation.possession === side;
-    var gd = m.detail || {};
-    var mine = gd.home && gd.home.mine ? gd.home : gd.away && gd.away.mine ? gd.away : null;
-    var theirs = mine === gd.home ? gd.away : gd.home;
-    var s = us ? mine : theirs;
-    return !!(s && s.possession);
-  }
-
-  function teamBlock(m, us, st) {
-    var g = m.game;
-    var mark = us ? ui.mark(m.team.markUrl, m.team.name, m.team.abbr, "bare")
-                  : ui.mark(m.oppMark(g.oppProviderId), g.oppName, g.oppAbbr, "bare");
-    var rank = us ? g.usRank : g.oppRank, rec = us ? g.usRecord : g.oppRecord;
-    var score = us ? g.us : g.them;
-    var name = us ? m.team.name : g.oppName, abbr = us ? m.team.abbr : g.oppAbbr;
-    // A final without a score shows none (B7), as on Home.
-    var scored = st === "live" || st === "paused" || (st === "final" && TeamOS.game.scored(g));
-    return '<div class="gh-team ' + (us ? "us" : "them") + Suite.home.scoreTone(g, us) + '">' + mark +
-             (scored ? '<span class="gh-score">' + esc(score == null ? "0" : score) +
-               (hasBall(m, us, st) ? ui.ball("gh-ball poss-ball") + '<span class="sr-only"> (has the ball)</span>' : "") + "</span>" : "") +
-             // The short name, and the abbreviation fit() swaps in for BOTH
-             // sides when either name will not fit whole (never an ellipsis).
-             '<p class="gh-name">' + (rank ? '<span class="gc-rank">#' + rank + "</span> " : "") +
-               '<span class="gh-full">' + esc(name) + '</span><span class="gh-abbr">' + esc(abbr || name) + "</span></p>" +
-             (rec ? '<p class="gh-record">' + esc(rec) + "</p>" : "") +
-           "</div>";
-  }
-
+  // The conditions under the scoreboard: the weather with its wind, the
+  // market's line before and during the game (decision 0025: values, no
+  // betting UI), and the network while it is on.
   function tertiary(g, st, wx) {
-    var bits = [];
+    var bits = [], on = st === "live" || st === "paused";
     if (wx && st !== "final" && st !== "canceled" && st !== "postponed")
       bits.push('<span class="gh-wx"><strong>' + esc(wx.tempF + "°F") + "</strong>" + (wx.sky ? " " + esc(wx.sky) : "") +
                 (wx.windMph != null ? '<span class="gh-sub">Wind ' + esc(wx.windMph) + " mph</span>" : "") + "</span>");
     if (g.odds && (g.odds.line || g.odds.total != null) && st !== "final" && st !== "canceled")
-      // The spread and the total as plain values, stacked as the canonical
-      // header has them (decision 0025): no labels, no betting UI.
       bits.push('<span class="gh-odds">' + (g.odds.line ? "<strong>" + esc(g.odds.line) + "</strong>" : "") +
                 (g.odds.total != null ? '<span class="gh-odds-ou">O/U ' + esc(g.odds.total) + "</span>" : "") + "</span>");
+    if (g.net && on) bits.push('<span class="gh-net"><span class="gh-sub">TV</span><strong>' + esc(g.net) + "</strong></span>");
     return bits.length ? '<div class="gh-extra">' + bits.join("") + "</div>" : "";
   }
 
+  // Game's header is Home's stage (David, 2026-12-19: "almost feels like a
+  // totally different app"): the same badge, round, scoreboard row and
+  // situation in the same places, so View Game keeps the scoreboard where it
+  // was. Game adds, under it, the records and the conditions strip.
   function header(m) {
-    var g = m.game, st = state(g), ko = ui.kickoff(g.date, g.timeSet);
-    // the bowl or Playoff round names the game; "Neutral site" said nothing
-    // (David, 2026-12-12)
-    var ev = Suite.scoreboard && Suite.scoreboard.eventName ? Suite.scoreboard.eventName(g) : "";
-    var where = g.neutral ? "Neutral site" : g.home ? "Home vs" : "Away at";
-    var center = "", halfLine = "", sitLine = "";
-    if (st === "upcoming" || st === "delayed" || st === "postponed" || st === "canceled") {
-      var when = st === "postponed" ? Suite.home.newDate(g) : st === "canceled" ? ko.day : ko.full;
-      center = '<div class="gh-center">' +
-        // a bowl at a neutral site names itself over the matchup; a Playoff
-        // game on campus still says who is at home (Codex, #318)
-        (st === "upcoming" ? (ev && g.neutral ? "" : '<p class="gh-where">' + esc(where) + "</p>")
-                           : (Suite.scoreboard && Suite.scoreboard.badge ? Suite.scoreboard.badge(g, m.now) : "")) +  // Home's badge: Delayed, Postponed, Canceled (Codex, #280)
-        // Never an ellipsis: fit() shrinks it, then takes the abbreviation.
-        // A one- or two-letter word stays with its neighbour - never "E" over
-        // "MICHIGAN" (sweep, 2026-10-29).
-        '<p class="gh-opp"><span class="go-full">' + esc(glue(g.oppName)) + '</span><span class="go-short">' + esc(g.oppAbbr || g.oppName) + "</span></p>" +
-        // Day, time and network each stay whole in the narrow middle: it
-        // breaks at a dot, never inside "SEC Network" (sweep, 2026-10-29).
-        '<p class="gh-when">' + (st === "upcoming" ? nb(ko.day) + " · " + nb(ko.time) : esc(when)) +
-          (g.net && st !== "canceled" ? " · " + nb(g.net) : "") + "</p>" +
-        (g.venue ? '<p class="gh-venue">' + esc([g.venue, [g.city, g.venueState].filter(Boolean).join(", ")].filter(Boolean).join(" · ")) + "</p>" : "") +
-        (g.series ? '<p class="gh-series">' + esc(g.series) + "</p>" : "") +
-        "</div>";
-    } else {
-      // the same badge as Home's stage: Live, Halftime, Overtime, Delayed,
-      // Suspended, End of game, Final (David, 2026-11-25)
-      var top = Suite.scoreboard && Suite.scoreboard.badge ? Suite.scoreboard.badge(g, m.now) : "";
-      var half = TeamOS.game.halftime(g);
-      // the badge says Halftime; the clock line does not repeat it
-      var clock = st === "final" || half ? "" : '<p class="gh-clock">' + esc([ordinal(g.period), g.clock].filter(Boolean).join(" · ")) + "</p>";
-      // Down and distance at the spot: on its own line under the score, the
-      // header's full width. In the centre column it ran into the
-      // opponent's name ("1st & Goal | UCLA 2", David's iPhone 2026-12-06).
-      sitLine = (st === "live" || st === "paused") && !half && g.situation && g.situation.short
-        ? '<p class="gc-situation"><span>' + esc(g.situation.short) + "</span>" + (g.situation.spot ? "<span>" + esc(g.situation.spot) + "</span>" : "") + "</p>"
-        : "";
-      // at halftime, who gets the ball: Home's words (David, 2026-11-25), on
-      // a full-width line under the score, where the sentence has room
-      halfLine = half && g.situation && g.situation.receives
-        ? '<p class="gc-situation gh-half"><span>' + esc(g.situation.receives === "us" ? m.team.name : g.oppName) + " gets the ball to start the 2nd half</span></p>"
-        : "";
-      center = '<div class="gh-center">' + top + clock + "</div>";
+    var g = m.game, st = state(g);
+    // Who has the ball: the league's live state (as on Home - decision
+    // 0010), else the game's summary, which only Game has
+    var sit = g.situation || {};
+    if ((st === "live" || st === "paused") && !TeamOS.game.halftime(g) && !sit.possession) {
+      var gd = m.detail || {};
+      var mine = gd.home && gd.home.mine ? gd.home : gd.away && gd.away.mine ? gd.away : null;
+      var theirs = mine === gd.home ? gd.away : gd.home;
+      var side = mine && mine.possession ? "us" : theirs && theirs.possession ? "them" : null;
+      if (side) g = Object.assign({}, g, { situation: Object.assign({}, sit, { possession: side }) });
     }
-    // The stadium the game is played in, as on Home (David, 2026-11-20); the
-    // team's art when Suite has no photograph.
-    var bd = Suite.scoreboard && Suite.scoreboard.backdrop ? Suite.scoreboard.backdrop(m) : null;
-    // Once there is a score the names go short on a phone, as on Home's
-    // stage (David, 2026-12-06: "#11 IU" on Home, "#11 Indiana" here)
-    var scoring = st === "live" || st === "paused" || (st === "final" && TeamOS.game.scored(g));
-    return '<section class="game-head on-dark gh-' + st + (scoring ? " is-scoring" : "") + (bd ? bd.cls : "") + '" aria-label="' + esc((ev ? ev + ". " : "") + summary(m, st)) + '">' +
-             (bd ? bd.html : ui.art({ photo: m.photo, name: m.team.name, abbr: m.team.abbr, markUrl: m.team.markUrl })) +
-             // what is falling at the venue now, over the photograph and
-             // under the light that keeps the text readable (brief §6.2)
-             (m.weatherFx === "rain" || m.weatherFx === "snow" ? '<div class="wx-fx wx-' + m.weatherFx + '" aria-hidden="true"></div>' : "") +
-             '<div class="gh-inner">' +
-               // the last game played, while the next is not on the schedule
-               (m.noNext ? '<p class="gh-next">' + esc(betweenLine(m.between) || "Next game to be announced") + "</p>" : "") +
-               // the bowl or Playoff round, over the matchup at the header's
-               // full width: in the middle column "ReliaQuest Bowl" broke in two
-               (ev ? '<p class="gh-event" aria-hidden="true">' + esc(ev) + "</p>" : "") +
-               '<div class="gh-row" aria-hidden="true">' + teamBlock(m, true, st) + center + teamBlock(m, false, st) + "</div>" +
-               (halfLine || sitLine ? '<div aria-hidden="true">' + (halfLine || sitLine) + "</div>" : "") +
-               // The countdown under the matchup, the hero's full width: in
-               // the middle column its labels ran together in a wider face
-               // ("HOURSMINUTES", David 2026-10-07).
-               (st === "upcoming" ? countdown(g, m.now) : "") +
-               // the conditions follow the game they describe, centred under
-               // it (David, 2026-10-01: in the corner it read unbalanced)
-               tertiary(g, st, m.weather) +
-               '<p class="sr-only">' + esc((ev ? ev + ". " : "") + summary(m, st)) + "</p>" +
-             "</div></section>";
-  }
-
-  function summary(m, st) {
-    var g = m.game, opp = (g.oppRank ? "#" + g.oppRank + " " : "") + g.oppName;
-    var vs = g.home || g.neutral ? " versus " : " at ";
-    if (st === "final" && !TeamOS.game.scored(g)) return "Final. " + m.team.name + vs + opp + ".";
-    if (st === "live" || st === "paused" || st === "final") {
-      var line = m.team.name + " " + (g.us || 0) + ", " + opp + " " + (g.them || 0);
-      if (st === "final") return "Final. " + line + ".";
-      if (st === "paused") return (g.status === "suspended" ? "Suspended" : "Delayed") + ", " + ordinal(g.period) + " quarter. " + line + ".";
-      // 0:00 in the 4th before the source says final: the badge says End of
-      // game, and so does what a screen reader hears (Codex, #280)
-      if (TeamOS.game.endOfGame && TeamOS.game.endOfGame(g)) return "End of game, not yet final. " + line + ".";
-      if (TeamOS.game.halftime(g)) return "Halftime. " + line + "." +
-        (g.situation && g.situation.receives ? " " + (g.situation.receives === "us" ? m.team.name : g.oppName) + " gets the ball to start the second half." : "");
-      return "Live, " + ordinal(g.period) + " quarter" + (g.clock ? ", " + g.clock : "") + ". " + line + "." +
-        (g.situation && g.situation.short ? " " + g.situation.short + (g.situation.spot ? " at " + g.situation.spot : "") + "." : "");
-    }
-    var ko = ui.kickoff(g.date, g.timeSet);
-    if (st === "postponed") return "Postponed. " + m.team.name + vs + opp + ". " + Suite.home.newDate(g) + ".";
-    if (st === "canceled") return "Canceled. " + m.team.name + vs + opp + ", " + ko.day + ".";
-    return (st === "delayed" ? "Delayed. " : "") + m.team.name + vs + opp + ", " + ko.full + (g.net ? ", on " + g.net : "") + ".";
+    var sb = { team: m.team, game: g, oppMark: m.oppMark, now: m.now, weather: m.weather };
+    var body = Suite.scoreboard.stage(sb, {
+      variant: "game",
+      // the last game played, while the next is not on the schedule
+      lead: m.noNext ? '<p class="gh-next">' + esc(betweenLine(m.between) || "Next game to be announced") + "</p>" : "",
+      // what is falling at the venue now, over the photograph and under the
+      // light that keeps the text readable (brief §6.2)
+      fx: m.weatherFx === "rain" || m.weatherFx === "snow" ? '<div class="wx-fx wx-' + m.weatherFx + '" aria-hidden="true"></div>' : "",
+      extra: tertiary(g, st, m.weather)
+    });
+    // one named region for the game: the scoreboard's own (Codex, #327);
+    // the header around it is unnamed, so the matchup is not heard twice
+    return '<div class="game-head gh-' + st + '">' + body + "</div>";
   }
 
   // ---- the view strip (live and final only) -------------------------------------
@@ -236,10 +121,6 @@ Suite.game = (function () {
     return '<section class="card gcard' + (cls ? " " + cls : "") + '"><div class="gcard-head"><h2 class="gcard-title">' + esc(title) + "</h2>" +
            (right || "") + "</div>" + body + "</section>";
   }
-  function glue(name) {
-    return String(name || "").replace(/(^|\s)(\S{1,2}) (?=\S)/g, "$1$2\u00A0").replace(/(\S) (\S{1,2})$/, "$1\u00A0$2");
-  }
-  function nb(text) { return '<span class="nb">' + esc(text) + "</span>"; }
   function quiet(text) { return '<p class="sec-quiet">' + esc(text) + "</p>"; }
 
   // Matchup: season averages side by side, the better side marked by an
@@ -665,14 +546,8 @@ Suite.game = (function () {
     return rows.length ? card("Game Info", '<dl class="gi-list">' + rows.join("") + "</dl>", "", "gi") : "";
   }
 
-  // The names row follows ui.fitNames: never an ellipsis, both sides alike.
-  // The opponent's title shrinks to fit (to 18px, then its abbreviation),
-  // and the countdown's labels take their short forms when they must.
-  function fit(host) {
-    ui.fitNames(host, ".gh-row", ".gh-name");
-    ui.fitText(host, ".gh-opp", 18);
-    ui.fitLabels(host, ".gh-countdown > span");
-  }
+  // The scoreboard's names fit as Home's do: never an ellipsis, both alike.
+  function fit(host) { Suite.scoreboard.fit(host); }
 
   // One module draws the hero game on Game and any game opened from
   // Schedule, so what each host last received is remembered per host.

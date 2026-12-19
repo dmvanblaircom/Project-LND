@@ -166,7 +166,7 @@ var WIDTHS = (process.env.VISUAL_WIDTHS || "375,1280").split(",").map(Number).fi
 
   // Where a team's, player's or figure's name is drawn.
   var NAME_SELECTORS = ".sched-opp, .ro-name, .rk-team, .rk-name, .tg-name, .sp-team, .series-name, .ld-name, " +
-                       ".gh-name, .gh-opp, .sb-name, .ab-name, .mu-l, .ss-l, .ts-l, .out-label, .gcard-title, .sec-title";
+                       ".sb-name, .ab-name, .mu-l, .ss-l, .ts-l, .out-label, .gcard-title, .sec-title";
   var wordsUnjudged = 0;
   async function checkState(page, label) {
     await launchGone(page);
@@ -597,9 +597,9 @@ var WIDTHS = (process.env.VISUAL_WIDTHS || "375,1280").split(",").map(Number).fi
                        head: !!host.querySelector(".game-head"), tabs: tabs.map(function (a) { return a.getAttribute("href"); }),
                        views: views, cur: cur ? cur.getAttribute("href") : null, tickets: /tickets/i.test(host.textContent),
                        view: Suite.nav.current().view,
-                       names: [].map.call(host.querySelectorAll(".gh-name"), function (n) {
+                       names: [].map.call(host.querySelectorAll(".sb-name"), function (n) {
                          return { text: n.textContent, cut: n.scrollWidth > n.clientWidth + 1,
-                                  abbr: getComputedStyle(n.querySelector(".gh-abbr")).display !== "none" }; }) };
+                                  abbr: getComputedStyle(n.querySelector(".sb-abbr")).display !== "none" }; }) };
             });
             if (!gm.shown || gm.legacy) fail(label, "behaviour", "#screenGame", "Game is not the canonical screen");
             if (!gm.head) fail(label, "behaviour", ".game-head", "Game has no header for the hero game");
@@ -610,9 +610,9 @@ var WIDTHS = (process.env.VISUAL_WIDTHS || "375,1280").split(",").map(Number).fi
             if (gm.tickets) fail(label, "behaviour", "#screenGame", "Tickets is offered, which v1 hides (0024 §7)");
             // Team identity is primary: never cut, and both sides in one form
             // - short names, or both abbreviations (Game review, 2026-09-24).
-            gm.names.forEach(function (n) { if (n.cut) fail(label, "layout", ".gh-name", "the team name '" + n.text + "' is cut off"); });
+            gm.names.forEach(function (n) { if (n.cut) fail(label, "layout", ".sb-name", "the team name '" + n.text + "' is cut off"); });
             if (gm.names.length === 2 && gm.names[0].abbr !== gm.names[1].abbr)
-              fail(label, "behaviour", ".gh-name", "one side shows a name and the other an abbreviation");
+              fail(label, "behaviour", ".sb-name", "one side shows a name and the other an abbreviation");
           }
           // "Project LND" is never customer-facing (decision 0022 #9).
           if (await page.evaluate(function () { return /project\s*lnd/i.test(document.body.innerText + document.title); }))

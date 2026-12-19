@@ -46,7 +46,7 @@ function measure(which){
     show("screenGame");
     var half=Object.assign({},g,{clock:"0:00",detail:"Halftime",situation:{receives:"them"}});
     game(G,{team:team,oppMark:function(){return "";},game:half,detail:null,lifecycle:TeamOS.game.lifecycle(half),view:"details",side:"us",open:{},now:new Date("2026-10-10T21:50:00Z")});
-    var ball=G.querySelector(".gh-ball"),recv=G.querySelector(".gc-situation"),clock=G.querySelector(".stage-pill");
+    var ball=G.querySelector(".poss-ball,.sb-sit-ball"),recv=G.querySelector(".sb-sit"),clock=G.querySelector(".stage-pill");
     return {
       "Halftime: no football, and who gets the ball is said, clear of the status and on the screen":!ball&&!!recv&&/gets the ball/.test(recv.textContent)&&!!clock&&/Halftime/i.test(clock.textContent)&&!hit(recv.getBoundingClientRect(),rectText(clock))&&(function(r){return r.left>=-.5&&r.right<=innerWidth+.5;})(rectText(recv)),
       "No page overflow (Game halftime)":document.documentElement.scrollWidth<=innerWidth+1
@@ -58,7 +58,7 @@ function measure(which){
     show("screenGame");
     var goal=Object.assign({},g,{period:2,clock:"9:33",us:3,them:7,usRank:11,oppRank:14,situation:{possession:"us",short:"1st & Goal",spot:"UCLA 2"}});
     game(G,{team:team,oppMark:function(){return "";},game:goal,detail:null,lifecycle:TeamOS.game.lifecycle(goal),view:TeamOS.game.lifecycle(goal).defaultView,side:"us",open:{},now:new Date("2026-10-10T21:00:00Z")});
-    var sit=G.querySelector(".gc-situation"),gn=[].slice.call(G.querySelectorAll(".gh-name")),tabs=[].slice.call(G.querySelectorAll(".game-tabs a"));
+    var sit=G.querySelector(".sb-sit"),gn=[].slice.call(G.querySelectorAll(".sb-name")),tabs=[].slice.call(G.querySelectorAll(".game-tabs a"));
     var on=G.querySelector('.game-tabs a[aria-current="page"]');
     return {
       "Game live: down and distance stays inside its pill":!!sit&&[].every.call(sit.querySelectorAll("span"),function(x){var r=rectText(x),b=sit.getBoundingClientRect();return r.left>=b.left-.5&&r.right<=b.right+.5;}),

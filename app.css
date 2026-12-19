@@ -465,7 +465,7 @@ html[data-style="suite"] .bar-context{border-color:#B8845A}
 .art-watermark{position:absolute;right:-3%;top:.4rem;z-index:1;display:flex;align-items:center;justify-content:center;width:min(11rem,34vw);aspect-ratio:1;transform:rotate(-9deg);opacity:.11}
 .art-watermark img{position:relative;width:100%;height:100%;object-fit:contain}
 .art-initials{font-family:var(--t-font-display);font-weight:800;font-size:min(6.5rem,21vw);line-height:1;letter-spacing:-.02em;color:transparent;-webkit-text-stroke:2px var(--s-on-dark)}
-.game-head .art-watermark,.stage-game .art-watermark{display:none}
+.stage-game .art-watermark{display:none}
 /* The outlined initials are the fallback for a team with no logo, or whose
    logo failed (settle() removes the img). While a logo is on its way the
    watermark stays empty: showing the initials first made the hero flash
@@ -577,31 +577,18 @@ html[data-style="suite"] .bar-context{border-color:#B8845A}
 .champ-s{margin:.1rem 0 0;font-size:.88rem;line-height:1.3;color:rgba(255,255,255,.88)}
 
 .home-hero{position:relative;isolation:isolate;overflow:hidden;margin:0 calc(-1 * (var(--gutter) + env(safe-area-inset-left,0px)));color:var(--s-on-dark)}
-.home-hero .stage-inner{padding-left:calc(var(--gutter) + env(safe-area-inset-left,0px));padding-right:calc(var(--gutter) + env(safe-area-inset-right,0px))}
+.home-hero .stage-inner,.game-head .stage-inner{padding-left:calc(var(--gutter) + env(safe-area-inset-left,0px));padding-right:calc(var(--gutter) + env(safe-area-inset-right,0px))}
 
-/* FINAL: the state, once, centred over the scores - team-neutral. */
-.gc-rank{color:var(--t-accent-text);font-family:var(--s-font-score);font-variant-numeric:tabular-nums}
-/* Never an ellipsis: ui.fitNames tightens both names, then swaps both to
-   the abbreviation, exactly as the Game header does. */
-.gh-team.is-loser .gh-score{font-weight:500;color:var(--s-on-dark-2)}
-/* Score and football share a measured group; an absolutely positioned
-   ball used to intrude into HALFTIME at 320px in Ohio State's wider type. */
 /* the possession football: a lighter leather with a white rim, as on Home's
    down-and-distance line, so it reads on every team colour (dark brown was
    lost on Indiana's crimson, David 2026-12-06) */
 .poss-ball{flex:none;width:1.4rem;height:1.4rem}
 .poss-ball ellipse{fill:#B07A47;stroke:rgba(255,255,255,.9);stroke-width:1.2}
 .poss-ball path{fill:none;stroke:#fff;stroke-width:1.2;stroke-linecap:round}
-/* beside the score on Game's header, on the side toward the middle */
-.gh-team.them .gh-ball{order:-1}
 /* Top 25: the football leads the score of the side with the ball. */
 .tg-ball{width:1.1rem;height:1.1rem;margin-right:.35rem;vertical-align:-.1em}
 .tg-ball ellipse{fill:var(--s-football)}
 .tg-ball path{fill:none;stroke:var(--s-on-dark);stroke-width:1.2;stroke-linecap:round}
-.gc-situation{display:flex !important;width:max-content;max-width:100%;margin:.75rem auto 0 !important;padding:.3rem .9rem;border:1px solid rgba(255,255,255,.26);border-radius:var(--s-radius-pill);font-family:var(--t-font-display);font-weight:700;font-size:1.1rem}
-.gc-situation span + span{margin-left:.75rem;padding-left:.75rem;border-left:1px solid rgba(255,255,255,.35)}
-/* "2nd & 10" and "PUR 28" each stay whole (live scan #8). */
-.gc-situation span{white-space:nowrap}
 
 /* Exceptional states say what they are (decision 0022 #5). */
 .state-pill{display:inline-flex;align-items:center;padding:.25rem .7rem;border-radius:var(--s-radius-pill);background:#F5B400;color:#221A00;font-family:var(--t-font-display);font-weight:700;font-size:.95rem;letter-spacing:.08em;text-transform:uppercase;line-height:1.1}
@@ -765,23 +752,8 @@ html[data-style="suite"] .bar-context{border-color:#B8845A}
    Game Details alone; live and final get the view strip (decision 0024 §7). */
 .game-head{position:relative;isolation:isolate;overflow:hidden;margin:0 calc(-1 * (var(--gutter) + env(safe-area-inset-left,0px)));color:var(--s-on-dark)}
 .game-head p{margin:0}
-/* Game's header in front of the venue's photograph (as Home's stage) */
-.game-head.has-photo{--photo-h:100%;background:var(--r-stage-3)}
-/* Game's words stand across the whole photograph: a light veil, a little
-   more toward the tabs, and each group of words on its own shade (0052;
-   it was an even 62-80% veil, which hid the stadium) */
-.game-head.has-photo .stage-art{background:linear-gradient(180deg,rgba(var(--t-abyss-rgb),.12),rgba(var(--t-abyss-rgb),.12) 55%,rgba(var(--t-abyss-rgb),.5))}
-/* over the photograph, small words take the header's own ink, as Home's
-   board does (2026-11-26): the rank and the series in the team's accent
-   fell under AA over bright stands for Notre Dame, Memphis and Suite Style,
-   and gold at 14px cannot reach 4.5:1 on a ground that still shows the stadium
-   (tools/gameheadcheck.js, 2026-12-07 - on main too, under the old veil);
-   the down and distance gets a solid ground, as Home's does (Codex, #312) */
-.game-head.has-photo .gc-rank{color:inherit}
-.game-head.has-photo .gh-series{color:var(--r-stage-ink-2)}
-.game-head.has-photo .gc-situation{background:rgba(var(--t-abyss-rgb),.88)}
-.game-head.has-photo .gh-countdown > span{background:rgba(var(--t-abyss-rgb),.88)}
-.gh-inner{position:relative;z-index:1;padding:.9rem calc(var(--gutter) + env(safe-area-inset-right,0px)) 1.2rem calc(var(--gutter) + env(safe-area-inset-left,0px))}
+/* Game's header is Home's stage (suite/scoreboard.js, variant game;
+   David, 2026-12-19): only its own additions are styled here. */
 /* The weather and the line: one centred row under the game, two equal
    halves either side of a rule (David, 2026-10-01). */
 .gh-extra{display:flex;justify-content:center;max-width:22rem;margin:1rem auto 0;padding-top:.75rem;border-top:1px solid rgba(255,255,255,.18);font-size:.85rem;color:var(--s-on-dark-2);text-align:center}
@@ -790,59 +762,16 @@ html[data-style="suite"] .bar-context{border-color:#B8845A}
 .gh-extra strong{font-family:var(--t-font-display);font-size:1.05rem;color:var(--s-on-dark)}
 .gh-odds-ou{font-size:.85rem}
 .gh-sub{font-size:.8rem}
-.gh-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.45fr) minmax(0,1fr);align-items:center;gap:.4rem;margin-top:.5rem}
-.gh-team{display:flex;flex-direction:column;align-items:center;min-width:0;text-align:center}
-.gh-team .mark{--mark:3.4rem}
-.gh-score{display:flex;align-items:center;gap:.3rem;margin-top:.35rem;font-family:var(--s-font-score);font-weight:var(--s-num-primary);font-size:3.1rem;line-height:1;font-variant-numeric:tabular-nums}
-.gh-name{max-width:100%;margin-top:.45rem !important;overflow:hidden;white-space:nowrap;font-family:var(--t-font-display);font-weight:700;font-size:1rem;letter-spacing:.02em;text-transform:uppercase}
-.gh-abbr,.fit-abbr .gh-full{display:none}
-.fit-abbr .gh-abbr{display:inline}
 /* Once there is a score, the short name on a phone - the same rule and the
    same width as Home's stage (.sb.is-scoring, @container sb 34rem), so the
    two screens never name a team differently (David, 2026-12-06) */
 /* the header's inner area, inside the gutters: the width Home's .sb has
    inside the stage's, so both switch at the same screen width (Codex, #309) */
-.gh-inner{container:gh / inline-size}
-.game-head.is-scoring .gh-full{display:none}
-.game-head.is-scoring .gh-abbr{display:inline}
-@container gh (min-width:34rem){
-  .game-head.is-scoring .gh-full{display:inline}
-  .game-head.is-scoring .gh-abbr{display:none}
-  .game-head.is-scoring .fit-abbr .gh-full{display:none}
-  .game-head.is-scoring .fit-abbr .gh-abbr{display:inline}
-}
-.fit-tight .gh-name{font-size:.9rem;letter-spacing:0}
-.gh-record{font-size:.9rem;color:var(--s-on-dark-2);font-family:var(--s-font-score);font-weight:var(--s-num-secondary);font-variant-numeric:tabular-nums}
-.gh-center{display:flex;flex-direction:column;align-items:center;gap:.25rem;min-width:0;text-align:center}
-.gh-where{font-family:var(--t-font-display);font-weight:700;font-size:.95rem;letter-spacing:.14em;text-transform:uppercase;color:var(--s-on-dark)}
-.gh-opp{max-width:100%;overflow:hidden;font-family:var(--t-font-display);font-weight:800;font-size:clamp(1.8rem,8.5vw,2.6rem);line-height:.95;text-transform:uppercase}
-.go-short,.gh-opp.fit-short .go-full{display:none}
-.gh-opp.fit-short .go-short{display:inline}
-.gh-when{font-size:1rem;font-weight:600}
-.gh-when .nb{white-space:nowrap}
-.gh-venue{font-size:.88rem;color:var(--s-on-dark-2)}
 /* over the last game played while the next is not scheduled: a quiet line
    on its own ground, above the matchup */
 .gh-next{display:block;width:fit-content;max-width:100%;margin:0 auto .6rem !important;padding:.3rem .9rem;border-radius:1rem;background:rgba(var(--t-abyss-rgb),.88);border:1px solid rgba(255,255,255,.22);font-family:var(--t-font-ui);font-weight:700;font-size:.8rem;line-height:1.35;color:var(--s-on-dark);text-align:center;text-wrap:balance}
-.gh-series{font-size:.88rem;color:var(--t-accent-text)}
-.gh-countdown{display:flex;justify-content:center;margin-top:.8rem !important;max-width:100%}
-.gh-countdown > span{display:flex;width:16rem;max-width:100%;justify-content:center;border:1px solid rgba(255,255,255,.3);border-radius:var(--s-radius-ctl);background:rgba(var(--t-abyss-rgb),.55)}
-.cd-cell{display:flex;flex-direction:column;align-items:center;min-width:0;flex:1;padding:.3rem .5rem}
-.cd-cell + .cd-cell{border-left:1px solid rgba(255,255,255,.25)}
-.cd-n{font-family:var(--s-font-score);font-weight:var(--s-num-primary);font-size:1.7rem;line-height:1;color:var(--t-accent-text);font-variant-numeric:tabular-nums}
-.cd-l{max-width:100%;overflow:hidden;white-space:nowrap;font-size:.68rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--s-on-dark-2)}
 .lbl-short,.fit-short .lbl-long{display:none}
 .fit-short .lbl-short{display:inline}
-.gh-clock{font-family:var(--s-font-score);font-weight:var(--s-num-primary);font-size:1.35rem;letter-spacing:.04em;text-transform:uppercase;font-variant-numeric:tabular-nums}
-/* The FINAL label. Not .gh-final: that is the header's own state class at
-   final, and the label's wide tracking spread across the whole header -
-   records read "4 - 0" (live scan #9). */
-.gh-final-label{font-family:var(--t-font-display);font-weight:700;font-size:1.3rem;letter-spacing:.24em;text-transform:uppercase}
-/* down and distance: its own line under the score, the header's width */
-.game-head .gc-situation{max-width:calc(100% - 1.5rem);margin:.6rem auto 0 !important}
-/* the halftime line: a sentence, under the score at full width, wrapping */
-.game-head .gc-situation.gh-half{width:auto;max-width:calc(100% - 1.5rem);margin:.6rem auto 0 !important;text-align:center;justify-content:center}
-.game-head .gc-situation.gh-half span{white-space:normal}
 
 .game-tabs{display:flex;margin:0 calc(-1 * (var(--gutter) + env(safe-area-inset-left,0px)));background:var(--s-surface);border-bottom:1px solid var(--s-line)}
 .game-tabs a{position:relative;display:flex;flex:1 1 auto;align-items:center;justify-content:center;min-height:3rem;padding:0 .6rem;color:var(--s-muted);font-family:var(--t-font-display);font-weight:700;font-size:1.05rem;text-decoration:none;white-space:nowrap}
@@ -1598,7 +1527,6 @@ a.ab-name:focus-visible{outline:3px solid var(--t-surface);outline-offset:2px;bo
   .news-row::-webkit-scrollbar{display:block;height:6px}
   .game-head,.game-tabs{margin:1rem 0 0;border-radius:var(--s-radius-card)}
   .game-tabs{margin-top:.6rem;border:1px solid var(--s-line)}
-  .gh-inner{padding:1.1rem 1.5rem 1.4rem}
 }
 /* Desktop navigation (decision 0042): the five destinations in the branded
    SUITE header - the wordmark and the team on the left, the destinations,
@@ -1634,7 +1562,7 @@ a.ab-name:focus-visible{outline:3px solid var(--t-surface);outline-offset:2px;bo
   #screenHome > .home-side{display:block;grid-column:2;grid-row:1 / span 30;position:sticky;top:calc(var(--s-bar-h) + var(--s-space-5));margin-top:var(--s-space-5)}
   #screenHome .home-hero{margin:var(--s-space-5) 0 0;border-radius:20px;box-shadow:var(--s-elev-3)}
   #screenHome .champ{margin:var(--s-space-5) 0 0;padding:.7rem 1rem;border-radius:var(--s-radius-card)}
-  #screenHome .home-hero .stage-inner{padding:var(--s-space-6)}
+  #screenHome .home-hero .stage-inner,#screenGame .game-head .stage-inner{padding:var(--s-space-6)}
   /* Game: the header across the top, the views on the left, Game Info on the
      right (the boards of 2026-11-20) */
   .page-main:has(#screenGame:not([hidden])){max-width:var(--s-content-wide)}
@@ -1742,8 +1670,6 @@ a.ab-name:focus-visible{outline:3px solid var(--t-surface);outline-offset:2px;bo
   .sh-score{grid-template-columns:minmax(0,1fr);grid-template-areas:"sides" "status";row-gap:.5rem}
   .sh-body{padding:.6rem .5rem .9rem}
   .tg-odds{padding-left:0;border-left:0}
-  .gh-team .mark{--mark:2.6rem}
-  .gh-score{font-size:2.4rem}
   .game-tabs a{padding:0 .35rem;font-size:.9rem}
   .game-tabs a[aria-current="page"]::after{left:.35rem;right:.35rem}
 }
@@ -2014,11 +1940,11 @@ html:not([data-choosing]),html:not([data-choosing]) body{overscroll-behavior-y:n
    auditor removes text shadows before it measures, so this shade, not a
    glow on the letters, is what carries AA. */
 .stage .sb-words,.stage .sb-vs,.stage .stage-event,.stage .sb-score,.stage .sb-mid,.stage .sb-series,.stage .sb-poss-t,.stage .stage-line,.stage .stage-when,.stage .stage-where,.stage .sb-cd,.stage .sb-note,
-.game-head.has-photo .gh-team,.game-head.has-photo .gh-center,.game-head.has-photo .gh-extra,.game-head.has-photo .gh-event{position:relative}
+.stage .gh-extra{position:relative}
 .stage .stage-line,.stage .stage-when,.stage .stage-where,.stage .stage-event,.stage .sb-series,.stage .sb-note{align-self:center;width:fit-content;max-width:100%;margin-inline:auto}
 .stage .sb-words::before,.stage .sb-vs::before,.stage .stage-event::before,.stage .sb-score::before,.stage .sb-mid::before,.stage .sb-series::before,.stage .sb-poss-t::before,
 .stage .stage-line::before,.stage .stage-when::before,.stage .stage-where::before,.stage .sb-cd::before,.stage .sb-note::before,
-.game-head.has-photo .gh-team::before,.game-head.has-photo .gh-center::before,.game-head.has-photo .gh-extra::before,.game-head.has-photo .gh-event::before{
+.stage .gh-extra::before{
   content:"";position:absolute;inset:.15rem .1rem;z-index:-1;pointer-events:none;border-radius:3rem;
   /* the team's abyss over a layer of black: a team whose abyss is a warm
      brown (Texas) gets as dark a ground as one whose abyss is near black */
@@ -2031,8 +1957,7 @@ html:not([data-choosing]),html:not([data-choosing]) body{overscroll-behavior-y:n
    ("#12 OPP") the feather alone left its edges light */
 .stage .sb-words::before,.stage .sb-vs::before{inset:-.15rem -.5rem}
 .stage .sb-mid:has(> .sb-vs)::before,.stage .sb-mid:has(> .sb-final)::before,.stage .sb-mid.is-half::before{display:none}
-.game-head.has-photo .gh-team::before{top:3.5rem}
-.stage .mark.bare .initials,.game-head.has-photo .mark.bare .initials{background:rgba(var(--t-abyss-rgb),.74);box-shadow:inset 0 0 0 1px rgba(255,255,255,.2)}
+.stage .mark.bare .initials{background:rgba(var(--t-abyss-rgb),.74);box-shadow:inset 0 0 0 1px rgba(255,255,255,.2)}
 
 .stage-inner{position:relative;z-index:1;display:flex;flex-direction:column;align-items:stretch;gap:var(--s-space-3);
   padding:var(--s-space-4) var(--gutter) var(--s-space-5);text-align:center}
@@ -2096,6 +2021,8 @@ html:not([data-choosing]),html:not([data-choosing]) body{overscroll-behavior-y:n
 .sb.is-scoring .sb-us .sb-name,.sb.is-scoring .sb-name{font-size:var(--s-type-sm)}
 .sb-rec{min-height:1lh;font-family:var(--s-font-score);font-weight:var(--s-num-secondary);font-variant-numeric:tabular-nums;font-size:var(--s-type-sm);color:var(--r-stage-ink-2)}
 .sb.is-scoring .sb-rec{display:none}
+/* Game adds the records under the names, live and final (David, 2026-12-19) */
+.stage-game .sb.is-scoring .sb-rec{display:block}
 .sb-score{position:relative;display:flex;align-items:center;justify-content:center;margin:0;font-family:var(--s-font-score);font-weight:var(--s-num-primary);
   font-size:clamp(2.6rem,17cqi,4.75rem);line-height:.9;font-variant-numeric:tabular-nums;letter-spacing:-.01em}
 .sb-score .sb-n{min-width:1.1ch;text-align:center}
@@ -2120,8 +2047,7 @@ html:not([data-choosing]),html:not([data-choosing]) body{overscroll-behavior-y:n
 .sb-vs{display:block;margin-top:var(--s-space-7);font-family:var(--t-font-display);font-weight:800;font-size:var(--s-type-xl);text-transform:uppercase;color:var(--r-stage-ink-2)}
 /* the bowl or Playoff round the game is (David, 2026-12-12), Game's eyebrow
    in Home's place for it: over the board */
-.stage-event,.game-head .gh-event{margin:0;font-family:var(--t-font-display);font-weight:700;font-size:.95rem;letter-spacing:.14em;text-transform:uppercase;color:var(--s-on-dark);text-wrap:balance}
-.game-head .gh-event{width:fit-content;max-width:100%;margin:0 auto .55rem;text-align:center}
+.stage-event{margin:0;font-family:var(--t-font-display);font-weight:700;font-size:.95rem;letter-spacing:.14em;text-transform:uppercase;color:var(--s-on-dark);text-wrap:balance}
 .sb-series{margin:0;font-family:var(--t-font-display);font-weight:700;font-size:var(--s-type-sm);letter-spacing:.14em;text-transform:uppercase;color:var(--r-stage-mark)}
 .sb-sit{display:inline-flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:.45rem;align-self:center;margin:var(--s-space-2) 0 0;
   padding:.45rem 1rem;border:1px solid var(--r-stage-line);border-radius:var(--s-radius-pill);background:rgba(var(--t-abyss-rgb),.88);
