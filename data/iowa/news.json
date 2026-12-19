@@ -1,7 +1,16 @@
 {
  "team": "iowa",
- "updated": "2026-12-19T11:37:58.037445+00:00",
+ "updated": "2026-12-19T14:38:00.413603+00:00",
  "items": [
+  {
+   "title": "Live from the Press Box",
+   "link": "https://on3.com/teams/iowa-hawkeyes/news/iowa-hawkeyes-tennessee-volunteers-live-press-box/",
+   "source": "On3",
+   "summary": "Iowa faces Tennessee in the College Football Playoff. We have all your pregame news and notes.",
+   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/19080323/Neyland-Stadium.png",
+   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
+   "published": "2026-12-19T14:08:22+00:00"
+  },
   {
    "title": "Iowa vs. Tennessee CFP Forecast: A December Chill Sets the Stage",
    "link": "https://www.si.com/college/iowa/football/iowa-tennessee-cfp-forecast-weather-december?utm_source=RSS",
@@ -514,15 +523,6 @@
    "image": "https://hawkeyesports.com/imgproxy/N_6z_c-OHVTLIVg_4YPP4aP4u1q7E3CiYnLVi_-o1uo/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2hhd2tleWVzcG9ydHMtcHJvZC8yMDI2LzEyLzE1L3F2eDZwT0dIT2JocTVSVEx5RDJIdEk5c3l0ZWhFZXNYYnpJOEhCakQucG5n.png",
    "sourceLogo": "https://hawkeyesports.com/favicon.ico",
    "published": "2026-12-15T19:10:00+00:00"
-  },
-  {
-   "title": "Pair of Hawkeyes named FWAA All Americans",
-   "link": "https://on3.com/teams/iowa-hawkeyes/news/iowa-hawkeyes-fwaa-all-americans-lauck-pieper/",
-   "source": "On3",
-   "summary": "A pair of Hawkeyes were named FWAA All Americans",
-   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/15121549/HZmPQ6HXgAAEWFD1.jpg",
-   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
-   "published": "2026-12-15T18:19:07+00:00"
   },
   {
    "title": "Kirk Ferentz Named Finalist for Dodd Trophy",

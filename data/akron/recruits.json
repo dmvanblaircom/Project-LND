@@ -5,9 +5,22 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2006",
  "classYear": 2027,
- "listed": 12,
+ "listed": 13,
  "committedElsewhere": 0,
  "recruits": [
+  {
+   "id": "262477",
+   "name": "Furian Infererra",
+   "position": "QB-PP",
+   "highSchool": "Mission Hills High School",
+   "city": "San Marcos",
+   "state": "CA",
+   "grade": 74,
+   "rank": null,
+   "positionRank": 69,
+   "stateRank": 135,
+   "status": "Signed"
+  },
   {
    "id": "273331",
    "name": "Jaiden Daniels",
@@ -165,5 +178,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-17T21:44Z"
+ "fetchedAt": "2026-12-19T14:39Z"
 }

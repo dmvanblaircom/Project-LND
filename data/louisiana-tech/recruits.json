@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2348",
  "classYear": 2027,
- "listed": 17,
+ "listed": 16,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -98,19 +98,6 @@
    "positionRank": 20,
    "stateRank": 49,
    "status": "Signed"
-  },
-  {
-   "id": "268479",
-   "name": "Braylon Fisher",
-   "position": "WR",
-   "highSchool": "Barbers Hill High",
-   "city": "Mont Belvieu",
-   "state": "TX",
-   "grade": 72,
-   "rank": null,
-   "positionRank": 269,
-   "stateRank": 281,
-   "status": "Verbal"
   },
   {
    "id": "274017",
@@ -230,5 +217,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-08T12:13Z"
+ "fetchedAt": "2026-12-19T14:40Z"
 }

@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2306",
  "classYear": 2027,
- "listed": 29,
+ "listed": 30,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -321,6 +321,19 @@
    "status": "Signed"
   },
   {
+   "id": "274634",
+   "name": "Ronde Baker",
+   "position": "RB",
+   "highSchool": null,
+   "city": "Terry",
+   "state": "MS",
+   "grade": 74,
+   "rank": 147,
+   "positionRank": 11,
+   "stateRank": 18,
+   "status": "Verbal"
+  },
+  {
    "id": "272437",
    "name": "George Murray III",
    "position": "CB",
@@ -386,5 +399,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-08T12:12Z"
+ "fetchedAt": "2026-12-19T14:40Z"
 }
