@@ -933,9 +933,16 @@ function openStory(a, from){
   var t=document.querySelector("#storyHost .sy-title"); if(t) t.focus({ preventScroll:true });
   savePlace();
 }
+// The story's own row on the screen showing, for focus to return to when
+// the sheet was opened by a reload rather than a tap (Codex, #329)
+function storyOpener(link){
+  var rows=document.querySelectorAll("a.news-card, a.wire-row, a.nw-row");
+  for(var i=0;i<rows.length;i++) if(rows[i].getAttribute("href")===link && rows[i].offsetParent) return rows[i];
+  return null;
+}
 function closeStory(){
   if(!STORY.item) return;
-  var from=STORY.from;
+  var from=STORY.from && document.contains(STORY.from) ? STORY.from : storyOpener(STORY.item.link);
   STORY.item=null; STORY.from=null;
   Suite.more.story(storyHost(), null);
   if(!SHEET.id) storyInert(false);

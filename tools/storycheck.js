@@ -119,6 +119,10 @@ function ok(cond, what) { if (cond) { console.log("  ok   " + what); return; } f
   ok(back.hash === "#news" && back.news, "five minutes later, the launch opens on News, not Home (" + back.hash + ")");
   ok(Math.abs(back.y - y) < 40, "at the same place on the page (" + back.y + " for " + y + ")");
   ok(rs.open && rs.href === row, "with the story's preview open again");
+  await r.page.keyboard.press("Escape");
+  await r.page.waitForTimeout(100);
+  ok(await r.page.evaluate(function (h) { var a = document.activeElement; return !!(a && a.matches && a.matches("a.nw-row") && a.getAttribute("href") === h); }, row),
+     "and closing it puts focus on that story in the list (Codex, #329)");
   await r.ctx.close();
 
   var cases = [
