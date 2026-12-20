@@ -1,7 +1,16 @@
 {
  "team": "middle-tennessee",
- "updated": "2026-12-19T19:08:14.207950+00:00",
+ "updated": "2026-12-20T17:38:01.124448+00:00",
  "items": [
+  {
+   "title": "Blue Raiders and Mountaineers battle for Myrtle Beach Bowl trophy",
+   "link": "https://goblueraiders.com/news/2026/12/20/football-blue-raiders-and-mountaineers-battle-for-myrtle-beach-bowl-trophy",
+   "source": "Middle Tennessee Athletics",
+   "summary": "<img alt=\"Bowl Preview\" src=\"https://goblueraiders.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/15/Bowl_Game_Preview.png\" /><br /><br />",
+   "image": "https://goblueraiders.com/images/2026/12/15/Bowl_Game_Preview.png?width=800",
+   "sourceLogo": "https://goblueraiders.com/favicon.ico",
+   "published": "2026-12-20T17:00:00+00:00"
+  },
   {
    "title": "MTSU football vs App State: 3 things to know before the Myrtle Beach Bowl",
    "link": "https://mtsusidelines.com/2026/12/18/mtsu-football-vs-app-state-3-things-to-know-before-the-myrtle-beach-bowl/",
@@ -109,15 +118,6 @@
    "image": "https://goblueraiders.com/images/2026/11/24/NMSU_Preview.png?width=800",
    "sourceLogo": "https://goblueraiders.com/favicon.ico",
    "published": "2026-11-27T17:00:00+00:00"
-  },
-  {
-   "title": "Blue Raiders Clinch Bowl Eligibility With 31-28 Win at Sam Houston",
-   "link": "https://goblueraiders.com/news/2026/11/21/football-blue-raiders-clinch-bowl-eligibility-with-31-28-win-at-sam-houston",
-   "source": "Middle Tennessee Athletics",
-   "summary": "<img alt=\"FB Recap vs Sam Houston\" src=\"https://goblueraiders.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/21/FB-SH-Recap.png\" /><br /><br />HUNTSVILLE, Texas \u2013 Middle Tennessee (6-5, 4-3 CUSA) is going bowling for the first time since 2022. The Blue Raiders secured bowl eligibility Saturday afternoon with a hard-fought 31-28 victory over Sam Houston (1-10, 0-7 CUSA) at Bowers Stadium, using a big-play rushing attack and a late defensive stand to earn their sixth win of the season.",
-   "image": "https://goblueraiders.com/images/2026/11/21/FB-SH-Recap.png?width=800",
-   "sourceLogo": "https://goblueraiders.com/favicon.ico",
-   "published": "2026-11-22T01:04:00+00:00"
   }
  ]
 }
