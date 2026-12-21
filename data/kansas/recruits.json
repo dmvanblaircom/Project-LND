@@ -237,11 +237,11 @@
    "city": "Bakersfield",
    "state": "CA",
    "grade": 4,
-   "rank": null,
+   "rank": 271,
    "positionRank": null,
    "stateRank": null,
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-19T14:40Z"
+ "fetchedAt": "2026-12-21T07:43Z"
 }
