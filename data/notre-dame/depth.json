@@ -3,11 +3,11 @@
  "team": "notre-dame",
  "capability": "depth",
  "tier": "official",
- "sourceUrl": "https://fightingirish.com/documents/7e31f110-e73d-4ce2-a60b-e4d09c544819.pdf",
+ "sourceUrl": "https://fightingirish.com/documents/227b7679-3220-4ee3-93b4-9f1079d1c236.pdf",
  "sourceLabel": "FightingIrish.com",
- "title": "DEPTH CHART - GAME 12 AT SYRACUSE",
- "game": "at Syracuse",
- "fetchedAt": "2026-11-23T19:08:18.286115+00:00",
+ "title": "DEPTH CHART - GAME 13 VS IOWA",
+ "game": "Iowa",
+ "fetchedAt": "2026-12-21T21:10:16.951518+00:00",
  "units": [
   {
    "unit": "Defense",
@@ -59,12 +59,7 @@
          "no": "88",
          "name": "Armel Mukam",
          "cl": "Sr."
-        }
-       ]
-      },
-      {
-       "level": 2,
-       "players": [
+        },
         {
          "no": "7",
          "name": "Francis Brewu",
@@ -73,7 +68,7 @@
        ]
       },
       {
-       "level": 3,
+       "level": 2,
        "players": [
         {
          "no": "56",
@@ -95,10 +90,15 @@
          "no": "0",
          "name": "Tionne Gray",
          "cl": "Jr."
-        },
+        }
+       ]
+      },
+      {
+       "level": 2,
+       "players": [
         {
-         "no": "7",
-         "name": "Francis Brewu",
+         "no": "59",
+         "name": "Sean Sevillano Jr.",
          "cl": "Jr."
         }
        ]
@@ -139,6 +139,11 @@
        "level": 1,
        "players": [
         {
+         "no": "27",
+         "name": "Kyngstonn Viliamu-Asa",
+         "cl": "Jr."
+        },
+        {
          "no": "3",
          "name": "Jaylen Sneed",
          "cl": "5th"
@@ -152,11 +157,6 @@
          "no": "16",
          "name": "Ko’o Kia",
          "cl": "So."
-        },
-        {
-         "no": "35",
-         "name": "Teddy Rezac",
-         "cl": "Jr."
         }
        ]
       }
@@ -170,19 +170,14 @@
        "level": 1,
        "players": [
         {
+         "no": "34",
+         "name": "Drayk Bowen",
+         "cl": "Sr."
+        },
+        {
          "no": "4",
          "name": "Jaiden Ausberry",
          "cl": "Sr."
-        }
-       ]
-      },
-      {
-       "level": 2,
-       "players": [
-        {
-         "no": "19",
-         "name": "Madden Faraimo",
-         "cl": "So."
         }
        ]
       }
@@ -308,16 +303,11 @@
          "no": "12",
          "name": "Jayden Sanders",
          "cl": "So."
-        }
-       ]
-      },
-      {
-       "level": 2,
-       "players": [
+        },
         {
-         "no": "13",
-         "name": "Ayden Pouncey",
-         "cl": "Fr."
+         "no": "2",
+         "name": "DJ McKinney",
+         "cl": "5th"
         }
        ]
       }
@@ -377,6 +367,16 @@
        "level": 1,
        "players": [
         {
+         "no": "1",
+         "name": "Jaden Greathouse",
+         "cl": "Sr."
+        }
+       ]
+      },
+      {
+       "level": 2,
+       "players": [
+        {
          "no": "3",
          "name": "Mylan Graham",
          "cl": "Jr."
@@ -384,7 +384,7 @@
        ]
       },
       {
-       "level": 2,
+       "level": 3,
        "players": [
         {
          "no": "4",
@@ -449,9 +449,9 @@
        "level": 2,
        "players": [
         {
-         "no": "57",
-         "name": "Cam Herron",
-         "cl": "So."
+         "no": "52",
+         "name": "Devan Houstan",
+         "cl": "Sr."
         }
        ]
       }
@@ -532,16 +532,6 @@
          "cl": "Jr."
         }
        ]
-      },
-      {
-       "level": 3,
-       "players": [
-        {
-         "no": "78",
-         "name": "Owen Strebig",
-         "cl": "So."
-        }
-       ]
       }
      ]
     },
@@ -568,9 +558,9 @@
        "level": 2,
        "players": [
         {
-         "no": "7",
-         "name": "Ty Washington",
-         "cl": "5th"
+         "no": "24",
+         "name": "Ian Premer",
+         "cl": "Fr."
         },
         {
          "no": "85",
@@ -883,10 +873,10 @@
   {
    "unit": "Defense",
    "label": "DT",
-   "ordinal": 2,
+   "ordinal": 1,
    "level": 1,
    "names": [
-    "Tionne Gray",
+    "Armel Mukam",
     "Francis Brewu"
    ]
   },
@@ -894,10 +884,20 @@
    "unit": "Defense",
    "label": "WILL",
    "ordinal": 1,
-   "level": 2,
+   "level": 1,
    "names": [
-    "Ko’o Kia",
-    "Teddy Rezac"
+    "Kyngstonn Viliamu-Asa",
+    "Jaylen Sneed"
+   ]
+  },
+  {
+   "unit": "Defense",
+   "label": "MIKE",
+   "ordinal": 1,
+   "level": 1,
+   "names": [
+    "Drayk Bowen",
+    "Jaiden Ausberry"
    ]
   },
   {
@@ -908,6 +908,16 @@
    "names": [
     "Dallas Golden",
     "Jayden Sanders"
+   ]
+  },
+  {
+   "unit": "Defense",
+   "label": "CB",
+   "ordinal": 2,
+   "level": 1,
+   "names": [
+    "Jayden Sanders",
+    "DJ McKinney"
    ]
   },
   {
@@ -936,7 +946,7 @@
    "ordinal": 1,
    "level": 2,
    "names": [
-    "Ty Washington",
+    "Ian Premer",
     "Jack Larsen"
    ]
   },
@@ -1015,53 +1025,93 @@
  "changes": [
   {
    "kind": "up",
-   "name": "Jaylen Sneed",
-   "text": "Jaylen Sneed moves up to first team at WILL"
-  },
-  {
-   "kind": "added",
-   "name": "Ko’o Kia",
-   "text": "Ko’o Kia now also listed at WILL, second team"
+   "name": "Francis Brewu",
+   "text": "Francis Brewu moves up to first team at DT 1"
   },
   {
    "kind": "removed",
-   "name": "Ko’o Kia",
-   "text": "Ko’o Kia no longer listed at MIKE"
+   "name": "Francis Brewu",
+   "text": "Francis Brewu no longer listed at DT 2"
+  },
+  {
+   "kind": "up",
+   "name": "Elijah Hughes",
+   "text": "Elijah Hughes moves up to second team at DT 1"
   },
   {
    "kind": "enters",
-   "name": "Teddy Rezac",
-   "text": "Teddy Rezac enters the depth chart at WILL, second team"
-  },
-  {
-   "kind": "added",
-   "name": "Jaiden Ausberry",
-   "text": "Jaiden Ausberry now also listed at MIKE, first team"
-  },
-  {
-   "kind": "removed",
-   "name": "Jaiden Ausberry",
-   "text": "Jaiden Ausberry no longer listed at WILL"
+   "name": "Sean Sevillano Jr.",
+   "text": "Sean Sevillano Jr. enters the depth chart at DT 2, second team"
   },
   {
    "kind": "enters",
-   "name": "Brauntae Johnson",
-   "text": "Brauntae Johnson enters the depth chart at FIELD, first team"
-  },
-  {
-   "kind": "leaves",
    "name": "Kyngstonn Viliamu-Asa",
-   "text": "Kyngstonn Viliamu-Asa is off the depth chart"
+   "text": "Kyngstonn Viliamu-Asa enters the depth chart at WILL, first team"
   },
   {
-   "kind": "leaves",
-   "name": "Luke Talich",
-   "text": "Luke Talich is off the depth chart"
+   "kind": "enters",
+   "name": "Drayk Bowen",
+   "text": "Drayk Bowen enters the depth chart at MIKE, first team"
   },
   {
-   "kind": "leaves",
+   "kind": "enters",
+   "name": "DJ McKinney",
+   "text": "DJ McKinney enters the depth chart at CB 2, first team"
+  },
+  {
+   "kind": "enters",
    "name": "Jaden Greathouse",
-   "text": "Jaden Greathouse is off the depth chart"
+   "text": "Jaden Greathouse enters the depth chart at WR 2, first team"
+  },
+  {
+   "kind": "down",
+   "name": "Mylan Graham",
+   "text": "Mylan Graham drops to second team at WR 2"
+  },
+  {
+   "kind": "down",
+   "name": "Bubba Frazier",
+   "text": "Bubba Frazier drops to third team at WR 2"
+  },
+  {
+   "kind": "enters",
+   "name": "Devan Houstan",
+   "text": "Devan Houstan enters the depth chart at LG, second team"
+  },
+  {
+   "kind": "enters",
+   "name": "Ian Premer",
+   "text": "Ian Premer enters the depth chart at TE, second team"
+  },
+  {
+   "kind": "leaves",
+   "name": "Teddy Rezac",
+   "text": "Teddy Rezac is off the depth chart"
+  },
+  {
+   "kind": "leaves",
+   "name": "Madden Faraimo",
+   "text": "Madden Faraimo is off the depth chart"
+  },
+  {
+   "kind": "leaves",
+   "name": "Ayden Pouncey",
+   "text": "Ayden Pouncey is off the depth chart"
+  },
+  {
+   "kind": "leaves",
+   "name": "Cam Herron",
+   "text": "Cam Herron is off the depth chart"
+  },
+  {
+   "kind": "leaves",
+   "name": "Owen Strebig",
+   "text": "Owen Strebig is off the depth chart"
+  },
+  {
+   "kind": "leaves",
+   "name": "Ty Washington",
+   "text": "Ty Washington is off the depth chart"
   }
  ]
 }

@@ -3,64 +3,43 @@
  "team": "notre-dame",
  "capability": "availability",
  "tier": "official",
- "game": "at Syracuse",
- "sourceUrl": "https://fightingirish.com/documents/5fc1ff39-c143-4e94-817c-30912e57ac2c.pdf",
+ "game": "Iowa",
+ "sourceUrl": "https://fightingirish.com/documents/f4bfd130-8df1-4ad0-adea-7c8438976d73.pdf",
  "sourceLabel": "FightingIrish.com",
- "pdf": "https://storage.googleapis.com/fightingirish-com/2026/11/23/HuXXem4GcCgs4fKkfgExMR6PNUC2qExcKdJFlW4h.pdf",
+ "pdf": "https://storage.googleapis.com/fightingirish-com/2026/12/21/10mCDv09nInMxy9T5jF7lkK0U9eDDGFsQSMzqnHC.pdf",
  "parser": 2,
- "fetchedAt": "2026-11-23T19:08:18.286115+00:00",
+ "fetchedAt": "2026-12-21T21:10:16.951518+00:00",
  "reported": true,
- "effectiveAt": "2026-11-23",
- "heading": "AVAILABILITY UPDATE (NOV. 23)",
+ "effectiveAt": "2026-12-21",
+ "heading": "AVAILABILITY UPDATE (DEC. 21)",
  "players": [
   {
    "no": "",
+   "pos": "LB",
+   "name": "Madden Faraimo",
+   "status": "out-game",
+   "detail": "left shoulder"
+  },
+  {
+   "no": "",
    "pos": "OL",
-   "name": "Will Black",
-   "status": "questionable",
-   "detail": "Concussion"
-  },
-  {
-   "no": "",
-   "pos": "LB",
-   "name": "Drayk Bowen",
+   "name": "Cam Herron",
    "status": "out-game",
-   "detail": "Right Ankle"
+   "detail": "right shoulder"
   },
   {
    "no": "",
-   "pos": "WR",
-   "name": "Jaden Greathouse",
+   "pos": "OL",
+   "name": "Owen Strebig",
    "status": "out-game",
-   "detail": "Right Hand"
+   "detail": "left knee"
   },
   {
    "no": "",
-   "pos": "DL",
-   "name": "Tiki Hola",
+   "pos": "TE",
+   "name": "Ty Washington",
    "status": "out-game",
-   "detail": "Right Knee"
-  },
-  {
-   "no": "",
-   "pos": "CB",
-   "name": "DJ McKinney",
-   "status": "out-game",
-   "detail": "Right Ankle"
-  },
-  {
-   "no": "",
-   "pos": "LB",
-   "name": "Kyngstonn Viliamu-Asa",
-   "status": "out-game",
-   "detail": "Left Knee"
-  },
-  {
-   "no": "",
-   "pos": "S",
-   "name": "Luke Talich",
-   "status": "out-season",
-   "detail": "Right Achilles"
+   "detail": "left knee"
   }
  ]
 }

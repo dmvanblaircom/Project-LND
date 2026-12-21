@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "team": "notre-dame",
- "updated": "2026-11-23T19:08:18.286115+00:00",
+ "updated": "2026-12-21T21:10:16.951518+00:00",
  "reports": [
   {
    "schema": 1,
@@ -974,6 +974,51 @@
      "name": "Luke Talich",
      "status": "out-season",
      "detail": "Right Achilles"
+    }
+   ]
+  },
+  {
+   "schema": 1,
+   "team": "notre-dame",
+   "capability": "availability",
+   "tier": "official",
+   "game": "Iowa",
+   "sourceUrl": "https://fightingirish.com/documents/f4bfd130-8df1-4ad0-adea-7c8438976d73.pdf",
+   "sourceLabel": "FightingIrish.com",
+   "pdf": "https://storage.googleapis.com/fightingirish-com/2026/12/21/10mCDv09nInMxy9T5jF7lkK0U9eDDGFsQSMzqnHC.pdf",
+   "parser": 2,
+   "fetchedAt": "2026-12-21T21:10:16.951518+00:00",
+   "reported": true,
+   "effectiveAt": "2026-12-21",
+   "heading": "AVAILABILITY UPDATE (DEC. 21)",
+   "players": [
+    {
+     "no": "",
+     "pos": "LB",
+     "name": "Madden Faraimo",
+     "status": "out-game",
+     "detail": "left shoulder"
+    },
+    {
+     "no": "",
+     "pos": "OL",
+     "name": "Cam Herron",
+     "status": "out-game",
+     "detail": "right shoulder"
+    },
+    {
+     "no": "",
+     "pos": "OL",
+     "name": "Owen Strebig",
+     "status": "out-game",
+     "detail": "left knee"
+    },
+    {
+     "no": "",
+     "pos": "TE",
+     "name": "Ty Washington",
+     "status": "out-game",
+     "detail": "left knee"
     }
    ]
   }

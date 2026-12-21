@@ -3,13 +3,13 @@
  "team": "notre-dame",
  "capability": "notes",
  "tier": "official",
- "sourceUrl": "https://fightingirish.com/documents/5fc1ff39-c143-4e94-817c-30912e57ac2c.pdf",
+ "sourceUrl": "https://fightingirish.com/documents/f4bfd130-8df1-4ad0-adea-7c8438976d73.pdf",
  "sourceLabel": "FightingIrish.com",
- "pdf": "https://storage.googleapis.com/fightingirish-com/2026/11/23/HuXXem4GcCgs4fKkfgExMR6PNUC2qExcKdJFlW4h.pdf",
+ "pdf": "https://storage.googleapis.com/fightingirish-com/2026/12/21/10mCDv09nInMxy9T5jF7lkK0U9eDDGFsQSMzqnHC.pdf",
  "parser": 2,
- "fetchedAt": "2026-11-23T19:08:18.286115+00:00",
- "publishedAt": "2026-11-23",
- "game": "Syracuse",
+ "fetchedAt": "2026-12-21T21:10:16.951518+00:00",
+ "publishedAt": "2026-12-21",
+ "game": "2027 Cotton Bowl vs Iowa",
  "pronounce": {
   "Khary Adams": "CAR-ee",
   "Matty Augustine": "August-EEN",
@@ -27,11 +27,9 @@
   "Henry Garrity": "GARE [like stare]-itty",
   "Tionne Gray": "TEE-on",
   "Jaden Greathouse": "JAY-den",
-  "Blake Hebert": "HEE-bert",
   "Cam Herron": "HAIR-en",
   "Tiki Hola": "HOLE-ah",
   "Devan Houstan": "Devin Houston (like the city)",
-  "Dominik Hulak": "HUE-lack",
   "Charles Jagusah": "JOG-oo-saw",
   "Teddy Jarrard": "jer-ARD",
   "Brauntae Johnson": "bray-ON-tay",
@@ -106,12 +104,16 @@
    "Senior Bowl Top 300",
    "Shriners Children’s East-West Shrine Bowl 1000",
    "Walter Camp Player of the Year Award Watch List",
-   "Walter Camp Player of the Year Award Semifinalist (Nov. 11)"
+   "Walter Camp Player of the Year Award Semifinalist (Nov. 11)",
+   "Johnny Unitas Golden Arm Award Winner (Dec. 3)",
+   "Walter Camp Player of the Year Award Finalist (Dec. 2)"
   ],
   "Ashton Craig": [
    "College Football Comeback Player of the Year Pre-Season Watch List",
    "College Football Comeback Player of the Year Midseason Watch List",
-   "Rimington Trophy Watch List"
+   "Rimington Trophy Watch List",
+   "College Football Comeback Player of the Year Semifinalist (Dec. 1)",
+   "College Football Comeback Player of the Year Winner (Dec. 15)"
   ],
   "Jordan Faison": [
    "Burlsworth Trophy Nominee",
@@ -155,46 +157,75 @@
    "Shriners Children’s East-West Shrine Bowl 1000",
    "Sporting News Preseason All-America Second Team",
    "USA TODAY Sports Preseason All-America Second Team",
-   "Walter Camp Preseason All-America First Team"
+   "Walter Camp Preseason All-America First Team",
+   "AFCA All-America First Team",
+   "The Athletic All-America Second Team",
+   "CBS Sports All-America First Team",
+   "ESPN All-America Second Team",
+   "FWAA All-America Second Team",
+   "On3 All-America Second Team",
+   "Sporting News All-America Second Team",
+   "USA TODAY Sports All-America First Team"
   ],
   "Guerby Lambert": [
-   "Outland Trophy Watch List"
+   "Outland Trophy Watch List",
+   "Sports Illustrated All-America Second Team",
+   "Walter Camp All-America Second Team"
   ],
   "Leonard Moore": [
+   "AFCA All-America First Team",
    "Allstate AFCA Good Works Team Watch List",
    "Allstate AFCA Good Works Team",
    "Allstate Wuerffel Trophy Watch List",
    "Allstate Wuerffel Trophy Semifinalist",
    "Associated Press Preseason All-America First Team",
    "Associated Press Midseason All-America First Team",
+   "Associated Press All-America First Team",
    "Bronko Nagurski Trophy Watch List",
    "Bronko Nagurski Trophy Finalist (Nov. 19)",
    "CBS Sports Preseason All-America First Team",
+   "CBS Sports All-America First Team",
+   "CFP Community Champion Award Finalist (Dec. 14)",
    "Chuck Bednarik Award Watch List",
    "Chuck Bednarik Award Semifinalist (Nov. 10)",
+   "Chuck Bednarik Award Finalist (Nov. 24)",
+   "Consensus All-American",
    "ESPN Preseason All-America First Team",
+   "ESPN All-America First Team",
+   "FWAA All-America First Team",
    "Jason Witten Collegiate Man of the Year Award Semifinalist",
+   "Jason Witten Collegiate Man of the Year Award Finalist (Dec. 15)",
    "Lott IMPACT Trophy Watch List",
    "Lott IMPACT Trophy Quarterfinalist",
    "Lott IMPACT Trophy Semifinalist (Nov. 13)",
+   "Lott IMPACT Trophy Finalist (Nov. 25)",
    "Maxwell Award Watch List",
    "On3 Preseason All-America First Team",
+   "On3 All-America First Team",
    "Paycom Jim Thorpe Award Watch List",
    "Paycom Jim Thorpe Award Semifinalist (Oct. 27)",
+   "Paycom Jim Thorpe Award Finalist (Nov. 24)",
    "Phil Steele Preseason All-America First Team",
    "Phil Steele Preseason Defensive Player of the Year",
    "Pony Express Award Watch List",
+   "Premier Player of College Football Award Finalist (Dec. 7)",
+   "Premier Player of College Football Award Winner (Dec. 12)",
    "Pro Football Network Preseason All-America First Team",
    "Senior Bowl Top 300",
    "Shriners Children’s East-West Shrine Bowl 1000",
    "Sporting News Preseason All-America First Team",
    "Sporting News Midseason All-America First Team",
+   "Sporting News All-America First Team",
    "The Athletic Preseason All-America First Team",
    "The Athletic Midseason All-America First Team",
+   "The Athletic All-America First Team",
+   "Unanimous All-American",
    "USA TODAY Sports Preseason All-America First Team",
+   "USA TODAY Sports All-America First Team",
    "Walter Camp Player of the Year Award Watch List",
    "Walter Camp Player of the Year Award Semifinalist (Nov. 11)",
-   "Walter Camp Preseason All-America First Team"
+   "Walter Camp Preseason All-America First Team",
+   "Walter Camp All-America First Team"
   ],
   "Spencer Porath": [
    "Lou Groza Award Watch List"
@@ -208,7 +239,9 @@
   "Luke Talich": [
    "William V. Campbell Trophy Nominee",
    "William V. Campbell Trophy Semifinalist",
-   "Burlsworth Trophy Walk-On of the Week (Nov. 3)"
+   "Burlsworth Trophy Walk-On of the Week (Nov. 3)",
+   "Associated Press All-America Third Team",
+   "Sports Illustrated All-America First Team"
   ],
   "Boubacar Traore": [
    "Associated Press Midseason All-America Second Team",
@@ -218,7 +251,13 @@
    "On3 Midseason All-America First Team",
    "Phil Steele Preseason All-America Third Team",
    "Senior Bowl Top 300",
-   "Sports Illustrated Midseason All-America Second Team"
+   "Sports Illustrated Midseason All-America Second Team",
+   "AFCA All-America Second Team",
+   "On3 All-America Second Team",
+   "Panini Senior Bowl Defensive Player of the Week (Nov. 23)",
+   "Shriners Children’s East-West Shrine Bowl Player of the Week (Nov. 30)",
+   "Sports Illustrated All-America Second Team",
+   "Sporting News All-America Second Team"
   ],
   "Kyngstonn Viliamu-Asa": [
    "The Athletic Preseason All-America First Team",
@@ -232,7 +271,8 @@
    "Lott IMPACT Trophy Watch List",
    "On3 Preseason All-America Second Team",
    "Shriners Children’s East-West Shrine Bowl 1000",
-   "Walter Camp Preseason All-America Second Team"
+   "Walter Camp Preseason All-America Second Team",
+   "Senior Bowl Top 300"
   ],
   "Jonaz Walton": [
    "Paul Hornung Award Weekly Honor Roll (Oct. 6)",
@@ -246,16 +286,17 @@
   "Kedren Young": [
    "College Football Comeback Player of the Year Pre-Season Watch List",
    "Notre Dame Offensive Line Joe Moore Award Midseason Honor Roll",
-   "Joe Moore Award Semifinalist (Nov. 11)"
+   "Joe Moore Award Semifinalist (Nov. 11)",
+   "Joe Moore Award Finalist (Dec. 1)"
   ]
  },
  "glance": [
-  "Saturday afternoon marks the 13th meeting between Notre Dame and Syracuse. The Irish lead the all-time series 9-3-0 and are 2-0 against the Orange under Marcus Freeman.",
-  "Saturday will mark the fifth consecutive meeting in which at least one team has been ranked, a streak that began in 2018.",
-  "Marcus Freeman and Fran Brown will meet for the second time as head coaches.",
-  "Before becoming head coaches, Freeman and Brown were on opposing staffs twice, first when Freeman was an assistant at Kent State while Brown was on staff at Temple in 2011 and again when Freeman was an assistant at Cincinnati while Brown was an assistant at Temple in 2019.",
-  "Notre Dame is 25-4 against current ACC opponents under Dick Corbett Head Coach Marcus Freeman.",
-  "In their most recent meeting, Notre Dame defeated Syracuse 70-7 on Senior Day at Notre Dame Stadium on Nov. 22, 2025."
+  "The 2027 Cotton Bowl will mark the 25th meeting between Notre Dame and Iowa.",
+  "The first time the two teams met was in 1921.",
+  "The Irish and Hawkeyes will meet for the first time in more than 58 years.",
+  "The Cotton Bowl will mark the ninth meeting between a program featuring Marcus Freeman as a player or coach and an Iowa team led by Kirk Ferentz.",
+  "The Irish are 3-0 this season against the Big Ten, defeating Wisconsin 41-13 in Week 1 at Lambeau Field, Michigan State 27-10 at Notre Dame Stadium, and Purdue 49-10 on the road.",
+  "Notre Dame is 10-4 against Big Ten teams in the Freeman era."
  ],
  "numbers": [
   {
@@ -263,60 +304,60 @@
    "text": "Drayk Bowen and Adon Shuler are the 28th and 29th players in Notre Dame history to be elected captain twice."
   },
   {
+   "n": "5",
+   "text": "Sacks allowed by Notre Dame through the 12-game regular season."
+  },
+  {
+   "n": "7",
+   "text": "Career forced fumbles for Boubacar Traore, tying the Notre Dame record shared by Isaiah Foskey, Maurice Crum Jr. and Tom Zbikowski."
+  },
+  {
+   "n": "9",
+   "text": "Notre Dame will make its ninth Cotton Bowl appearance, the most of any bowl in program history."
+  },
+  {
    "n": "10",
    "text": "Notre Dame victories over teams ranked No. 1 in the AP poll."
   },
   {
-   "n": "11",
-   "text": "Consecutive games with a touchdown for Nolan James Jr., who has scored in every game this season."
+   "n": "10",
+   "text": "Wins against current Big Ten members under Marcus Freeman (10-4)."
   },
   {
-   "n": "14",
-   "text": "Consecutive November victories for Marcus Freeman, who is 17-2 in the month as Notre Dame’s head coach."
-  },
-  {
-   "n": "21",
-   "text": "Takeaways for Notre Dame through 11 games, including 11 interceptions and 10 fumble recoveries."
-  },
-  {
-   "n": "23",
-   "text": "Consecutive games in which Notre Dame has scored at least 24 points, a program record."
+   "n": "12",
+   "text": "Consecutive games with a touchdown for Nolan James Jr., who scored in every game of the regular season."
   },
   {
    "n": "25",
-   "text": "Wins against current ACC opponents under Marcus Freeman."
+   "text": "Takeaways for Notre Dame through 12 games, including 14 interceptions and 11 fumble recoveries."
   },
   {
-   "n": "32",
-   "text": "Consecutive games with a reception for Jordan Faison, tying T.J. Jones for the longest streak by a Notre Dame wide receiver since 1998."
+   "n": "33",
+   "text": "Consecutive Notre Dame games in which Jordan Faison has caught a pass."
+  },
+  {
+   "n": "38",
+   "text": "Years since a cornerback last earned unanimous All-America honors in consecutive seasons."
+  },
+  {
+   "n": "51",
+   "text": "CJ Carr has thrown 51 career touchdown passes, passing Ron Powlus (49) for fifth in Notre Dame history based on NCAA official career statistics."
   },
   {
    "n": "34",
    "text": "Non-offensive touchdowns for Notre Dame since 2021."
   },
   {
-   "n": "48",
-   "text": "Career touchdown passes for CJ Carr, sixth in Notre Dame history."
-  },
-  {
-   "n": "76",
-   "text": "Yards on Jasper Scaife’s fourth-quarter punt against SMU, the third-longest by a Notre Dame player in records dating to 1973 and the longest since Hunter Smith’s 79-yarder at Arizona State in 1998. 89.1 Rushing yards allowed per game by Notre Dame through 11 games."
-  },
-  {
-   "n": "99",
-   "text": "Yards Notre Dame covered on its opening scoring drive against SMU."
+   "n": "100",
+   "text": "Yards on Jonaz Walton’s kickoff-return touchdown to open the second half at Syracuse."
   },
   {
    "n": "319",
-   "text": "Passing yards for CJ Carr in Notre Dame’s 31-24 win over No. 1 Miami."
+   "text": "Passing yards for CJ Carr in Notre Dame’s 31–24 win over No. 1 Miami."
   },
   {
-   "n": "704",
-   "text": "Rushing yards for Jonaz Walton, who passed Autry Denson (695) for fourth on Notre Dame’s single-season true freshman rushing list."
-  },
-  {
-   "n": "2,042",
-   "text": "Career receiving yards for Jordan Faison, who became the 14th player in Notre Dame history to reach 2,000."
+   "n": "739",
+   "text": "Rushing yards for Jonaz Walton, fourth on Notre Dame’s single-season true freshman rushing list."
   }
  ]
 }
