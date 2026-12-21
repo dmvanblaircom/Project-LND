@@ -1,7 +1,16 @@
 {
  "team": "middle-tennessee",
- "updated": "2026-12-21T19:38:07.270359+00:00",
+ "updated": "2026-12-21T20:08:17.115506+00:00",
  "items": [
+  {
+   "title": "Middle Tennessee falls to App State in Myrtle Beach Bowl",
+   "link": "https://goblueraiders.com/news/2026/12/21/football-middle-tennessee-falls-to-app-state-in-myrtle-beach-bowl",
+   "source": "Middle Tennessee Athletics",
+   "summary": "<img alt=\"MB Bowl Gamer\" src=\"https://goblueraiders.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/21/gamer.png\" /><br /><br />CONWAY, S.C.- Middle Tennessee (7-6, 5-3 CUSA) football fell to Appalachian State (8-5, 4-4 SBC) 45-10 in the Myrtle Beach Bowl Monday afternoon, capping off year three of the Derek Mason era.",
+   "image": "https://goblueraiders.com/images/2026/12/21/gamer.png?width=800",
+   "sourceLogo": "https://goblueraiders.com/favicon.ico",
+   "published": "2026-12-21T19:19:00+00:00"
+  },
   {
    "title": "FINAL: MTSU football routed by App State in Myrtle Beach Bowl",
    "link": "https://mtsusidelines.com/2026/12/21/follow-live-mtsu-football-faces-app-state-in-myrtle-beach-bowl/",
@@ -118,15 +127,6 @@
    "image": "https://goblueraiders.com/images/2026/11/28/websitefbvsNMState.png?width=800",
    "sourceLogo": "https://goblueraiders.com/favicon.ico",
    "published": "2026-11-28T23:27:00+00:00"
-  },
-  {
-   "title": "Blue Raiders face Aggies on Senior Day",
-   "link": "https://goblueraiders.com/news/2026/11/27/football-blue-raiders-face-aggies-on-senior-day",
-   "source": "Middle Tennessee Athletics",
-   "summary": "<img alt=\"NMSU Preview\" src=\"https://goblueraiders.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/24/NMSU_Preview.png\" /><br /><br />",
-   "image": "https://goblueraiders.com/images/2026/11/24/NMSU_Preview.png?width=800",
-   "sourceLogo": "https://goblueraiders.com/favicon.ico",
-   "published": "2026-11-27T17:00:00+00:00"
   }
  ]
 }
