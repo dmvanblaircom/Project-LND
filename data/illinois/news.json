@@ -1,7 +1,16 @@
 {
  "team": "illinois",
- "updated": "2026-12-21T21:08:06.586604+00:00",
+ "updated": "2026-12-21T23:07:58.690797+00:00",
  "items": [
+  {
+   "title": "Illinois Arrives in Charlotte Ahead of Duke's Mayo Bowl",
+   "link": "https://fightingillini.com/news/2026/12/21/football-illinois-arrives-in-charlotte-ahead-of-dukes-mayo-bowl",
+   "source": "Illinois Athletics",
+   "summary": "<img alt=\"Duke's Mayo Bowl generic\" src=\"https://fightingillini.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/10/Generic1.jpg\" /><br /><br />Illinois has four days of prep before Saturday's Duke's Mayo Bowl.",
+   "image": "https://fightingillini.com/images/2026/12/10/Generic1.jpg?width=800",
+   "sourceLogo": "https://fightingillini.com/favicon.ico",
+   "published": "2026-12-21T23:00:00+00:00"
+  },
   {
    "title": "Illinois Football Transfer Portal Tracker: Which Illini Have Entered the Portal?",
    "link": "https://www.si.com/college/illinois/football/illinois-football-transfer-portal-tracker-which-illini-have-entered-portal?utm_source=RSS",
@@ -145,15 +154,6 @@
    "image": "https://fightingillini.com/images/2026/12/1/Artboard_2.jpeg?width=800",
    "sourceLogo": "https://fightingillini.com/favicon.ico",
    "published": "2026-12-01T16:00:00+00:00"
-  },
-  {
-   "title": "Illinois Falls in Regular-Season Finale at Northwestern",
-   "link": "https://fightingillini.com/news/2026/11/28/football-illinois-falls-in-regular-season-finale-at-northwestern",
-   "source": "Illinois Athletics",
-   "summary": "<img alt=\"ILLINI FB - Eisenmenger-Laughery at Northwestern\" src=\"https://fightingillini.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/28/20261128-FB-NORTHWESTERN-LIVE-37.jpg\" /><br /><br />Illinois awaits its bowl destination, which will be announced Sunday, Dec. 6.",
-   "image": "https://fightingillini.com/images/2026/11/28/20261128-FB-NORTHWESTERN-LIVE-37.jpg?width=800",
-   "sourceLogo": "https://fightingillini.com/favicon.ico",
-   "published": "2026-11-28T20:30:00+00:00"
   }
  ]
 }
