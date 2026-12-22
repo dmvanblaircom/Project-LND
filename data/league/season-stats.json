@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-12-22T00:32:00Z",
+ "builtAt": "2026-12-22T20:43:58Z",
  "ranked": {
   "passOffense": true,
   "turnoverMargin": true
@@ -13,7 +13,7 @@
    "passAllowed": 228.9,
    "ranks": {
     "passOffense": {
-     "rank": 127,
+     "rank": 128,
      "tied": false
     },
     "turnoverMargin": {
@@ -520,7 +520,7 @@
   "2026": {
    "games": 13,
    "giveaways": 19,
-   "passAllowed": 216.1,
+   "passAllowed": 214.7,
    "ranks": {
     "passOffense": {
      "rank": 39,
@@ -531,7 +531,7 @@
      "tied": true
     }
    },
-   "rushAllowed": 144.6,
+   "rushAllowed": 141.9,
    "takeaways": 18
   },
   "2032": {
@@ -996,10 +996,10 @@
   "2393": {
    "games": 13,
    "giveaways": 13,
-   "passAllowed": 214.7,
+   "passAllowed": 216.8,
    "ranks": {
     "passOffense": {
-     "rank": 80,
+     "rank": 81,
      "tied": false
     },
     "turnoverMargin": {
@@ -1007,7 +1007,7 @@
      "tied": true
     }
    },
-   "rushAllowed": 194.2,
+   "rushAllowed": 199.3,
    "takeaways": 18
   },
   "24": {
@@ -1169,7 +1169,7 @@
    "passAllowed": 210.4,
    "ranks": {
     "passOffense": {
-     "rank": 81,
+     "rank": 80,
      "tied": false
     },
     "turnoverMargin": {
@@ -1642,10 +1642,10 @@
   "2711": {
    "games": 13,
    "giveaways": 13,
-   "passAllowed": 200.8,
+   "passAllowed": 201.2,
    "ranks": {
     "passOffense": {
-     "rank": 129,
+     "rank": 127,
      "tied": false
     },
     "turnoverMargin": {
@@ -1653,7 +1653,7 @@
      "tied": true
     }
    },
-   "rushAllowed": 148.4,
+   "rushAllowed": 158.2,
    "takeaways": 14
   },
   "275": {
@@ -1829,10 +1829,10 @@
   "326": {
    "games": 13,
    "giveaways": 18,
-   "passAllowed": 279.7,
+   "passAllowed": 274.5,
    "ranks": {
     "passOffense": {
-     "rank": 28,
+     "rank": 30,
      "tied": false
     },
     "turnoverMargin": {
@@ -1840,7 +1840,7 @@
      "tied": true
     }
    },
-   "rushAllowed": 112.6,
+   "rushAllowed": 106.3,
    "takeaways": 14
   },
   "328": {
@@ -2019,7 +2019,7 @@
    "passAllowed": 120.8,
    "ranks": {
     "passOffense": {
-     "rank": 128,
+     "rank": 129,
      "tied": false
     },
     "turnoverMargin": {
@@ -2138,7 +2138,7 @@
    "passAllowed": 166.7,
    "ranks": {
     "passOffense": {
-     "rank": 30,
+     "rank": 29,
      "tied": false
     },
     "turnoverMargin": {
@@ -2189,7 +2189,7 @@
    "passAllowed": 261.3,
    "ranks": {
     "passOffense": {
-     "rank": 29,
+     "rank": 28,
      "tied": false
     },
     "turnoverMargin": {

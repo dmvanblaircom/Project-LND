@@ -30,7 +30,7 @@
      "espnId": "349",
      "name": "Army",
      "conf": {
-      "wins": 6,
+      "wins": 5,
       "losses": 3
      },
      "overall": "7-5"
@@ -63,6 +63,15 @@
      "overall": "8-4"
     },
     {
+     "espnId": "2426",
+     "name": "Navy",
+     "conf": {
+      "wins": 4,
+      "losses": 4
+     },
+     "overall": "5-7"
+    },
+    {
      "espnId": "2655",
      "name": "Tulane",
      "conf": {
@@ -88,15 +97,6 @@
       "losses": 4
      },
      "overall": "6-6"
-    },
-    {
-     "espnId": "2426",
-     "name": "Navy",
-     "conf": {
-      "wins": 4,
-      "losses": 5
-     },
-     "overall": "5-7"
     },
     {
      "espnId": "58",
@@ -1303,5 +1303,5 @@
    ]
   }
  ],
- "fetchedAt": "2026-12-22T00:32Z"
+ "fetchedAt": "2026-12-22T20:43Z"
 }
