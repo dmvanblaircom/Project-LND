@@ -1,7 +1,16 @@
 {
  "team": "western-michigan",
- "updated": "2026-12-19T21:08:06.893020+00:00",
+ "updated": "2026-12-22T00:38:08.546066+00:00",
  "items": [
+  {
+   "title": "Broncos Fall to Bobcats in Famous Idaho Potato Bowl",
+   "link": "https://wmubroncos.com/news/2026/12/21/football-broncos-fall-to-bobcats-in-famous-idaho-potato-bowl.aspx",
+   "source": "WMU Athletics",
+   "summary": "<img alt=\"Football Action in Famous Idaho Potato Bowl\" src=\"https://wmubroncos.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/21/westernmich_852_pbht1.jpg\" /><br /><br />BOISE, Idaho -- The Western Michigan football team fell 65-17 to Texas State in the Famous Idaho Potato Bowl on Monday afternoon at Albertson Stadium.",
+   "image": "https://wmubroncos.com/images/2026/12/21/westernmich_852_pbht1.jpg?width=800",
+   "sourceLogo": "https://wmubroncos.com/favicon.ico",
+   "published": "2026-12-22T00:32:00+00:00"
+  },
   {
    "title": "Broncos Set for Potato Bowl Showdown with Bobcats",
    "link": "https://wmubroncos.com/news/2026/12/19/football-broncos-set-for-potato-bowl-showdown-with-bobcats.aspx",
@@ -82,15 +91,6 @@
    "image": "https://wmubroncos.com/images/2026/11/24/AJ8I1724.jpg?width=800",
    "sourceLogo": "https://wmubroncos.com/favicon.ico",
    "published": "2026-11-25T05:24:00+00:00"
-  },
-  {
-   "title": "Broncos Host RedHawks in Regular Season Finale on Tuesday",
-   "link": "https://wmubroncos.com/news/2026/11/23/football-broncos-host-redhawks-in-regular-season-finale-on-tuesday.aspx",
-   "source": "WMU Athletics",
-   "summary": "<img alt=\"WMU vs EMU\" src=\"https://wmubroncos.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/17/AJ8I0029.jpg\" /><br /><br />Western Michigan wraps up the 2026 regular season on Tuesday night, hosting Miami Ohio at 7 p.m. on ESPN2. The game can be also heard live on the Bronco Media Network.",
-   "image": "https://wmubroncos.com/images/2026/11/17/AJ8I0029.jpg?width=800",
-   "sourceLogo": "https://wmubroncos.com/favicon.ico",
-   "published": "2026-11-23T14:47:00+00:00"
   }
  ]
 }
