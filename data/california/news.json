@@ -1,7 +1,16 @@
 {
  "team": "california",
- "updated": "2026-12-22T15:08:00.075734+00:00",
+ "updated": "2026-12-22T18:07:51.848616+00:00",
  "items": [
+  {
+   "title": "Mr. Irrelevant",
+   "link": "https://calbears.com/news/2026/12/22/football-mr-irrelevant",
+   "source": "Cal Athletics",
+   "summary": "<img alt=\"Inside Cal Football: Mr. Irrelevant\" src=\"https://calbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/17/Inside_Cal_FB_Feature_Webtuggle_Jweuz.jpg\" /><br /><br />From Last Selection In The Draft To Major Motion Picture",
+   "image": "https://calbears.com/images/2026/12/17/Inside_Cal_FB_Feature_Webtuggle_Jweuz.jpg?width=800",
+   "sourceLogo": "https://calbears.com/favicon.ico",
+   "published": "2026-12-22T17:30:00+00:00"
+  },
   {
    "title": "Cal Football Transfer Portal Departure Tracker",
    "link": "https://on3.com/sites/golden-bear-report/news/cal-football-transfer-portal-departure-tracker/",
@@ -352,15 +361,6 @@
    "image": "https://calbears.com/images/2026/12/10/2027-SCHEDULE-UPDATE-web.jpg?width=800",
    "sourceLogo": "https://calbears.com/favicon.ico",
    "published": "2026-12-10T23:00:00+00:00"
-  },
-  {
-   "title": "Pro Bears Week 13: Allen Catches Touchdown Pass For 49ers",
-   "link": "https://calbears.com/news/2026/12/9/football-pro-bears-week-13-allen-catches-touchdown-pass-for-49ers",
-   "source": "Cal Athletics",
-   "summary": "<img alt=\"2026 Pro Bears Title Slide\" src=\"https://calbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/9/16/2026_Pro_Bears_1920x1080.png\" /><br /><br />Lions QB Jared Goff Brings Home Another Win For Detroit",
-   "image": "https://calbears.com/images/2026/9/16/2026_Pro_Bears_1920x1080.png?width=800",
-   "sourceLogo": "https://calbears.com/favicon.ico",
-   "published": "2026-12-09T21:30:00+00:00"
   }
  ]
 }
