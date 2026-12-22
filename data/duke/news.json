@@ -1,7 +1,16 @@
 {
  "team": "duke",
- "updated": "2026-12-22T14:08:07.022097+00:00",
+ "updated": "2026-12-22T19:08:05.070345+00:00",
  "items": [
+  {
+   "title": "GoDuke The Magazine: 2026 Football Bowl Preview",
+   "link": "https://goduke.com/news/2026/12/22/goduke-the-magazine-2026-football-bowl-preview",
+   "source": "Duke Athletics",
+   "summary": "<img alt=\"Three copies of the Holiday Bowl preview magazine featuring a Duke football player, the Duke and Arizona logos and game information for Dec. 28 at 5 p.m. ET on The CW in San Diego.\" src=\"https://goduke.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/18/16x9.jpg\" /><br /><br />The special bowl preview edition of GoDuke The Magazine looks ahead to Duke football's postseason appearance in San Diego.",
+   "image": "https://goduke.com/images/2026/12/18/16x9.jpg?width=800",
+   "sourceLogo": "https://goduke.com/favicon.ico",
+   "published": "2026-12-22T18:45:00+00:00"
+  },
   {
    "title": "4 Duke Football Players Who Could Be Playing Final Postseason Game",
    "link": "https://www.si.com/college/duke/blue-devils-4-football-players-could-playing-final-postseason-game?utm_source=RSS",
@@ -235,15 +244,6 @@
    "image": "https://goduke.com/images/2026/12/11/Nate_Sheppard_Walter_Camp_All-America_GoDuke.png?width=800",
    "sourceLogo": "https://goduke.com/favicon.ico",
    "published": "2026-12-12T01:41:00+00:00"
-  },
-  {
-   "title": "Duke Continues The Onion Holiday Bowl Preparations",
-   "link": "https://goduke.com/news/2026/12/11/football-duke-continues-the-onion-holiday-bowl-preparations",
-   "source": "Duke Athletics",
-   "summary": "<img alt=\"Duke wide receiver Brody Keefe makes a catch during the Blue Devils' first The Onion Holiday Bowl practice.\" src=\"https://goduke.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/10/20261209_FB_Bowl_Practice_1-19.jpg\" /><br /><br />The Duke football team\u00a0continued Durham preparations for the The Onion Holiday Bowl with its second workout on campus.",
-   "image": "https://goduke.com/images/2026/12/10/20261209_FB_Bowl_Practice_1-19.jpg?width=800",
-   "sourceLogo": "https://goduke.com/favicon.ico",
-   "published": "2026-12-11T20:19:00+00:00"
   }
  ]
 }
