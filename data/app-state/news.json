@@ -1,7 +1,16 @@
 {
  "team": "app-state",
- "updated": "2026-12-22T04:37:59.333580+00:00",
+ "updated": "2026-12-22T05:07:59.629518+00:00",
  "items": [
+  {
+   "title": "Postgame Notes from App State's Myrtle Beach Bowl Win",
+   "link": "https://appstatesports.com/news/2026/12/21/football-postgame-notes-from-app-states-myrtle-beach-bowl-win.aspx",
+   "source": "App State Athletics",
+   "summary": "<img alt=\"Dowell Loggains Gatorade bath\" src=\"https://appstatesports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/21/IMG_9349.JPG\" /><br /><br />MYRTLE BEACH BOWL POSTGAME NOTES: App State 45, Middle Tennessee 10",
+   "image": "https://appstatesports.com/images/2026/12/21/IMG_9349.JPG?width=800",
+   "sourceLogo": "https://appstatesports.com/favicon.ico",
+   "published": "2026-12-22T04:54:00+00:00"
+  },
   {
    "title": "App State Football Rolls to Victory at Myrtle Beach Bowl",
    "link": "https://appstatesports.com/news/2026/12/21/app-state-football-rolls-to-victory-at-myrtle-beach-bowl.aspx",
@@ -82,15 +91,6 @@
    "image": "https://appstatesports.com/images/2026/11/27/IMG_7150.JPG?width=800",
    "sourceLogo": "https://appstatesports.com/favicon.ico",
    "published": "2026-11-28T00:01:00+00:00"
-  },
-  {
-   "title": "Game Day Preview: App State Meets Jags on Black Friday in Mobile",
-   "link": "https://appstatesports.com/news/2026/11/25/football-game-day-preview-app-state-meets-jags-on-black-friday-in-mobile.aspx",
-   "source": "App State Athletics",
-   "summary": "<img alt=\"Jehchys Brown\" src=\"https://appstatesports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/25/JB_FB_ULM_112126_DJ_98.jpg\" /><br /><br />BOONE, N.C. \u2014 App State Football closes the regular season on the road with a Black Friday matchup against South Alabama.",
-   "image": "https://appstatesports.com/images/2026/11/25/JB_FB_ULM_112126_DJ_98.jpg?width=800",
-   "sourceLogo": "https://appstatesports.com/favicon.ico",
-   "published": "2026-11-25T15:41:00+00:00"
   }
  ]
 }
