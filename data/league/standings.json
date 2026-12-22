@@ -651,7 +651,7 @@
       "wins": 5,
       "losses": 3
      },
-     "overall": "7-5"
+     "overall": "7-6"
     },
     {
      "espnId": "48",
@@ -756,7 +756,7 @@
       "wins": 6,
       "losses": 2
      },
-     "overall": "8-4"
+     "overall": "8-5"
     },
     {
      "espnId": "2117",
@@ -957,7 +957,7 @@
       "wins": 5,
       "losses": 2
      },
-     "overall": "7-5"
+     "overall": "8-5"
     },
     {
      "espnId": "204",
@@ -1217,7 +1217,7 @@
       "wins": 4,
       "losses": 4
      },
-     "overall": "7-5",
+     "overall": "8-5",
      "division": "Sun Belt - East"
     },
     {
@@ -1303,5 +1303,5 @@
    ]
   }
  ],
- "fetchedAt": "2026-12-20T08:04Z"
+ "fetchedAt": "2026-12-22T00:32Z"
 }
