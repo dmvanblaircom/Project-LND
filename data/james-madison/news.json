@@ -1,7 +1,16 @@
 {
  "team": "james-madison",
- "updated": "2026-12-21T18:07:55.772844+00:00",
+ "updated": "2026-12-22T17:38:05.354049+00:00",
  "items": [
+  {
+   "title": "Football: Dukes Travel to Boston for Wasabi Fenway Bowl vs. Pitt",
+   "link": "https://jmusports.com/news/2026/12/22/football-dukes-travel-to-boston-for-wasabi-fenway-bowl-vs-pitt",
+   "source": "JMU Athletics",
+   "summary": "<img alt=\"fenway bowl preview\" src=\"https://jmusports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/22/fenway_preview.jpg\" /><br /><br />HARRISONBURG, Va. \u2013 James Madison plays in its fourth straight FBS postseason by traveling to Boston to take on Pitt in the Wasabi Fenway Bowl on Saturday, Dec. 26, at Fenway Park. Kickoff is set for 2 p.m. ET, and the game will air live on ESPN.",
+   "image": "https://jmusports.com/images/2026/12/22/fenway_preview.jpg?width=800",
+   "sourceLogo": "https://jmusports.com/favicon.ico",
+   "published": "2026-12-22T17:22:00+00:00"
+  },
   {
    "title": "Football: Napier Named ECAC FBS Coach of the Year",
    "link": "https://jmusports.com/news/2026/12/21/football-napier-named-ecac-fbs-coach-of-the-year",
@@ -82,15 +91,6 @@
    "image": "https://jmusports.com/images/2026/11/16/111426_UCONN_1132_BWptE.JPG?width=800",
    "sourceLogo": "https://jmusports.com/favicon.ico",
    "published": "2026-11-16T20:00:00+00:00"
-  },
-  {
-   "title": "Football: JMU Falls at UConn",
-   "link": "https://jmusports.com/news/2026/11/14/football-jmu-falls-at-uconn",
-   "source": "JMU Athletics",
-   "summary": "<img alt=\"Several JMU defenders work to complete a tackle in a game at UConn.\" src=\"https://jmusports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/14/DSC_3993.JPG\" /><br /><br />EAST HARTFORD, Conn. \u2013 James Madison went on the road for the final time in the 2026 regular season, falling to UConn, 46-22, on Saturday afternoon at Rentschler Field.",
-   "image": "https://jmusports.com/images/2026/11/14/DSC_3993.JPG?width=800",
-   "sourceLogo": "https://jmusports.com/favicon.ico",
-   "published": "2026-11-14T21:52:00+00:00"
   }
  ]
 }
