@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2638",
  "classYear": 2027,
- "listed": 15,
+ "listed": 18,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -45,6 +45,19 @@
    "rank": null,
    "positionRank": 38,
    "stateRank": 285,
+   "status": "Verbal"
+  },
+  {
+   "id": "275589",
+   "name": "Cannon Richardson",
+   "position": "ILB",
+   "highSchool": "Frenship High School",
+   "city": "Wolfforth",
+   "state": "TX",
+   "grade": 43,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
    "status": "Verbal"
   },
   {
@@ -202,7 +215,33 @@
    "positionRank": null,
    "stateRank": null,
    "status": "Verbal"
+  },
+  {
+   "id": "275590",
+   "name": "Kyzza Matovu",
+   "position": "TE-Y",
+   "highSchool": null,
+   "city": "San Diego",
+   "state": "CA",
+   "grade": 4,
+   "rank": 271,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
+  },
+  {
+   "id": "275591",
+   "name": "Dylan Hughes",
+   "position": "ILB",
+   "highSchool": null,
+   "city": "Bend",
+   "state": "OR",
+   "grade": 4,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-19T14:41Z"
+ "fetchedAt": "2026-12-22T04:11Z"
 }

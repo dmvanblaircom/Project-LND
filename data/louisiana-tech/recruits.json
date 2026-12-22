@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2348",
  "classYear": 2027,
- "listed": 16,
+ "listed": 15,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -178,19 +178,6 @@
    "status": "Signed"
   },
   {
-   "id": "274018",
-   "name": "Quade Williams",
-   "position": "DT",
-   "highSchool": "Richland High School",
-   "city": "North Richland Hills",
-   "state": "TX",
-   "grade": 43,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Signed"
-  },
-  {
    "id": "275183",
    "name": "Nathan Maggiore",
    "position": "DE",
@@ -217,5 +204,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-19T14:40Z"
+ "fetchedAt": "2026-12-22T04:10Z"
 }

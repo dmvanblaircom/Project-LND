@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2116",
  "classYear": 2027,
- "listed": 18,
+ "listed": 19,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -241,7 +241,20 @@
    "positionRank": 29,
    "stateRank": 247,
    "status": "Signed"
+  },
+  {
+   "id": "275588",
+   "name": "Jackson Stroud",
+   "position": "QB-PP",
+   "highSchool": "McArthur High School",
+   "city": "Hollywood",
+   "state": "FL",
+   "grade": 44,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-08T12:18Z"
+ "fetchedAt": "2026-12-22T04:11Z"
 }
