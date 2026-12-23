@@ -1,7 +1,16 @@
 {
  "team": "james-madison",
- "updated": "2026-12-22T17:38:05.354049+00:00",
+ "updated": "2026-12-23T21:38:02.793408+00:00",
  "items": [
+  {
+   "title": "Football: Fenway Bowl Notebook: First Look at the Green Monster",
+   "link": "https://jmusports.com/news/2026/12/23/football-fenway-bowl-notebook-first-look-at-the-green-monster",
+   "source": "JMU Athletics",
+   "summary": "<img alt=\"fenway park\" src=\"https://jmusports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/23/122326_Media_Day_42.JPG\" /><br /><br />BOSTON \u2013 James Madison is off and running in Beantown as anticipation for the 2026 Wasabi Fenway Bowl builds.",
+   "image": "https://jmusports.com/images/2026/12/23/122326_Media_Day_42.JPG?width=800",
+   "sourceLogo": "https://jmusports.com/favicon.ico",
+   "published": "2026-12-23T20:55:00+00:00"
+  },
   {
    "title": "Football: Dukes Travel to Boston for Wasabi Fenway Bowl vs. Pitt",
    "link": "https://jmusports.com/news/2026/12/22/football-dukes-travel-to-boston-for-wasabi-fenway-bowl-vs-pitt",
@@ -82,15 +91,6 @@
    "image": "https://jmusports.com/images/2026/11/24/coastal_game_preview.png?width=800",
    "sourceLogo": "https://jmusports.com/favicon.ico",
    "published": "2026-11-24T20:00:00+00:00"
-  },
-  {
-   "title": "Football: Regular-Season Finale Set for 2 p.m. Kick on ESPN+",
-   "link": "https://jmusports.com/news/2026/11/16/football-regular-season-finale-set-for-2-pm-kick-on-espn",
-   "source": "JMU Athletics",
-   "summary": "<img alt=\"JC Evans runs down the field during a game at UConn.\" src=\"https://jmusports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/16/111426_UCONN_1132_BWptE.JPG\" /><br /><br />HARRISONBURG, Va. \u2013 James Madison's 2026 regular-season finale against Coastal Carolina will kick off at 2 p.m. ET, on Saturday, Nov. 28, at Bridgeforth Stadium and will be streamed live on ESPN+, the Sun Belt Conference announced on Monday.",
-   "image": "https://jmusports.com/images/2026/11/16/111426_UCONN_1132_BWptE.JPG?width=800",
-   "sourceLogo": "https://jmusports.com/favicon.ico",
-   "published": "2026-11-16T20:00:00+00:00"
   }
  ]
 }
