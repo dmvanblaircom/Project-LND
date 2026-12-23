@@ -1,7 +1,25 @@
 {
  "team": "iowa",
- "updated": "2026-12-23T02:38:01.340564+00:00",
+ "updated": "2026-12-23T03:08:04.703650+00:00",
  "items": [
+  {
+   "title": "Chris Polizzi talks Iowa's season for special teams",
+   "link": "https://on3.com/teams/iowa-hawkeyes/news/chris-polizzi-iowa-hawkeyes-special-teams/",
+   "source": "On3",
+   "summary": "It's been an interesting season of special teams and the groups coordinator Chris Polizzi talks about it",
+   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/22204958/Chris-Polizzi3.png",
+   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
+   "published": "2026-12-23T02:52:39+00:00"
+  },
+  {
+   "title": "Iowa defense preparing for Irish",
+   "link": "https://on3.com/teams/iowa-hawkeyes/news/iowa-hawkeyes-defense-prepares-irish/",
+   "source": "On3",
+   "summary": "Several members of the Iowa defense met with the media on Tuesday to discuss facing Notre Dame.",
+   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/22203836/Cam-Buffington5.png",
+   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
+   "published": "2026-12-23T02:43:22+00:00"
+  },
   {
    "title": "Tuesdays with Torbee",
    "link": "https://on3.com/teams/iowa-hawkeyes/news/iowa-hawkeyes-football-tuesdays-torbee/",
@@ -28,6 +46,15 @@
    "image": "https://hawkeyesports.com/imgproxy/I_DQougap1-TaBhIvOQyEARqmm88aVqEEVnI4c8mUpM/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2hhd2tleWVzcG9ydHMtcHJvZC8yMDI2LzEyLzA0L1pZYmlXdlpDRFN0MG5XdXNHdkc5MWk4T1hyb0hxTGlTaWFKNmo5MUEuanBn.jpg",
    "sourceLogo": "https://hawkeyesports.com/favicon.ico",
    "published": "2026-12-23T01:00:01+00:00"
+  },
+  {
+   "title": "Coordinators Talk Cotton Bowl",
+   "link": "https://hawkeyesports.com/news/2026/12/22/coordinators-talk-cotton-bowl",
+   "source": "Iowa Athletics",
+   "summary": "Iowa's coordinators visited with the media on Tuesday to preview Iowa's CFP quarterfinals game against Notre Dame.",
+   "image": "https://hawkeyesports.com/imgproxy/jcIbriIyr4d4ZIXKHuYHR1pLTP2_HBdcI8zOTZ0nHgw/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2hhd2tleWVzcG9ydHMtcHJvZC8yMDI2LzEyLzIzL25Wajc2RVpZYTJNQVgyT1ZUajhuaUZvMjJhTjdGUm54M2FXN1NNVjkuanBn.jpg",
+   "sourceLogo": "https://hawkeyesports.com/favicon.ico",
+   "published": "2026-12-23T01:00:00+00:00"
   },
   {
    "title": "Iowa Football QB Hank Brown Doesn't Want Tennessee WR Braylon Staley Defined by One Play",
@@ -246,24 +273,6 @@
    "published": "2026-12-20T20:41:49+00:00"
   },
   {
-   "title": "Notre Dame's NCAA Stats & Rankings",
-   "link": "https://on3.com/teams/iowa-hawkeyes/news/notre-dame-football-ncaa-stats-rankings-2026-13/",
-   "source": "On3",
-   "summary": "Here are the stats for the Notre Dame Fighting Irish to date this season and how they rank nationally among all 138 teams in FBS football this year.",
-   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/20101359/Iowa-53.png",
-   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
-   "published": "2026-12-20T19:37:16+00:00"
-  },
-  {
-   "title": "Iowa's NCAA Stats & Rankings",
-   "link": "https://on3.com/teams/iowa-hawkeyes/news/iowa-hawkeyes-football-ncaa-stats-rankings-2026-14/",
-   "source": "On3",
-   "summary": "Here are the stats for the Iowa Hawkeyes to date this season and how they rank nationally among all 138 teams in FBS football this year.",
-   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/20100041/Iowa-50.png",
-   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
-   "published": "2026-12-20T19:34:05+00:00"
-  },
-  {
    "title": "Rocky Stop: Reliving Iowa\u2019s Win at Tennessee, One Tweet at a Time",
    "link": "https://www.blackheartgoldpants.com/football/73939/iowa-hawkeyes-football-tennessee-volunteers-college-football-playoff-best-tweets-rocky-drop-hank-brown-bhgp",
    "source": "Black Heart Gold Pants",
@@ -478,15 +487,6 @@
    "image": "https://hawkeyesports.com/imgproxy/ImB1wHHqpTLuB17qUdU9d_2GPUErwPyYYjVl9iBPYmQ/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2hhd2tleWVzcG9ydHMtcHJvZC8yMDI1LzEwLzIzL3hrYUlYWEJHTzVEc3lSUFFja1VtTTV1MUNrc2plaVVaM3doSWg5aWQuanBn.jpg",
    "sourceLogo": "https://hawkeyesports.com/favicon.ico",
    "published": "2026-12-16T17:00:00+00:00"
-  },
-  {
-   "title": "3 Hawkeyes Named Sporting News All-Americans",
-   "link": "https://hawkeyesports.com/news/2026/12/16/3-hawkeyes-named-sporting-news-all-americans-26",
-   "source": "Iowa Athletics",
-   "summary": "Offensive linemen Trevor Lauck and Kade Pieper are first-team All-Americans by the Football Writers Association of America.",
-   "image": "https://hawkeyesports.com/imgproxy/PEWf_iLuz7y95nqJt580CzW2BjRntRbLaLkwsZeO-Yo/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2hhd2tleWVzcG9ydHMtcHJvZC8yMDI2LzEyLzExL1V5Tko0TzVsMWNQMnFBU0xQaGpvM0VEOUhTQ2dmWFllbE9nakxIMEkuanBn.jpg",
-   "sourceLogo": "https://hawkeyesports.com/favicon.ico",
-   "published": "2026-12-16T16:00:00+00:00"
   },
   {
    "title": "Guide to Postseason Big Ten football",
