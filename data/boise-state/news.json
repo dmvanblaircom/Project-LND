@@ -1,7 +1,16 @@
 {
  "team": "boise-state",
- "updated": "2026-12-23T17:07:59.938478+00:00",
+ "updated": "2026-12-23T17:37:58.307781+00:00",
  "items": [
+  {
+   "title": "Boise State loses another starter to transfer portal",
+   "link": "https://www.si.com/college/boise-state/football/boise-state-loses-another-starter-to-transfer-portal?utm_source=RSS",
+   "source": "Boise State On SI",
+   "summary": "Broncos up to 15 announced transfer portal entries",
+   "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_2612,h_1469,x_0,y_267/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/boise_state_broncos/01mahxyn44pvfz9ty7xq.jpg",
+   "sourceLogo": "https://images2.minutemediacdn.com/image/upload/v1720431406/SI/ON_SI-Favicon_B_96x96_3.ico",
+   "published": "2026-12-23T17:11:25+00:00"
+  },
   {
    "title": "Another Boise State All-Pac-12 starter plans to enter transfer portal",
    "link": "https://www.si.com/college/boise-state/football/boise-state-all-pac-12-offensive-lineman-to-enter-transfer-portal?utm_source=RSS",
@@ -165,15 +174,6 @@
    "published": "2026-12-19T00:00:00+00:00"
   },
   {
-   "title": "How to watch Boise State vs. Texas in College Football Playoff: TV channel, game time, announcers, predictions",
-   "link": "https://www.si.com/college/boise-state/football/how-to-watch-boise-state-vs-texas-in-college-football-playoff-tv-channel-game-time-announcers-predictions?utm_source=RSS",
-   "source": "Boise State On SI",
-   "summary": "Arch Manning\u2019s Longhorns will take on Dylan Riley and the Broncos in the opening round of the CFP",
-   "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4272,h_2403,x_0,y_141/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/boise_state_broncos/01ma5784yq45qtrr5rq4.jpg",
-   "sourceLogo": "https://images2.minutemediacdn.com/image/upload/v1720431406/SI/ON_SI-Favicon_B_96x96_3.ico",
-   "published": "2026-12-18T20:30:00+00:00"
-  },
-  {
    "title": "No. 12 Broncos Head to No. 5 Texas for CFP Showdown",
    "link": "https://broncosports.com/news/2026/12/17/football-no-12-broncos-head-to-no-5-texas-for-cfp-showdown",
    "source": "Boise State Athletics",
@@ -313,7 +313,7 @@
    "link": "https://www.arbiteronline.com/2026/11/01/broncos-escape-halloween-thriller-with-victory-over-texas-state/",
    "source": "The Arbiter",
    "summary": "<p>After nearly collapsing in the second half, the Boise State Broncos narrowly clinched a thrilling 46-45 victory against Texas State on The Blue, marking Boise State\u2019s 300th win at the FBS level.</p>\n<p>The post <a href=\"https://www.arbiteronline.com/2026/11/01/broncos-escape-halloween-thriller-with-victory-over-texas-state/\">Broncos escape Halloween thriller with victory over Texas State</a> appeared first on <a href=\"https://www.arbiteronline.com\">The Arbiter</a>.</p>",
-   "image": null,
+   "image": "https://www.arbiteronline.com/wp-content/uploads/2026/11/IMG_0702-1024x683.png",
    "sourceLogo": "https://i0.wp.com/www.arbiteronline.com/wp-content/uploads/2020/08/cropped-27023544_10154854741020666_3559191663455056486_o.png?fit=32%2C32&ssl=1",
    "published": "2026-11-01T20:31:27+00:00"
   }
