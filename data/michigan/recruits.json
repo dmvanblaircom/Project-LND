@@ -5,22 +5,9 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "130",
  "classYear": 2027,
- "listed": 26,
+ "listed": 25,
  "committedElsewhere": 0,
  "recruits": [
-  {
-   "id": "266378",
-   "name": "Kamden Lopati",
-   "position": "QB-PP",
-   "highSchool": "West High School",
-   "city": "Salt Lake City",
-   "state": "UT",
-   "grade": 86,
-   "rank": 39,
-   "positionRank": 1,
-   "stateRank": 1,
-   "status": "Signed"
-  },
   {
    "id": "266170",
    "name": "Quentin Burrell",
@@ -347,5 +334,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-08T12:14Z"
+ "fetchedAt": "2026-12-23T00:42Z"
 }

@@ -217,6 +217,19 @@
    "status": "Verbal"
   },
   {
+   "id": "275591",
+   "name": "Dylan Hughes",
+   "position": "ILB",
+   "highSchool": null,
+   "city": "Bend",
+   "state": "OR",
+   "grade": 4,
+   "rank": 271,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Signed"
+  },
+  {
    "id": "275590",
    "name": "Kyzza Matovu",
    "position": "TE-Y",
@@ -228,20 +241,7 @@
    "positionRank": null,
    "stateRank": null,
    "status": "Signed"
-  },
-  {
-   "id": "275591",
-   "name": "Dylan Hughes",
-   "position": "ILB",
-   "highSchool": null,
-   "city": "Bend",
-   "state": "OR",
-   "grade": 4,
-   "rank": null,
-   "positionRank": null,
-   "stateRank": null,
-   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-22T04:11Z"
+ "fetchedAt": "2026-12-23T00:45Z"
 }
