@@ -3,13 +3,13 @@
  "team": "liberty",
  "capability": "depth",
  "tier": "official",
- "sourceUrl": "https://libertyflames.com/documents/2026/12/14/2026_Football_Notes_-_Game_14_-_New_Mexico__Depth_Chart_.pdf",
- "pdf": "https://libertyflames.com/documents/download/2026/12/14/2026_Football_Notes_-_Game_14_-_New_Mexico__Depth_Chart_.pdf",
+ "sourceUrl": "https://libertyflames.com/documents/2026/12/14/2026_Football_Notes_-_Game_14_-_New_Mexico.pdf",
+ "pdf": "https://libertyflames.com/documents/download/2026/12/14/2026_Football_Notes_-_Game_14_-_New_Mexico.pdf",
  "sourceLabel": "libertyflames.com",
  "publishedAt": "2026-12-14",
  "title": "Depth chart - vs New Mexico",
  "game": "vs New Mexico",
- "fetchedAt": "2026-12-23T17:38:34.803527+00:00",
+ "fetchedAt": "2026-12-23T18:08:23.727606+00:00",
  "units": [
   {
    "unit": "Offense",
