@@ -1,7 +1,16 @@
 {
  "team": "ohio-state",
- "updated": "2026-12-23T13:38:04.536631+00:00",
+ "updated": "2026-12-23T14:08:09.301642+00:00",
  "items": [
+  {
+   "title": "Ohio State War Room: What sources are saying about Luke Paschall, Jake Olsen",
+   "link": "https://on3.com/teams/ohio-state-buckeyes/news/ohio-state-football-buckeyes-luke-paschall-jake-olsen-new-hires-sources-intel-coaching-carousel/",
+   "source": "On3",
+   "summary": "Lettermen Row spoke with several sources about Luke Pashcall and Jake Olsen for this edition of The Ohio State War Room.",
+   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/11/22003325/The-LR-War-Room-Graphic.jpeg",
+   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
+   "published": "2026-12-23T14:00:00+00:00"
+  },
   {
    "title": "A-Deck: Has Ohio State had success in the transfer portal?",
    "link": "https://on3.com/teams/ohio-state-buckeyes/news/ohio-state-buckeyes-football-recruiting-evaluating-transfer-portal-classes/",
@@ -28,15 +37,6 @@
    "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_3281,h_1845,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/buckeyes_now/01mag9k118sy690dp4je.jpg",
    "sourceLogo": "https://images2.minutemediacdn.com/image/upload/v1720431406/SI/ON_SI-Favicon_B_96x96_3.ico",
    "published": "2026-12-23T02:20:54+00:00"
-  },
-  {
-   "title": "Ohio State has no shortage of enticing options in the transfer portal",
-   "link": "https://www.landgrantholyland.com/ohio-state-football/128548/ohio-state-has-no-shortage-of-enticing-options-in-the-transfer-portal",
-   "source": "Land-Grant Holy Land",
-   "summary": "With National Signing Day in the rearview mirror and no bowl game or College Football Playoff matchup on the horizon for Ohio State, it is officially transfer portal season for the Buckeyes. It isn\u2019t entirely clear what Ohio State\u2019s own roster will look like next spring just yet, still awaiting some NFL Draft decisions and [&#8230;]",
-   "image": "https://platform.landgrantholyland.com/wp-content/uploads/sites/96/2026/12/gettyimages-2304028252.jpg?quality=90&strip=all&crop=0,0,100,100",
-   "sourceLogo": "https://platform.sbnation.com/wp-content/uploads/sites/2/team-logos/logo-landgrantholyland.png?w=180",
-   "published": "2026-12-23T02:12:30+00:00"
   },
   {
    "title": "LIVE: Ohio State transfer portal departures tracker",
@@ -253,15 +253,6 @@
    "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/03/27152510/buchanan22.jpg",
    "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
    "published": "2026-12-20T13:00:00+00:00"
-  },
-  {
-   "title": "Rivals national analyst breaks down Ohio State running back commit Makai Buchanan",
-   "link": "https://on3.com/teams/ohio-state-buckeyes/news/ohio-state-football-recruiting-buckeyes-makai-buchanan-running-back-carlos-locklyn-expert-analysis/",
-   "source": "On3",
-   "summary": "Lettermen Row spoke a few of Rivals national analyst Adam Gorney about 2029 Ohio State running back commit Makai Buchanan",
-   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/11/29231106/OSUvTTUN-33.jpg",
-   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
-   "published": "2026-12-19T21:02:09+00:00"
   },
   {
    "title": "Ohio State Expected to Name New Special Teams Coordinator",
@@ -541,6 +532,15 @@
    "image": "https://www.thelantern.com/files/2026/11/3H9A2459-530x353.jpg",
    "sourceLogo": "https://bpb-us-e1.wpmucdn.com/www.thelantern.com/dist/c/1/files/2023/08/cropped-cropped-cropped-NEW-LOGO-2grhniz-192x192.png",
    "published": "2026-12-04T20:41:50+00:00"
+  },
+  {
+   "title": "Ohio State Board of Trustees approves football ticket price increase for the next three seasons",
+   "link": "https://www.thelantern.com/2026/12/ohio-state-board-of-trustees-finance-moves-to-full-board/",
+   "source": "The Lantern",
+   "summary": "The Ohio State Board of Trustees approved an increase in the price of football tickets for the 2027-2029 seasons. The plan will change a three-tier single-game plan and turn it into a five-tier plan, with prices of student tickets increasing up to $5 per game, across the three-year span. At the top tier, fans looking [&#8230;]",
+   "image": "https://www.thelantern.com/files/2026/08/DSC_8344-530x353.jpg",
+   "sourceLogo": "https://bpb-us-e1.wpmucdn.com/www.thelantern.com/dist/c/1/files/2023/08/cropped-cropped-cropped-NEW-LOGO-2grhniz-192x192.png",
+   "published": "2026-12-03T15:05:38+00:00"
   }
  ]
 }
