@@ -1,6 +1,6 @@
 {
  "team": "colorado",
- "updated": "2026-12-24T20:07:57.671984+00:00",
+ "updated": "2026-12-24T20:37:56.898579+00:00",
  "items": [
   {
    "title": "Colorado football: Standout DB Boo Carter re-signs with Buffs for 2027",
@@ -10,6 +10,15 @@
    "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/24110141/Boo-Carter-Colorado-Buffaloes-1.jpg",
    "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
    "published": "2026-12-24T20:01:00+00:00"
+  },
+  {
+   "title": "Boo Carter Returns to Colorado for 2027",
+   "link": "https://cubuffs.com/news/2026/12/24/football-boo-carter-returns-to-colorado-for-2027",
+   "source": "Colorado Athletics",
+   "summary": "<img alt=\"Boo Carter gets an interception in CU's win over Houston. \" src=\"https://cubuffs.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/24/FB_2026_11_13_vs_Houston_AD-152.jpg\" /><br /><br />Colorado defensive back Boo Carter will return to the Buffaloes for the 2027 season, the football program announced Thursday.",
+   "image": "https://cubuffs.com/images/2026/12/24/FB_2026_11_13_vs_Houston_AD-152.jpg?width=800",
+   "sourceLogo": "https://cubuffs.com/favicon.ico",
+   "published": "2026-12-24T20:00:00+00:00"
   },
   {
    "title": "BuffBlitz's holiday gift wish list for Colorado Buffs athletics",
@@ -343,15 +352,6 @@
    "image": "https://cubuffs.com/images/2026/11/10/09262026-Baylor-1172.jpg?width=800",
    "sourceLogo": "https://cubuffs.com/favicon.ico",
    "published": "2026-12-03T18:06:00+00:00"
-  },
-  {
-   "title": "Colorado Signs 18 On First Day Of Early Signing Period",
-   "link": "https://cubuffs.com/news/2026/12/2/football-2027-signing-day-central",
-   "source": "Colorado Athletics",
-   "summary": "<img alt=\"National Signing Day\" src=\"https://cubuffs.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/2/NSD_16x9_01.jpg\" /><br /><br />Colorado football signed 18 players on Wednesday, the first day of the early signing period, adding a class built around the offensive line, the secondary and a pair of quarterbacks.",
-   "image": "https://cubuffs.com/images/2026/12/2/NSD_16x9_01.jpg?width=800",
-   "sourceLogo": "https://cubuffs.com/favicon.ico",
-   "published": "2026-12-03T01:30:00+00:00"
   }
  ]
 }
