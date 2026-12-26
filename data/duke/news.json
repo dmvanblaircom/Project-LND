@@ -1,7 +1,16 @@
 {
  "team": "duke",
- "updated": "2026-12-25T14:08:02.984297+00:00",
+ "updated": "2026-12-26T05:37:58.708683+00:00",
  "items": [
+  {
+   "title": "Blue Devils Visit SeaWorld on Busy Friday",
+   "link": "https://goduke.com/news/2026/12/25/football-blue-devils-visit-seaworld",
+   "source": "Duke Athletics",
+   "summary": "<img alt=\"A photo of members of the Duke Football team posing with an orca during a team visit to SeaWorld on December 25, 2026.\" src=\"https://goduke.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/25/IMG_5546.JPG\" /><br /><br />As part of The Onion Holiday Bowl activities, Duke football visited SeaWorld.",
+   "image": "https://goduke.com/images/2026/12/25/IMG_5546.JPG?width=800",
+   "sourceLogo": "https://goduke.com/favicon.ico",
+   "published": "2026-12-25T22:15:00+00:00"
+  },
   {
    "title": "Across the Beat: Getting to know Arizona",
    "link": "https://on3.com/sites/devils-illustrated/news/across-the-beat-getting-to-know-arizona/",
@@ -244,15 +253,6 @@
    "image": "https://goduke.com/images/2026/12/17/Nate_Sheppard_AFCA_All-America_GoDuke.png?width=800",
    "sourceLogo": "https://goduke.com/favicon.ico",
    "published": "2026-12-17T16:05:00+00:00"
-  },
-  {
-   "title": "Sheppard Secures 11th First Team All-America Nod",
-   "link": "https://goduke.com/news/2026/12/16/football-sheppard-secures-11th-first-team-all-america-nod",
-   "source": "Duke Athletics",
-   "summary": "<img alt=\"A graphic showing Duke running back Nate Sheppard was named a 2026 Sporting News First Team All-America.\" src=\"https://goduke.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/16/Nate_Sheppard_Sporting_News_All-America_GoDuke.png\" /><br /><br />Sophomore running back Nate Sheppard\u00a0earned his 11th First Team All-America accolade Wednesday with a selection by Sporting News.\u00a0Sheppard is the first Blue Devil to earn a Sporting News\u00a0First Team nod since\u00a0Jeremy Cash\u00a0in 2015 and just the fifth in program history.",
-   "image": "https://goduke.com/images/2026/12/16/Nate_Sheppard_Sporting_News_All-America_GoDuke.png?width=800",
-   "sourceLogo": "https://goduke.com/favicon.ico",
-   "published": "2026-12-16T16:05:00+00:00"
   }
  ]
 }
