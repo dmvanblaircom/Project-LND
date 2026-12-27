@@ -1,7 +1,16 @@
 {
  "team": "army",
- "updated": "2026-12-27T18:07:54.670076+00:00",
+ "updated": "2026-12-27T22:37:59.910051+00:00",
  "items": [
+  {
+   "title": "Behind Enemy Lines: Military Bowl Preview (Virginia Tech)",
+   "link": "https://on3.com/sites/go-black-knights/news/behind-enemy-lines-military-bowl-preview-virginia-tech/",
+   "source": "GoBlackKnights",
+   "summary": "This is premium content.",
+   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/27160806/2019-01-06T101837Z_623617813_MT1USATODAY11950372_RTRMADP_3_NCAA-FOOTBALL-MILITARY-BOWL-CINCINNATI-VS-VIRGINIA-TECH.jpg",
+   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
+   "published": "2026-12-27T22:15:54+00:00"
+  },
   {
    "title": "Hard Work, Big Rewards: Brady Anderson Embodies Army\u2019s Receiver Mentality",
    "link": "https://goarmywestpoint.com/news/2026/12/27/football-hard-work-big-rewards-brady-anderson-embodies-armys-receiver-mentality",
@@ -217,15 +226,6 @@
    "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/11/27120345/2026-11-21T185155Z_79459797_MT1USATODAY30413413_RTRMADP_3_NCAA-FOOTBALL-EAST-CAROLINA-AT-ARMY.jpg",
    "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
    "published": "2026-11-27T18:09:52+00:00"
-  },
-  {
-   "title": "Behind Enemy Lines: Army vs. Rice \u2013 Game 11 Preview",
-   "link": "https://on3.com/sites/go-black-knights/news/army-vs-rice-2026-game-preview/",
-   "source": "GoBlackKnights",
-   "summary": "This is premium content.",
-   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/11/25124939/2026-09-12T200948Z_639541430_MT1USATODAY29802494_RTRMADP_3_NCAA-FOOTBALL-RICE-AT-NOTRE-DAME-e1795632716108.jpg",
-   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
-   "published": "2026-11-25T18:52:55+00:00"
   }
  ]
 }
