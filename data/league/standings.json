@@ -201,7 +201,7 @@
       "wins": 5,
       "losses": 4
      },
-     "overall": "7-5"
+     "overall": "7-6"
     },
     {
      "espnId": "150",
@@ -237,7 +237,7 @@
       "wins": 3,
       "losses": 5
      },
-     "overall": "6-6"
+     "overall": "6-7"
     },
     {
      "espnId": "25",
@@ -264,7 +264,7 @@
       "wins": 3,
       "losses": 6
      },
-     "overall": "6-6"
+     "overall": "6-7"
     },
     {
      "espnId": "183",
@@ -528,7 +528,7 @@
       "wins": 4,
       "losses": 5
      },
-     "overall": "6-6"
+     "overall": "7-6"
     },
     {
      "espnId": "135",
@@ -555,7 +555,7 @@
       "wins": 4,
       "losses": 5
      },
-     "overall": "7-5"
+     "overall": "8-5"
     },
     {
      "espnId": "213",
@@ -765,7 +765,7 @@
       "wins": 4,
       "losses": 4
      },
-     "overall": "6-6"
+     "overall": "6-7"
     },
     {
      "espnId": "2199",
@@ -1187,7 +1187,7 @@
       "wins": 6,
       "losses": 2
      },
-     "overall": "9-3",
+     "overall": "10-3",
      "division": "Sun Belt - East"
     },
     {
@@ -1227,7 +1227,7 @@
       "wins": 4,
       "losses": 4
      },
-     "overall": "7-5",
+     "overall": "8-5",
      "division": "Sun Belt - East"
     },
     {
@@ -1303,5 +1303,5 @@
    ]
   }
  ],
- "fetchedAt": "2026-12-25T10:13Z"
+ "fetchedAt": "2026-12-27T03:14Z"
 }
