@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2638",
  "classYear": 2027,
- "listed": 18,
+ "listed": 20,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -45,6 +45,19 @@
    "rank": null,
    "positionRank": 38,
    "stateRank": 285,
+   "status": "Verbal"
+  },
+  {
+   "id": "275654",
+   "name": "Courtney Thompson",
+   "position": "WR",
+   "highSchool": "Granite Hills High School",
+   "city": "El Cajon",
+   "state": "CA",
+   "grade": 44,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
    "status": "Verbal"
   },
   {
@@ -92,6 +105,19 @@
    "position": "WR",
    "highSchool": "Rockwall-Heath High School",
    "city": "Heath",
+   "state": "TX",
+   "grade": 43,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Verbal"
+  },
+  {
+   "id": "275655",
+   "name": "Demari Ruth",
+   "position": "DE",
+   "highSchool": "Billy Ryan High School",
+   "city": "Denton",
    "state": "TX",
    "grade": 43,
    "rank": null,
@@ -243,5 +269,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-23T00:45Z"
+ "fetchedAt": "2026-12-27T08:47Z"
 }
