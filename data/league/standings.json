@@ -387,7 +387,7 @@
       "wins": 4,
       "losses": 5
      },
-     "overall": "6-6"
+     "overall": "7-6"
     },
     {
      "espnId": "2132",
@@ -537,7 +537,7 @@
       "wins": 4,
       "losses": 5
      },
-     "overall": "6-6"
+     "overall": "6-7"
     },
     {
      "espnId": "158",
@@ -1303,5 +1303,5 @@
    ]
   }
  ],
- "fetchedAt": "2026-12-27T03:14Z"
+ "fetchedAt": "2026-12-27T23:48Z"
 }
