@@ -1,7 +1,16 @@
 {
  "team": "colorado-state",
- "updated": "2026-12-27T05:08:07.683096+00:00",
+ "updated": "2026-12-28T18:08:08.166502+00:00",
  "items": [
+  {
+   "title": "Continuity Marks Vigen\u2019s CSU Staff",
+   "link": "https://csurams.com/news/2026/12/28/football-continuity-marks-vigens-csu-staff",
+   "source": "Colorado State Athletics",
+   "summary": "<img alt=\"Canvas Stadium Drone\" src=\"https://csurams.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/16/091926_SE_Low_Dark_01WEB.jpg\" /><br /><br />Eighteen staff members follow him from current Montana State staff",
+   "image": "https://csurams.com/images/2026/11/16/091926_SE_Low_Dark_01WEB.jpg?width=800",
+   "sourceLogo": "https://csurams.com/favicon.ico",
+   "published": "2026-12-28T18:00:00+00:00"
+  },
   {
    "title": "Breaking: CSU football to hire Bobby Daly from Montana State as defensive coordinator",
    "link": "https://collegian.com/articles/sports/2026/12/category-sports-breaking-csu-football-to-hire-bobby-daly-from-montana-state-as-new-defensive-coordinator/",
@@ -172,15 +181,6 @@
    "image": "https://csurams.com/images/2026/11/28/Harperbsu.jpg?width=800",
    "sourceLogo": "https://csurams.com/favicon.ico",
    "published": "2026-11-29T03:50:00+00:00"
-  },
-  {
-   "title": "Game Day: vs. Boise State",
-   "link": "https://csurams.com/news/2026/11/28/football-game-day-vs-boise-state",
-   "source": "Colorado State Athletics",
-   "summary": "<img alt=\"Game Day Boise State 2\" src=\"https://csurams.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/27/gameday-_boise16x9.jpg\" /><br /><br />Rams celebrate Senior Day against No. 22 Broncos.",
-   "image": "https://csurams.com/images/2026/11/27/gameday-_boise16x9.jpg?width=800",
-   "sourceLogo": "https://csurams.com/favicon.ico",
-   "published": "2026-11-28T16:00:00+00:00"
   }
  ]
 }
