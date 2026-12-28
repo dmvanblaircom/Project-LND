@@ -302,11 +302,11 @@
    "city": "Aliso Viejo",
    "state": "CA",
    "grade": null,
-   "rank": null,
+   "rank": 297,
    "positionRank": null,
    "stateRank": null,
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-27T08:40Z"
+ "fetchedAt": "2026-12-28T05:11Z"
 }
