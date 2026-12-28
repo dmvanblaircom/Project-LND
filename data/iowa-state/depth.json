@@ -3,13 +3,13 @@
  "team": "iowa-state",
  "capability": "depth",
  "tier": "official",
- "sourceUrl": "https://cyclones.com/documents/2026/11/24/Depth_Chart_-_Gm12_KSU_11-28-26.pdf",
- "pdf": "https://cyclones.com/documents/download/2026/11/24/Depth_Chart_-_Gm12_KSU_11-28-26.pdf",
+ "sourceUrl": "https://cyclones.com/documents/2026/12/28/Gm13_LSU_1-2-27.pdf",
+ "pdf": "https://cyclones.com/documents/download/2026/12/28/Gm13_LSU_1-2-27.pdf",
  "sourceLabel": "cyclones.com",
- "publishedAt": "2026-11-24",
- "title": "Depth chart - vs Kansas State",
- "game": "vs Kansas State",
- "fetchedAt": "2026-12-28T14:08:23.648309+00:00",
+ "publishedAt": "2026-12-28",
+ "title": "Depth chart - vs LSU",
+ "game": "vs LSU",
+ "fetchedAt": "2026-12-28T16:08:27.816172+00:00",
  "units": [
   {
    "unit": "Offense",
@@ -229,9 +229,9 @@
        "level": 2,
        "players": [
         {
-         "no": "71",
-         "name": "Gabriel Greenlee",
-         "cl": "Sr."
+         "no": "56",
+         "name": "Colin Amick",
+         "cl": "So."
         }
        ]
       }
@@ -255,9 +255,9 @@
        "level": 2,
        "players": [
         {
-         "no": "78",
-         "name": "DeAndre Carter",
-         "cl": "So."
+         "no": "70",
+         "name": "Gavin Proudfoot",
+         "cl": "Sr."
         }
        ]
       }
@@ -265,32 +265,6 @@
     },
     {
      "label": "C",
-     "ordinal": 1,
-     "levels": [
-      {
-       "level": 1,
-       "players": [
-        {
-         "no": "63",
-         "name": "Braden Smith",
-         "cl": "So."
-        }
-       ]
-      },
-      {
-       "level": 2,
-       "players": [
-        {
-         "no": "52",
-         "name": "Kingston Fotualii",
-         "cl": "Fr."
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "label": "RG",
      "ordinal": 1,
      "levels": [
       {
@@ -310,6 +284,42 @@
          "no": "55",
          "name": "Trevor Bindel",
          "cl": "Fr."
+        }
+       ]
+      },
+      {
+       "level": 3,
+       "players": [
+        {
+         "no": "52",
+         "name": "Kingston Fotualii",
+         "cl": "Fr."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": "RG",
+     "ordinal": 1,
+     "levels": [
+      {
+       "level": 1,
+       "players": [
+        {
+         "no": "71",
+         "name": "Gabriel Greenlee",
+         "cl": "Sr."
+        }
+       ]
+      },
+      {
+       "level": 2,
+       "players": [
+        {
+         "no": "78",
+         "name": "DeAndre Carter",
+         "cl": "So."
         }
        ]
       }
@@ -354,8 +364,8 @@
        "level": 1,
        "players": [
         {
-         "no": "88",
-         "name": "Isaac Terrell",
+         "no": "92",
+         "name": "Caden Crawford",
          "cl": "Sr."
         }
        ]
@@ -364,19 +374,9 @@
        "level": 2,
        "players": [
         {
-         "no": "91",
-         "name": "Blake Hawkins",
-         "cl": "So."
-        }
-       ]
-      },
-      {
-       "level": 3,
-       "players": [
-        {
-         "no": "92",
-         "name": "Caden Crawford",
-         "cl": "Sr."
+         "no": "93",
+         "name": "Jack Janikowski",
+         "cl": "Jr."
         }
        ]
       }
@@ -419,11 +419,6 @@
          "no": "97",
          "name": "Max Baloun",
          "cl": "Sr."
-        },
-        {
-         "no": "0",
-         "name": "Zaimir Hawk",
-         "cl": "Jr."
         }
        ]
       },
@@ -462,16 +457,6 @@
          "cl": "Jr."
         }
        ]
-      },
-      {
-       "level": 3,
-       "players": [
-        {
-         "no": "44",
-         "name": "Trey Verdon",
-         "cl": "Fr."
-        }
-       ]
       }
      ]
     },
@@ -493,9 +478,9 @@
        "level": 2,
        "players": [
         {
-         "no": "31",
-         "name": "Montreze Smith Jr.",
-         "cl": "So."
+         "no": "34",
+         "name": "Beau Goodwin",
+         "cl": "Jr."
         }
        ]
       },
@@ -503,9 +488,9 @@
        "level": 3,
        "players": [
         {
-         "no": "34",
-         "name": "Beau Goodwin",
-         "cl": "Jr."
+         "no": "31",
+         "name": "Montreze Smith Jr.",
+         "cl": "So."
         }
        ]
       }
@@ -710,22 +695,6 @@
      ]
     },
     {
-     "label": "SS",
-     "ordinal": 1,
-     "levels": [
-      {
-       "level": 1,
-       "players": [
-        {
-         "no": "57",
-         "name": "Gavin Schieler",
-         "cl": "Fr."
-        }
-       ]
-      }
-     ]
-    },
-    {
      "label": "H",
      "ordinal": 1,
      "levels": [
@@ -845,16 +814,6 @@
   },
   {
    "unit": "Defense",
-   "label": "DT",
-   "ordinal": 2,
-   "level": 1,
-   "names": [
-    "Max Baloun",
-    "Zaimir Hawk"
-   ]
-  },
-  {
-   "unit": "Defense",
    "label": "CB",
    "ordinal": 1,
    "level": 1,
@@ -884,5 +843,111 @@
    ]
   }
  ],
- "changes": []
+ "changes": [
+  {
+   "kind": "added",
+   "name": "Colin Amick",
+   "text": "Colin Amick now also listed at LT, second team"
+  },
+  {
+   "kind": "enters",
+   "name": "Gavin Proudfoot",
+   "text": "Gavin Proudfoot enters the depth chart at LG, second team"
+  },
+  {
+   "kind": "added",
+   "name": "Austin Barrett",
+   "text": "Austin Barrett now also listed at C, first team"
+  },
+  {
+   "kind": "removed",
+   "name": "Austin Barrett",
+   "text": "Austin Barrett no longer listed at RG"
+  },
+  {
+   "kind": "added",
+   "name": "Trevor Bindel",
+   "text": "Trevor Bindel now also listed at C, second team"
+  },
+  {
+   "kind": "removed",
+   "name": "Trevor Bindel",
+   "text": "Trevor Bindel no longer listed at RG"
+  },
+  {
+   "kind": "down",
+   "name": "Kingston Fotualii",
+   "text": "Kingston Fotualii drops to third team at C"
+  },
+  {
+   "kind": "added",
+   "name": "Gabriel Greenlee",
+   "text": "Gabriel Greenlee now also listed at RG, first team"
+  },
+  {
+   "kind": "removed",
+   "name": "Gabriel Greenlee",
+   "text": "Gabriel Greenlee no longer listed at LT"
+  },
+  {
+   "kind": "added",
+   "name": "DeAndre Carter",
+   "text": "DeAndre Carter now also listed at RG, second team"
+  },
+  {
+   "kind": "removed",
+   "name": "DeAndre Carter",
+   "text": "DeAndre Carter no longer listed at LG"
+  },
+  {
+   "kind": "up",
+   "name": "Caden Crawford",
+   "text": "Caden Crawford moves up to first team at DE 1"
+  },
+  {
+   "kind": "added",
+   "name": "Jack Janikowski",
+   "text": "Jack Janikowski now also listed at DE 1, second team"
+  },
+  {
+   "kind": "up",
+   "name": "Beau Goodwin",
+   "text": "Beau Goodwin moves up to second team at WLB"
+  },
+  {
+   "kind": "down",
+   "name": "Montreze Smith Jr.",
+   "text": "Montreze Smith Jr. drops to third team at WLB"
+  },
+  {
+   "kind": "leaves",
+   "name": "Braden Smith",
+   "text": "Braden Smith is off the depth chart"
+  },
+  {
+   "kind": "leaves",
+   "name": "Isaac Terrell",
+   "text": "Isaac Terrell is off the depth chart"
+  },
+  {
+   "kind": "leaves",
+   "name": "Blake Hawkins",
+   "text": "Blake Hawkins is off the depth chart"
+  },
+  {
+   "kind": "leaves",
+   "name": "Zaimir Hawk",
+   "text": "Zaimir Hawk is off the depth chart"
+  },
+  {
+   "kind": "leaves",
+   "name": "Trey Verdon",
+   "text": "Trey Verdon is off the depth chart"
+  },
+  {
+   "kind": "leaves",
+   "name": "Gavin Schieler",
+   "text": "Gavin Schieler is off the depth chart"
+  }
+ ]
 }
