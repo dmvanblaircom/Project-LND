@@ -1,7 +1,16 @@
 {
  "team": "east-carolina",
- "updated": "2026-12-17T18:38:03.062410+00:00",
+ "updated": "2026-12-28T19:07:58.373940+00:00",
  "items": [
+  {
+   "title": "East Carolina-South Carolina Square Off In 2026 JLab Birmingham Bowl",
+   "link": "https://ecupirates.com/news/2026/12/28/football-ecu-to-face-south-carolina-in-2026-jlab-birmingham-bowl",
+   "source": "ECU Athletics",
+   "summary": "<img alt=\"JLab Birmingham Bowl 01\" src=\"https://ecupirates.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/28/JLabBirminghamBowl01.jpg\" /><br /><br />",
+   "image": "https://ecupirates.com/images/2026/12/28/JLabBirminghamBowl01.jpg?width=800",
+   "sourceLogo": "https://ecupirates.com/favicon.ico",
+   "published": "2026-12-28T18:30:00+00:00"
+  },
   {
    "title": "ECU Athletics to Establish Football Focus Group to Strengthen Fan Experience and Enhance Game Day Atmosphere",
    "link": "https://ecupirates.com/news/2026/12/17/ecu-athletics-to-establish-football-focus-group-to-strengthen-fan-experience-and-enhance-game-day-atmosphere",
@@ -82,15 +91,6 @@
    "image": "https://ecupirates.com/images/2026/11/21/DefenseARMY26.png?width=800",
    "sourceLogo": "https://ecupirates.com/favicon.ico",
    "published": "2026-11-21T21:10:00+00:00"
-  },
-  {
-   "title": "ECU Travels North To Army For Noon Kickoff",
-   "link": "https://ecupirates.com/news/2026/11/20/football-ecu-travels-north-to-army-for-noon-kickoff",
-   "source": "ECU Athletics",
-   "summary": "<img alt=\"Defense at Charlotte 2026\" src=\"https://ecupirates.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/20/Defense01CLT.png\" /><br /><br />",
-   "image": "https://ecupirates.com/images/2026/11/20/Defense01CLT.png?width=800",
-   "sourceLogo": "https://ecupirates.com/favicon.ico",
-   "published": "2026-11-20T23:47:00+00:00"
   }
  ]
 }
