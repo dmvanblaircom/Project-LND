@@ -8,7 +8,7 @@
  "seasonType": 2,
  "week": null,
  "weekText": null,
- "sourceUpdated": "2026-12-27T09:00Z",
+ "sourceUpdated": "2026-12-28T09:00Z",
  "teams": [
   {
    "espnId": "61",
@@ -31,7 +31,7 @@
    },
    "prev": {
     "playoff": 100.0,
-    "title": 35.5
+    "title": 35.7
    }
   },
   {
@@ -55,7 +55,7 @@
    },
    "prev": {
     "playoff": 100.0,
-    "title": 24.5
+    "title": 24.2
    }
   },
   {
@@ -79,7 +79,7 @@
    },
    "prev": {
     "playoff": 100.0,
-    "title": 12.7
+    "title": 12.8
    }
   },
   {
@@ -127,7 +127,7 @@
    },
    "prev": {
     "playoff": 100.0,
-    "title": 9.6
+    "title": 9.3
    }
   },
   {
@@ -175,7 +175,7 @@
    },
    "prev": {
     "playoff": 100.0,
-    "title": 6.0
+    "title": 5.9
    }
   },
   {
@@ -247,7 +247,7 @@
    },
    "prev": {
     "playoff": 100.0,
-    "title": 6.6
+    "title": 6.8
    }
   },
   {
@@ -367,7 +367,7 @@
    },
    "prev": {
     "playoff": 100.0,
-    "title": 2.2
+    "title": 2.3
    }
   },
   {
@@ -391,7 +391,7 @@
    },
    "prev": {
     "playoff": 100.0,
-    "title": 2.9
+    "title": 3.0
    }
   },
   {
@@ -3323,5 +3323,5 @@
    }
   }
  ],
- "fetchedAt": "2026-12-27T10:07Z"
+ "fetchedAt": "2026-12-28T10:20Z"
 }
