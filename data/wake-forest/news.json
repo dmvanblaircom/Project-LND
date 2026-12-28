@@ -1,12 +1,21 @@
 {
  "team": "wake-forest",
- "updated": "2026-12-28T02:38:04.526574+00:00",
+ "updated": "2026-12-28T14:08:12.777072+00:00",
  "items": [
+  {
+   "title": "Joe Craddock Named Wake Forest Offensive Coordinator",
+   "link": "https://godeacs.com/news/2026/12/28/football-joe-craddock-named-wake-forest-offensive-coordinator",
+   "source": "Wake Forest Athletics",
+   "summary": "<img alt=\"Joe Craddock OC Announcement\" src=\"https://godeacs.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/28/JoeCraddock16x9__1_.jpg\" /><br /><br />Craddock is a proven play caller and developer of talent who has previously served as the offensive coordinator at SMU, Arkansas, Troy and Tulane.",
+   "image": "https://godeacs.com/images/2026/12/28/JoeCraddock16x9__1_.jpg?width=800",
+   "sourceLogo": "https://godeacs.com/favicon.ico",
+   "published": "2026-12-28T13:58:00+00:00"
+  },
   {
    "title": "Wake Forest Football Hires New General Manager",
    "link": "https://www.si.com/college/wake-forest/football/wake-forest-football-hires-new-general-manager-01max12ja1gj?utm_source=RSS",
    "source": "Wake Forest On SI",
-   "summary": "Demon Deacons acquires GM amongst several staff departures",
+   "summary": "Demon Deacons acquire GM amongst several staff departures",
    "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_6598,h_3711,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/deacons_daily/01max7ed93yy12cqzx4g.jpg",
    "sourceLogo": "https://images2.minutemediacdn.com/image/upload/v1720431406/SI/ON_SI-Favicon_B_96x96_3.ico",
    "published": "2026-12-28T02:37:03+00:00"
@@ -325,15 +334,6 @@
    "image": "https://godeacs.com/images/2026/12/5/ACC_CHAMPS-2.jpg?width=800",
    "sourceLogo": "https://godeacs.com/favicon.ico",
    "published": "2026-12-05T21:59:00+00:00"
-  },
-  {
-   "title": "Program-Record 17 Deacs Earn All-ACC Honors",
-   "link": "https://godeacs.com/news/2026/12/4/football-program-record-17-deacs-earn-all-acc-honors",
-   "source": "Wake Forest Athletics",
-   "summary": "<img alt=\"Football Huddle\" src=\"https://godeacs.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/3/261128_MJP_WakeFootball_Duke-09065.jpg\" /><br /><br />CHARLOTTE, N.C. \u2013 Following a historic regular season, a program-record 17 Wake Forest football players have earned All-ACC honors, as announced by the league office on Friday afternoon.",
-   "image": "https://godeacs.com/images/2026/12/3/261128_MJP_WakeFootball_Duke-09065.jpg?width=800",
-   "sourceLogo": "https://godeacs.com/favicon.ico",
-   "published": "2026-12-04T17:00:00+00:00"
   }
  ]
 }
