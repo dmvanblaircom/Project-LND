@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "16",
  "classYear": 2027,
- "listed": 26,
+ "listed": 27,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -98,6 +98,19 @@
    "positionRank": 151,
    "stateRank": 122,
    "status": "Signed"
+  },
+  {
+   "id": "274951",
+   "name": "Hezekiah Dantzler",
+   "position": "S",
+   "highSchool": null,
+   "city": "Baton Rouge",
+   "state": "LA",
+   "grade": 73,
+   "rank": 210,
+   "positionRank": 28,
+   "stateRank": 9,
+   "status": "Verbal"
   },
   {
    "id": "275143",
@@ -347,5 +360,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-08T12:16Z"
+ "fetchedAt": "2026-12-29T22:12Z"
 }

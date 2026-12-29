@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2638",
  "classYear": 2027,
- "listed": 20,
+ "listed": 21,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -191,6 +191,19 @@
    "status": "Verbal"
   },
   {
+   "id": "275679",
+   "name": "Tife Taiwo",
+   "position": "OLB",
+   "highSchool": "Fulshear High School",
+   "city": "Fulshear",
+   "state": "TX",
+   "grade": 43,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Verbal"
+  },
+  {
    "id": "265038",
    "name": "Tyre Lloyd",
    "position": "ATH",
@@ -269,5 +282,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-27T08:47Z"
+ "fetchedAt": "2026-12-29T22:13Z"
 }
