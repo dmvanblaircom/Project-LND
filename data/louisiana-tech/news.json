@@ -1,7 +1,16 @@
 {
  "team": "louisiana-tech",
- "updated": "2026-12-29T11:38:00.052542+00:00",
+ "updated": "2026-12-29T15:07:59.111774+00:00",
  "items": [
+  {
+   "title": "Stat Attack - Bowl Game: Memphis",
+   "link": "https://on3.com/sites/bleed-tech-blue/news/stat-attack-bowl-game-memphis/",
+   "source": "Bleed Tech Blue",
+   "summary": "What do the numbers say about how the two teams in the First Responder Bowl matchup, and how the transfer portal has affected both?",
+   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/28155822/air.png",
+   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
+   "published": "2026-12-29T15:00:00+00:00"
+  },
   {
    "title": "Know the Opponent: Memphis",
    "link": "https://on3.com/sites/bleed-tech-blue/news/know-the-opponent-memphis/",
@@ -136,15 +145,6 @@
    "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/15202023/Tech-Football-Helmet.webp",
    "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
    "published": "2026-12-16T12:15:00+00:00"
-  },
-  {
-   "title": "BTB Radio: Cumbie's Tenure Ends in Ruston, League Play Begins on Hardwood",
-   "link": "https://on3.com/sites/bleed-tech-blue/news/btb-radio-cumbies-tenure-ends-in-ruston-league-play-begins-on-hardwood/",
-   "source": "Bleed Tech Blue",
-   "summary": "BC and Nick Brown break down Sonny Cumbie's decision to leave Tech for New Mexico.",
-   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/15205810/IMG_0010.jpeg",
-   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
-   "published": "2026-12-16T02:07:40+00:00"
   },
   {
    "title": "Ryan Ivey Letter: Head Football Coach Search",
