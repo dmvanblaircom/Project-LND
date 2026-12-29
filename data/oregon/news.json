@@ -1,6 +1,6 @@
 {
  "team": "oregon",
- "updated": "2026-12-29T23:08:15.036909+00:00",
+ "updated": "2026-12-29T23:38:11.228587+00:00",
  "items": [
   {
    "title": "Dan Lanning Makes His Stance Clear on Oregon's Alamo Bowl Experience",
@@ -10,6 +10,15 @@
    "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_5041,h_2835,x_959,y_390/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/ducks_digest/01mb078p52gd403b6tee.jpg",
    "sourceLogo": "https://images2.minutemediacdn.com/image/upload/v1720431406/SI/ON_SI-Favicon_B_96x96_3.ico",
    "published": "2026-12-29T23:00:00+00:00"
+  },
+  {
+   "title": "OSN Pregame Interviews: Valero Alamo Bowl",
+   "link": "https://goducks.com/news/2026/12/29/football-osn-pregame-interviews-valero-alamo-bowl",
+   "source": "Oregon Athletics",
+   "summary": "<img alt=\"Matayo Uiagalelei Alamo Bowl Press Conference\" src=\"https://goducks.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/27/2026-12-26_FB_Alamo_Bowl_Day_2_03951.JPG\" /><br /><br />The Oregon Sports Network crew chats with Matayo Uiagalelei, Simeon Price, Marshall Malchow and Dan Lanning ahead of the Valero Alamo Bowl vs. Houston on Tuesday (6:00 p.m. PT, ESPN).",
+   "image": "https://goducks.com/images/2026/12/27/2026-12-26_FB_Alamo_Bowl_Day_2_03951.JPG?width=800",
+   "sourceLogo": "https://goducks.com/favicon.ico",
+   "published": "2026-12-29T22:52:00+00:00"
   },
   {
    "title": "Why Cody Campbell's Shot at the Oregon Ducks' Finances Does Not Add Up",
@@ -388,15 +397,6 @@
    "image": "https://goducks.com/images/2026/11/14/2026-11-14_FB_OR.vs.Mich_05661EE.JPG?width=800",
    "sourceLogo": "https://goducks.com/favicon.ico",
    "published": "2026-12-12T02:05:00+00:00"
-  },
-  {
-   "title": "NFL #ProDucks: Week 13",
-   "link": "https://goducks.com/news/2026/12/10/football-nfl-producks-week-13",
-   "source": "Oregon Athletics",
-   "summary": "<img alt=\"NFL: Jacksonville Jaguars at Chicago Bears\" src=\"https://goducks.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/8/img_tag_reuters.com_2026_newsml_MT1USATODAY30528880_964441302_rpGKf.jpg\" /><br /><br />From league-leading tackling numbers to game changing offensive performances, the #ProDucks continue to shine as the NFL playoff race heats up.",
-   "image": "https://goducks.com/images/2026/12/8/img_tag_reuters.com_2026_newsml_MT1USATODAY30528880_964441302_rpGKf.jpg?width=800",
-   "sourceLogo": "https://goducks.com/favicon.ico",
-   "published": "2026-12-10T19:43:00+00:00"
   }
  ]
 }
