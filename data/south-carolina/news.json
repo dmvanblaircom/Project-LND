@@ -1,7 +1,25 @@
 {
  "team": "south-carolina",
- "updated": "2026-12-30T14:38:13.509827+00:00",
+ "updated": "2026-12-30T15:08:12.338573+00:00",
  "items": [
+  {
+   "title": "Scott Davis: Long, strange trip finally ends in victory",
+   "link": "https://on3.com/teams/south-carolina-gamecocks/news/scott-davis-long-strange-trip-finally-ends-in-victory/",
+   "source": "On3",
+   "summary": "There have been better Gamecock seasons, and there have most certainly been worse ones. But there\u2019s never been a weirder one. There\u2019s never been one as back and forth, up and down, baffling and bizarre as the 2026 season was.",
+   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/30080716/South-Carolina-football-team-following-East-Carolina-bowl-game-CJ-Driggers-GamecockCentral.jpg",
+   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
+   "published": "2026-12-30T15:00:00+00:00"
+  },
+  {
+   "title": "INTEL: Why Cutter Woods is transferring, what it means",
+   "link": "https://on3.com/teams/south-carolina-gamecocks/news/intel-why-cutter-woods-transferring-south-carolina-gamecocks/",
+   "source": "On3",
+   "summary": "We go behind the scenes of the latest transfer decision for South Carolina and what it means for the Gamecocks going forward.",
+   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/10/03093523/Untitled-design-2026-10-03T103514.691.png",
+   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
+   "published": "2026-12-30T14:57:35+00:00"
+  },
   {
    "title": "South Carolina quarterback latest Gamecock to plan transfer portal exit",
    "link": "https://on3.com/teams/south-carolina-gamecocks/news/south-carolina-football-transfer-portal-cutter-woods/",
@@ -138,24 +156,6 @@
    "published": "2026-12-29T18:42:35+00:00"
   },
   {
-   "title": "Live updates: South Carolina: 35, East Carolina: 27 (Final score)",
-   "link": "https://on3.com/teams/south-carolina-gamecocks/news/live-updates-south-carolina-vs-east-carolina-kickoff-approx-2-p-m-et/",
-   "source": "On3",
-   "summary": "Live updates: South Carolina vs. East Carolina in the 2026 JLab Birmingham Bowl on Dec. 29.",
-   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/03122314/2026-11-07T214703Z_1970446161_MT1USATODAY30301817_RTRMADP_3_NCAA-FOOTBALL-TEXAS-A-AMP-M-AT-SOUTH-CAROLINA.jpg",
-   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
-   "published": "2026-12-29T18:08:01+00:00"
-  },
-  {
-   "title": "Gamecock uniform report for South Carolina's Birmingham Bowl matchup with ECU",
-   "link": "https://on3.com/teams/south-carolina-gamecocks/news/south-carolina-football-gamecock-uniform-report-east-carolina-2026-birmingham-bowl/",
-   "source": "On3",
-   "summary": "The Gamecock uniform report ahead of the South Carolina Gamecocks' Birmingham Bowl matchup with the East Carolina Pirates",
-   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/11/18135244/2026-10-10T163406Z_1276901629_MT1USATODAY30046604_RTRMADP_3_NCAA-FOOTBALL-SOUTH-CAROLINA-AT-FLORIDA-1-1.jpg",
-   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
-   "published": "2026-12-29T17:52:00+00:00"
-  },
-  {
    "title": "Gamecocks in the NFL \u2013 Week 16",
    "link": "https://gamecocksonline.com/news/2026/12/29/gamecocks-in-the-nfl-week-16/",
    "source": "South Carolina Athletics",
@@ -259,7 +259,7 @@
    "link": "https://gamecocksonline.com/news/2026/12/23/beamer-welcomes-home-barnes-as-new-wr-coach/",
    "source": "South Carolina Athletics",
    "summary": "",
-   "image": null,
+   "image": "https://storage.googleapis.com/gamecocksonline-com/2026/12/amt-91978624c24d4b990ec65e0ae5b562fe15faac09-e5e6b906-sp11012.jpg",
    "sourceLogo": "https://gamecocksonline.com/favicon.ico",
    "published": "2026-12-23T15:28:01+00:00"
   },
