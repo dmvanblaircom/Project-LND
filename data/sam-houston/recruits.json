@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2534",
  "classYear": 2027,
- "listed": 14,
+ "listed": 15,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -33,6 +33,19 @@
    "positionRank": 217,
    "stateRank": 287,
    "status": "Signed"
+  },
+  {
+   "id": "275707",
+   "name": "Preston Stephenson",
+   "position": "WR",
+   "highSchool": "Willis High School",
+   "city": "Willis",
+   "state": "TX",
+   "grade": 44,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Verbal"
   },
   {
    "id": "273718",
@@ -191,5 +204,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-05T02:13Z"
+ "fetchedAt": "2026-12-30T18:41Z"
 }

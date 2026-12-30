@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "276",
  "classYear": 2027,
- "listed": 22,
+ "listed": 23,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -217,6 +217,19 @@
    "status": "Signed"
   },
   {
+   "id": "275708",
+   "name": "Mason Salmons",
+   "position": "QB-PP",
+   "highSchool": "Corbin High School",
+   "city": "Corbin",
+   "state": "KY",
+   "grade": 43,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Verbal"
+  },
+  {
    "id": "273023",
    "name": "Onix Yoelier Vazquez",
    "position": "RB",
@@ -295,5 +308,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-08T12:13Z"
+ "fetchedAt": "2026-12-30T18:40Z"
 }

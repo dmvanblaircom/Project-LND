@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "252",
  "classYear": 2027,
- "listed": 20,
+ "listed": 21,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -124,6 +124,19 @@
    "positionRank": 39,
    "stateRank": 24,
    "status": "Signed"
+  },
+  {
+   "id": "266472",
+   "name": "Brody Rudnicki",
+   "position": "QB-PP",
+   "highSchool": "Folsom High School",
+   "city": "Folsom",
+   "state": "CA",
+   "grade": 75,
+   "rank": null,
+   "positionRank": 55,
+   "stateRank": 114,
+   "status": "Verbal"
   },
   {
    "id": "271663",
@@ -269,5 +282,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-08T12:10Z"
+ "fetchedAt": "2026-12-30T18:39Z"
 }
