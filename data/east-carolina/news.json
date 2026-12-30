@@ -1,7 +1,16 @@
 {
  "team": "east-carolina",
- "updated": "2026-12-30T15:08:01.814163+00:00",
+ "updated": "2026-12-30T17:07:56.069328+00:00",
  "items": [
+  {
+   "title": "Semore Named East Carolina Defensive Coordinator",
+   "link": "https://ecupirates.com/news/2026/12/30/football-semore-named-east-carolina-defensive-coordinator",
+   "source": "ECU Athletics",
+   "summary": "<img alt=\"Jason Semore Hire Graphic 2026\" src=\"https://ecupirates.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/30/122426JasonSemoreGraphic.jpg\" /><br /><br />GREENVILLE, N.C. \u2013 Jason Semore has been named East Carolina's defensive coordinator according to an announcement by head coach Blake Harrell on Wednesday.",
+   "image": "https://ecupirates.com/images/2026/12/30/122426JasonSemoreGraphic.jpg?width=800",
+   "sourceLogo": "https://ecupirates.com/favicon.ico",
+   "published": "2026-12-30T16:59:00+00:00"
+  },
   {
    "title": "Sammis Named East Carolina Offensive Coordinator",
    "link": "https://ecupirates.com/news/2026/12/30/football-sammis-named-east-carolina-offensive-coordinator",
@@ -82,15 +91,6 @@
    "image": "https://ecupirates.com/images/2026/11/28/LandonSide2026FAU-1.png?width=800",
    "sourceLogo": "https://ecupirates.com/favicon.ico",
    "published": "2026-11-28T22:40:00+00:00"
-  },
-  {
-   "title": "ECU Hosts FAU In Regular Season Finale Saturday Afternoon",
-   "link": "https://ecupirates.com/news/2026/11/27/football-ecu-hosts-fau-in-regular-season-finale-saturday-afternoon",
-   "source": "ECU Athletics",
-   "summary": "<img alt=\"ECU at Army 2026\" src=\"https://ecupirates.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/26/ECU-Army2026.jpg\" /><br /><br />",
-   "image": "https://ecupirates.com/images/2026/11/26/ECU-Army2026.jpg?width=800",
-   "sourceLogo": "https://ecupirates.com/favicon.ico",
-   "published": "2026-11-27T16:00:00+00:00"
   }
  ]
 }
