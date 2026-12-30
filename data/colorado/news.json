@@ -1,7 +1,16 @@
 {
  "team": "colorado",
- "updated": "2026-12-30T18:37:58.774946+00:00",
+ "updated": "2026-12-30T21:37:57.358832+00:00",
  "items": [
+  {
+   "title": "Hunter Named To First Pro Bowl",
+   "link": "https://cubuffs.com/news/2026/12/30/hunter-named-to-first-pro-bowl",
+   "source": "Colorado Athletics",
+   "summary": "<img alt=\"Travis Hunter\" src=\"https://cubuffs.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/30/USATSI_30592756.jpg\" /><br /><br />Former Colorado two-way star Travis Hunter has been named to the Pro Bowl for the first time, the NFL announced Wednesday. The Jacksonville Jaguars cornerback and wide receiver, who won the 2024 Heisman Trophy with the Buffaloes, was among the first players revealed ahead of the full roster announcement, set for 8 p.m. MT on ABC.",
+   "image": "https://cubuffs.com/images/2026/12/30/USATSI_30592756.jpg?width=800",
+   "sourceLogo": "https://cubuffs.com/favicon.ico",
+   "published": "2026-12-30T20:40:00+00:00"
+  },
   {
    "title": "Lampron, Fontenette and Hopper Named SIS All-Big 12",
    "link": "https://cubuffs.com/news/2026/12/30/football-lampron-fontenette-and-hopper-named-sis-all-big-12",
@@ -343,15 +352,6 @@
    "image": "https://cubuffs.com/images/2026/12/10/11072026-Arizona_State-739.jpg?width=800",
    "sourceLogo": "https://cubuffs.com/favicon.ico",
    "published": "2026-12-10T17:32:00+00:00"
-  },
-  {
-   "title": "Lampron Named Second-Team All-American by On3",
-   "link": "https://cubuffs.com/news/2026/12/9/football-lampron-named-second-team-all-american-by-on3",
-   "source": "Colorado Athletics",
-   "summary": "<img alt=\"Gideon Lampron and Manny Ezeogu\" src=\"https://cubuffs.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/1/LAX_2026_10_27_New_York_alum_event_KB_-09306.jpg\" /><br /><br />Colorado linebacker Gideon ESPN Lampron was named a second-team All-American by On3 on Wednesday, his first All-America honor at the FBS level.",
-   "image": "https://cubuffs.com/images/2026/11/1/LAX_2026_10_27_New_York_alum_event_KB_-09306.jpg?width=800",
-   "sourceLogo": "https://cubuffs.com/favicon.ico",
-   "published": "2026-12-09T17:14:00+00:00"
   }
  ]
 }
