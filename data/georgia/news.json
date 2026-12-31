@@ -1,7 +1,16 @@
 {
  "team": "georgia",
- "updated": "2026-12-31T14:07:55.915643+00:00",
+ "updated": "2026-12-31T15:37:53.581729+00:00",
  "items": [
+  {
+   "title": "Game Program - Georgia vs. BYU - Chick-Fil-A Peach Bowl",
+   "link": "https://georgiadogs.com/news/2026/12/31/football-game-program-georgia-vs-byu-chick-fil-a-peach-bowl",
+   "source": "Georgia Athletics",
+   "summary": "<img alt=\"26FB Game Program - BYU\" src=\"https://georgiadogs.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/30/26FB_GameProgram_BYU.jpg\" /><br /><br />Get ready for the Peach Bowl. The Georgia vs. BYU game program presented by your Atlanta Area BMW Centers is now available!",
+   "image": "https://georgiadogs.com/images/2026/12/30/26FB_GameProgram_BYU.jpg?width=800",
+   "sourceLogo": "https://georgiadogs.com/favicon.ico",
+   "published": "2026-12-31T15:00:00+00:00"
+  },
   {
    "title": "PHOTOS: Day three of the Georgia Elite Classic",
    "link": "https://on3.com/teams/georgia-bulldogs/news/photos-day-three-of-the-georgia-elite-classic/",
@@ -424,15 +433,6 @@
    "image": "https://georgiadogs.com/images/2026/12/7/261205_AJW_FB_SEC_3670.jpg?width=800",
    "sourceLogo": "https://georgiadogs.com/favicon.ico",
    "published": "2026-12-16T21:43:00+00:00"
-  },
-  {
-   "title": "SEC Announces Georgia\u2019s 2027 Football Schedule",
-   "link": "https://georgiadogs.com/news/2026/12/16/sec-announces-georgias-2027-football-schedule",
-   "source": "Georgia Athletics",
-   "summary": "<img alt=\"2027 Georgia Football Schedule graphic\" src=\"https://georgiadogs.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/16/2027-Schedule-16x9.jpg\" /><br /><br />Georgia's 2027 football schedule, powered by Georgia Power, was announced by the Southeastern Conference office on Wednesday.\u00a0 The Bulldogs' schedule features home SEC matchups with South Carolina, LSU, Mississippi State and Tennessee.",
-   "image": "https://georgiadogs.com/images/2026/12/16/2027-Schedule-16x9.jpg?width=800",
-   "sourceLogo": "https://georgiadogs.com/favicon.ico",
-   "published": "2026-12-16T19:00:00+00:00"
   }
  ]
 }
