@@ -1,7 +1,16 @@
 {
  "team": "colorado",
- "updated": "2026-12-31T19:07:58.555705+00:00",
+ "updated": "2026-12-31T19:37:56.010167+00:00",
  "items": [
+  {
+   "title": "Landman Named To First Pro Bowl",
+   "link": "https://cubuffs.com/news/2026/12/31/football-landman-named-to-first-pro-bowl",
+   "source": "Colorado Athletics",
+   "summary": "<img alt=\"Nate Landman\" src=\"https://cubuffs.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/31/USATSI_30448345.jpg\" /><br /><br />Former Colorado linebacker Nate Landman has been named to the Pro Bowl for the first time, the NFL announced Wednesday night. The Los Angeles Rams inside linebacker is one of two inside linebackers on the NFC roster.",
+   "image": "https://cubuffs.com/images/2026/12/31/USATSI_30448345.jpg?width=800",
+   "sourceLogo": "https://cubuffs.com/favicon.ico",
+   "published": "2026-12-31T19:12:00+00:00"
+  },
   {
    "title": "Flashback: New Year's Bowl Memories",
    "link": "https://cubuffs.com/news/2026/12/31/football-flashback-new-years-bowl-memories",
@@ -334,15 +343,6 @@
    "image": "https://cubuffs.com/images/2026/11/29/144A6879_28rjZ.jpg?width=800",
    "sourceLogo": "https://cubuffs.com/favicon.ico",
    "published": "2026-12-15T17:00:00+00:00"
-  },
-  {
-   "title": "Lampron Named AP Second-Team All-American",
-   "link": "https://cubuffs.com/news/2026/12/14/football-lampron-named-ap-second-team-all-american",
-   "source": "Colorado Athletics",
-   "summary": "<img alt=\"Gideon Lampron\" src=\"https://cubuffs.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/13/11282026-UCF-Selects-338.jpg\" /><br /><br />Colorado linebacker Gideon ESPN Lampron was named a second-team All-American by The Associated Press on Monday, his second honor from the five teams the NCAA uses to determine consensus All-Americans. He made Walter Camp's second team on Friday.",
-   "image": "https://cubuffs.com/images/2026/12/13/11282026-UCF-Selects-338.jpg?width=800",
-   "sourceLogo": "https://cubuffs.com/favicon.ico",
-   "published": "2026-12-14T17:00:00+00:00"
   }
  ]
 }
