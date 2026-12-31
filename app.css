@@ -880,12 +880,14 @@ html[data-style="suite"] .bar-context{border-color:#B8845A}
 .f-path{fill:none;stroke:var(--drive,var(--t-accent));stroke-width:6}
 .f-start{fill:#2E6A35;stroke:var(--drive,var(--t-accent));stroke-width:6}
 .f-play{fill:var(--drive,var(--t-accent))}
-.f-legend{list-style:none;display:flex;flex-wrap:wrap;gap:.3rem 1rem;margin:.6rem 0 0;padding:0;font-size:.82rem;color:var(--s-ink-2)}
+/* The key sits on the field's own turf: a drive colour chosen to read there
+   (white, for some opponents) vanishes on the card. */
+.f-legend{list-style:none;display:flex;flex-wrap:wrap;gap:.3rem 1rem;margin:.6rem 0 0;padding:.45rem .7rem;border-radius:8px;background:#2E6A35;font-size:.82rem;color:#FFFFFF}
 .f-legend li{display:flex;align-items:center;gap:.35rem}
 .f-legend .k{display:inline-block;width:.8rem;height:.8rem}
 .f-legend .k.start{border:3px solid var(--drive,var(--t-accent));border-radius:50%}
 .f-legend .k.play{border-radius:50%;background:var(--drive,var(--t-accent))}
-.f-legend .k.los{width:3px;background:var(--s-ink-2)}
+.f-legend .k.los{width:3px;background:#FFFFFF}
 .f-legend .k.first{width:4px;background:var(--drive,var(--t-accent))}
 
 .lp-dd{margin:0;font-family:var(--t-font-display);font-weight:700;font-size:1.1rem;color:var(--t-surface)}
