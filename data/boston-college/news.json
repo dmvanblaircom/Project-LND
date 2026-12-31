@@ -1,6 +1,6 @@
 {
  "team": "boston-college",
- "updated": "2026-12-31T16:37:50.121505+00:00",
+ "updated": "2026-12-31T21:07:53.558596+00:00",
  "items": [
   {
    "title": "Dietz: Why KP Price\u2019s Transfer Decision Does Not Diminish His Legacy at Boston College",
@@ -10,6 +10,15 @@
    "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_5215,h_2933,x_0,y_190/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/bc_bulletin/01mb6db15yf2mzkxg999.jpg",
    "sourceLogo": "https://images2.minutemediacdn.com/image/upload/v1720431406/SI/ON_SI-Favicon_B_96x96_3.ico",
    "published": "2026-12-31T16:17:03+00:00"
+  },
+  {
+   "title": "Three Eagles in the NFL Earn Pro Bowl Honors",
+   "link": "https://bceagles.com/news/2026/12/31/football-three-eagles-in-the-nfl-earn-pro-bowl-honors",
+   "source": "Boston College Athletics",
+   "summary": "<img alt=\"Football: 2027 Pro Bowl Selections\" src=\"https://bceagles.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/31/PRO_BOWL_web.jpg\" /><br /><br />",
+   "image": "https://bceagles.com/images/2026/12/31/PRO_BOWL_web.jpg?width=800",
+   "sourceLogo": "https://bceagles.com/favicon.ico",
+   "published": "2026-12-31T15:46:00+00:00"
   },
   {
    "title": "Report: Three-Year Boston College Football Starting Defensive Back Entering Portal",
@@ -253,15 +262,6 @@
    "image": "https://bceagles.com/images/2026/11/23/BO_POTW_web.jpg?width=800",
    "sourceLogo": "https://bceagles.com/favicon.ico",
    "published": "2026-11-23T19:02:00+00:00"
-  },
-  {
-   "title": "Alumni Stadium To Host Select MIAA Football Championship Games",
-   "link": "https://bceagles.com/news/2026/11/23/alumni-stadium-to-host-select-miaa-football-championship-games",
-   "source": "Boston College Athletics",
-   "summary": "<img alt=\"Football: Alumni Stadium Drone vs. Notre Dame 11/1/25\" src=\"https://bceagles.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/23/20251101_NOTRE_DAME_JTA_ALUMNI_STADIUM_AFTERNOON-21.jpg\" /><br /><br />Boston College previously hosted MIAA Super Bowls from 1973-81",
-   "image": "https://bceagles.com/images/2026/11/23/20251101_NOTRE_DAME_JTA_ALUMNI_STADIUM_AFTERNOON-21.jpg?width=800",
-   "sourceLogo": "https://bceagles.com/favicon.ico",
-   "published": "2026-11-23T16:48:00+00:00"
   }
  ]
 }
