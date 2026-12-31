@@ -104,6 +104,7 @@
    ==================================================================== */
   --t-accent:#737E8D;--t-accent-rgb:115,126,141;--t-accent-text:#C2CBD6;--t-accent-ink:#0B0E12;
   --t-accent-on-light:#4F5A68;
+  --t-accent-mark:#737E8D;--t-accent-mark-ink:#0B0E12;
   --t-accent-soft:#9AA5B3;--t-accent-tint:#D6DDE6;--t-accent-tint-soft:#EDF1F5;--t-focus:#C2CBD6;
   --t-surface:#161A20;--t-surface-rgb:22,26,32;
   --t-deep:#0C0F13;--t-deep-rgb:12,15,19;
@@ -521,6 +522,7 @@ html[data-style="suite"] .bar-context{border-color:#B8845A}
    an outline in the team's own ink. Both at least 44px tall. */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:.45rem;min-height:2.9rem;padding:.55rem 1.2rem;border-radius:var(--s-radius-ctl);border:1px solid transparent;font-family:var(--t-font-ui);font-weight:700;font-size:1.05rem;line-height:1;text-decoration:none;cursor:pointer}
 .btn-primary{background:var(--t-accent);color:var(--t-accent-ink)}
+.btn-primary.fb-cta,.btn-primary.sy-read{background:var(--t-accent-mark);color:var(--t-accent-mark-ink)}
 .btn-secondary{background:var(--s-surface);color:var(--t-surface);border-color:var(--t-surface)}
 .btn svg{width:1.1em;height:1.1em;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
 
@@ -545,7 +547,7 @@ html[data-style="suite"] .bar-context{border-color:#B8845A}
 .site{display:inline-flex;align-items:center;justify-content:center;min-width:4.6rem;padding:.3rem .55rem;border-radius:6px;font-family:var(--t-font-display);font-weight:700;font-size:.85rem;letter-spacing:.06em;text-transform:uppercase;line-height:1}
 .site-home{background:var(--t-surface);color:var(--s-on-dark)}
 .site-away{background:var(--s-inset);color:var(--s-ink-2);border:1px solid var(--s-line)}
-.site-neutral{background:var(--t-accent);color:var(--t-accent-ink)}
+.site-neutral{background:var(--t-accent-mark);color:var(--t-accent-mark-ink)}
 
 /* LIVE: a red pill with a light in it. The light pulses; reduced motion
    keeps the light and stops the pulse. */
@@ -675,7 +677,7 @@ html[data-style="suite"] .bar-context{border-color:#B8845A}
 .sched-row{display:block;padding:.7rem .75rem .7rem .8rem;color:inherit;text-decoration:none}
 .sched-vis{display:grid;grid-template-columns:2.9rem minmax(0,1fr) auto auto;align-items:center;gap:.65rem;min-height:2.6rem}
 .sched-row:focus-visible{outline:3px solid var(--t-surface);outline-offset:-3px}
-.sched-row.is-hero{box-shadow:inset 4px 0 0 var(--t-accent)}
+.sched-row.is-hero{box-shadow:inset 4px 0 0 var(--t-accent-mark)}
 /* the next game stands out of the three (Home review, 2026-11-11) */
 .sched-row.is-next{background:var(--t-accent-tint-soft)}
 .sched-row.is-next .sched-opp{font-size:1.18rem}
@@ -734,7 +736,7 @@ html[data-style="suite"] .bar-context{border-color:#B8845A}
 .out-chg.down{color:var(--s-loss)}
 .out-label{grid-column:1 / -1;grid-row:2;font-size:.95rem;color:var(--s-ink-2)}
 .out-bar{grid-column:1 / -1;grid-row:3;display:block;height:.45rem;overflow:hidden;border-radius:var(--s-radius-pill);background:var(--s-inset)}
-.out-bar span{display:block;height:100%;background:var(--t-accent)}
+.out-bar span{display:block;height:100%;background:var(--t-accent-mark)}
 .out-asof{grid-column:1 / -1;grid-row:4;font-size:.8rem;color:var(--s-muted)}
 .out-credit{margin:.85rem 0 0;font-size:.85rem;color:var(--s-muted)}
 /* Home's one line of Season Outlook, opening Around (David, 2026-11-05) */
@@ -785,7 +787,7 @@ html[data-style="suite"] .bar-context{border-color:#B8845A}
 .game-body{padding-bottom:.5rem}
 .gcard{container-type:inline-size;margin-top:.9rem;padding:.85rem 1rem 1rem}
 .gcard-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.5rem;margin-bottom:.6rem}
-.gcard-title{margin:0;padding-left:.6rem;border-left:4px solid var(--t-accent);font-family:var(--t-font-display);font-weight:700;font-size:1.1rem;letter-spacing:.06em;text-transform:uppercase;color:var(--t-surface)}
+.gcard-title{margin:0;padding-left:.6rem;border-left:4px solid var(--t-accent-mark);font-family:var(--t-font-display);font-weight:700;font-size:1.1rem;letter-spacing:.06em;text-transform:uppercase;color:var(--t-surface)}
 .gcard-note{font-size:.85rem;font-weight:600;color:var(--s-muted)}
 .f-result{color:var(--s-ink);text-transform:uppercase;letter-spacing:.04em}
 .gcard .sec-link{margin-top:.2rem}
@@ -854,7 +856,7 @@ html[data-style="suite"] .bar-context{border-color:#B8845A}
 /* The column names: sticks under the app bar for as long as its list is on
    screen. Each name is underlined in its bar's colour. */
 .ts-head{position:sticky;top:calc(var(--s-bar-h) + env(safe-area-inset-top,0px));z-index:5;display:grid;grid-template-columns:minmax(3.5rem,auto) 1fr minmax(3.5rem,auto);column-gap:.5rem;margin:0 -1rem;padding:.4rem 1rem .35rem;background:var(--s-surface);border-bottom:1px solid var(--s-line)}
-.ts-t{justify-self:start;padding-bottom:.15rem;border-bottom:3px solid var(--t-accent);font-family:var(--t-font-display);font-weight:700;font-size:.9rem;letter-spacing:.06em;text-transform:uppercase;color:var(--s-ink);white-space:nowrap}
+.ts-t{justify-self:start;padding-bottom:.15rem;border-bottom:3px solid var(--t-accent-mark);font-family:var(--t-font-display);font-weight:700;font-size:.9rem;letter-spacing:.06em;text-transform:uppercase;color:var(--s-ink);white-space:nowrap}
 .ts-t.them{justify-self:end;border-bottom-color:var(--s-line-strong)}
 .ts-v{font-family:var(--s-font-score);font-weight:var(--s-num-primary);font-size:1.05rem;color:var(--s-ink-2);font-variant-numeric:tabular-nums}
 .ts-v.us{text-align:left}
@@ -863,7 +865,7 @@ html[data-style="suite"] .bar-context{border-color:#B8845A}
 .ts-l{font-size:.92rem;color:var(--s-ink-2);text-align:center}
 .ts-bar{grid-column:1 / -1;display:flex;gap:2px;height:.4rem}
 .ts-bar span{display:block;height:100%;border-radius:var(--s-radius-pill)}
-.ts-bar .us{background:var(--t-accent)}
+.ts-bar .us{background:var(--t-accent-mark)}
 .ts-bar .them{background:var(--s-line-strong)}
 
 .field{display:block;width:100%;height:auto;border-radius:10px}
@@ -880,12 +882,14 @@ html[data-style="suite"] .bar-context{border-color:#B8845A}
 .f-path{fill:none;stroke:var(--drive,var(--t-accent));stroke-width:6}
 .f-start{fill:#2E6A35;stroke:var(--drive,var(--t-accent));stroke-width:6}
 .f-play{fill:var(--drive,var(--t-accent))}
-.f-legend{list-style:none;display:flex;flex-wrap:wrap;gap:.3rem 1rem;margin:.6rem 0 0;padding:0;font-size:.82rem;color:var(--s-ink-2)}
+/* The key sits on the field's own turf: a drive colour chosen to read there
+   (white, for some opponents) vanishes on the card. */
+.f-legend{list-style:none;display:flex;flex-wrap:wrap;gap:.3rem 1rem;margin:.6rem 0 0;padding:.45rem .7rem;border-radius:8px;background:#2E6A35;font-size:.82rem;color:#FFFFFF}
 .f-legend li{display:flex;align-items:center;gap:.35rem}
 .f-legend .k{display:inline-block;width:.8rem;height:.8rem}
 .f-legend .k.start{border:3px solid var(--drive,var(--t-accent));border-radius:50%}
 .f-legend .k.play{border-radius:50%;background:var(--drive,var(--t-accent))}
-.f-legend .k.los{width:3px;background:var(--s-ink-2)}
+.f-legend .k.los{width:3px;background:#FFFFFF}
 .f-legend .k.first{width:4px;background:var(--drive,var(--t-accent))}
 
 .lp-dd{margin:0;font-family:var(--t-font-display);font-weight:700;font-size:1.1rem;color:var(--t-surface)}
@@ -1059,7 +1063,7 @@ a.tg-row:focus-visible{outline:3px solid var(--t-surface);outline-offset:-3px}
 .tg-odds{grid-area:odds;align-self:start;padding-left:.75rem;border-left:1px solid var(--s-line);text-align:right}
 .tg-final{font-family:var(--t-font-display);font-weight:700;font-size:.95rem;letter-spacing:.06em;text-transform:uppercase;color:var(--s-ink)}
 .tg-live{font-size:.8rem;padding:.2rem .55rem}
-.tg.mine{background:var(--t-accent-tint-soft);box-shadow:inset 4px 0 0 var(--t-accent)}
+.tg.mine{background:var(--t-accent-tint-soft);box-shadow:inset 4px 0 0 var(--t-accent-mark)}
 /* the latest play of a live game: secondary, under the matchup and status */
 /* Why a game is in Around's "Games that matter" (David, 2026-11-05) */
 .tg-why{grid-area:why;margin-top:.3rem;font-size:.85rem;font-weight:600;line-height:1.35;color:var(--t-accent-on-light)}
@@ -1226,7 +1230,7 @@ html.sheet-open,html.sheet-open body{overflow:hidden}
 .bk-title{margin:0 0 var(--s-space-2)}
 .bk-list{display:grid;gap:var(--s-space-3);margin:0;padding:0;list-style:none}
 .bk-match{padding:.55rem .8rem .65rem}
-.bk-match.mine{background:var(--t-accent-tint-soft);box-shadow:inset 4px 0 0 var(--t-accent)}
+.bk-match.mine{background:var(--t-accent-tint-soft);box-shadow:inset 4px 0 0 var(--t-accent-mark)}
 /* a listed game's card opens its sheet: the whole card is the link */
 .bk-match.has-game{padding:0}
 .bk-link{position:relative;display:block;padding:.55rem 2.1rem .65rem .8rem;border-radius:inherit;color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent}
@@ -1257,7 +1261,7 @@ html.sheet-open,html.sheet-open body{overflow:hidden}
   .bk-round{display:flex;flex-direction:column}
   .bk-round .bk-list{flex:1;grid-template-columns:minmax(0,1fr);align-content:space-around}
 }
-.rk-table tr.mine td:first-child{box-shadow:inset 4px 0 0 var(--t-accent)}
+.rk-table tr.mine td:first-child{box-shadow:inset 4px 0 0 var(--t-accent-mark)}
 .rk-table tr.mine .rk-name{font-weight:700}
 .rk-move{font-weight:700;white-space:nowrap}
 .rk-move.up{color:var(--s-win)}
@@ -1349,7 +1353,7 @@ details[open] > summary .ro-chev{transform:rotate(-135deg) translateY(-1px)}
 .ro-move{display:inline-block;margin-left:.25rem;font-size:.7rem;line-height:1;vertical-align:.12em}
 .ro-move.up{color:var(--s-win)}
 .ro-move.down{color:var(--s-loss)}
-.ro-battle{padding:.1rem .5rem;border-radius:var(--s-radius-pill);background:var(--t-accent);color:var(--t-accent-ink);font-family:var(--t-font-display);font-weight:700;font-size:.78rem;letter-spacing:.06em;text-transform:uppercase}
+.ro-battle{padding:.1rem .5rem;border-radius:var(--s-radius-pill);background:var(--t-accent-mark);color:var(--t-accent-mark-ink);font-family:var(--t-font-display);font-weight:700;font-size:.78rem;letter-spacing:.06em;text-transform:uppercase}
 .ro-fold-count{margin-left:auto;font-size:.85rem;color:var(--s-muted)}
 .ro-cols,.ro-row{display:grid;grid-template-columns:2.2rem 1.8rem 2.6rem minmax(0,1fr) 2.9rem 2.4rem 2.5rem;align-items:center;column-gap:.55rem}
 .ro-cols{padding:.3rem 0;border-bottom:1px solid var(--s-line);font-size:.72rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--s-muted)}
@@ -1784,7 +1788,7 @@ html:not([data-choosing]),html:not([data-choosing]) body{overscroll-behavior-y:n
 .of-list{list-style:none;margin:0;padding:0}
 .of-row{row-gap:.35rem;padding:.65rem 0}
 .of-row + .of-row{border-top:1px solid var(--s-line)}
-.of-row.mine{margin:0 -.6rem;padding-left:.6rem;padding-right:.6rem;border-radius:var(--s-radius-ctl);background:var(--s-inset);box-shadow:inset .2rem 0 0 var(--t-accent)}
+.of-row.mine{margin:0 -.6rem;padding-left:.6rem;padding-right:.6rem;border-radius:var(--s-radius-ctl);background:var(--s-inset);box-shadow:inset .2rem 0 0 var(--t-accent-mark)}
 .of-row.mine + .of-row,.of-row + .of-row.mine{border-top-color:transparent}
 .of-rank{font-size:.85rem;font-variant-numeric:tabular-nums;color:var(--s-muted);text-align:right}
 .of-team{min-width:0;overflow-wrap:anywhere;font-size:1rem;color:var(--s-ink)}
@@ -1796,7 +1800,7 @@ html:not([data-choosing]),html:not([data-choosing]) body{overscroll-behavior-y:n
 .of-val .pct{font-size:.7em}
 .of-bar{grid-column:2 / -1;display:block;height:.3rem;overflow:hidden;border-radius:var(--s-radius-pill);background:var(--s-inset)}
 .of-row.mine .of-bar{background:var(--s-surface)}
-.of-bar span{display:block;height:100%;background:var(--t-accent)}
+.of-bar span{display:block;height:100%;background:var(--t-accent-mark)}
 /* Enlarged text gets a second line for the numbers, keeping names whole. */
 @container (max-width:15rem){
   .of-cols{display:none}
