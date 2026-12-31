@@ -878,7 +878,8 @@ html[data-style="suite"] .bar-context{border-color:#B8845A}
 .f-line.thin{stroke:rgba(255,255,255,.22);stroke-width:1}
 .f-num{fill:rgba(255,255,255,.9);font-family:var(--t-font-display);font-weight:700;font-size:38px;text-anchor:middle}
 .f-los{stroke:#FFFFFF;stroke-width:6}
-.f-first{stroke:var(--drive,var(--t-accent));stroke-width:7}
+/* the first-down line is broadcast yellow for every team (David, 2026-12-31) */
+.f-first{stroke:#FFD400;stroke-width:7}
 .f-path{fill:none;stroke:var(--drive,var(--t-accent));stroke-width:6}
 .f-start{fill:#2E6A35;stroke:var(--drive,var(--t-accent));stroke-width:6}
 .f-play{fill:var(--drive,var(--t-accent))}
@@ -890,7 +891,7 @@ html[data-style="suite"] .bar-context{border-color:#B8845A}
 .f-legend .k.start{border:3px solid var(--drive,var(--t-accent));border-radius:50%}
 .f-legend .k.play{border-radius:50%;background:var(--drive,var(--t-accent))}
 .f-legend .k.los{width:3px;background:#FFFFFF}
-.f-legend .k.first{width:4px;background:var(--drive,var(--t-accent))}
+.f-legend .k.first{width:4px;background:#FFD400}
 
 .lp-dd{margin:0;font-family:var(--t-font-display);font-weight:700;font-size:1.1rem;color:var(--t-surface)}
 .lp-text{margin:.25rem 0 0;color:var(--s-ink-2)}
@@ -1135,7 +1136,7 @@ html.sheet-open,html.sheet-open body{overflow:hidden}
 .sh-fifty-n{position:absolute;left:50%;bottom:2px;transform:translateX(-50%);padding:0 .15rem;border-radius:3px;background:#2E6A35;color:#FFFFFF;font-family:var(--t-font-display);font-weight:800;font-size:.62rem;line-height:1.1;letter-spacing:.02em}
 .sh-los,.sh-first{position:absolute;top:0;bottom:0;width:4px;margin-left:-2px}
 .sh-los{background:#FFFFFF}
-.sh-first{background:var(--t-accent)}
+.sh-first{background:#FFD400}
 .sh-wp{margin-top:.85rem}
 .sh-h + .sh-wp{margin-top:0}
 .sh-sub{margin:0 0 .3rem;font-size:.82rem;font-weight:600;color:var(--s-muted)}
