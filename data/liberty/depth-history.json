@@ -2,7 +2,7 @@
  "schema": 2,
  "team": "liberty",
  "season": 2026,
- "updated": "2026-12-31T01:38:22.420820+00:00",
+ "updated": "2026-12-31T09:38:23.572386+00:00",
  "snapshots": [
   {
    "schema": 2,
@@ -15,7 +15,7 @@
    "publishedAt": "2026-09-08",
    "title": "Depth chart - vs Gardner-Webb",
    "game": "vs Gardner-Webb",
-   "fetchedAt": "2026-12-31T01:38:22.420820+00:00",
+   "fetchedAt": "2026-12-31T09:38:23.572386+00:00",
    "units": [
     {
      "unit": "Offense",
@@ -1091,7 +1091,7 @@
    "publishedAt": "2026-09-15",
    "title": "Depth chart - vs Ball State",
    "game": "vs Ball State",
-   "fetchedAt": "2026-12-31T01:38:22.420820+00:00",
+   "fetchedAt": "2026-12-31T09:38:23.572386+00:00",
    "units": [
     {
      "unit": "Special Teams",
@@ -2247,7 +2247,7 @@
    "publishedAt": "2026-09-21",
    "title": "Depth chart - at Coastal Carolina",
    "game": "at Coastal Carolina",
-   "fetchedAt": "2026-12-31T01:38:22.420820+00:00",
+   "fetchedAt": "2026-12-31T09:38:23.572386+00:00",
    "units": [
     {
      "unit": "Special Teams",
@@ -3417,7 +3417,7 @@
    "publishedAt": "2026-09-29",
    "title": "Depth chart - at Delaware",
    "game": "at Delaware",
-   "fetchedAt": "2026-12-31T01:38:22.420820+00:00",
+   "fetchedAt": "2026-12-31T09:38:23.572386+00:00",
    "units": [
     {
      "unit": "Special Teams",
@@ -4541,7 +4541,7 @@
    "publishedAt": "2026-10-05",
    "title": "Depth chart - vs Sam Houston",
    "game": "vs Sam Houston",
-   "fetchedAt": "2026-12-31T01:38:22.420820+00:00",
+   "fetchedAt": "2026-12-31T09:38:23.572386+00:00",
    "units": [
     {
      "unit": "Offense",
@@ -5625,7 +5625,7 @@
    "publishedAt": "2026-10-19",
    "title": "Depth chart - at Kennesaw State",
    "game": "at Kennesaw State",
-   "fetchedAt": "2026-12-31T01:38:22.420820+00:00",
+   "fetchedAt": "2026-12-31T09:38:23.572386+00:00",
    "units": [
     {
      "unit": "Offense",
@@ -6699,7 +6699,7 @@
    "publishedAt": "2026-10-27",
    "title": "Depth chart - vs Florida International",
    "game": "vs Florida International",
-   "fetchedAt": "2026-12-31T01:38:22.420820+00:00",
+   "fetchedAt": "2026-12-31T09:38:23.572386+00:00",
    "units": [
     {
      "unit": "Offense",
@@ -7838,7 +7838,7 @@
    "publishedAt": "2026-11-03",
    "title": "Depth chart - at New Mexico State",
    "game": "at New Mexico State",
-   "fetchedAt": "2026-12-31T01:38:22.420820+00:00",
+   "fetchedAt": "2026-12-31T09:38:23.572386+00:00",
    "units": [
     {
      "unit": "Offense",
@@ -8952,7 +8952,7 @@
    "publishedAt": "2026-11-10",
    "title": "Depth chart - vs Middle Tennessee",
    "game": "vs Middle Tennessee",
-   "fetchedAt": "2026-12-31T01:38:22.420820+00:00",
+   "fetchedAt": "2026-12-31T09:38:23.572386+00:00",
    "units": [
     {
      "unit": "Offense",
@@ -12159,7 +12159,7 @@
    "publishedAt": "2026-11-30",
    "title": "Depth chart - vs Jacksonville State",
    "game": "vs Jacksonville State",
-   "fetchedAt": "2026-12-31T01:38:22.420820+00:00",
+   "fetchedAt": "2026-12-31T09:38:23.572386+00:00",
    "units": [
     {
      "unit": "Offense",
@@ -13268,7 +13268,7 @@
    "publishedAt": "2026-12-14",
    "title": "Depth chart - vs New Mexico",
    "game": "vs New Mexico",
-   "fetchedAt": "2026-12-31T01:38:22.420820+00:00",
+   "fetchedAt": "2026-12-31T09:38:23.572386+00:00",
    "units": [
     {
      "unit": "Offense",

@@ -2,7 +2,7 @@
  "schema": 2,
  "team": "auburn",
  "season": 2026,
- "updated": "2026-12-31T02:08:16.959572+00:00",
+ "updated": "2026-12-31T10:08:19.853764+00:00",
  "snapshots": [
   {
    "schema": 2,
@@ -11729,7 +11729,7 @@
    "publishedAt": null,
    "title": "Depth chart - vs Baylor",
    "game": "vs Baylor",
-   "fetchedAt": "2026-12-31T02:08:16.959572+00:00",
+   "fetchedAt": "2026-12-31T10:08:19.853764+00:00",
    "units": [
     {
      "unit": "Offense",

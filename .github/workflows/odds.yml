@@ -50,7 +50,12 @@ jobs:
   refresh:
     runs-on: ubuntu-latest
     steps:
+      # The branch as it is when the job starts, not the commit that triggered
+      # the run: a run that waited its turn (concurrency above) would miss the
+      # earlier run's commit, and its own push would then conflict.
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
 
       # ESPN's Football Power Index for every FBS team (W07). ESPN publishes a
       # new edition daily at 08:00Z, 4 AM ET (observed Sep 30, Oct 1 and Oct 2:
