@@ -147,7 +147,7 @@
       "wins": 9,
       "losses": 0
      },
-     "overall": "12-2"
+     "overall": "12-3"
     },
     {
      "espnId": "154",
@@ -165,7 +165,7 @@
       "wins": 7,
       "losses": 2
      },
-     "overall": "8-4"
+     "overall": "8-5"
     },
     {
      "espnId": "228",
@@ -306,7 +306,7 @@
       "wins": 9,
       "losses": 0
      },
-     "overall": "13-0"
+     "overall": "14-0"
     },
     {
      "espnId": "2641",
@@ -564,7 +564,7 @@
       "wins": 4,
       "losses": 5
      },
-     "overall": "7-5"
+     "overall": "8-5"
     },
     {
      "espnId": "130",
@@ -1062,7 +1062,7 @@
       "wins": 5,
       "losses": 4
      },
-     "overall": "8-4"
+     "overall": "9-4"
     },
     {
      "espnId": "57",
@@ -1080,7 +1080,7 @@
       "wins": 5,
       "losses": 4
      },
-     "overall": "8-4"
+     "overall": "8-5"
     },
     {
      "espnId": "145",
@@ -1303,5 +1303,5 @@
    ]
   }
  ],
- "fetchedAt": "2026-12-30T13:16Z"
+ "fetchedAt": "2026-12-31T09:47Z"
 }
