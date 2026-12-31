@@ -223,7 +223,7 @@ var styleContext = vm.createContext({ document: { addEventListener: function () 
 vm.runInContext(read("suite/ui.js"), styleContext);
 var styleModel = styleContext.Suite.ui.STYLE;
 var suiteWarm = run({ search: "?team=ohio-state", storage: { "suite-style": "suite", "iw-boot:suite": JSON.stringify({ "--t-accent": "#2F5BEA", themeColor: "#0A1426" }) } });
-var styleKeys = { accent:"accent", "accent-text":"accentText", "accent-on-light":"accentOnLight", "accent-ink":"accentInk", "accent-soft":"accentSoft", "accent-tint":"accentTint", "accent-tint-soft":"accentTintSoft", focus:"focus", surface:"surface", deep:"surfaceDeep", abyss:"surfaceAbyss", raise:"surfaceRaise" };
+var styleKeys = { accent:"accent", "accent-text":"accentText", "accent-on-light":"accentOnLight", "accent-mark":"accentMark", "accent-mark-ink":"accentMarkInk", "accent-ink":"accentInk", "accent-soft":"accentSoft", "accent-tint":"accentTint", "accent-tint-soft":"accentTintSoft", focus:"focus", surface:"surface", deep:"surfaceDeep", abyss:"surfaceAbyss", raise:"surfaceRaise" };
 Object.keys(styleKeys).forEach(function (k) { eq(suiteWarm.applied["--t-"+k], styleModel.colors[styleKeys[k]], "Suite first-paint " + k + " matches its live identity"); });
 eq(suiteWarm.applied["--t-font-ui"], styleModel.fonts.ui, "Suite first-paint UI font matches");
 eq(suiteWarm.applied["--t-font-display"], styleModel.fonts.display, "Suite first-paint display font matches");

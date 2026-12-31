@@ -345,6 +345,8 @@ Suite.ui = (function () {
       accent:         "#2B5CFF",
       accentText:     "#7FA6FF",
       accentOnLight:  "#1D4ED8",
+      accentMark:     "#2B5CFF",
+      accentMarkInk:  "#FFFFFF",
       accentInk:      "#FFFFFF",
       accentSoft:     "#9DB8FF",
       accentTint:     "#DCE6FF",

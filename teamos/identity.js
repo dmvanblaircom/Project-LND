@@ -179,6 +179,12 @@ TeamOS.identity = (function () {
     if (named.length === 1) fail("identity.colors.action and actionInk come as a pair");
     c.action    = named.length ? hex(i.colors, "action", "identity.colors.") : c.accent;
     c.actionInk = named.length ? hex(i.colors, "actionInk", "identity.colors.") : c.accentInk;
+    // A mark on a light card (heading bar, stat bar, "your team" stripe) is
+    // the accent, unless the accent is as good as invisible on white (a white
+    // or cream one): then it is the accent the team already gives for light.
+    var faint = contrast(c.accent, LIGHT.surface) < 1.5;
+    c.accentMark    = faint ? c.accentOnLight : c.accent;
+    c.accentMarkInk = faint ? "#FFFFFF" : c.accentInk;
     c.accentRgb       = rgb(c.accent);
     c.surfaceRgb      = rgb(c.surface);
     c.surfaceDeepRgb  = rgb(c.surfaceDeep);
