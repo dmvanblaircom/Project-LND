@@ -81,7 +81,6 @@ Grouped by where it would live, for the tab-by-tab creative review. Within each 
 
 ### Home
 - **Last Time Out** (game notes #4). Last game's notables in one card until kickoff. Data: the notes.
-- **A countdown that ticks** on Home, where today it shows the date (audit).
 - **Coach's press conference** in the game week (notes #5). Data: the notes.
 
 ### Game

@@ -81,6 +81,7 @@ ok(/^End of game, not yet final\./.test(label(endB)), "and the screen reader hea
 var ot = SB.board({ team: team, game: game({ status: "live", state: "in", period: 6, clock: "0:00", us: 31, them: 31 }) });
 ok(/2OT/.test(ot) && !/sb-clock/.test(ot), "double overtime is named, with no clock");
 console.log("the countdown grows as the kickoff nears (brief §4.1)");
+ok(typeof SB.tick === "function", "a board on screen can be ticked");
 var t0 = new Date("2026-10-27T16:00:00Z");
 function near(ms) { return SB.nearness({ date: new Date(t0.getTime() + ms).toISOString(), timeSet: true }, t0); }
 ok(near(4 * 864e5) === "far" && near(864e5 + 2 * 36e5) === "eve" && near(5 * 36e5) === "day" && near(75 * 6e4) === "near",

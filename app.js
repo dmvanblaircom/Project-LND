@@ -2674,6 +2674,13 @@ document.addEventListener("visibilitychange", function(){
   if(somethingLive()) autoTick();
 });
 
+// The countdown ticks on Home and Game. It reads the schedule already loaded,
+// so it fetches nothing; going live is still the pollers' job.
+setInterval(function(){
+  if(document.hidden) return;
+  Suite.scoreboard.tick(document, S.games, new Date());
+}, 1000);
+
 // The team's rank and record now, for Home's hero.
 function loadTeamStatus(){
   var url=TeamOS.espn.teamUrl(TEAM_CONFIG);

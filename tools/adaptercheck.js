@@ -1441,7 +1441,7 @@ ok(/getScoreboard\(0\)[\s\S]{0,200}refreshSchedule\(false\)/.test(appLive),
 ok(/refreshSchedule\(false\);[\s\S]{0,300}paintGame\(\)/.test(appLive),
    "the same tick drives the Game screen, after the schedule it reads");
 ok(!/S\.tick|tickOnce/.test(appLive),
-   "no countdown timer of its own: Home shows the kickoff, never a ticking countdown (suite/home.js)");
+   "the countdown tick is the board's own (Suite.scoreboard.tick), not a second copy in app.js");
 ok(/next\.state!=="pre"[\s\S]{0,400}?\n\}/.test(appLive) && /lateKickoffDue\(S\.next[\s\S]{0,120}refreshSchedule\(false\)/.test(appLive),
    "and a session opened before kickoff goes looking once kickoff passes (backing off: tools/pollcheck.js)");
 

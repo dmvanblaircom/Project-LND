@@ -132,7 +132,7 @@ Suite.scoreboard = (function () {
 
   // How near the kickoff is, in the fan's own days (brief §4.1): several days
   // away, the day before, game day, the last two hours. A value at the time of
-  // drawing, redrawn with the screen - never a ticking clock.
+  // drawing; tick() redraws it in place as the minutes pass.
   function calDays(g, now) {
     var ko = new Date(g.date), d0 = new Date(now.getFullYear(), now.getMonth(), now.getDate());
     return Math.round((new Date(ko.getFullYear(), ko.getMonth(), ko.getDate()) - d0) / 864e5);
@@ -176,6 +176,23 @@ Suite.scoreboard = (function () {
             : (h ? h + " hr " : "") + mi + " min";
     return '<p class="sb-cd sb-cd-' + near + '" aria-label="' + esc(label) + '"><span class="sb-cd-k" aria-hidden="true">' + k +
            '</span><span class="sb-cd-n" aria-hidden="true">' + esc(big) + "</span></p>";
+  }
+
+  // A board already on screen keeps its countdown current: only the countdown
+  // is redrawn, and only when its words change (David, 2026-12-30). A board
+  // that is live or final has no countdown and is left alone.
+  function tick(root, games, now) {
+    var boards = root.querySelectorAll(".sb-st-upcoming[data-game]");
+    Array.prototype.forEach.call(boards, function (el) {
+      var id = el.getAttribute("data-game"), cd = el.querySelector(".sb-cd");
+      var g = (games || []).filter(function (x) { return x && String(x.id) === id; })[0];
+      if (!cd || !g) return;
+      var html = countdown({ game: g, now: now }, "upcoming");
+      var box = el.ownerDocument.createElement("div");
+      box.innerHTML = html;
+      if (!box.firstChild) cd.parentNode.removeChild(cd);
+      else if (box.firstChild.outerHTML !== cd.outerHTML) cd.parentNode.replaceChild(box.firstChild, cd);
+    });
   }
 
   // The stage's one word for where the game is, in the colour of that state.
@@ -335,5 +352,5 @@ Suite.scoreboard = (function () {
     return p ? '<p class="stage-pill pill-' + p.k + '"><span>' + esc(p.t) + "</span></p>" : "";
   }
 
-  return { board: board, stage: stage, backdrop: backdrop, badge: badge, state: state, fit: fit, nearness: nearness, eventName: eventName };
+  return { board: board, stage: stage, backdrop: backdrop, badge: badge, state: state, fit: fit, nearness: nearness, eventName: eventName, tick: tick };
 })();
