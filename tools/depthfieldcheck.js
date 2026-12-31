@@ -32,7 +32,12 @@ if (off) {
   var nm = function (id) { return at(off, id).starters.map(function (x) { return x.name; }).join(" or "); };
   // the receivers in the order ND's chart lists them, left to right: no
   // role it does not publish (David, 2026-12-11)
-  ok(/Faison/.test(nm("x")) && /Graham/.test(nm("slot")) && /Gilbert/.test(nm("z")),
+  // read from this week's chart, never by name: the depth chart moves
+  var wr = function (n) {
+    return unitOf("Offense").slots.filter(function (s) { return s.label === "WR" && s.ordinal === n; })[0]
+      .levels[0].players.map(function (x) { return x.name; }).join(" or ");
+  };
+  ok(nm("x") === wr(1) && nm("slot") === wr(2) && nm("z") === wr(3),
      "the receivers in the chart's own order: " + nm("x") + ", " + nm("slot") + ", " + nm("z"));
   ok(!CFG.depthField.offense.map, "and no placement the school does not publish");
   ok(/Flanagan/.test(nm("te")) && at(off, "te").starters.length === 2, "the tight end's co-starters both kept (" + nm("te") + ")");
