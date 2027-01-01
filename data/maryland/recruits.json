@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "120",
  "classYear": 2027,
- "listed": 11,
+ "listed": 12,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -150,7 +150,20 @@
    "positionRank": 181,
    "stateRank": 54,
    "status": "Signed"
+  },
+  {
+   "id": "274932",
+   "name": "John Peters",
+   "position": "CB",
+   "highSchool": null,
+   "city": "Merrillville",
+   "state": "IN",
+   "grade": 74,
+   "rank": 169,
+   "positionRank": 32,
+   "stateRank": 2,
+   "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-08T12:13Z"
+ "fetchedAt": "2027-01-01T11:43Z"
 }

@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "130",
  "classYear": 2027,
- "listed": 25,
+ "listed": 24,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -165,19 +165,6 @@
    "status": "Signed"
   },
   {
-   "id": "266384",
-   "name": "Jayce Brewer",
-   "position": "DE",
-   "highSchool": "Franklin Central High School",
-   "city": "Indianapolis",
-   "state": "IN",
-   "grade": 79,
-   "rank": null,
-   "positionRank": 49,
-   "stateRank": 10,
-   "status": "Signed"
-  },
-  {
    "id": "265997",
    "name": "Louis Esposito",
    "position": "OG",
@@ -334,5 +321,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-23T00:42Z"
+ "fetchedAt": "2027-01-01T11:43Z"
 }

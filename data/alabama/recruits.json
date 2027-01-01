@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "333",
  "classYear": 2027,
- "listed": 24,
+ "listed": 25,
  "committedElsewhere": 0,
  "recruits": [
   {
@@ -308,6 +308,19 @@
    "status": "Signed"
   },
   {
+   "id": "275741",
+   "name": "Maddox Gregg",
+   "position": "DT",
+   "highSchool": "Mustang High School",
+   "city": "Mustang",
+   "state": "OK",
+   "grade": 44,
+   "rank": null,
+   "positionRank": null,
+   "stateRank": null,
+   "status": "Verbal"
+  },
+  {
    "id": "275463",
    "name": "Mike Bass",
    "position": "WR",
@@ -321,5 +334,5 @@
    "status": "Verbal"
   }
  ],
- "fetchedAt": "2026-12-17T01:41Z"
+ "fetchedAt": "2027-01-01T11:43Z"
 }
