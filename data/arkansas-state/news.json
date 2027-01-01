@@ -1,7 +1,16 @@
 {
  "team": "arkansas-state",
- "updated": "2027-01-01T19:07:49.048365+00:00",
+ "updated": "2027-01-01T21:07:53.656111+00:00",
  "items": [
+  {
+   "title": "Justin Posthuma Named A-State Quarterbacks Coach",
+   "link": "https://astateredwolves.com/news/2027/1/1/football-justin-posthuma-named-a-state-quarterbacks-coach.aspx",
+   "source": "A-State Athletics",
+   "summary": "<img alt=\"Justin Posthuma Named Quarterbacks Coach\" src=\"https://astateredwolves.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2027/1/1/AStateFootballAssistantCoach_JPosthuma_9x16.png\" /><br /><br />JONESBORO, Ark. (1/1/27) \u2013Arkansas State head football coach Colby Carthel announced Friday the addition of Justin Posthuma to the Red Wolves' coaching staff as quarterbacks coach.",
+   "image": "https://astateredwolves.com/images/2027/1/1/AStateFootballAssistantCoach_JPosthuma_9x16.png?width=800",
+   "sourceLogo": "https://astateredwolves.com/favicon.ico",
+   "published": "2027-01-01T20:37:00+00:00"
+  },
   {
    "title": "Jeff Richards Named A-State Cornerbacks Coach",
    "link": "https://astateredwolves.com/news/2027/1/1/football-jeff-richards-named-a-state-cornerbacks-coach.aspx",
@@ -82,15 +91,6 @@
    "image": "https://astateredwolves.com/images/2026/12/3/IMG_8398.jpeg?width=800",
    "sourceLogo": "https://astateredwolves.com/favicon.ico",
    "published": "2026-12-03T16:00:00+00:00"
-  },
-  {
-   "title": "A-State Football Announces 2027 Recruiting Class",
-   "link": "https://astateredwolves.com/news/2026/12/2/a-state-football-announces-2027-recruiting-class.aspx",
-   "source": "A-State Athletics",
-   "summary": "<img alt=\"Centennial Bank Stadium Gate\" src=\"https://astateredwolves.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/2/4_AS22089.jpg\" /><br /><br />JONESBORO, Ark. (12/2/2026) - Arkansas State football announced Wednesday the Red Wolves have added 15 players to its 2027 recruiting class.",
-   "image": "https://astateredwolves.com/images/2026/12/2/4_AS22089.jpg?width=800",
-   "sourceLogo": "https://astateredwolves.com/favicon.ico",
-   "published": "2026-12-02T15:03:00+00:00"
   }
  ]
 }
