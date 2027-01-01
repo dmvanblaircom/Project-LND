@@ -1,7 +1,16 @@
 {
  "team": "louisiana-tech",
- "updated": "2027-01-01T15:08:02.456465+00:00",
+ "updated": "2027-01-01T20:07:57.265528+00:00",
  "items": [
+  {
+   "title": "SERVPRO First Responder Bowl Update",
+   "link": "https://latechsports.com/news/2027/1/1/football-servpro-first-responder-bowl-update",
+   "source": "LA Tech Athletics",
+   "summary": "<img alt=\"Football helmets\" src=\"https://latechsports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2027/1/1/time_change_update_story_image.png\" /><br /><br />DALLAS, Texas \u2013 The kickoff time for Saturday's SERVPRO First Responder Bowl between Louisiana Tech and Memphis at Gerald J. Ford Stadium has been moved to 3 p.m. CT.",
+   "image": "https://latechsports.com/images/2027/1/1/time_change_update_story_image.png?width=800",
+   "sourceLogo": "https://latechsports.com/favicon.ico",
+   "published": "2027-01-01T19:26:00+00:00"
+  },
   {
    "title": "BleedTechBlue Staff Predictions: Louisiana Tech vs. Memphis (First Responder Bowl)",
    "link": "https://on3.com/sites/bleed-tech-blue/news/bleedtechblue-staff-predictions-louisiana-tech-vs-memphis-first-responder-bowl/",
@@ -217,15 +226,6 @@
    "image": "https://latechsports.com/images/2026/12/3/story_image_all_sbc.png?width=800",
    "sourceLogo": "https://latechsports.com/favicon.ico",
    "published": "2026-12-03T16:54:00+00:00"
-  },
-  {
-   "title": "Preview: LA Tech at Georgia Southern \u2013 Sun Belt Championship",
-   "link": "https://latechsports.com/news/2026/12/2/football-preview-la-tech-at-georgia-southern-sun-belt-championship",
-   "source": "LA Tech Athletics",
-   "summary": "<img alt=\"Alonzo Jackson Jr. at Georgia Southern\" src=\"https://latechsports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/2/story_image_SBC_champ_preview.png\" /><br /><br />RUSTON -- In its inaugural season as a member of the Sun Belt Conference, Louisiana Tech will play for its first conference championship since 2011 when the Bulldogs return to Allen E. Paulson Stadium to take on Georgia Southern in the 2026 Credit Union 1 Sun Belt Football Championship presented by Visit Pensacola on Friday. Kickoff is set for 6 p.m. CT and will be nationally tele",
-   "image": "https://latechsports.com/images/2026/12/2/story_image_SBC_champ_preview.png?width=800",
-   "sourceLogo": "https://latechsports.com/favicon.ico",
-   "published": "2026-12-03T01:18:00+00:00"
   }
  ]
 }
