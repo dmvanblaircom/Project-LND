@@ -1,7 +1,16 @@
 {
  "team": "nebraska",
- "updated": "2027-01-01T11:08:01.670229+00:00",
+ "updated": "2027-01-01T13:07:57.491144+00:00",
  "items": [
+  {
+   "title": "PFF snap counts and grades for Nebraska's defense vs. Florida",
+   "link": "https://on3.com/teams/nebraska-cornhuskers/news/pff-snap-counts-and-grades-for-nebraskas-defense-vs-florida/",
+   "source": "On3",
+   "summary": "Here are the final snap counts and grades for Nebraska's defense in its 22-18 ReliaQuest Bowl win over Florida, courtesy of PFF.",
+   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2027/01/01065110/Nebraska-defense-bowl-florida-hookly.png",
+   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
+   "published": "2027-01-01T12:51:38+00:00"
+  },
   {
    "title": "PFF snap counts and grades for Nebraska\u2019s offense vs. Florida",
    "link": "https://on3.com/teams/nebraska-cornhuskers/news/pff-snap-counts-and-grades-for-nebraskas-offense-vs-florida/",
@@ -334,15 +343,6 @@
    "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_1750,h_984,x_0,y_19/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/voltaxMediaLibrary/mmsport/all_huskers/01m6s6na29s5dnstkyhh.jpg",
    "sourceLogo": "https://images2.minutemediacdn.com/image/upload/v1720431406/SI/ON_SI-Favicon_B_96x96_3.ico",
    "published": "2026-12-28T22:35:50+00:00"
-  },
-  {
-   "title": "Steven Sipple: Anthony Jones' return could provide Nebraska's defense needed jolt",
-   "link": "https://on3.com/teams/nebraska-cornhuskers/news/steven-sipple-anthony-jones-return-could-provide-nebraskas-defense-needed-jolt/",
-   "source": "On3",
-   "summary": "Steven Sipple highlights Anthony Jones\u2019 anticipated return, offering Nebraska\u2019s injury-depleted defense a timely boost while examining linebacker opportunities, defensive depth, and the Huskers\u2019 determination against Florida.",
-   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/10/10174249/Q3A7473.jpg",
-   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
-   "published": "2026-12-28T21:45:40+00:00"
   }
  ]
 }
