@@ -1,7 +1,16 @@
 {
  "team": "oregon-state",
- "updated": "2027-01-01T14:08:02.774505+00:00",
+ "updated": "2027-01-01T22:38:02.255533+00:00",
  "items": [
+  {
+   "title": "Oregon State Beavers Offensive Coordinator Hot Board 3.0",
+   "link": "https://on3.com/teams/oregon-state-beavers/news/oregon-state-beavers-offensive-coordinator-hot-board/",
+   "source": "BeaverBlitz (On3)",
+   "summary": "The latest intel on potential candidates to replace Oregon State offensive coordinator Mitch Dahlen.",
+   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2021/12/20122141/Streeter.png",
+   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
+   "published": "2027-01-01T22:29:04+00:00"
+  },
   {
    "title": "PFF: What Were Oregon State's Best & Worst Performances In 2026?",
    "link": "https://on3.com/teams/oregon-state-beavers/news/pff-what-were-oregon-states-best-worst-performances-in-2026/",
@@ -46,15 +55,6 @@
    "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/31110711/Portal-Tracker-Graphic.png",
    "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
    "published": "2026-12-31T17:43:33+00:00"
-  },
-  {
-   "title": "Oregon State Beavers Offensive Coordinator Hot Board 2.0",
-   "link": "https://on3.com/teams/oregon-state-beavers/news/oregon-state-beavers-offensive-coordinator-hot-board-1-0/",
-   "source": "BeaverBlitz (On3)",
-   "summary": "The latest intel on potential candidates to replace Oregon State offensive coordinator Mitch Dahlen.",
-   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2021/12/20122141/Streeter.png",
-   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
-   "published": "2026-12-31T17:31:56+00:00"
   },
   {
    "title": "PFF: How Much Did Oregon State Improve From 2025 To 2026?",
