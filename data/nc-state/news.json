@@ -1,7 +1,16 @@
 {
  "team": "nc-state",
- "updated": "2027-01-01T16:07:57.887416+00:00",
+ "updated": "2027-01-01T18:07:57.855890+00:00",
  "items": [
+  {
+   "title": "NC State Roster Retention Tracker: Jaire Richburg Re-Signs",
+   "link": "https://on3.com/teams/nc-state-wolfpack/news/nc-state-roster-retention-tracker/",
+   "source": "On3",
+   "summary": "Here is everyone who will be returning to NC State in 2027 to play under first-year head coach Philip Rivers.",
+   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/09161348/NC-STATE-PORTAL.png",
+   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
+   "published": "2027-01-01T17:36:18+00:00"
+  },
   {
    "title": "How former NC State players performed this season",
    "link": "https://on3.com/teams/nc-state-wolfpack/news/how-39-former-nc-state-players-have-fared-this-season/",
@@ -37,15 +46,6 @@
    "image": "https://platform.backingthepack.com/wp-content/uploads/sites/17/2026/12/gettyimages-879201456.jpg?quality=90&strip=all&crop=0,0,100,100",
    "sourceLogo": null,
    "published": "2027-01-01T02:55:42+00:00"
-  },
-  {
-   "title": "NC State Roster Retention Tracker: Amiri Acker Re-Signs",
-   "link": "https://on3.com/teams/nc-state-wolfpack/news/nc-state-roster-retention-tracker/",
-   "source": "On3",
-   "summary": "Here is everyone who will be returning to NC State in 2027 to play under first-year head coach Philip Rivers.",
-   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/09161348/NC-STATE-PORTAL.png",
-   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
-   "published": "2027-01-01T00:27:01+00:00"
   },
   {
    "title": "NC State announces hire of safety coach Taver Johnson",
@@ -88,7 +88,7 @@
    "link": "https://on3.com/teams/nc-state-wolfpack/news/nc-state-transfer-portal-tracker-whos-leaving/",
    "source": "On3",
    "summary": "With the NCAA transfer portal set to open in just under a month, players are already announcing their intentions to enter.",
-   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/09161348/NC-STATE-PORTAL.png",
+   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/01114305/on3-promo-fd923044e8d3b8b0.png",
    "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
    "published": "2026-12-31T02:38:06+00:00"
   },
