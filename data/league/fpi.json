@@ -8,20 +8,20 @@
  "seasonType": 2,
  "week": null,
  "weekText": null,
- "sourceUpdated": "2027-01-01T09:00Z",
+ "sourceUpdated": "2027-01-02T09:00Z",
  "teams": [
   {
    "espnId": "61",
    "name": "Georgia",
    "abbr": "UGA",
    "rank": 1,
-   "rating": 30.9,
+   "rating": 31.1,
    "rankChange": 0,
-   "record": "12-1",
+   "record": "13-1",
    "odds": {
     "playoff": 100.0,
-    "title": 36.2,
-    "titleGame": 56.4,
+    "title": 42.6,
+    "titleGame": 69.3,
     "conference": 100.0,
     "winOut": 0.0
    },
@@ -31,7 +31,7 @@
    },
    "prev": {
     "playoff": 100.0,
-    "title": 35.9
+    "title": 36.2
    }
   },
   {
@@ -39,13 +39,13 @@
    "name": "Notre Dame",
    "abbr": "ND",
    "rank": 2,
-   "rating": 27.6,
+   "rating": 27.7,
    "rankChange": 0,
-   "record": "11-1",
+   "record": "12-1",
    "odds": {
     "playoff": 100.0,
-    "title": 23.9,
-    "titleGame": 48.1,
+    "title": 31.1,
+    "titleGame": 66.0,
     "conference": 0.0,
     "winOut": 0.0
    },
@@ -55,7 +55,7 @@
    },
    "prev": {
     "playoff": 100.0,
-    "title": 24.4
+    "title": 23.9
    }
   },
   {
@@ -68,8 +68,8 @@
    "record": "11-3",
    "odds": {
     "playoff": 100.0,
-    "title": 13.2,
-    "titleGame": 24.9,
+    "title": 10.3,
+    "titleGame": 20.8,
     "conference": 0.0,
     "winOut": 0.0
    },
@@ -79,7 +79,7 @@
    },
    "prev": {
     "playoff": 100.0,
-    "title": 13.0
+    "title": 13.2
    }
   },
   {
@@ -164,8 +164,8 @@
    "record": "14-0",
    "odds": {
     "playoff": 100.0,
-    "title": 16.0,
-    "titleGame": 40.6,
+    "title": 12.4,
+    "titleGame": 34.0,
     "conference": 100.0,
     "winOut": 0.0
    },
@@ -212,8 +212,8 @@
    "record": "12-1",
    "odds": {
     "playoff": 100.0,
-    "title": 5.1,
-    "titleGame": 12.7,
+    "title": 3.6,
+    "titleGame": 9.9,
     "conference": 100.0,
     "winOut": 0.0
    },
@@ -223,7 +223,7 @@
    },
    "prev": {
     "playoff": 100.0,
-    "title": 5.2
+    "title": 5.1
    }
   },
   {
@@ -303,7 +303,7 @@
    "name": "Tennessee",
    "abbr": "TENN",
    "rank": 13,
-   "rating": 18.8,
+   "rating": 18.7,
    "rankChange": -1,
    "record": "10-3",
    "odds": {
@@ -351,13 +351,13 @@
    "name": "BYU",
    "abbr": "BYU",
    "rank": 15,
-   "rating": 17.8,
+   "rating": 17.6,
    "rankChange": 1,
-   "record": "11-2",
+   "record": "11-3",
    "odds": {
     "playoff": 100.0,
-    "title": 2.3,
-    "titleGame": 6.0,
+    "title": 0.0,
+    "titleGame": 0.0,
     "conference": 0.0,
     "winOut": 0.0
    },
@@ -375,13 +375,13 @@
    "name": "Iowa",
    "abbr": "IOWA",
    "rank": 16,
-   "rating": 17.7,
+   "rating": 17.5,
    "rankChange": -1,
-   "record": "11-2",
+   "record": "11-3",
    "odds": {
     "playoff": 100.0,
-    "title": 3.3,
-    "titleGame": 11.3,
+    "title": 0.0,
+    "titleGame": 0.0,
     "conference": 0.0,
     "winOut": 0.0
    },
@@ -591,7 +591,7 @@
    "name": "Northwestern",
    "abbr": "NU",
    "rank": 25,
-   "rating": 12.4,
+   "rating": 12.3,
    "rankChange": -1,
    "record": "8-5",
    "odds": {
@@ -735,7 +735,7 @@
    "name": "Baylor",
    "abbr": "BAY",
    "rank": 31,
-   "rating": 10.8,
+   "rating": 10.7,
    "rankChange": 1,
    "record": "6-7",
    "odds": {
@@ -1143,7 +1143,7 @@
    "name": "Clemson",
    "abbr": "CLEM",
    "rank": 48,
-   "rating": 4.1,
+   "rating": 4.2,
    "rankChange": -3,
    "record": "8-5",
    "odds": {
@@ -1623,7 +1623,7 @@
    "name": "Michigan St",
    "abbr": "MSU",
    "rank": 68,
-   "rating": 0.4,
+   "rating": 0.5,
    "rankChange": -1,
    "record": "4-8",
    "odds": {
@@ -2079,7 +2079,7 @@
    "name": "Navy",
    "abbr": "NAVY",
    "rank": 87,
-   "rating": -5.0,
+   "rating": -4.9,
    "rankChange": 4,
    "record": "5-7",
    "odds": {
@@ -2271,7 +2271,7 @@
    "name": "San Diego St",
    "abbr": "SDSU",
    "rank": 95,
-   "rating": -6.9,
+   "rating": -7.0,
    "rankChange": 0,
    "record": "6-8",
    "odds": {
@@ -3323,5 +3323,5 @@
    }
   }
  ],
- "fetchedAt": "2027-01-01T09:43Z"
+ "fetchedAt": "2027-01-02T10:07Z"
 }

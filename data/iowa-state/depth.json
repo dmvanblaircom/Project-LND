@@ -3,13 +3,13 @@
  "team": "iowa-state",
  "capability": "depth",
  "tier": "official",
- "sourceUrl": "https://cyclones.com/documents/2026/12/28/Gm13_LSU_1-2-27.pdf",
- "pdf": "https://cyclones.com/documents/download/2026/12/28/Gm13_LSU_1-2-27.pdf",
+ "sourceUrl": "https://cyclones.com/documents/2026/12/28/Depth_Chart_-_Gm13_LSU_1-2-27.pdf",
+ "pdf": "https://cyclones.com/documents/download/2026/12/28/Depth_Chart_-_Gm13_LSU_1-2-27.pdf",
  "sourceLabel": "cyclones.com",
  "publishedAt": "2026-12-28",
  "title": "Depth chart - vs LSU",
  "game": "vs LSU",
- "fetchedAt": "2027-01-02T09:38:26.927337+00:00",
+ "fetchedAt": "2027-01-02T10:08:23.224042+00:00",
  "units": [
   {
    "unit": "Offense",
