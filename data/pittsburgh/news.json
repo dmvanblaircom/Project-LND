@@ -1,7 +1,16 @@
 {
  "team": "pittsburgh",
- "updated": "2027-01-01T12:08:20.084159+00:00",
+ "updated": "2027-01-02T18:08:23.586479+00:00",
  "items": [
+  {
+   "title": "Lee Accepts Invitation to Dream Bowl",
+   "link": "https://pittsburghpanthers.com/news/2027/1/2/football-lee-accepts-invitation-to-dream-bowl",
+   "source": "Pitt Athletics",
+   "summary": "<img alt=\"Censere Lee\" src=\"https://pittsburghpanthers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/2/DSC09594.JPG\" /><br /><br />Wide receiver\u00a0Censere Lee\u00a0has accepted an invitation to the\u00a0Dream Bowl, scheduled for Sunday, January 17, 2027, at AT&T Stadium in Arlington, Texas. The game will air on ESPN+.",
+   "image": "https://pittsburghpanthers.com/images/2026/11/2/DSC09594.JPG?width=800",
+   "sourceLogo": "https://pittsburghpanthers.com/favicon.ico",
+   "published": "2027-01-02T17:50:00+00:00"
+  },
   {
    "title": "Howe: It's Time Pitt Shows It's Serious About WR",
    "link": "https://on3.com/sites/pitt-sports-news/news/howe-its-time-pitt-shows-its-serious-about-wr/",
@@ -343,15 +352,6 @@
    "image": "https://pittsburghpanthers.com/images/2026/9/18/D85_8481.jpg?width=800",
    "sourceLogo": "https://pittsburghpanthers.com/favicon.ico",
    "published": "2026-12-16T16:39:00+00:00"
-  },
-  {
-   "title": "Pitt Athletics Launches Commit to Excellence Giving Initiative; Finalizes 2027 Football Season Ticket Pricing",
-   "link": "https://pittsburghpanthers.com/news/2026/12/15/pitt-athletics-launches-commit-to-excellence-giving-initiative-finalizes-2027-football-season-ticket-pricing",
-   "source": "Pitt Athletics",
-   "summary": "<img alt=\"Commit to Excellence - Football \" src=\"https://pittsburghpanthers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/11/PC27_CTE-hero_1920x1080.jpg\" /><br /><br />PITTSBURGH \u2014 Pitt Athletics today announced the launch of \"Commit to Excellence,\" a new giving initiative supporting the Panthers football program. The department also finalized 2027 football season ticket pricing and confirmed it will not move forward with the previously announced reseat and repark process.",
-   "image": "https://pittsburghpanthers.com/images/2026/12/11/PC27_CTE-hero_1920x1080.jpg?width=800",
-   "sourceLogo": "https://pittsburghpanthers.com/favicon.ico",
-   "published": "2026-12-15T15:38:00+00:00"
   }
  ]
 }
