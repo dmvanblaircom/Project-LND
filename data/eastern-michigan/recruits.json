@@ -5,7 +5,7 @@
  "sourceUrl": "https://www.espn.com/college-sports/football/recruiting/",
  "teamId": "2199",
  "classYear": 2027,
- "listed": 23,
+ "listed": 24,
  "committedElsewhere": 1,
  "recruits": [
   {
@@ -20,6 +20,19 @@
    "positionRank": 10,
    "stateRank": 2,
    "status": "Signed"
+  },
+  {
+   "id": "274879",
+   "name": "Batpiny Riak",
+   "position": "OLB",
+   "highSchool": null,
+   "city": "Bondurant",
+   "state": "IA",
+   "grade": 75,
+   "rank": 64,
+   "positionRank": 3,
+   "stateRank": 2,
+   "status": "Verbal"
   },
   {
    "id": "275096",
@@ -295,5 +308,5 @@
    "status": "Signed"
   }
  ],
- "fetchedAt": "2026-12-08T12:11Z"
+ "fetchedAt": "2027-01-02T08:09Z"
 }
