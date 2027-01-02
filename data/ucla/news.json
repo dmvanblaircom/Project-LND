@@ -1,15 +1,24 @@
 {
  "team": "ucla",
- "updated": "2027-01-02T01:08:17.754690+00:00",
+ "updated": "2027-01-02T03:08:04.889802+00:00",
  "items": [
   {
-   "title": "UCLA Football Transfer Tracker UPDATED 1/1",
+   "title": "UCLA WR Marcus Harris intends to transfer",
+   "link": "https://on3.com/sites/bruin-report-online/news/ucla-wr-marcus-harris-intends-to-transfer/",
+   "source": "Bruin Report Online",
+   "summary": "Another UCLA football player made the decision Friday to enter the transfer portal when it opens next week.",
+   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/08/12110907/harrismarcus.jpg",
+   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
+   "published": "2027-01-02T03:00:36+00:00"
+  },
+  {
+   "title": "UCLA Football Transfer Tracker UPDATED 6:45 PM",
    "link": "https://on3.com/sites/bruin-report-online/news/over-60-potential-ucla-football-transfer-targets/",
    "source": "Bruin Report Online",
    "summary": "We're only days away from the transfer portal window opening, and we've culled together a pretty healthy list of potential UCLA football transfer targets.",
    "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/31095945/Bruin-Report-Online-Tracker-1200x630-1.png",
    "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
-   "published": "2027-01-02T00:55:00+00:00"
+   "published": "2027-01-02T02:55:00+00:00"
   },
   {
    "title": "UCLA CB Osiris Gilbert to enter transfer portal",
@@ -145,15 +154,6 @@
    "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_2800,h_1575,x_467,y_541/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_bruins/01mb70p272b65r9r66wr.jpg",
    "sourceLogo": "https://images2.minutemediacdn.com/image/upload/v1720431406/SI/ON_SI-Favicon_B_96x96_3.ico",
    "published": "2026-12-31T22:31:51+00:00"
-  },
-  {
-   "title": "Quick takeaways: No. 15 UCLA overpowers SMU in Sun Bowl to set program wins record",
-   "link": "https://on3.com/sites/bruin-report-online/news/quick-takeaways-no-15-ucla-overpowers-smu-in-sun-bowl/",
-   "source": "Bruin Report Online",
-   "summary": "A recap of the Bruins' bowl victory Thursday in El Paso, Texas to bring a close to Year 1 of the Bob Chesney era in Westwood.",
-   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/31153542/UCLA-SMU-Sun-Bowl.png",
-   "sourceLogo": "https://on3static.com/static/on3/touch-icons/apple-touch-icon-180x180.png",
-   "published": "2026-12-31T22:31:27+00:00"
   },
   {
    "title": "3 Instant Observations From UCLA's Dominant Win Over SMU",
